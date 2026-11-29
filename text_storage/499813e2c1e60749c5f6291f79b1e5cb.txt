@@ -64,7 +64,6 @@ San Francisco, CA | New York City, NY
 Research Engineer, Discovery
 San Francisco, CA
 Research Engineer, Finetuning
-New
 San Francisco, CA | New York City, NY | Seattle, WA
 Research Engineer, Interpretability
 San Francisco, CA

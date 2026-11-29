@@ -117,9 +117,9 @@ India
 272 jobs
 Canada
 (
-105
+104
 )
-105 jobs
+104 jobs
 Israel
 (
 49
@@ -287,9 +287,9 @@ Colorado
 48 jobs
 Ontario
 (
-43
+42
 )
-43 jobs
+42 jobs
 Tel Aviv
 (
 32
@@ -597,9 +597,9 @@ Denver
 43 jobs
 Toronto
 (
-43
+42
 )
-43 jobs
+42 jobs
 Dublin
 (
 41
@@ -1076,9 +1076,9 @@ Alexa and Amazon Devices
 324 jobs
 Amazon Ads
 (
-91
+90
 )
-91 jobs
+90 jobs
 Amazon Security
 (
 88
@@ -1135,6 +1135,19 @@ Sort by:
 Sort by: Most relevant
 Most relevant
 Most recent
+Software Engineer
+Locations
+Sydney, NSW, AUS
+|
+Job ID: 10386857
+Posted April  9, 2026
+(Updated 3 months ago)
+Basic qualifications:
+Bachelor's degree in Computer Science or other technical degree or related experience
+3+ years of software development experience
+Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
+Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments
+...Read more
 Software Engineer I
 Locations
 San Francisco, CA, USA
@@ -1148,19 +1161,6 @@ Minimum of Bachelor’s degree in Computer Science or prior relevant engineering
 1+ years of professional engineering experience building consumer-facing products at scale
 A track record of thinking through and shipping quality user experiences
 Enthusiasm for AI driven engineering practices and a continuous desire to optimize development lifecycles using modern automated tools.
-...Read more
-Software Engineer
-Locations
-Sydney, NSW, AUS
-|
-Job ID: 10386857
-Posted April  9, 2026
-(Updated 3 months ago)
-Basic qualifications:
-Bachelor's degree in Computer Science or other technical degree or related experience
-3+ years of software development experience
-Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
-Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments
 ...Read more
 Principal Software Engineer
 Locations
@@ -1207,19 +1207,6 @@ Posted October 19, 2026
 12+ years of non-internship professional software development experience 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience as a mentor, tech lead or leading an engineering team 12+ years of programming with at least one software programming language experience
 ...Read more
 5
-Embedded Software Engineer, Ring
-Locations
-Cambridge, GBR
-|
-Job ID: 10572329
-Posted October  7, 2026
-(Updated 4 days ago)
-Basic qualifications:
-Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design
-Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems
-Experience in professional, non-internship software development
-Experience in embedded development in C/C++
-...Read more
 Software Engineer I
 Locations
 San Francisco, CA, USA
@@ -1227,7 +1214,7 @@ San Francisco, CA, USA
 |
 Job ID: 10608848
 Posted November 18, 2026
-(Updated 10 days ago)
+(Updated 11 days ago)
 Basic qualifications:
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
@@ -1239,11 +1226,24 @@ Proven ability with thinking though and delivering quality user experiences.
 ...Read more
 Embedded Software Engineer, Ring
 Locations
+Cambridge, GBR
+|
+Job ID: 10572329
+Posted October  7, 2026
+(Updated 5 days ago)
+Basic qualifications:
+Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design
+Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems
+Experience in professional, non-internship software development
+Experience in embedded development in C/C++
+...Read more
+Embedded Software Engineer, Ring
+Locations
 Gdansk, POL
 |
 Job ID: 3203075
 Posted March 12, 2026
-(Updated 10 days ago)
+(Updated 11 days ago)
 Basic qualifications:
 BA/BS degree in Computer Science, Computer Engineering, Electrical Engineering or related field, or equivalent practical experience
 Extensive experience in computer architecture and embedded wireless systems
@@ -1257,7 +1257,7 @@ Tel Aviv, ISR
 |
 Job ID: 10599728
 Posted November  9, 2026
-(Updated 19 days ago)
+(Updated 20 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 Experience in embedded development in C/C++, or experience writing low level drivers
@@ -1270,7 +1270,7 @@ Tel Aviv, ISR
 |
 Job ID: 10570339
 Posted October  6, 2026
-(Updated 24 days ago)
+(Updated 25 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 5+ years of software development experience
@@ -1283,7 +1283,7 @@ Knowledge and good understanding of HW, SW and the entire System view
 2
 3
 ...
-214
+213
 Load more jobs
 Filter by
 Reset
@@ -1361,9 +1361,9 @@ India
 272 jobs
 Canada
 (
-105
+104
 )
-105 jobs
+104 jobs
 Israel
 (
 49
@@ -1531,9 +1531,9 @@ Colorado
 48 jobs
 Ontario
 (
-43
+42
 )
-43 jobs
+42 jobs
 Tel Aviv
 (
 32
@@ -1841,9 +1841,9 @@ Denver
 43 jobs
 Toronto
 (
-43
+42
 )
-43 jobs
+42 jobs
 Dublin
 (
 41
@@ -2320,9 +2320,9 @@ Alexa and Amazon Devices
 324 jobs
 Amazon Ads
 (
-91
+90
 )
-91 jobs
+90 jobs
 Amazon Security
 (
 88
