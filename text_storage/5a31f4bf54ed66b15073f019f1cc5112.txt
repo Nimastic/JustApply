@@ -19,7 +19,7 @@ Operations
 11
 Openings
 Technology
-81
+80
 Openings
 Trading
 15
@@ -41,7 +41,7 @@ Singapore
 16
 Openings
 United Kingdom
-44
+43
 Openings
 United States
 71

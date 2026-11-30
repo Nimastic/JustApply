@@ -106,6 +106,9 @@ View opportunity
 2027 - Internship, Surveillance
 London
 View opportunity
+2027 – Placement Year Internship, Networks Site Reliability Engineer
+London
+View opportunity
 Academic Partnerships & Research Lead
 Hong Kong
 ,
@@ -149,14 +152,8 @@ View opportunity
 Compute Operations Engineer
 London
 View opportunity
-Core Pricing and Risk Platform - Senior C++ Developer
-Hong Kong
-View opportunity
 Corvil Engineer
 New York
-View opportunity
-C++ Quantitative Developer - ETF Market Making
-London
 View opportunity
 Crypto Market Access Lead - C++
 London
@@ -186,10 +183,10 @@ Data Scientist
 Hong Kong
 View opportunity
 Data Scientist
-London
+Paris
 View opportunity
 Data Scientist
-Paris
+London
 View opportunity
 Data Scientist - Commodities
 London
@@ -334,10 +331,10 @@ Network Architecture Lead
 London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer (Service Provider WAN)
 London
@@ -355,13 +352,13 @@ Network Operations Lead
 London
 View opportunity
 Network SRE - Cloud
-Hong Kong
+Singapore
 View opportunity
 Network SRE - Cloud
 London
 View opportunity
 Network SRE - Cloud
-Singapore
+Hong Kong
 View opportunity
 Operations Analyst – Energy Trading
 Sydney
@@ -375,6 +372,9 @@ View opportunity
 Post Trade Support Engineer
 Hong Kong
 View opportunity
+Post Trade Support Engineer
+New York
+View opportunity
 Principal Network Engineer
 London
 View opportunity
@@ -382,10 +382,10 @@ Production Support Engineer - AI & LLM
 Wrocław
 View opportunity
 Production Support Engineer — LLM Platform
-Hong Kong
+Singapore
 View opportunity
 Production Support Engineer — LLM Platform
-Singapore
+Hong Kong
 View opportunity
 Production Support Engineer (Risk and P&L)
 Hong Kong
@@ -412,10 +412,10 @@ Quantitative Developer - C#
 Hong Kong
 View opportunity
 Quantitative Developer - C++
-Singapore
+London
 View opportunity
 Quantitative Developer - C++
-London
+Singapore
 View opportunity
 Quantitative Developer - C++
 Paris
@@ -433,10 +433,10 @@ Quantitative Developer - Front End, React/C#
 London
 View opportunity
 Quantitative Developer - HFT (C++)
-London
+Amsterdam
 View opportunity
 Quantitative Developer - HFT (C++)
-Amsterdam
+London
 View opportunity
 Quantitative Developer/Modeller - Risk & PnL
 London
@@ -472,10 +472,10 @@ Quantitative Researcher
 Paris
 View opportunity
 Quantitative Researcher
-Dubai
+Zurich
 View opportunity
 Quantitative Researcher
-Zurich
+Dubai
 View opportunity
 Quantitative Researcher
 Mumbai
@@ -500,13 +500,13 @@ Shanghai
 Singapore
 View opportunity
 Quantitative Strategist
+London
+View opportunity
+Quantitative Strategist
 Hong Kong
 View opportunity
 Quantitative Strategist
 Paris
-View opportunity
-Quantitative Strategist
-London
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -582,10 +582,10 @@ Senior Network Infrastructure Engineer
 London
 View opportunity
 Senior Product Security Engineer
-Hong Kong
+London
 View opportunity
 Senior Product Security Engineer
-London
+Hong Kong
 View opportunity
 Senior Quantitative Developer - Python
 Paris
@@ -620,11 +620,14 @@ View opportunity
 Software Engineer
 Paris
 View opportunity
-Software Engineer - Data Lifecycle
-London
+Software Engineer - Data Infrastructure
+Hong Kong
 View opportunity
 Software Engineer - Data Lifecycle
 Amsterdam
+View opportunity
+Software Engineer - Data Lifecycle
+London
 View opportunity
 Software Engineer - Data & Lifecycle (Derivatives)
 London
@@ -636,9 +639,6 @@ Software Engineer - Data & Lifecycle (Equities/CA)
 London
 View opportunity
 Software Engineer - Data Platform
-Hong Kong
-View opportunity
-Software Engineer - Data Platforms
 Hong Kong
 View opportunity
 Software Engineer - Machine Learning
@@ -657,10 +657,10 @@ Software Engineer – Site Reliability Engineering
 Amsterdam
 View opportunity
 Software Engineer – Systems & Infrastructure
-Paris
+London
 View opportunity
 Software Engineer – Systems & Infrastructure
-London
+Paris
 View opportunity
 Storage Engineer
 London

@@ -332,7 +332,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Nov 29, 2026
+Nov 30, 2026
 Location
 Various Locations within United States
 Actions
@@ -346,6 +346,87 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+US-Manager
+Apple Retail
+Nov 30, 2026
+Location
+Kenwood Towne Centre
+Actions
+See full role description
+Share
+US-Manager 200686210-2489
+Role Number:
+200686210-2489
+Weekly Hours:
+40 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
+A Manager is respon...
+Submit Resume
+US-Manager
+Apple Retail
+Nov 30, 2026
+Location
+Lynnhaven Mall
+Actions
+See full role description
+Share
+US-Manager 200696172-3051
+Role Number:
+200696172-3051
+Weekly Hours:
+40 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
+A Manager is respon...
+Submit Resume
+US-Lead
+Apple Retail
+Nov 30, 2026
+Location
+Maine Mall
+Actions
+See full role description
+Share
+US-Lead 200691545-3107
+Role Number:
+200691545-3107
+Weekly Hours:
+40 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Lead, you embody a whole-store mindset and are integral to supporting the Store Leadership team, playing a critical role in facilitating meaningful experiences for both customers and team members. You inform and energize our teams to do their best work and contribute to operational exce...
+Submit Resume
+Senior Machine Learning Engineer, Evaluation, Agentic Search Capabilities
+Machine Learning and AI
+Nov 30, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Senior Machine Learning Engineer, Evaluation, Agentic Search Capabilities 200670397-0836
+Role Number:
+200670397-0836
+Weekly Hours:
+40 Hours
+The Agentic Search team is redefining how hundreds of millions of people access information across Apple devices, with privacy built in from the ground up. As part of the Agentic Search Evaluation team, you will help advance Apple Intelligence through personalized search that powers experiences across Siri, Spotlight, Mail, Messages, and more. Your team researches and builds deep search systems for Personal Question Answering, enabling Siri to answer questions about a user's emails, messages, events, files, and more, while keeping personal data private.
+Submit Resume
+Engineering Project Manager, Customer Systems Platform Services
+Software and Services
+Nov 30, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Engineering Project Manager, Customer Systems Platform Services 200695847-3956
+Role Number:
+200695847-3956
+Weekly Hours:
+40 Hours
+Customer Systems is part of IS&T and drives the technology behind Apple's customer support experience — from contact center operations to the software powering the iconic Genius Bar. The team also builds and operates AppleCare's online support platform, which handles 6 billion visits per year, delivering seamless, high-quality support to Apple customers around the globe.
+We at Apple build stuff to amaze our users with ultra-fast, thoughtfully designed, and carefully crafted solutions. We are not just any team but a highly motivated, fast-paced, and ever-evolving, closely knit team of indiv...
 Submit Resume
 Sr. Director Retail Development and Facilities
 Corporate Functions
@@ -474,24 +555,6 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Lead, you embody a whole-store mindset and are integral to supporting the Store Leadership team, playing a critical role in facilitating meaningful experiences for both customers and team members. You inform and energize our teams to do their best work and contribute to operational exce...
 Submit Resume
-Corporate Recruiter
-Corporate Functions
-Nov 24, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-Corporate Recruiter  200696395-3543
-Role Number:
-200696395-3543
-Weekly Hours:
-40 Hours
-Home Office:
-Yes
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-The people here at Apple don't just create products. They create the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better th...
-Submit Resume
 US-Manager
 Apple Retail
 Nov 24, 2026
@@ -590,70 +653,6 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Lead, you embody a whole-store mindset and are integral to supporting the Store Leadership team, playing a critical role in facilitating meaningful experiences for both customers and team members. You inform and energize our teams to do their best work and contribute to operational exce...
-Submit Resume
-US-Manager
-Apple Retail
-Nov 24, 2026
-Location
-CambridgeSide
-Actions
-See full role description
-Share
-US-Manager 200695926-2230
-Role Number:
-200695926-2230
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
-A Manager is respon...
-Submit Resume
-US-Senior Manager
-Apple Retail
-Nov 24, 2026
-Location
-Main Place
-Actions
-See full role description
-Share
-US-Senior Manager 200695705-3126
-Role Number:
-200695705-3126
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Senior Manager, you’re responsible for creating a positive environment of customer interactions that effectively drive achievement of performance goals and business priorities. You help drive your store’s vision and purpose, develop other managers, and support the Store Leader with busi...
-Submit Resume
-US-Lead
-Apple Retail
-Nov 24, 2026
-Location
-Kenwood Towne Centre
-Actions
-See full role description
-Share
-US-Lead 200695671-2489
-Role Number:
-200695671-2489
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Lead, you embody a whole-store mindset and are integral to supporting the Store Leadership team, playing a critical role in facilitating meaningful experiences for both customers and team members. You inform and energize our teams to do their best work and contribute to operational exce...
-Submit Resume
-AR/VR Software Engineer, Siri and Visual Intelligence - Vision Products Software
-Machine Learning and AI
-Nov 24, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-AR/VR Software Engineer, Siri and Visual Intelligence - Vision Products Software 200696384-3956
-Role Number:
-200696384-3956
-Weekly Hours:
-40 Hours
-Would you like to help define how people interact with intelligence in spatial computing? Join the team that brings Siri and Visual Intelligence to Apple Vision Pro and visionOS. We build the platform software that enables Siri and lets users learn about the objects and places around them. We are a highly collaborative team working closely with the broader Siri, Visual Intelligence, and Vision Products teams. If you enjoy deep systems problems, care about the details of the user experience, and want to see your work ship on Apple’s newest platforms, we want to hear from you.
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page

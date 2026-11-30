@@ -285,9 +285,9 @@ Technology Operations Manager
 London
 Talent Acquisition Specialist
 London
-Security Operations and Risk Analyst
-London
 Liquidity Program Manager
+London
+Security Operations and Risk Analyst
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -298,13 +298,13 @@ Security Operations Analyst
 London
 Elastic Security Engineer (Contract)
 London
-Senior Red Team Operator
-London
 Red Team Operations Manager
 London
-Chief Business Risk Officer
-London
 Security Assurance Specialist
+London
+Senior Red Team Operator
+London
+Chief Business Risk Officer
 London
 Security Threat Specialist
 London
@@ -323,11 +323,11 @@ Platform Engineering Manager
 London
 Platform Engineer
 London
+Network Security Engineer (Contract)
+London
 Network Automation Engineer (Contract)
 London
 Network Engineer
-London
-Network Security Engineer (Contract)
 London
 Network Automation Engineer
 London
@@ -344,21 +344,21 @@ London
 Network Automation Engineer (Contract)
 London
 Quant Research
+Data Science Internship
+London
 Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
 Quant Research Internship
 London
-Data Science Internship
+Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
 Quantitative Researcher – Fundamental Equity Research
 London
 Quantitative Researcher – Experienced
-London
-Natural Language Processing Researcher
 London
 Machine Learning Researcher
 London
@@ -367,9 +367,9 @@ London
 Quantitative Analyst
 London
 Software Engineering
-Quantitative Data Engineer
-London
 Core AI Engineering Manager
+London
+Quantitative Data Engineer
 London
 Machine Learning Engineer Internship
 London
@@ -387,19 +387,19 @@ Rust Software Engineer (Contract)
 London
 Software Engineer — Observability Instrumentation
 London
-Applied AI Engineer
+Contract Software Engineer – TAG
 London
 Core AI Engineer
 London
-Contract Software Engineer – TAG
+Applied AI Engineer
 London
 Research Engineer
 London
 Engineering Manager
 London
-Software Engineer – Compute Orchestration
-London
 Machine Learning Engineer
+London
+Software Engineer – Compute Orchestration
 London
 Observability Engineer
 London
@@ -416,10 +416,6 @@ London
 C++ Software Engineer
 London
 Data Software Engineer
-London
-Rust Software Engineer (Contract)
-London
-Contract Software Engineer – TAG
 London
 TIG and Open Source
 Deputy Head of Open Source Development

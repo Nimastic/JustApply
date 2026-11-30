@@ -27,29 +27,25 @@ University
 Internships, New Grad Roles
 All Departments
 All Offices
-Systems Engineering
-Si Val/Qual
-Sr. Engineer, Silicon Enablement
-Toronto, Ontario, Canada; Vancouver, British Columbia, Canada
+Systems Engineering: Product
+Product Manager- Enterprise Platform
+Santa Clara, California, United States
 Apply
-Experience
-GTM
-Director, Business Development
-Singapore
+Systems Engineering
+Technical Program Manager, Systems Engineering
+Toronto, Ontario, Canada
+Apply
+RISC V
+Sr. Engineer, Performance Infrastructure (RISC-V)
+Australia; Santa Clara, California, United States
+Apply
+Architecture
+RISC-V AI / HPC & Agentic Software Engineering Lead
+Santa Clara, California, United States
 Apply
 Operations
 Supply Chain
-Americas Regional Logistics Manager
-Santa Clara, California, United States
-Apply
-Silicon
-Mixed Signal Design
-EDA Tools & Design Automation Engineer
-Santa Clara, California, United States
-Apply
-Systems Engineering
-PCB/Power
-Electronics Technician
+Senior Manager, Supply Chain Business Transformation
 Toronto, Ontario, Canada
 Apply
 Show all postings

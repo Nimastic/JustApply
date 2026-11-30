@@ -84,9 +84,9 @@ Co-Op
 Type
 LOCATION
 All Locations
-London
-Hong Kong
 New York
+Hong Kong
+London
 Singapore
 Chicago
 Austin
@@ -137,9 +137,9 @@ Co-Op
 Type
 LOCATION
 All Locations
-London
-Hong Kong
 New York
+Hong Kong
+London
 Singapore
 Chicago
 Austin
