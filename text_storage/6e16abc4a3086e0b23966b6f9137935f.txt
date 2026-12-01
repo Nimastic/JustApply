@@ -164,6 +164,7 @@ Systems
 Technical Infrastructure
 TECHNICAL PROGRAM MANAGEMENT
 Autonomy
+Robots TPM
 Software TPM
 Location/Office
 Mountain View, California (HQ)
@@ -202,7 +203,7 @@ AV Hardware Mechanical Engineer
 Mountain View, California (HQ)
 Full-Time
 Operations
-06
+05
 In-Vehicle Operations
 Autonomous Vehicle Operator
 San Francisco, CA
@@ -219,9 +220,6 @@ Temporary
 Autonomous Vehicle Operator, South SF (Virtual Hiring Event)
 San Francisco, CA
 Temporary
-Shift Supervisor, On-Road Operations
-San Francisco, CA
-Full-Time
 People
 03
 HR
@@ -241,7 +239,7 @@ Legal
 Assistant General Counsel, Employment
 Mountain View, California (HQ)
 Full-Time
-Senior Commercial Counsel
+Senior Commercial Counsel & Manager of Legal Operations
 Mountain View, California (HQ)
 Full-Time
 Safety
@@ -252,15 +250,9 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-82
+81
 AI Platform General
 Senior/Staff Software Engineer, AI Agent Infrastructure
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, AI Platform - Intern
-Mountain View, California (HQ)
-Intern
-Software Engineer, AI Platform - New Grad
 Mountain View, California (HQ)
 Full-Time
 Software Engineer, Applied AI Infrastructure
@@ -292,6 +284,9 @@ Director of Engineering, Autonomy
 Mountain View, California (HQ)
 Full-Time
 Director of Engineering, Perception
+Mountain View, California (HQ)
+Full-Time
+Machine Learning Engineer, Sensor Simulation
 Mountain View, California (HQ)
 Full-Time
 Machine Learning Research Scientist, Active Learning
@@ -328,6 +323,9 @@ Senior Software Engineer, Perception ML
 Mountain View, California (HQ)
 Full-Time
 Senior/Staff Engineer, Machine Learning - Online Mapping
+Mountain View, California (HQ)
+Full-Time
+Senior/Staff Machine Learning Engineer, Sensor Simulation
 Mountain View, California (HQ)
 Full-Time
 Senior/Staff Machine Learning Research Scientist: Generative Modeling for Planning
@@ -459,9 +457,6 @@ Simulation & Eval
 Senior Software Engineer, Simulation
 Mountain View, California (HQ)
 Full-Time
-Senior/Staff Machine Learning Engineer, Sensor Simulation
-Mountain View, California (HQ)
-Full-Time
 Software Operations
 Director of AI Data Operations
 Mountain View, California (HQ)
@@ -519,6 +514,10 @@ Autonomy
 Staff Autonomy Program Manager
 Mountain View, California (HQ)
 Full-Time
+Robots TPM
+Senior Hardware Technical Program Manager, Sensors
+Mountain View, California (HQ)
+Full-Time
 Software TPM
 Manager, Technical Program Manager, AI Platform
 Mountain View, California (HQ)
@@ -530,9 +529,6 @@ Senior Technical Program Manager - AI Platform Performance & Reliability
 Mountain View, California (HQ)
 Full-Time
 Technical Program Manager Lead, AI Platform
-Mountain View, California (HQ)
-Full-Time
-Technical Program Manager, Systems Intern
 Mountain View, California (HQ)
 Full-Time
 Technology
@@ -563,8 +559,6 @@ Terms of Use
 •
 Legal
 © 2026 Nuro, Inc.
-We use cookies on this site to enhance site navigation, analyze site usage and assist with our marketing efforts.  By clicking "X" or continuing to use this site, you consent to our use of cookies.  To learn more, visit our
-Privacy Policy
-.
-Allow All
-Manage Settings
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+Cookies Settings
+Accept All Cookies

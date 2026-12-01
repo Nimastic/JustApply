@@ -232,7 +232,7 @@ Singapore
 Apply
 Investment
 Quant Developer (KDB)
-London, Montreal, Singapore, Honk Kong
+London, Montreal, Singapore, Hong Kong
 Apply
 Investment
 Quant Developer (Python)

@@ -166,7 +166,6 @@ Product Partner Manager, Scaled
 Business Operations
 AI Engineer, Internal Tools
 Business Systems Architect
-Compliance Engineer
 Data & Integration Engineer, Business Systems
 Director, Governance Risk & Compliance
 Executive Assistant, CEO
@@ -205,6 +204,7 @@ AI Applied Scientist
 Applied Data Researcher
 Data Scientist, Marketing
 Director, Data Science
+Executive Assistant, Engineering
 Forward Deployed Engineer
 Manager, Software Engineering - AI Design Systems
 Manager, Software Engineering - AI Infrastructure
@@ -232,8 +232,11 @@ Figma Weave
 Account Executive - Figma Weave (London, United Kingdom)
 Customer Success Manager - Figma Weave  (London, United Kingdom)
 Customer Success Manager - Figma Weave (New York, United States)
+Manager, Brand - Figma Weave (Tel Aviv, Israel)
 Manager, Customer Success - Figma Weave (New York, United States)
+Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)
 Manager, Sales - Figma Weave (London, United Kingdom)
+Motion Designer - Figma Weave (Tel Aviv, Israel)
 Product Designer - Figma Weave (Tel Aviv, Israel)
 Product Marketing Manager - Figma Weave (Tel Aviv, Israel)
 Senior Account Executive - Figma Weave
@@ -243,18 +246,16 @@ Senior Counsel (London, United Kingdom)
 Marketing
 Brand Designer, Web
 Content Strategist, Product
-Creative Director, Brand Experience
 Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
-Executive Communications Manager
+Director, Creative Brand Expression
 Video Strategist
 People
 Director, People Partners - Product, Design & Engineering
 Executive Assistant, People
 People Partner
 Product
-Product Manager, AI Growth
 Product Manager, Billing
 Product Manager, Collaboration Tools
 Product Manager, Figma Pattern Library
@@ -293,10 +294,8 @@ Manager, Mid-Market Sales
 Manager, Mid-Market Sales (Berlin, Germany)
 Manager, Mid-Market Sales (London, United Kingdom)
 Manager, Solutions Consulting
-Manager, Strategic Sales
 Sales Operations Manager
 Senior Account Executive, SMB
-Senior Account Executive, UK Government (London, United Kingdom)
 Senior Inside Sales Representative
 Senior Inside Sales Representative (Berlin, Germany)
 Senior Inside Sales Representative (Paris, France)

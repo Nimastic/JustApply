@@ -203,6 +203,11 @@ Mountain View, California
 Product
 As a UX Researcher at Intrinsic, you will lead end-to-end user research to shape the developer tools, operational interfaces, and platform capabilities that enable intelligent industrial robotics in manufacturing and factory environments.  Working as part of an embedded product research team inside Intrinsic, you will partner closely with product managers, engineers, and industrial designers to turn complex technical workflows into intuitive, efficient human-machine experiences for robotics developers, system integrators, machine operators, technicians, and plant managers.
 Apply now
+Software Engineer, Data & Cloud Infrastructure
+Munich, Germany
+Software
+Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near future – with software and data at the core.
+Apply now
 Software Engineer, Data Infrastructure
 Mountain View, California
 Software

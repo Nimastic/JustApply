@@ -283,11 +283,11 @@ HR Placement Year
 London
 Technology Operations Manager
 London
-Talent Acquisition Specialist
-London
 Liquidity Program Manager
 London
 Security Operations and Risk Analyst
+London
+Talent Acquisition Specialist
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -317,17 +317,17 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
+Platform Engineer
+London
 Linux Platform Engineer
 London
-Platform Engineering Manager
+Network Engineer
 London
-Platform Engineer
+Platform Engineering Manager
 London
 Network Security Engineer (Contract)
 London
 Network Automation Engineer (Contract)
-London
-Network Engineer
 London
 Network Automation Engineer
 London
@@ -344,25 +344,37 @@ London
 Network Automation Engineer (Contract)
 London
 Quant Research
+US Market Research and Business Development Manager
+London
+EMEA Market Research and Business Development Manager
+London
+APAC Market Research and Business Development Manager
+London
+Quant Research Internship
+London
 Data Science Internship
 London
 Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
-Quant Research Internship
-London
-Natural Language Processing Researcher
-London
 Quantitative Analyst
 London
-Quantitative Researcher – Fundamental Equity Research
-London
-Quantitative Researcher – Experienced
+Quantitative Researcher – Postgraduate
 London
 Machine Learning Researcher
 London
-Quantitative Researcher – Postgraduate
+Natural Language Processing Researcher
+London
+Quantitative Researcher – Experienced
+London
+Quantitative Researcher – Fundamental Equity Research
+London
+US Market Research and Business Development Manager
+London
+APAC Market Research and Business Development Manager
+London
+EMEA Market Research and Business Development Manager
 London
 Quantitative Analyst
 London
@@ -397,11 +409,11 @@ Research Engineer
 London
 Engineering Manager
 London
+Observability Engineer
+London
 Machine Learning Engineer
 London
 Software Engineer – Compute Orchestration
-London
-Observability Engineer
 London
 Machine Learning Workflow Engineer
 London
@@ -409,11 +421,11 @@ Performance Engineering Manager
 London
 Software Engineer – Trade Technology
 London
-Machine Learning Engineer
-London
 Quantitative Developer
 London
 C++ Software Engineer
+London
+Machine Learning Engineer
 London
 Data Software Engineer
 London

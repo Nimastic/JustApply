@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-627 jobs
+640 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -32,10 +32,8 @@ London, UK
 [Expression of Interest] Research Manager, Interpretability
 San Francisco, CA
 Head of Laboratory Facilities
-New
 San Francisco, CA
 Life Sciences Operator, External Research
-New
 San Francisco, CA
 Machine Learning Infrastructure Engineer, Safeguards Research
 San Francisco, CA | New York City, NY

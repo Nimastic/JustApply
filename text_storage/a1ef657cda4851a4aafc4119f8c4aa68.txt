@@ -49,7 +49,7 @@ Catered Lunch
 Commuter Benefits
 Wellness
 Opportunities
-9
+10
 open
 roles
 We're looking for people who are excited to build what's next — from research and systems engineering to design and product.
@@ -88,6 +88,9 @@ Research Scientist / Engineer – Training Infrastructure
 Remote, EU
 Research Scientist / Engineer – Training Infrastructure
 London, UK  ·  Remote, UK
+Frontier Research
+Robotics Lab Technician
+Redwood City, CA
 Don't see the right role for you?
 Send us your details and a link to your work — a portfolio, GitHub, papers, anything you're proud of. We review everything that comes in and will reach out if there's a fit now or further down the line.
 Apply anyway

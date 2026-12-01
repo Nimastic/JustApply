@@ -394,7 +394,7 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-24 open roles
+25 open roles
 Open Roles
 All departments
 Commercial Ops - AS
@@ -423,7 +423,7 @@ Marketing & Design
 )
 Operations
 (
-4
+5
 )
 People Operations
 (
@@ -461,6 +461,10 @@ New York City
 Pittsburgh
 (
 16
+)
+Salt Lake City
+(
+1
 )
 Washington, D.C.
 (
@@ -516,6 +520,10 @@ Marketing & Design
 New York City
 ·
 Pittsburgh
+API Inspector
+↗
+Operations
+Salt Lake City
 NDT Advanced Services Operator | Middle East
 ↗
 Operations

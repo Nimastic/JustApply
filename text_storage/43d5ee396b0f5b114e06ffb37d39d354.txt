@@ -61,6 +61,9 @@ Commodity Researcher
 London
 Quantitative Researcher, Chinese Futures
 Shanghai / Hong Kong / London
++1
+MORE
+View all investment management careers
 Technology
 Technology
 Front and centre of our business
@@ -82,13 +85,17 @@ If there are currently no relevant technology roles listed, please
 register your interest here
 Software Developer, Quantitative Platform
 London
+Platform Engineer
+London
 Business management
 Business management
 Focused on excellence
 Our investment management and technology teams are supported by experienced professionals, spanning client solutions, legal and compliance, human capital, middle office, finance, and corporate services. By combining entrepreneurial flair with methodological rigour across these functions, we ensure our business is positioned at the forefront of the trends that are shaping our industry.
 Current business management careers
-There are currently no business management career positions available, but please still send us your CV to register your interest and we can keep it on record
-Register my interest in business management
+If there are currently no relevant business management roles listed, please
+register your interest here
+Platform Engineer
+London
 Benefits
 Our benefits are designed to support and reward our employees inside and outside of work.
 Workplace

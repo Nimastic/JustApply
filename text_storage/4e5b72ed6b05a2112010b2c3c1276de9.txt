@@ -50,8 +50,6 @@ Autonomous Vehicle Test Engineer Intern
 Engineering • Singapore • Intern
 Autonomous Vehicle Validation Engineer
 Engineering • California; Chicago; Texas • Full time • On-site
-Autonomy Solution Architect, Project Technical Lead
-Engineering • Singapore • Full time
 C++ Software Engineer Intern
 Engineering • Singapore • Intern
 C++ Software Engineer Intern (Control)
@@ -72,6 +70,8 @@ Mapping Specialist
 Engineering • Singapore • Full time
 Onsite Validation Engineer
 Engineering • California; Chicago; Texas • Full time • On-site
+Principal Autonomy Solution Architect, Project Technical Lead
+Engineering • Singapore • Full time
 QA Engineer Intern
 Engineering • Singapore • Intern
 Senior Autonomous Vehicle Hardware Technical Specialist

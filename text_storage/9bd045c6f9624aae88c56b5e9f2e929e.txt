@@ -27,25 +27,29 @@ University
 Internships, New Grad Roles
 All Departments
 All Offices
-Systems Engineering: Product
-Product Manager- Enterprise Platform
-Santa Clara, California, United States
-Apply
 Systems Engineering
-Technical Program Manager, Systems Engineering
-Toronto, Ontario, Canada
-Apply
-RISC V
-Sr. Engineer, Performance Infrastructure (RISC-V)
-Australia; Santa Clara, California, United States
-Apply
-Architecture
-RISC-V AI / HPC & Agentic Software Engineering Lead
-Santa Clara, California, United States
+Arch & Scale
+Principal Power Systems Architect- AI Accelerator Systems
+Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada
 Apply
 Operations
 Supply Chain
 Senior Manager, Supply Chain Business Transformation
+Toronto, Ontario, Canada
+Apply
+RISC V
+RTL
+Principal Engineer, SoC Platform Architect
+Austin, Texas, United States; Santa Clara, California, United States
+Apply
+Operations
+Finance
+Accounting Manager
+Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States
+Apply
+Operations
+Supply Chain
+Senior Specialist, Global Sourcing (Indirect)
 Toronto, Ontario, Canada
 Apply
 Show all postings

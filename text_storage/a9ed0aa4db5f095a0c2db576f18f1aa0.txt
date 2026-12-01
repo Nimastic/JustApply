@@ -108,7 +108,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-330
+328
 Open
 Roles
 2026-2027 New Grad
@@ -131,16 +131,16 @@ Sunnyvale
 Sunnyvale
 Apply
 Forward Deployed Engineer - New Grad (2027)
-Tokyo
-Tokyo
-Apply
-Forward Deployed Engineer - New Grad (2027)
 Seoul
 Seoul
 Apply
 Forward Deployed Engineer - New Grad (2027)
 Sunnyvale
 Sunnyvale
+Apply
+Forward Deployed Engineer - New Grad (2027)
+Tokyo
+Tokyo
 Apply
 Hardware Integration Engineer - New Grad (2027)
 Sunnyvale
@@ -233,12 +233,12 @@ Application Engineering
 6
 open roles
 Application Engineer - Technical Customer Lead
-Stockholm
-Stockholm
+Sunnyvale
+Sunnyvale
 Apply
 Application Engineer - Technical Customer Lead
-Sunnyvale
-Sunnyvale
+Stockholm
+Stockholm
 Apply
 Customer Engineering - Lead Customer Engineer
 Seoul
@@ -356,16 +356,16 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
+Stuttgart
+Stuttgart
+Apply
+Solution Engineer
 Munich
 Munich
 Apply
 Solution Engineer
 Sunnyvale
 Sunnyvale
-Apply
-Solution Engineer
-Stuttgart
-Stuttgart
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -397,16 +397,16 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
+Sunnyvale
+Sunnyvale
+Apply
+Global Account Manager - Automotive
 Tokyo
 Tokyo
 Apply
 Global Account Manager - Automotive
 Munich
 Munich
-Apply
-Global Account Manager - Automotive
-Sunnyvale
-Sunnyvale
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -609,10 +609,6 @@ Product Manager - Digital Proving Grounds
 Sunnyvale
 Sunnyvale
 Apply
-Product Manager - Drone Stack
-Sunnyvale
-Sunnyvale
-Apply
 Security Engineering Accreditation Lead, Defense
 Sunnyvale
 Sunnyvale
@@ -725,6 +721,10 @@ Solutions Architect - Modeling & Simulation (Defense)
 Sunnyvale
 Sunnyvale
 Apply
+Systems Engineer - Robotics
+Washington, D.C.
+Washington, D.C.
+Apply
 VehicleSim
 Simulation Engineer - Vehiclesim
 Ann Arbor
@@ -808,12 +808,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -904,12 +904,8 @@ Sunnyvale
 Sunnyvale
 Apply
 Infrastructure, App & AI Platform (Dana)
-7
+6
 open roles
-Product Manager - Platform
-Sunnyvale
-Sunnyvale
-Apply
 Senior Software Engineer - Cloud Infrastructure
 Sunnyvale
 Sunnyvale
@@ -923,12 +919,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Software Engineer - Frontend Platform
 Sunnyvale
@@ -942,12 +938,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
-London
-London
+Stuttgart
+Stuttgart
 Apply
 Legal Counsel - EMEA
-Stuttgart
-Stuttgart
+London
+London
 Apply
 Legal Counsel - EMEA
 Munich
@@ -962,16 +958,16 @@ Sunnyvale
 Sunnyvale
 Apply
 Regulatory Counsel
+Stuttgart
+Stuttgart
+Apply
+Regulatory Counsel
 London
 London
 Apply
 Regulatory Counsel
 Munich
 Munich
-Apply
-Regulatory Counsel
-Stuttgart
-Stuttgart
 Apply
 Safety Programs Lead
 Sunnyvale
@@ -1035,12 +1031,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
 Sunnyvale
@@ -1151,12 +1147,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Controls
-Tokyo
-Tokyo
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Controls
-Sunnyvale
-Sunnyvale
+Tokyo
+Tokyo
 Apply
 Software Engineer Low Speed Motion Planning & Control Planning
 Stuttgart
@@ -1300,7 +1296,7 @@ Riyadh
 Riyadh
 Apply
 Vehicle OS
-51
+50
 open roles
 Associate Customer Technical Program Manager - Vehicle OS
 Sunnyvale
@@ -1377,10 +1373,6 @@ Apply
 System Integration and Validation Engineer
 Stuttgart
 Stuttgart
-Apply
-Technical Program Manager - EMEA
-Stockholm
-Stockholm
 Apply
 Technical Program Manager - Offroad
 Sunnyvale

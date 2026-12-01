@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-146
+149
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-146
+149
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -331,6 +331,32 @@ link
 Copy link
 email
 Email a friend
+Staff Software Engineer, TPU, Performance
+corporate_fare
+Google
+place
+Sunnyvale, CA, USA
+; New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Sunnyvale, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience with one or more of the following: speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.
+5 years of experience with ML design and ML infrastructure (e.g., model deployment, model evaluation, data processing, debugging, fine tuning).
+5 years of experience testing, and launching software products, and 3 years of experience with software design and architecture.
+Learn more
+share
+Share Staff Software Engineer, TPU, Performance
+link
+Copy link
+email
+Email a friend
 Staff Software Engineer, Infrastructure
 corporate_fare
 Google
@@ -353,31 +379,6 @@ Bachelor's degree in Computer Science, a related technical field, or equivalent 
 Learn more
 share
 Share Staff Software Engineer, Infrastructure
-link
-Copy link
-email
-Email a friend
-Senior Software Engineer, Infrastructure, Core
-corporate_fare
-Google
-place
-San Jose, CA, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-San Jose, CA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience programming in C++.
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Senior Software Engineer, Infrastructure, Core
 link
 Copy link
 email
@@ -629,6 +630,29 @@ link
 Copy link
 email
 Email a friend
+Senior Software Engineer, Infrastructure, Geo
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+3 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Senior Software Engineer, Infrastructure, Geo
+link
+Copy link
+email
+Email a friend
 Software Engineer III, Front End
 corporate_fare
 Google
@@ -651,37 +675,8 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, AI Infrastructure, Core
-corporate_fare
-Google
-place
-Austin, TX, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Austin, TX, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience with GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (e.g., language modeling, computer vision).
-1 year of experience working with Java.
-Experience in machine learning infrastructure.
-Learn more
-share
-Share Software Engineer III, AI Infrastructure, Core
-link
-Copy link
-email
-Email a friend
-Showing 1 to 20 of 146 rows
-1‑20 of 146
+Showing 1 to 20 of 149 rows
+1‑20 of 149
 navigate_next
 Go to next page
 Follow Life at Google on

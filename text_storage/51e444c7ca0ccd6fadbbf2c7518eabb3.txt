@@ -121,10 +121,6 @@ Manager, Mechanical Engineering
 Hybrid- Fremont, CA
 APPLY →
 Apply for Manager, Mechanical Engineering in Hardware, Hybrid- Fremont, CA
-Senior Technical Program Manager, Systems Integration
-Hybrid- Fremont, CA
-APPLY →
-Apply for Senior Technical Program Manager, Systems Integration  in Hardware, Hybrid- Fremont, CA
 Senior Mechanical Engineer
 Hybrid- Fremont, CA
 APPLY →
@@ -152,10 +148,6 @@ Senior Product Marketing Manager
 Remote
 APPLY →
 Apply for Senior Product Marketing Manager in Marketing, Remote
-Senior Manager, Marketing Programs
-Remote
-APPLY →
-Apply for Senior Manager, Marketing Programs  in Marketing, Remote
 Brand Designer III
 Remote
 APPLY →
@@ -185,10 +177,6 @@ Senior Technical Program Manager
 Hybrid- Fremont, CA
 APPLY →
 Apply for Senior Technical Program Manager in Operations, Hybrid- Fremont, CA
-Global Supply Manager - PCBA
-Hybrid- Fremont, CA
-APPLY →
-Apply for Global Supply Manager - PCBA in Operations, Hybrid- Fremont, CA
 Global Supply Manager - Cable Harness
 Hybrid- Fremont, CA
 APPLY →
@@ -255,10 +243,6 @@ Staff Systems Integration Engineer
 Hybrid- Fremont, CA
 APPLY →
 Apply for Staff Systems Integration Engineer in SEIT, Hybrid- Fremont, CA
-Senior Triage & RCA Engineer
-Hybrid- Fremont, CA
-APPLY →
-Apply for Senior Triage & RCA Engineer in SEIT, Hybrid- Fremont, CA
 Senior Robot Test Operations Manager
 Onsite- Pittsburgh, PA
 APPLY →
@@ -312,6 +296,10 @@ Senior Solutions Engineer
 Hybrid- Salem, OR
 APPLY →
 Apply for Senior Solutions Engineer in Software Engineering, Hybrid- Salem, OR
+Software Engineer, AI Perception
+Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
+APPLY →
+Apply for Software Engineer, AI Perception in Software Engineering, Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
 Senior Data Engineer, Data Analytics
 Remote
 APPLY →

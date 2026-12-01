@@ -21,7 +21,7 @@ Pricing
 Company
 Contact us
 Get Started
-Cerebras launches disaggregated inference >>
+Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference >>
 Open positions
 All locations
 All departments
@@ -30,17 +30,9 @@ Software Supply Chain Security Engineer
 Sunnyvale, CA
 Senior Staff Security Engineer, Distributed Systems
 Sunnyvale, CA
-Security & IT General Opportunities
-United States and Canada
-IT SRE Team Lead
-Sunnyvale, CA
-Manufacturing Linux Network Engineer
-Sunnyvale, CA
 Network Security Engineer (Remote)
 Remote (US)
 Principal Network Security Architect
-Sunnyvale, CA
-Principal AI Security Engineer
 Sunnyvale, CA
 Senior Systems Administrator, Business Systems
 Sunnyvale, CA
@@ -57,12 +49,8 @@ Sunnyvale, CA
 ERP Engineer - Business Systems
 Sunnyvale, CA
 Product
-Head of Technical Product Marketing
-Sunnyvale, CA
 Developer Relations
 Sunnyvale, CA
-Senior Product Manager, AI Models
-Sunnyvale, CA, Remote (US)
 Head of Developer Relations
 Sunnyvale, CA
 Hardware Research Analyst
@@ -70,6 +58,8 @@ Sunnyvale, CA
 DevX Technical Writer
 Sunnyvale, CA
 AI Engineer
+Sunnyvale, CA
+Technical Lead Manager - AI Productivity
 Sunnyvale, CA
 Software Engineering
 Principal Network Systems Architect
@@ -80,53 +70,21 @@ Senior Software Engineer, Inference Cloud
 Sunnyvale, CA
 Senior Manager - Cluster Security
 Sunnyvale, CA
-Full Stack LLM Engineer
-Toronto, CAN
-Manager kernel software
-Bengaluru, IND
-Senior Runtime Engineer
-United States and Canada
 Software Engineer, GPU Inference
 Sunnyvale, CA, Toronto, CAN
-Principal ML Investigator
-Sunnyvale, CA
 CoDesign & NextGen - New College Grad
-Sunnyvale, CA
-Engineering Lead, Kernel Reliability
 Sunnyvale, CA
 Applied AI/ML Scientist
 Abu Dhabi, UAE
-ML Systems Performance Engineer
-United States and Canada
 Kernel Engineer
-Sunnyvale, CA
-Staff Kernel Optimzation Engineer
 Sunnyvale, CA
 AI Inference Core - Software Integration Engineer
 Sunnyvale, CA, Toronto, CAN
-ML Software Tool Development Engineer
-Sunnyvale, CA
-Compute Server Platform Architect
-Sunnyvale, CA
 Applied Machine Learning Research Scientist
 Toronto, CAN, Sunnyvale, CA
-Technical Lead Manager, Infrastructure Hardware (Server and Network Systems)
-Sunnyvale, CA, Toronto, CAN
-Software Engineer, Kernel Reliability
-Sunnyvale, CA
-AI Engineer, Model Quality and Performance
-Sunnyvale, CA
-ML Systems Performance Engineer
-Bengaluru, IND
-Cloud Quality Engineer
-Bengaluru, IND
 Software Engineer, Inference Platform
 Sunnyvale, CA, Toronto, CAN
-Senior Inference ML API SDET
-Sunnyvale, CA, Toronto, CAN
 Staff AWS Platform Engineer
-Sunnyvale, CA, Toronto, CAN
-Senior SDET, Inference Platform
 Sunnyvale, CA, Toronto, CAN
 Software Engineer - Tools & Infrastructure / DevOps
 Sunnyvale, CA, Toronto, CAN
@@ -136,13 +94,9 @@ CoDesign & NextGen Performance Engineer
 Sunnyvale, CA, Toronto, CAN
 Infrastructure Engineer (Data Center Operations)
 Sunnyvale, CA
-Senior Software Development Engineer in Test (SDET)  - AI Cluster Networking and Security
-Bengaluru, IND
 Release Qualification Team Lead
 Bengaluru, IND
 Software Engineer, Cluster Deployment
-Sunnyvale, CA
-Director/Sr. Manager, AI Inference Model Scaling
 Sunnyvale, CA
 AI Inference Core - Senior SDET, Release Integration Testing
 Sunnyvale, CA, Toronto, CAN
@@ -162,8 +116,6 @@ Staff Software Engineer - Tools & Infrastructure / DevOps
 Sunnyvale, CA, Toronto, CAN
 Senior Staff AWS Platform Engineer
 Sunnyvale, CA, Toronto, CAN
-Distributed Software Engineer
-Toronto, CAN
 Staff GPU Inference SDET
 Sunnyvale, CA, Toronto, CAN
 Software Engineer - Host and Network IO
@@ -174,8 +126,6 @@ Staff Software Engineer, Inference API
 Sunnyvale, CA, Toronto, CAN
 ML Runtime and Kernel Engineer - Core ML
 Sunnyvale, CA, Toronto, CAN
-ML Algorithm Mapping and Performance Engineer, Core ML
-Sunnyvale, CA
 Full Stack Machine Learning Engineer
 Bengaluru, IND
 AI Fleet Platform Software Engineer
@@ -199,8 +149,6 @@ Lead RTL Design Engineer
 Sunnyvale, CA
 Senior Staff Design Verification Engineer
 Sunnyvale, CA
-Design Verification Engineer
-Sunnyvale, CA
 Physical Design Engineer
 Sunnyvale, CA
 Staff Design Verification Engineer
@@ -209,11 +157,7 @@ PCB Layout Engineering Lead
 Remote (US), Sunnyvale, CA
 Lead Systems Signal Integrity/Power Integrity Engineer
 Sunnyvale, CA
-Staff Systems Technical Program Manager  (Hardware)
-Sunnyvale, CA
 Senior Staff AI Accelerator Performance Architect
-Sunnyvale, CA
-Senior ASIC RTL Design Engineer, AI Hardware
 Sunnyvale, CA
 Senior Product, Test and Yield Enhancement Engineer - Taiwan
 Sunnyvale, CA
@@ -239,6 +183,8 @@ Senior Product Quality Engineer
 Sunnyvale, CA
 Manufacturing Engineer - Mechanical
 Sunnyvale, CA
+Senior Member of Technical Staff (Sr. Reliability Engineer)
+Sunnyvale, CA
 Datacenters
 Staff Technical Program Manager, Data Center New Product Introduction
 Sunnyvale, CA, Remote (CAN), Remote (US)
@@ -256,8 +202,6 @@ Senior Datacenter Construction Manager
 Finland, Remote (US)
 Senior Manager, Service Operations & Enablement
 Sunnyvale, CA
-Cluster Datacenter Manager
-United States | Alabama
 Senior Manager, Production & Fleet Operations
 Sunnyvale, CA
 Infrastructure Systems Engineer – Linux, Storage & Automation
@@ -284,9 +228,6 @@ Toronto, CAN
 Kernel Engineer - New Grad
 Sunnyvale, CA
 Supplier Quality Engineer - New Grad
-Sunnyvale, CA
-Sales & Partnerships
-Technical Business Development Manager
 Sunnyvale, CA
 Corporate
 Accounting Manager

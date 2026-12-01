@@ -159,7 +159,7 @@ San Francisco
 Apply
 Marketing
 (
-26
+25
 )
 ABM/Enterprise Demand
 San Francisco
@@ -202,9 +202,6 @@ Austin
 Apply
 Head of Analyst Relations
 San Francisco
-Apply
-Head of EMEA Marketing
-London
 Apply
 Head of LATAM Marketing
 Sao Paulo

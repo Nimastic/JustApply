@@ -218,6 +218,18 @@ Duration
 Description
 YouTube sets this cookie to manage feature rollout and experimentation. It helps Google control which new features or interface changes are shown to users as part of testing and staged rollouts, ensuring consistent experience for a given user during an experiment.
 Cookie
+msToken
+Duration
+10 days
+Description
+Supports user authentication and security by validating browser sessions, preventing fraudulent requests, and enabling access to platform services and features.
+Cookie
+ttwid
+Duration
+1 year
+Description
+Tiktok sets this cookie to keep track of user authentication and session information.
+Cookie
 __Secure-YNID
 Duration
 6 months
@@ -225,7 +237,18 @@ Description
 YouTube cookie used to protect user security and prevent fraud, especially during the login process.
 Uncategorized
 Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet.
-No cookies to display.
+Cookie
+tt_chain_token
+Duration
+6 months
+Description
+Supports secure communication and request validation for embedded TikTok video playback, helping maintain session continuity and prevent unauthorized access attempts.
+Cookie
+gd_random
+Duration
+session
+Description
+Used by the embedded TikTok video player to support playback, maintain session functionality, and distinguish requests during user interactions securely.
 Reject All
 Save My Preferences
 Accept All

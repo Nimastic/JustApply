@@ -144,14 +144,13 @@ What to expect
 This step often includes meetings with team members, technical exercises, and discussions about your experience and how it aligns with Verkada’s needs. Your recruiter will guide you on what to expect during the visit, so you can put your best foot forward.
 Job openings
 If you’d like to use your energy for good, we’d love to hear from you.
-348 Openings
+342 Openings
 Search
 Filter by
 Clear All
 Locations
 Atlanta, GA United States
 Austin, TX United States
-Boston, MA United States
 Brazil
 Calgary, Canada
 Canberra, Australia
@@ -161,7 +160,6 @@ Cleveland, OH United States
 Denmark
 Denver, CO United States
 Finland
-Florida, United States
 Germany
 Houston, TX United States
 Ireland
@@ -172,10 +170,10 @@ Manchester
 Melbourne, Australia
 Mexico City, Mexico
 Montreal, Canada
+Nashville, TN United States
 New Jersey, United States
 New York City, NY United States
 New Zealand
-Ohio, United States
 Oklahoma City, OK United States
 Paris, France
 Perth, Australia
@@ -189,6 +187,7 @@ San Mateo, CA United States
 Seattle, WA United States
 Singapore
 South Korea
+Southeast, United States
 St. Louis, MO United States
 St. Petersburg, FL United States
 Stockholm, Sweden
@@ -251,12 +250,13 @@ Mid-Market Select
 Mid-Market Territory
 Solutions Engineering
 Channel
-Strategy/Operations
 Sales Development
 Manager/Director
 Enterprise
 Enablement
 Sales Admin
+Strategy/Operations
+Other
 All Software Engineering - Dept
 Software - Early Careers
 Cameras
@@ -291,8 +291,6 @@ PR/Communications
 Communications Manager
 San Mateo, CA United States
 Legal
-Deputy / Associate General Counsel, Corporate
-San Mateo, CA United States
 Director/Senior Manager, Government Affairs
 San Mateo, CA United States
 Litigation Paralegal
@@ -300,9 +298,9 @@ San Mateo, CA United States
 Physical Security Operations, Senior Manager
 San Mateo, CA United States
 Senior Product Counsel
-Austin, TX United States
-Senior Product Counsel
 San Mateo, CA United States
+Senior Product Counsel
+Austin, TX United States
 IT
 IT Engineer
 San Mateo, CA United States
@@ -337,8 +335,6 @@ Design - Dept
 UI & UX
 Lead Product Designer
 San Mateo, CA United States
-Lead Product Designer - Design Systems
-San Mateo, CA United States
 Product Designer
 San Mateo, CA United States
 Researcher, Customer Experience
@@ -348,12 +344,8 @@ San Mateo, CA United States
 Industrial Design
 Packaging Program Manager - Taiwan
 Taipei, Taiwan
-Senior Industrial Designer - Taiwan
-Taipei, Taiwan
 Enterprise
 Enterprise SLED
-Enterprise Account Executive (Florida - ED)
-Florida, United States
 Enterprise Account Executive (Houston - Local Government)
 Houston, TX United States
 Enterprise Account Executive (New Jersey - Muni)
@@ -386,8 +378,6 @@ Enterprise Sales Account Executive,  State - VA, WV, NC
 Virginia, United States
 State Enterprise Account Executive - MD, PA, DE
 Washington, D.C. United States
-State Enterprise Account Executive - TN, KY, OH
-Ohio, United States
 State Enterprise Account Executive - VA, WV, NC
 Virginia, United States
 Enterprise FED
@@ -396,7 +386,7 @@ Washington, D.C. United States
 Federal Enterprise Account Executive (U.S. Navy)
 Washington, D.C. United States
 Federal Enterprise Account Executive  (Veteran Affairs)
-Florida, United States
+Southeast, United States
 Strategic Account Executive, Federal Government (Australia)
 Canberra, Australia
 Hardware Engineering & Operations - Dept
@@ -406,24 +396,22 @@ Salt Lake City, UT United States
 Customer Operations & Logistics Coordinator, Tampa
 Tampa, FL United States
 Global Sourcing Manager
-Taipei, Taiwan
-Global Sourcing Manager
 San Mateo, CA United States
+Global Sourcing Manager
+Taipei, Taiwan
 Global Sourcing - Masters Program
 San Mateo, CA United States
 Reliability Engineering and Quality Manager
 San Mateo, CA United States
-Supply Chain Specialist (Taiwan)
-Taipei, Taiwan
 Hardware Engineering
 Hardware Engineer
 San Mateo, CA United States
 Hardware Engineering Program Manager
 San Mateo, CA United States
 Product Design Mechanical Engineer
-Taipei, Taiwan
-Product Design Mechanical Engineer
 San Mateo, CA United States
+Product Design Mechanical Engineer
+Taipei, Taiwan
 Marketing - Dept
 Growth Operations
 AI Marketing Engineer
@@ -449,21 +437,21 @@ Calgary, Canada
 Regional Field Marketing Manager, Canada
 Vancouver, Canada
 Senior Regional Field Marketing Manager, East
+New York City, NY United States
+Senior Regional Field Marketing Manager, East
 Tampa, FL United States
 Senior Regional Field Marketing Manager, East
 Philadelphia, PA United States
-Senior Regional Field Marketing Manager, East
-New York City, NY United States
 Senior Regional Field Marketing Manager, West
-San Mateo, CA United States
-Senior Regional Field Marketing Manager, West
-Los Angeles, CA United States
-Senior Regional Field Marketing Manager, West
-Salt Lake City, UT United States
+Phoenix, AZ United States
 Senior Regional Field Marketing Manager, West
 Austin, TX United States
 Senior Regional Field Marketing Manager, West
-Phoenix, AZ United States
+San Mateo, CA United States
+Senior Regional Field Marketing Manager, West
+Salt Lake City, UT United States
+Senior Regional Field Marketing Manager, West
+Los Angeles, CA United States
 Growth
 Growth Manager
 San Mateo, CA United States
@@ -514,9 +502,9 @@ Pricing and Commercial Operations
 Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)
 London
 Senior Associate, Pricing & Commercial Operations
-New York City, NY United States
-Senior Associate, Pricing & Commercial Operations
 San Mateo, CA United States
+Senior Associate, Pricing & Commercial Operations
+New York City, NY United States
 Product Management
 Group Product Manager, Video Platform
 San Mateo, CA United States
@@ -525,6 +513,8 @@ San Mateo, CA United States
 Lead Product Manager, Connectivity / Gateways
 San Mateo, CA United States
 Lead Product Manager, Intercom Calling
+San Mateo, CA United States
+Lead Product Manager, New Alarms Product
 San Mateo, CA United States
 Lead Product Manager, New Alarms Product
 San Mateo, CA United States
@@ -652,54 +642,52 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-San Mateo, CA United States
-Account Executive, Territory (Mid-Market)
-Salt Lake City, UT United States
-Account Executive, Territory (Mid-Market)
-Austin, TX United States
-Account Executive, Territory (Mid-Market)
 Los Angeles, CA United States
+Account Executive, Territory (Mid-Market)
+San Mateo, CA United States
 Account Executive, Territory (Mid-Market)
 St. Petersburg, FL United States
 Account Executive, Territory (Mid-Market)
-Atlanta, GA United States
+New York City, NY United States
 Account Executive, Territory (Mid-Market)
 Philadelphia, PA United States
 Account Executive, Territory (Mid-Market)
-New York City, NY United States
+Atlanta, GA United States
+Account Executive, Territory (Mid-Market)
+Austin, TX United States
 Account Executive, Territory (Mid-Market)
 Tempe, AZ United States
+Account Executive, Territory (Mid-Market)
+Salt Lake City, UT United States
 Solutions Engineering
 Associate Solutions Engineering Program Manager
 San Mateo, CA United States
 Associate Solutions Engineer, San Mateo
 San Mateo, CA United States
 Channel Solutions Engineer
-Denver, CO United States
-Channel Solutions Engineer
-Toronto, Canada
-Channel Solutions Engineer
 Atlanta, GA United States
+Channel Solutions Engineer
+Seattle, WA United States
 Channel Solutions Engineer
 Chicago, IL United States
 Channel Solutions Engineer
 San Mateo, CA United States
 Channel Solutions Engineer
-Seattle, WA United States
+Toronto, Canada
+Channel Solutions Engineer
+Denver, CO United States
 Enterprise Solutions Engineer
 Ireland
 Enterprise Solutions Engineer
 Italy
+Enterprise Solutions Engineer, Central Corp
+Nashville, TN United States
 Enterprise Solutions Engineer - Finnish Speaking
 Finland
 Enterprise Solutions Engineer - German Speaking
 Vienna, Austria
 Enterprise Solutions Engineer, Melbourne
 Melbourne, Australia
-Enterprise Solutions Engineer, NorthCentral Corp
-Chicago, IL United States
-Enterprise Solutions Engineer, Northeast SLED
-Boston, MA United States
 Enterprise Solutions Engineer, Quebec
 Quebec, Canada
 Enterprise Solutions Engineer, State
@@ -717,11 +705,11 @@ New Zealand
 Solutions Engineering Manager, EMEA
 London
 Solutions Engineering Manager, Select & Territory
-San Mateo, CA United States
-Solutions Engineering Manager, Select & Territory
 St. Petersburg, FL United States
 Solutions Engineering Manager, Select & Territory
 Tempe, AZ United States
+Solutions Engineering Manager, Select & Territory
+San Mateo, CA United States
 Solutions Engineer, Perth
 Perth, Australia
 Solutions Engineer, Sydney
@@ -729,6 +717,8 @@ Sydney, Australia
 Technical Content Delivery Manager
 San Mateo, CA United States
 Channel
+Channel Development Manager, State Government - East
+United States
 Channel Sales Manager, Bay Area
 San Mateo, CA United States
 Channel Sales Manager, Bay Area
@@ -746,34 +736,13 @@ Los Angeles, CA United States
 Channel Sales Manager (Northern NJ / Staten Island)
 New Jersey, United States
 Channel Sales Manager, Ohio Valley
-Cleveland, OH United States
-Channel Sales Manager, Ohio Valley
 Pittsburgh, PA United States
+Channel Sales Manager, Ohio Valley
+Cleveland, OH United States
 Channel Sales Manager, Sweden
 Stockholm, Sweden
 Channel Sales Manager, Sydney (NSW)
 Sydney, Australia
-Head of Federal Channel
-Washington, D.C. United States
-Strategy/Operations
-Data Trust Associate, Global Revenue Informatics
-San Mateo, CA United States
-Sales Compensation Manager
-San Mateo, CA United States
-Sales Strategy and Operations Associate
-San Mateo, CA United States
-Sales Strategy and Operations | Channel Programs Specialist
-San Mateo, CA United States
-Sales Strategy and Operations Division Lead
-San Mateo, CA United States
-Sales Strategy & Operations Renewals Associate (Sr)
-San Mateo, CA United States
-Sales Strategy & Operations (Sr.) Associate, Enterprise
-New York City, NY United States
-Sr. Analyst Business Systems
-San Mateo, CA United States
-Sr. Channel Enablement Program Manager
-San Mateo, CA United States
 Sales Development
 Dec 2026 Grads: Sales Development Representative (AAE), Salt Lake City
 Salt Lake City, UT United States
@@ -817,13 +786,33 @@ Enterprise Development Representative - German Speaking
 London
 Enablement
 Enterprise Sales Enablement Manager
-San Mateo, CA United States
-Enterprise Sales Enablement Manager
 New York City, NY United States
+Enterprise Sales Enablement Manager
+San Mateo, CA United States
 Sr. Manager Mid Market Field Enablement
 San Mateo, CA United States
 Sales Admin
 Executive Assistant to VP of Sales
+San Mateo, CA United States
+Strategy/Operations
+Sales Compensation Manager
+San Mateo, CA United States
+Sales Strategy and Operations Associate
+San Mateo, CA United States
+Sales Strategy and Operations | Channel Programs Specialist
+San Mateo, CA United States
+Sales Strategy and Operations Division Lead
+San Mateo, CA United States
+Sales Strategy & Operations Renewals Associate (Sr)
+San Mateo, CA United States
+Sales Strategy & Operations (Sr.) Associate, Enterprise
+New York City, NY United States
+Sr. Analyst Business Systems
+San Mateo, CA United States
+Sr. Channel Enablement Program Manager
+San Mateo, CA United States
+Other
+Sales Data Associate
 San Mateo, CA United States
 Software Engineering - Dept
 Software - Early Careers
@@ -836,6 +825,8 @@ San Mateo, CA United States
 Embedded Software Engineer, Access Control
 San Mateo, CA United States
 Embedded Software Engineering Intern 2027
+San Mateo, CA United States
+Embedded Software Engineer - University Graduate 2027
 San Mateo, CA United States
 Frontend Software Engineering Intern 2027
 San Mateo, CA United States
@@ -1027,16 +1018,14 @@ Technical Support Engineering
 Senior Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-Sydney, Australia
-Technical Support Engineer
 San Mateo, CA United States
+Technical Support Engineer
+Sydney, Australia
 Technical Support Engineer (Bilingual English/Japanese)
 Tokyo, Japan
 Technical Support Engineer - Industrial Placement 2027 (12-months)
 London
 Technical Support Engineering Intern - Spring 2027
-San Mateo, CA United States
-Technical Support Engineering Intern - Summer 2027
 San Mateo, CA United States
 Technical Support Engineering Manager
 San Mateo, CA United States

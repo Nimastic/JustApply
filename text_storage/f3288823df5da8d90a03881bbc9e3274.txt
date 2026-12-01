@@ -60,11 +60,7 @@ Operations
 Operations
 Autonomous Fleet Specialist
 Lancaster, TX
-Autonomous Vehicle Test Specialist
-Lancaster, TX
 Learning & Development Coordinator
-Lancaster, TX
-Operations Specialist
 Lancaster, TX
 Operations Supervisor, Testing
 Lancaster, TX
@@ -72,9 +68,9 @@ Senior Field Truck Technician
 Kermit, TX
 Safety Drivers
 Class A CDL Driver
-Kermit, TX
-Class A CDL Driver
 Lancaster, TX
+Class A CDL Driver
+Kermit, TX
 Class A Safety Driver
 Kermit, TX
 Class A Safety Driver
@@ -95,9 +91,9 @@ Manufacturing
 Director of Supply Chain
 Mountain View, CA
 Hardware Quality Industrialization Engineer
-Lancaster, TX
-Hardware Quality Industrialization Engineer
 Mountain View, CA
+Hardware Quality Industrialization Engineer
+Lancaster, TX
 Manufacturing Test Engineer
 Mountain View, CA
 Staff Vehicle Manufacturing Engineer
@@ -149,14 +145,10 @@ Vehicle Electrical Integration Technician
 Odessa, TX
 Vehicle Integration Engineer
 Mountain View, CA
-Vehicle Integration Technician
-Lancaster, TX
 Controls
 Software Engineer, Controls (C++)
 Mountain View, CA
 Software Quality
-Software Quality Simulation Specialist
-Mountain View, CA
 Software Quality Triage Specialist
 Mountain View, CA
 Perception
@@ -164,7 +156,7 @@ Staff Autonomy Engineer, Perception
 Mountain View, CA
 General & Administrative
 Finance
-Payroll Manager
+Payroll Accounting Manager
 Mountain View, CA
 Product/Program
 Product Management
