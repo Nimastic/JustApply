@@ -30,6 +30,7 @@ See our openings
 Why work at Applied?
 Why work at Applied?
 Now Playing
+Lean Into What's Hard: Shaping Culture and Hiring the Best
 The Long Game: From New Grad to Deputy CTO
 Varun for President!
 Should an engineer be CFO?
@@ -356,12 +357,12 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer
 Sunnyvale
@@ -397,16 +398,16 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
+Munich
+Munich
+Apply
+Global Account Manager - Automotive
 Sunnyvale
 Sunnyvale
 Apply
 Global Account Manager - Automotive
 Tokyo
 Tokyo
-Apply
-Global Account Manager - Automotive
-Munich
-Munich
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -610,12 +611,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Security Engineering Accreditation Lead, Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Security Engineering Accreditation Lead, Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Senior Cloud Infrastructure Engineer
 London
@@ -808,12 +809,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -938,12 +939,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
-Stuttgart
-Stuttgart
+London
+London
 Apply
 Legal Counsel - EMEA
-London
-London
+Stuttgart
+Stuttgart
 Apply
 Legal Counsel - EMEA
 Munich
@@ -958,16 +959,16 @@ Sunnyvale
 Sunnyvale
 Apply
 Regulatory Counsel
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Regulatory Counsel
 London
 London
 Apply
 Regulatory Counsel
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Safety Programs Lead
 Sunnyvale
@@ -1035,12 +1036,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Network Manager
 Sunnyvale
@@ -1051,7 +1052,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-45
+44
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -1115,10 +1116,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Prediction and Planning - Technical Lead
-Sunnyvale
-Sunnyvale
-Apply
-Release Manager
 Sunnyvale
 Sunnyvale
 Apply
@@ -1237,7 +1234,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Vehicle Operations
-14
+15
 open roles
 Autonomous Vehicle Test Engineer
 Tokyo
@@ -1258,6 +1255,10 @@ Apply
 Fleet Operations Specialist
 Tokyo
 Tokyo
+Apply
+Fleet Reliability Engineer
+Sunnyvale
+Sunnyvale
 Apply
 Founding Fleet Reliability Engineer - Middle East
 Riyadh
@@ -1303,12 +1304,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Customer Technical Program Manager, Vehicle OS
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Customer Technical Program Manager, Vehicle OS
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Electrical Integration Engineer
 Bangalore

@@ -42,7 +42,7 @@ Physical Design Engineer
 ASIC
 Design Verification Engineer - Interface IP
 Infrastructure
-Firmware Engineer (Taiwan)
+Accelerator Software Engineer (Taiwan)
 ASIC
 RTL Design Engineer
 Architecture

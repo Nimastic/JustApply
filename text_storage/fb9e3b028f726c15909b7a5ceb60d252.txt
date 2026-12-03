@@ -34,12 +34,12 @@ GTM
 Corporate
 Applied
 GTM
-Sales Strategy & Operations (GTM)
+Forward Deployed Engineer (GTM)
 Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
-Responsible for supporting the growth of our product sales organization by managing CRM data, sales reporting, and the operational backbone of our GTM engine.
+Deploy Sakana AI's products inside enterprise customers, drive them from PoC to company-wide adoption, and feed what you learn back into improving our products.
 Tokyo (Hybrid)
 Full-time
-Japanese (Business) & English (Business)
+Japanese (Business) & English (Conversational)
 Product
 Applied Research Engineer (Product)
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -47,13 +47,6 @@ Spearhead the applied research, development, and productization of advanced AI t
 Tokyo
 Full-time / Contract / Intern
 Japanese (Conversational) & English
-GTM
-Forward Deployed Engineer (GTM)
-Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
-Deploy Sakana AI's products inside enterprise customers, drive them from PoC to company-wide adoption, and feed what you learn back into improving our products.
-Tokyo (Hybrid)
-Full-time
-Japanese (Business) & English (Conversational)
 GTM
 Account Executive (GTM)
 Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
@@ -103,6 +96,13 @@ Generate enterprise demand and scale it with our sales team. Target audience: gl
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
+GTM
+Sales Strategy & Operations (GTM)
+Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
+Responsible for supporting the growth of our product sales organization by managing CRM data, sales reporting, and the operational backbone of our GTM engine.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English (Business)
 Product
 Business Role (Product Strategy & Operations)
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -135,6 +135,12 @@ Manages budgets, schedules, and handles external communications, enabling resear
 Tokyo
 Full-time
 Japanese (Business) & English (Business)
+Research
+Member of Technical Staff (RSI Lab)
+The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
+Tokyo
+Full-time / Visiting Researcher / Internship
+English
 Product
 Product Marketing Manager
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -142,18 +148,6 @@ Own product launches from pre-launch to post-launch, and keep every product's na
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
-Research
-Member of Technical Staff (RSI Lab)
-The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
-Tokyo
-Full-time / Visiting Researcher / Internship
-English
-Research
-Member of Technical Staff (Security Research Group)
-The Sakana AI Security Research Group is a new, founding-stage R&D team working in the public interest.
-Tokyo
-Full-time
-Japanese (Conversational) & English (Business)
 Product
 Developer Marketing Manager
 Join the team behind Sakana Fugu 🐡, Sakana Namazu and our API
@@ -165,6 +159,12 @@ Product
 Software Engineer (Product, Infrastructure and Platform Reliability)
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
 Infrastructure and Platform Reliability Engineer to keep our products fast, dependable, and cost-efficient as that moment turns into sustained scale
+Tokyo
+Full-time
+Japanese (Conversational) & English (Business)
+Research
+Member of Technical Staff (Security Research Group)
+The Sakana AI Security Research Group is a new, founding-stage R&D team working in the public interest.
 Tokyo
 Full-time
 Japanese (Conversational) & English (Business)
@@ -186,6 +186,13 @@ Product
 Product Designer
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
 Shaping the vision for a product experience that only Sakana AI can deliver.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English
+Product
+Art Director
+Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
+Giving form to a world that only Sakana AI can create.
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
@@ -223,12 +230,6 @@ Japanese (Native) & English (Business)
 Corporate
 Compliance & Governance Specialist
 Build and run company-wide compliance, privacy, and risk management at a fast-growing AI startup.
-Tokyo
-Full-time
-Japanese (Business) & English (Business)
-Corporate
-Intellectual Property Specialist
-Discover, file, and protect inventions from defense and intelligence AI R&D, and build the IP foundation for economic-security and export-control requirements.
 Tokyo
 Full-time
 Japanese (Business) & English (Business)

@@ -1,17 +1,4 @@
 Careers at Figma
-This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
-privacy policy.
-California Residents:
-learn how personal information is
-collected
-, including how it is
-used
-, whether it is
-“sold” or “shared”
-, and how long it is
-retained
-.
-Opt-Out
 Skip to main content
 Products
 What you can do in figma
@@ -173,6 +160,7 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
+Manager, Trust & Safety
 Product Support Specialist (Bengaluru, India)
 Support Engineer, AI Infrastructure & Tooling
 Technical Operations & Insights Analyst
@@ -232,7 +220,6 @@ Figma Weave
 Account Executive - Figma Weave (London, United Kingdom)
 Customer Success Manager - Figma Weave  (London, United Kingdom)
 Customer Success Manager - Figma Weave (New York, United States)
-Manager, Brand - Figma Weave (Tel Aviv, Israel)
 Manager, Customer Success - Figma Weave (New York, United States)
 Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)
 Manager, Sales - Figma Weave (London, United Kingdom)
@@ -249,7 +236,7 @@ Content Strategist, Product
 Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
-Director, Creative Brand Expression
+Director, Creative Brand Experience
 Video Strategist
 People
 Director, People Partners - Product, Design & Engineering
@@ -398,5 +385,4 @@ Customers
 Careers
 Newsroom
 Brand assets
-Do Not Sell/Share My Personal Info + Opt-Out
 English

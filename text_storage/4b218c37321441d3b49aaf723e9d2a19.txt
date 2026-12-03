@@ -283,11 +283,11 @@ HR Placement Year
 London
 Technology Operations Manager
 London
-Liquidity Program Manager
-London
 Security Operations and Risk Analyst
 London
 Talent Acquisition Specialist
+London
+Liquidity Program Manager
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -298,11 +298,11 @@ Security Operations Analyst
 London
 Elastic Security Engineer (Contract)
 London
-Red Team Operations Manager
-London
 Security Assurance Specialist
 London
 Senior Red Team Operator
+London
+Red Team Operations Manager
 London
 Chief Business Risk Officer
 London
@@ -317,13 +317,13 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
+Platform Engineering Manager
+London
 Platform Engineer
 London
 Linux Platform Engineer
 London
 Network Engineer
-London
-Platform Engineering Manager
 London
 Network Security Engineer (Contract)
 London
@@ -350,31 +350,31 @@ EMEA Market Research and Business Development Manager
 London
 APAC Market Research and Business Development Manager
 London
-Quant Research Internship
-London
 Data Science Internship
 London
 Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
+Quant Research Internship
+London
+Natural Language Processing Researcher
+London
 Quantitative Analyst
+London
+Quantitative Researcher – Fundamental Equity Research
+London
+Quantitative Researcher – Experienced
 London
 Quantitative Researcher – Postgraduate
 London
 Machine Learning Researcher
 London
-Natural Language Processing Researcher
-London
-Quantitative Researcher – Experienced
-London
-Quantitative Researcher – Fundamental Equity Research
+EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
 London
 APAC Market Research and Business Development Manager
-London
-EMEA Market Research and Business Development Manager
 London
 Quantitative Analyst
 London
@@ -395,8 +395,6 @@ Data Software Engineer
 London
 NLP Performance Engineer
 London
-Rust Software Engineer (Contract)
-London
 Software Engineer — Observability Instrumentation
 London
 Contract Software Engineer – TAG
@@ -409,11 +407,11 @@ Research Engineer
 London
 Engineering Manager
 London
+Software Engineer – Compute Orchestration
+London
 Observability Engineer
 London
 Machine Learning Engineer
-London
-Software Engineer – Compute Orchestration
 London
 Machine Learning Workflow Engineer
 London
@@ -423,9 +421,9 @@ Software Engineer – Trade Technology
 London
 Quantitative Developer
 London
-C++ Software Engineer
-London
 Machine Learning Engineer
+London
+C++ Software Engineer
 London
 Data Software Engineer
 London

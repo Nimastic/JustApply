@@ -1,235 +1,174 @@
 # Latest role check
 
-## 2026-12-01 21:06:36
+## 2026-12-03 02:16:34
 
-<b>Optiver</b>
-+ Quantitative Strategist - Systematic US Treasuries
-+ Quantitative Research &amp; Machine Learning
-+ Quantitative Strategist - Systematic Credit &amp; ETF Trading
-+ Positional Credit Trader
-closed: Technology Operations Engineer - Shanghai
-<a href="https://optiver.com/working-at-optiver/career-opportunities/">open the board</a>
-
-<b>Two Sigma</b>
-closed: Quantitative Researcher - AI Scientist
-<a href="https://careers.twosigma.com/">open the board</a>
-
-<b>D. E. Shaw</b>
-closed: Engineer, Quant Systems
-closed: : Join our Quant Systems team in New York
-<a href="https://www.deshaw.com/careers/choose-your-path">open the board</a>
+<b>Akuna Capital</b>
+closed: Systems Engineer
+<a href="https://akunacapital.com/careers/">open the board</a>
 
 <b>BlackRock</b>
-+ Quantitative Investment Risk Analyst, Fixed Income (Associate)
-closed: Python Developer &amp; Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate
-closed: Software Engineering
++ Solutions Engineer, Director
+closed: Quantitative Investment Risk Analyst, Fixed Income (Associate)
 <a href="https://careers.blackrock.com/">open the board</a>
 
-<b>GSA Capital</b>
-closed: Familiarity in accounting software.
-<a href="https://www.gsacapital.com/join-us">open the board</a>
+<b>Qube RT</b>
+closed: Software Engineer
+<a href="https://www.qube-rt.com/careers/">open the board</a>
 
-<b>WorldQuant</b>
-+ Software Engineer (Java/Python)
-+ Software Engineering Lead
-closed: Quantitative Execution Strategist
-closed: Junior Quantitative Project Manager
-closed: Software Engineering Lead (MetaTech)
-<a href="https://www.worldquant.com/career-listing/">open the board</a>
-
-<b>Point72</b>
-+ Technology &amp; Engineering
-+ Cubist Quant Academy
-+ Data Engineering
-+ Network Engineering
-+ Quant Tech Strategy
-+ Software &amp; System Engineering
-+ Software Engineer, PMRA Systems
-+ Software Engineer, Tax Technology
-+ Identity Security Engineer
-+ Software Engineer, Data Platform
-+ Data Engineering  |  Software &amp; System Engineering
-+ Machine Learning Infrastructure Engineer, Technology
-+ 80 more
-<a href="https://careers.point72.com/">open the board</a>
-
-<b>Winton</b>
-+ Platform Engineer
-<a href="https://www.winton.com/working-at-winton">open the board</a>
-
-<b>Amazon</b>
-closed: Engineer | Amazon Web Services | Beijing, China
-<a href="https://www.amazon.jobs/">open the board</a>
+<b>G-Research</b>
+closed: Rust Software Engineer (Contract)
+<a href="https://www.gresearch.com/vacancies/">open the board</a>
 
 <b>Cloudflare</b>
-+ Events Manager, Developer Platform
-+ Community Engineer, AI &amp; Developer Experience
-+ Senior Customer Engineer, Japan
-closed: Senior Customer Engineer, Digital Natives
-closed: Systems Engineer - CI
-closed: Software Engineer, Developer and Agent Tools
-closed: Manager of Developer Events
++ Senior Customer Engineer, Digital Native Enterprise
++ Senior Director, Security Engineering (PSIRT)
+closed: Events Manager, Developer Platform
+closed: Community Engineer, AI &amp; Developer Experience
+closed: Senior Customer Engineer, Japan
 <a href="https://www.cloudflare.com/careers/">open the board</a>
 
-<b>Palantir</b>
-+ DevOps Engineer
-<a href="https://jobs.lever.co/palantir">open the board</a>
-
 <b>Airwallex</b>
-+ Software Engineer, AI Tooling, Information Security
-+ Staff Corporate Security Engineer
-closed: Data Platform Principal Architect, Seattle/San Francisco
-closed: Software Engineer II – Financial Platform
-closed: Engineering Director, Org &amp; Identity
-closed: Senior Software Engineer, Infrastructure AI
-closed: Software Engineer, Ecosystem
-closed: 3 more
++ Senior Frontend Engineer, Growth
++ Senior Product Engineer, CoE
++ Staff Software Engineer Backend, Billing
++ Senior Software Engineer Backend, Billing
++ Platform Account Executive, Enterprise
++ Engineering Lead, Lending
+closed: Software Engineer, AI Tooling, Information Security
+closed: Engineering Director, Payments Platform
+closed: Staff Corporate Security Engineer
 <a href="https://careers.airwallex.com/">open the board</a>
 
 <b>OpenAI</b>
-+ Core Product &amp; Platform (8)
-+ Forward Deployed Engineering (43)
-+ Software Engineer, Businesses on ChatGPT
-+ Value Engineer
-+ Researcher, Safety Training Evals
-+ Software Engineer, Research Sandboxing
-closed: Core Product &amp; Platform (9)
-closed: Forward Deployed Engineering (44)
-closed: Full Stack Software Engineer, Cybersecurity Products
-closed: Software Engineer, Codex Cyber
-closed: Software Engineer, Mobile Web — Dots
-closed: 7 more
++ Frontend Software Engineer, Dots
++ Applied AI Engineer, Startups (Korean-speaking)
++ Learning Specialist, Forward-Deployed Engineering
++ Manager, Applied AI Engineering (SMB &amp; Mid-Market)
++ Technical Sourcer, Applied Engineering Leadership
++ Forward Deployed Engineer (FDE) - AI Infra - SF
++ Software Engineer, Workload Validation
+closed: Product Evals Engineer, ChatGPT Learning
+closed: Applied AI Engineer, Enterprise - EDU
+closed: Software Engineer, Kernel Performance &amp; AI Tooling
+closed: Manager, Data Engineering, Trust &amp; Safety
 <a href="https://jobs.ashbyhq.com/openai">open the board</a>
 
-<b>Cursor</b>
-closed: Data Engineer, Marketing
-closed: Field Engineer
-closed: Field Engineer - ASEAN
-closed: Field Engineer - India
-closed: Field Engineer - South Korea
-closed: 22 more
-<a href="https://www.cursor.com/careers">open the board</a>
-
-<b>AI21</b>
-closed: Senior Marketing Designer
-<a href="https://www.ai21.com/careers/">open the board</a>
-
-<b>Figma</b>
-+ Executive Assistant, Engineering
-+ Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)
-+ Motion Designer - Figma Weave (Tel Aviv, Israel)
-closed: Compliance Engineer
-<a href="https://www.figma.com/careers/">open the board</a>
-
-<b>Scale AI</b>
-+ Senior Quality Software Engineer, Agentic Applications
-+ Product Manager, Core Platform
-closed: Product Manager, Enterprise Core Platform
-<a href="https://scale.com/careers">open the board</a>
-
 <b>Figure AI</b>
-+ Helix AI Engineer, Video Data Infrastructure
-closed: Helix AI Engineer, Data Infrastructure
+closed: Manufacturing Software Test Engineer
 <a href="https://www.figure.ai/careers">open the board</a>
 
+<b>1X</b>
++ Staff Wireless Network Engineer
+<a href="https://www.1x.tech/careers">open the board</a>
+
 <b>Agility Robotics</b>
-+ Software Engineer, AI Perception
-closed: Senior Triage &amp; RCA Engineer
-closed: Apply for Senior Triage &amp; RCA Engineer in SEIT, Hybrid- Fremont, CA
++ Director, Functional Safety Engineering
++ Apply for Director, Functional Safety Engineering in Hardware, Hybrid- Fremont, CA
 <a href="https://www.agilityrobotics.com/careers">open the board</a>
 
+<b>Boston Dynamics</b>
++ Associate Director, R&amp;D Quality Engineering
+closed: Senior Staff Robotics Simulation Engineer - Thermal &amp; Fluids Analysis
+<a href="https://bostondynamics.com/careers">open the board</a>
+
 <b>Applied Intuition</b>
-+ Systems Engineer - Robotics
-closed: Product Manager - Platform
++ Fleet Reliability Engineer
 <a href="https://appliedintuition.com/careers">open the board</a>
 
-<b>Nuro</b>
-+ Machine Learning Engineer, Sensor Simulation
-<a href="https://www.nuro.ai/careers">open the board</a>
-
 <b>Kodiak</b>
-closed: Software Quality Simulation Specialist
++ DevOps Engineer - Infrastructure
++ Staff, Hardware Electrical Engineer
+closed: Data Scientist
+closed: Fullstack Engineer, UI Tools
 <a href="https://kodiak.ai/careers">open the board</a>
 
 <b>Intrinsic</b>
-+ Software Engineer, Data &amp; Cloud Infrastructure
+closed: Senior Research Scientist 3D Reconstruction &amp; Spatial AI
+closed: Senior Research Scientist, 3D Reconstruction &amp; Spatial AI
 <a href="https://www.intrinsic.ai/careers">open the board</a>
 
 <b>Verkada</b>
-+ Enterprise Solutions Engineer, Central Corp
-closed: Lead Product Designer - Design Systems
-closed: Senior Industrial Designer - Taiwan
-closed: Enterprise Solutions Engineer, NorthCentral Corp
-closed: Enterprise Solutions Engineer, Northeast SLED
++ Channel Solutions Engineer, ANZ
++ Technical Support Engineer (Bilingual English/Spanish)
++ Technical Support Engineer - Bilingual German/English
+closed: Solutions Engineer, Perth
 <a href="https://www.verkada.com/careers/">open the board</a>
 
-<b>Modular</b>
-closed: Customer Engineering
-closed: Inference Optimization Engineer
-<a href="https://www.modular.com/careers">open the board</a>
+<b>Groq</b>
++ Groq | Fast, Secure, Reliable AI Infrastructure
++ Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO
++ Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud
++ Fast, secure, reliable infrastructure for production AI
+closed: Groq is the premier neocloud for fast inference
+closed: Groq Closes $350 million Series A, Building the World's Leading AI Inference Cloud
+<a href="https://groq.com/careers/">open the board</a>
 
 <b>Cerebras</b>
-+ Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference &gt;&gt;
-+ Senior Member of Technical Staff (Sr. Reliability Engineer)
-closed: Cerebras launches disaggregated inference &gt;&gt;
-closed: Manufacturing Linux Network Engineer
-closed: Principal AI Security Engineer
-closed: Full Stack LLM Engineer
-closed: Manager kernel software
-closed: 18 more
++ Security Engineer, AI Native Development
++ Cloud &amp; Devops Engineer
++ Customer Engineering
 <a href="https://www.cerebras.ai/open-positions">open the board</a>
 
 <b>Tenstorrent</b>
-+ Principal Engineer, SoC Platform Architect
-closed: Systems Engineering: Product
-closed: Product Manager- Enterprise Platform
-closed: Technical Program Manager, Systems Engineering
-closed: Sr. Engineer, Performance Infrastructure (RISC-V)
-closed: RISC-V AI / HPC &amp; Agentic Software Engineering Lead
++ Field Application Engineer - AI Software &amp; Hardware
++ CAD Infra Engineer
+closed: Systems Engineering
+closed: Principal Engineer, SoC Platform Architect
 <a href="https://tenstorrent.com/careers/">open the board</a>
 
+<b>Etched</b>
++ Accelerator Software Engineer (Taiwan)
+closed: Firmware Engineer (Taiwan)
+<a href="https://www.etched.com/careers">open the board</a>
+
 <b>Google NYC</b>
-+ Staff Software Engineer, TPU, Performance
-+ Share Staff Software Engineer, TPU, Performance
-+ Senior Software Engineer, Infrastructure, Geo
-+ Share Senior Software Engineer, Infrastructure, Geo
-closed: Software Engineer III, AI Infrastructure, Core
-closed: Share Software Engineer III, AI Infrastructure, Core
++ Software Engineer III, AI Infrastructure, Core
++ Share Software Engineer III, AI Infrastructure, Core
++ Senior Software Engineer, D Management Layer
++ Share Senior Software Engineer, D Management Layer
+closed: Software Engineer, Generative Media AI, Apparel ML
+closed: Share Software Engineer, Generative Media AI, Apparel ML
+closed: Staff Software Engineer, TPU, Performance
+closed: Share Staff Software Engineer, TPU, Performance
 <a href="https://www.google.com/about/careers/applications/jobs/results?location=New%20York%2C%20NY%2C%20USA&amp;q=software%20engineer">open the board</a>
 
 <b>Meta NYC</b>
-+ Social Media Lead, Infrastructure
-+ Software Engineer (Technical Leadership) - Machine Learning
-+ Machine Learning
-+ Software Engineer, LLVM Compiler
-+ AI Infrastructure
-closed: Data Engineering
-closed: Forward Deployed Engineer, Enterprise AI
-closed: Enterprise Engineering
-closed: Software Engineer, Infrastructure
-closed: Software Engineer, Product
++ Director, Data Engineering
++ Data Engineering
++ Front End Software Engineer, Applied AI
++ Technical Program Manager, Network Infrastructure
++ Network Engineering
+closed: Data Scientist, Product Analytics
+closed: Software Engineer (Technical Leadership) - Machine Learning
+closed: Machine Learning
+closed: Software Engineer, LLVM Compiler
+closed: AI Infrastructure
 closed: 1 more
 <a href="https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY">open the board</a>
 
 <b>Apple NYC</b>
-+ Sr. Software Engineer, Enterprise Technology Services
-+ Sr. Software Engineer, Enterprise Technology Services 200691725-0157
-+ Software Development Engineer, Vision Products Group
-+ Software Development Engineer, Vision Products Group 200697285-3956
-+ Sr. Software Development Engineer, Vision Products Group
-+ Sr. Software Development Engineer, Vision Products Group 200697281-0365
-+ Sr. Software Development Engineer, Vision Products Group 200697281-3956
-+ UI Engineer, Retail &amp; Marcom Engineering
-+ UI Engineer, Retail &amp; Marcom Engineering 200693629-0157
-+ Staff Engineering Program Manager, Lead , Service Special Projects
-+ Staff Engineering Program Manager, Lead , Service Special Projects 200689539-0836
-+ Sr Machine Learning Engineer, Proactive - ML Systems Engineering
-+ 8 more
-closed: Senior Machine Learning Engineer, Evaluation, Agentic Search Capabilities
-closed: Senior Machine Learning Engineer, Evaluation, Agentic Search Capabilities 200670397-0836
-closed: Engineering Project Manager, Customer Systems Platform Services
-closed: Engineering Project Manager, Customer Systems Platform Services 200695847-3956
-closed: Engineering Project Specialist - Battery
-closed: 6 more
++ Sr Software Engineer - LLM Evaluation and Test Infrastructure
++ Sr Software Engineer - LLM Evaluation and Test Infrastructure 200695921-0836
++ Battery Management Systems - Electrical Engineer
++ Battery Management Systems - Electrical Engineer 200668017-0836
++ Battery Management Systems - Electrical Engineer 200668017-3543
++ Silicon Validation Engineer
++ Silicon Validation Engineer 200697259-3956
++ Camera Frameworks Engineer - Camera and Photos
++ Camera Frameworks Engineer - Camera and Photos  200697588-3337
++ Machine Learning Engineer, NLP,  Personal Intelligence &amp; Experiences (PIEx)
++ Machine Learning Engineer, NLP,  Personal Intelligence &amp; Experiences (PIEx) 200697510-0836
++ Staff Distributed Systems Engineer - Services Special Projects
++ 9 more
+closed: Sr. Software Engineer, Enterprise Technology Services
+closed: Sr. Software Engineer, Enterprise Technology Services 200691725-0157
+closed: Software Development Engineer, Vision Products Group
+closed: Software Development Engineer, Vision Products Group 200697285-3956
+closed: Sr. Software Development Engineer, Vision Products Group
+closed: 15 more
 <a href="https://jobs.apple.com/en-us/search?location=new-york-NY-USA">open the board</a>
+
+<b>Amazon NYC</b>
++ Software Engineer, EC2 Nitro
+<a href="https://www.amazon.jobs/en/search?base_query=software%20engineer&amp;loc_query=New%20York">open the board</a>
 

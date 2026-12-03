@@ -112,29 +112,29 @@ United States
 500+ jobs
 India
 (
-271
+264
 )
-271 jobs
+264 jobs
 Canada
 (
-104
+102
 )
-104 jobs
+102 jobs
 Israel
 (
-46
+45
 )
-46 jobs
+45 jobs
 Ireland
 (
-41
+40
 )
-41 jobs
+40 jobs
 United Kingdom
 (
-24
+22
 )
-24 jobs
+22 jobs
 Brazil
 (
 21
@@ -142,20 +142,20 @@ Brazil
 21 jobs
 Australia
 (
-12
+13
 )
-12 jobs
+13 jobs
+Germany
+(
+11
+)
+11 jobs
 Mexico
 (
-11
+10
 )
-11 jobs
+10 jobs
 South Africa
-(
-11
-)
-11 jobs
-Germany
 (
 10
 )
@@ -170,27 +170,22 @@ France
 7
 )
 7 jobs
-Switzerland
-(
-6
-)
-6 jobs
 Luxembourg
 (
 6
 )
 6 jobs
+Switzerland
+(
+5
+)
+5 jobs
 China
 (
 5
 )
 5 jobs
 Spain
-(
-5
-)
-5 jobs
-Poland
 (
 4
 )
@@ -206,6 +201,11 @@ Japan
 )
 3 jobs
 Costa Rica
+(
+2
+)
+2 jobs
+Poland
 (
 2
 )
@@ -232,9 +232,9 @@ Turkey
 1 job
 Skip to job results
 State/Province
-(58 shown)
+(56 shown)
 Search in
-State/Province (58 shown) filters
+State/Province (56 shown) filters
 Washington
 (
 500+
@@ -242,54 +242,54 @@ Washington
 500+ jobs
 California
 (
-315
+314
 )
-315 jobs
+314 jobs
 Karnataka
 (
-162
+158
 )
-162 jobs
+158 jobs
 Virginia
 (
-147
+144
 )
-147 jobs
+144 jobs
 Texas
 (
-142
+131
 )
-142 jobs
+131 jobs
 New York
 (
-112
+110
 )
-112 jobs
-Telangana
-(
-89
-)
-89 jobs
+110 jobs
 Massachusetts
+(
+85
+)
+85 jobs
+Telangana
 (
 85
 )
 85 jobs
 British Columbia
 (
-63
+60
 )
-63 jobs
+60 jobs
 Colorado
 (
-47
+46
 )
-47 jobs
+46 jobs
 Ontario
 (
-41
+42
 )
-41 jobs
+42 jobs
 Tel Aviv
 (
 31
@@ -297,9 +297,9 @@ Tel Aviv
 31 jobs
 Haifa
 (
-22
+21
 )
-22 jobs
+21 jobs
 Tamil Nadu
 (
 21
@@ -312,55 +312,60 @@ Sao Paulo
 20 jobs
 New Jersey
 (
-17
+16
 )
-17 jobs
+16 jobs
 Minnesota
 (
-14
+13
 )
-14 jobs
-Maryland
-(
-11
-)
-11 jobs
-Western Cape
-(
-11
-)
-11 jobs
+13 jobs
 Haryana
+(
+11
+)
+11 jobs
+New South Wales
+(
+11
+)
+11 jobs
+Maryland
 (
 10
 )
 10 jobs
-New South Wales
+Western Cape
 (
 10
 )
 10 jobs
 Oregon
 (
-10
-)
-10 jobs
-Tennessee
-(
 9
 )
 9 jobs
 Berlin
 (
-7
+8
 )
-7 jobs
-Mexico City
+8 jobs
+Tennessee
 (
-7
+8
 )
-7 jobs
+8 jobs
+Arizona
+(
+6
+)
+6 jobs
 Maharashtra
+(
+6
+)
+6 jobs
+Mexico City
 (
 6
 )
@@ -375,26 +380,21 @@ Minas Gerais
 6
 )
 6 jobs
-Arizona
+North Carolina
+(
+5
+)
+5 jobs
+Wisconsin
 (
 5
 )
 5 jobs
 Community of Madrid
 (
-5
+4
 )
-5 jobs
-North Carolina
-(
-5
-)
-5 jobs
-Zurich
-(
-5
-)
-5 jobs
+4 jobs
 Jalisco
 (
 4
@@ -405,12 +405,7 @@ Nouvelle-Aquitaine
 4
 )
 4 jobs
-Pomeranian Voivodeship
-(
-4
-)
-4 jobs
-Wisconsin
+Zurich
 (
 4
 )
@@ -440,17 +435,17 @@ Bavaria
 2
 )
 2 jobs
-Florida
-(
-2
-)
-2 jobs
 Georgia
 (
 2
 )
 2 jobs
 Piedmont
+(
+2
+)
+2 jobs
+Pomeranian Voivodeship
 (
 2
 )
@@ -480,6 +475,11 @@ Catalonia
 1
 )
 1 job
+Florida
+(
+1
+)
+1 job
 Geneva
 (
 1
@@ -490,22 +490,12 @@ Hesse
 1
 )
 1 job
-Illinois
-(
-1
-)
-1 job
 Latium
 (
 1
 )
 1 job
 North Holland
-(
-1
-)
-1 job
-Pennsylvania
 (
 1
 )
@@ -527,9 +517,9 @@ Western Australia
 1 job
 Skip to job results
 City
-(108 shown)
+(105 shown)
 Search in
-City (108 shown) filters
+City (105 shown) filters
 Seattle
 (
 500+
@@ -537,44 +527,44 @@ Seattle
 500+ jobs
 Redmond
 (
-209
+215
 )
-209 jobs
+215 jobs
 Bengaluru
 (
-162
+158
 )
-162 jobs
+158 jobs
 Austin
 (
-124
+116
 )
-124 jobs
-New York
-(
-112
-)
-112 jobs
+116 jobs
 Bellevue
 (
-111
+113
 )
-111 jobs
+113 jobs
+New York
+(
+110
+)
+110 jobs
 Arlington
 (
-98
+97
 )
-98 jobs
+97 jobs
 Hyderabad
 (
-89
+85
 )
-89 jobs
+85 jobs
 Cupertino
 (
-81
+82
 )
-81 jobs
+82 jobs
 Santa Clara
 (
 77
@@ -582,44 +572,44 @@ Santa Clara
 77 jobs
 Herndon
 (
-67
+65
 )
-67 jobs
+65 jobs
 Vancouver
 (
-63
+60
 )
-63 jobs
+60 jobs
 Sunnyvale
 (
 54
 )
 54 jobs
-Denver
+Toronto
 (
 42
 )
 42 jobs
+Denver
+(
+41
+)
+41 jobs
 Dublin
 (
-41
+40
 )
-41 jobs
-Toronto
-(
-41
-)
-41 jobs
+40 jobs
 Boston
 (
-37
+39
 )
-37 jobs
+39 jobs
 North Reading
 (
-34
+33
 )
-34 jobs
+33 jobs
 Tel Aviv-Yafo
 (
 31
@@ -630,11 +620,6 @@ San Diego
 27
 )
 27 jobs
-Haifa
-(
-22
-)
-22 jobs
 Westborough
 (
 22
@@ -645,57 +630,62 @@ Chennai
 21
 )
 21 jobs
+Haifa
+(
+21
+)
+21 jobs
 Sao Paulo
 (
 20
 )
 20 jobs
-San Francisco
-(
-19
-)
-19 jobs
 Irvine
 (
 18
 )
 18 jobs
-London
-(
-17
-)
-17 jobs
 Northridge
 (
-17
+18
 )
-17 jobs
+18 jobs
+San Francisco
+(
+18
+)
+18 jobs
 Dallas
 (
-16
+15
 )
-16 jobs
-Minneapolis
+15 jobs
+London
 (
-14
+15
 )
-14 jobs
-East Palo Alto
+15 jobs
+Minneapolis
 (
 13
 )
 13 jobs
+Culver City
+(
+12
+)
+12 jobs
+East Palo Alto
+(
+12
+)
+12 jobs
 Palo Alto
 (
 12
 )
 12 jobs
-Cape Town
-(
-11
-)
-11 jobs
-Culver City
+Gurugram
 (
 11
 )
@@ -705,32 +695,32 @@ Newark
 11
 )
 11 jobs
-Gurugram
+Sydney
+(
+11
+)
+11 jobs
+Cape Town
 (
 10
 )
 10 jobs
 Portland
 (
-10
-)
-10 jobs
-Sydney
-(
-10
-)
-10 jobs
-Cambridge
-(
 9
 )
 9 jobs
-Nashville
+Berlin
 (
-9
+8
 )
-9 jobs
+8 jobs
 Brooklyn
+(
+8
+)
+8 jobs
+Cambridge
 (
 8
 )
@@ -745,22 +735,22 @@ Jessup
 8
 )
 8 jobs
+Nashville
+(
+8
+)
+8 jobs
 Astoria
 (
 7
 )
 7 jobs
-Berlin
+El Segundo
 (
 7
 )
 7 jobs
 Iasi
-(
-7
-)
-7 jobs
-Mexico City
 (
 7
 )
@@ -775,22 +765,12 @@ Detroit
 6
 )
 6 jobs
-El Segundo
-(
-6
-)
-6 jobs
-Jersey City
-(
-6
-)
-6 jobs
 Luxembourg
 (
 6
 )
 6 jobs
-Mountain View
+Mexico City
 (
 6
 )
@@ -800,27 +780,32 @@ Pune
 6
 )
 6 jobs
+Tempe
+(
+6
+)
+6 jobs
 Boulder
 (
 5
 )
 5 jobs
-Madrid
+Jersey City
+(
+5
+)
+5 jobs
+Madison
+(
+5
+)
+5 jobs
+Mountain View
 (
 5
 )
 5 jobs
 Raleigh
-(
-5
-)
-5 jobs
-Tempe
-(
-5
-)
-5 jobs
-Zurich
 (
 5
 )
@@ -835,17 +820,12 @@ Edinburgh
 4
 )
 4 jobs
-Gdansk
+Madrid
 (
 4
 )
 4 jobs
-Madison
-(
-4
-)
-4 jobs
-Pasadena
+Santa Monica
 (
 4
 )
@@ -855,11 +835,11 @@ Zapopan
 4
 )
 4 jobs
-Annapolis Junction
+Zurich
 (
-3
+4
 )
-3 jobs
+4 jobs
 Beijing
 (
 3
@@ -875,17 +855,12 @@ Dresden
 3
 )
 3 jobs
-Houston
+Pasadena
 (
 3
 )
 3 jobs
 San Luis Obispo
-(
-3
-)
-3 jobs
-Santa Monica
 (
 3
 )
@@ -900,6 +875,11 @@ Wilmington
 3
 )
 3 jobs
+Annapolis Junction
+(
+2
+)
+2 jobs
 Atlanta
 (
 2
@@ -915,12 +895,17 @@ Bucharest
 2
 )
 2 jobs
+Gdansk
+(
+2
+)
+2 jobs
 Hawthorne
 (
 2
 )
 2 jobs
-Irving
+Houston
 (
 2
 )
@@ -1000,17 +985,17 @@ Chandausi Sub-District
 1
 )
 1 job
-Chicago
-(
-1
-)
-1 job
 Frankfurt
 (
 1
 )
 1 job
 Geneva
+(
+1
+)
+1 job
+Irving
 (
 1
 )
@@ -1025,17 +1010,7 @@ Merritt Island
 1
 )
 1 job
-Miami
-(
-1
-)
-1 job
 Perth
-(
-1
-)
-1 job
-Pittsburgh
 (
 1
 )
@@ -1072,8 +1047,8 @@ Walldorf
 1 job
 Skip to job results
 TEAM
-(17 shown)
-TEAM (17 shown) filters
+(16 shown)
+TEAM (16 shown) filters
 Amazon Web Services
 (
 500+
@@ -1081,19 +1056,19 @@ Amazon Web Services
 500+ jobs
 Alexa and Amazon Devices
 (
-327
+324
 )
-327 jobs
-Amazon Ads
-(
-89
-)
-89 jobs
+324 jobs
 Amazon Security
 (
 88
 )
 88 jobs
+Amazon Ads
+(
+86
+)
+86 jobs
 eCommerce Foundation
 (
 70
@@ -1111,9 +1086,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-59
+62
 )
-59 jobs
+62 jobs
 Skip to job results
 CATEGORY
 (4 shown)
@@ -1125,9 +1100,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-64
+65
 )
-64 jobs
+65 jobs
 Fulfillment Center
 (
 1
@@ -1224,7 +1199,7 @@ San Francisco, CA, USA
 |
 Job ID: 10608848
 Posted November 18, 2026
-(Updated 13 days ago)
+(Updated 14 days ago)
 Basic qualifications:
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
@@ -1234,27 +1209,13 @@ Prior experience building consumer-facing products at scale
 Proficient coding skills in modern languages and frameworks such as Go, React, Kotlin, Swift, Objective-C etc
 Proven ability with thinking though and delivering quality user experiences.
 ...Read more
-Embedded Software Engineer, Ring
-Locations
-Gdansk, POL
-|
-Job ID: 3203075
-Posted March 12, 2026
-(Updated 13 days ago)
-Basic qualifications:
-BA/BS degree in Computer Science, Computer Engineering, Electrical Engineering or related field, or equivalent practical experience
-Extensive experience in computer architecture and embedded wireless systems
-Extensive embedded development experience in C or C++
-Familiarity and experience with ARM CPUs
-Extensive experience with writing low-level drivers, interrupt service routines and general troubleshooting/debugging with hardware
-...Read more
 Embedded Software Engineer, Graviton
 Locations
 Tel Aviv, ISR
 |
 Job ID: 10599728
 Posted November  9, 2026
-(Updated 22 days ago)
+(Updated 24 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 Experience in embedded development in C/C++, or experience writing low level drivers
@@ -1267,7 +1228,7 @@ Tel Aviv, ISR
 |
 Job ID: 10570339
 Posted October  6, 2026
-(Updated 27 days ago)
+(Updated 29 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 5+ years of software development experience
@@ -1281,19 +1242,31 @@ Cambridge, GBR
 |
 Job ID: 10572329
 Posted October  7, 2026
-(Updated 7 days ago)
+(Updated 9 days ago)
 Basic qualifications:
 Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design
 Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems
 Experience in professional, non-internship software development
 Experience in embedded development in C/C++
 ...Read more
+Software Engineer, EC2 Nitro
+Locations
+Seattle, WA, USA
+|
+Job ID: 10430582
+Posted May 26, 2026
+(Updated 19 days ago)
+Basic qualifications:
+3+ years of non-internship professional software development experience
+2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+Experience programming with at least one software programming language
+...Read more
 10
 1
 2
 3
 ...
-214
+211
 Load more jobs
 Filter by
 Reset
@@ -1366,29 +1339,29 @@ United States
 500+ jobs
 India
 (
-271
+264
 )
-271 jobs
+264 jobs
 Canada
 (
-104
+102
 )
-104 jobs
+102 jobs
 Israel
 (
-46
+45
 )
-46 jobs
+45 jobs
 Ireland
 (
-41
+40
 )
-41 jobs
+40 jobs
 United Kingdom
 (
-24
+22
 )
-24 jobs
+22 jobs
 Brazil
 (
 21
@@ -1396,20 +1369,20 @@ Brazil
 21 jobs
 Australia
 (
-12
+13
 )
-12 jobs
+13 jobs
+Germany
+(
+11
+)
+11 jobs
 Mexico
 (
-11
+10
 )
-11 jobs
+10 jobs
 South Africa
-(
-11
-)
-11 jobs
-Germany
 (
 10
 )
@@ -1424,27 +1397,22 @@ France
 7
 )
 7 jobs
-Switzerland
-(
-6
-)
-6 jobs
 Luxembourg
 (
 6
 )
 6 jobs
+Switzerland
+(
+5
+)
+5 jobs
 China
 (
 5
 )
 5 jobs
 Spain
-(
-5
-)
-5 jobs
-Poland
 (
 4
 )
@@ -1460,6 +1428,11 @@ Japan
 )
 3 jobs
 Costa Rica
+(
+2
+)
+2 jobs
+Poland
 (
 2
 )
@@ -1486,9 +1459,9 @@ Turkey
 1 job
 Skip to job results
 State/Province
-(58 shown)
+(56 shown)
 Search in
-State/Province (58 shown) filters
+State/Province (56 shown) filters
 Washington
 (
 500+
@@ -1496,54 +1469,54 @@ Washington
 500+ jobs
 California
 (
-315
+314
 )
-315 jobs
+314 jobs
 Karnataka
 (
-162
+158
 )
-162 jobs
+158 jobs
 Virginia
 (
-147
+144
 )
-147 jobs
+144 jobs
 Texas
 (
-142
+131
 )
-142 jobs
+131 jobs
 New York
 (
-112
+110
 )
-112 jobs
-Telangana
-(
-89
-)
-89 jobs
+110 jobs
 Massachusetts
+(
+85
+)
+85 jobs
+Telangana
 (
 85
 )
 85 jobs
 British Columbia
 (
-63
+60
 )
-63 jobs
+60 jobs
 Colorado
 (
-47
+46
 )
-47 jobs
+46 jobs
 Ontario
 (
-41
+42
 )
-41 jobs
+42 jobs
 Tel Aviv
 (
 31
@@ -1551,9 +1524,9 @@ Tel Aviv
 31 jobs
 Haifa
 (
-22
+21
 )
-22 jobs
+21 jobs
 Tamil Nadu
 (
 21
@@ -1566,55 +1539,60 @@ Sao Paulo
 20 jobs
 New Jersey
 (
-17
+16
 )
-17 jobs
+16 jobs
 Minnesota
 (
-14
+13
 )
-14 jobs
-Maryland
-(
-11
-)
-11 jobs
-Western Cape
-(
-11
-)
-11 jobs
+13 jobs
 Haryana
+(
+11
+)
+11 jobs
+New South Wales
+(
+11
+)
+11 jobs
+Maryland
 (
 10
 )
 10 jobs
-New South Wales
+Western Cape
 (
 10
 )
 10 jobs
 Oregon
 (
-10
-)
-10 jobs
-Tennessee
-(
 9
 )
 9 jobs
 Berlin
 (
-7
+8
 )
-7 jobs
-Mexico City
+8 jobs
+Tennessee
 (
-7
+8
 )
-7 jobs
+8 jobs
+Arizona
+(
+6
+)
+6 jobs
 Maharashtra
+(
+6
+)
+6 jobs
+Mexico City
 (
 6
 )
@@ -1629,26 +1607,21 @@ Minas Gerais
 6
 )
 6 jobs
-Arizona
+North Carolina
+(
+5
+)
+5 jobs
+Wisconsin
 (
 5
 )
 5 jobs
 Community of Madrid
 (
-5
+4
 )
-5 jobs
-North Carolina
-(
-5
-)
-5 jobs
-Zurich
-(
-5
-)
-5 jobs
+4 jobs
 Jalisco
 (
 4
@@ -1659,12 +1632,7 @@ Nouvelle-Aquitaine
 4
 )
 4 jobs
-Pomeranian Voivodeship
-(
-4
-)
-4 jobs
-Wisconsin
+Zurich
 (
 4
 )
@@ -1694,17 +1662,17 @@ Bavaria
 2
 )
 2 jobs
-Florida
-(
-2
-)
-2 jobs
 Georgia
 (
 2
 )
 2 jobs
 Piedmont
+(
+2
+)
+2 jobs
+Pomeranian Voivodeship
 (
 2
 )
@@ -1734,6 +1702,11 @@ Catalonia
 1
 )
 1 job
+Florida
+(
+1
+)
+1 job
 Geneva
 (
 1
@@ -1744,22 +1717,12 @@ Hesse
 1
 )
 1 job
-Illinois
-(
-1
-)
-1 job
 Latium
 (
 1
 )
 1 job
 North Holland
-(
-1
-)
-1 job
-Pennsylvania
 (
 1
 )
@@ -1781,9 +1744,9 @@ Western Australia
 1 job
 Skip to job results
 City
-(108 shown)
+(105 shown)
 Search in
-City (108 shown) filters
+City (105 shown) filters
 Seattle
 (
 500+
@@ -1791,44 +1754,44 @@ Seattle
 500+ jobs
 Redmond
 (
-209
+215
 )
-209 jobs
+215 jobs
 Bengaluru
 (
-162
+158
 )
-162 jobs
+158 jobs
 Austin
 (
-124
+116
 )
-124 jobs
-New York
-(
-112
-)
-112 jobs
+116 jobs
 Bellevue
 (
-111
+113
 )
-111 jobs
+113 jobs
+New York
+(
+110
+)
+110 jobs
 Arlington
 (
-98
+97
 )
-98 jobs
+97 jobs
 Hyderabad
 (
-89
+85
 )
-89 jobs
+85 jobs
 Cupertino
 (
-81
+82
 )
-81 jobs
+82 jobs
 Santa Clara
 (
 77
@@ -1836,44 +1799,44 @@ Santa Clara
 77 jobs
 Herndon
 (
-67
+65
 )
-67 jobs
+65 jobs
 Vancouver
 (
-63
+60
 )
-63 jobs
+60 jobs
 Sunnyvale
 (
 54
 )
 54 jobs
-Denver
+Toronto
 (
 42
 )
 42 jobs
+Denver
+(
+41
+)
+41 jobs
 Dublin
 (
-41
+40
 )
-41 jobs
-Toronto
-(
-41
-)
-41 jobs
+40 jobs
 Boston
 (
-37
+39
 )
-37 jobs
+39 jobs
 North Reading
 (
-34
+33
 )
-34 jobs
+33 jobs
 Tel Aviv-Yafo
 (
 31
@@ -1884,11 +1847,6 @@ San Diego
 27
 )
 27 jobs
-Haifa
-(
-22
-)
-22 jobs
 Westborough
 (
 22
@@ -1899,57 +1857,62 @@ Chennai
 21
 )
 21 jobs
+Haifa
+(
+21
+)
+21 jobs
 Sao Paulo
 (
 20
 )
 20 jobs
-San Francisco
-(
-19
-)
-19 jobs
 Irvine
 (
 18
 )
 18 jobs
-London
-(
-17
-)
-17 jobs
 Northridge
 (
-17
+18
 )
-17 jobs
+18 jobs
+San Francisco
+(
+18
+)
+18 jobs
 Dallas
 (
-16
+15
 )
-16 jobs
-Minneapolis
+15 jobs
+London
 (
-14
+15
 )
-14 jobs
-East Palo Alto
+15 jobs
+Minneapolis
 (
 13
 )
 13 jobs
+Culver City
+(
+12
+)
+12 jobs
+East Palo Alto
+(
+12
+)
+12 jobs
 Palo Alto
 (
 12
 )
 12 jobs
-Cape Town
-(
-11
-)
-11 jobs
-Culver City
+Gurugram
 (
 11
 )
@@ -1959,32 +1922,32 @@ Newark
 11
 )
 11 jobs
-Gurugram
+Sydney
+(
+11
+)
+11 jobs
+Cape Town
 (
 10
 )
 10 jobs
 Portland
 (
-10
-)
-10 jobs
-Sydney
-(
-10
-)
-10 jobs
-Cambridge
-(
 9
 )
 9 jobs
-Nashville
+Berlin
 (
-9
+8
 )
-9 jobs
+8 jobs
 Brooklyn
+(
+8
+)
+8 jobs
+Cambridge
 (
 8
 )
@@ -1999,22 +1962,22 @@ Jessup
 8
 )
 8 jobs
+Nashville
+(
+8
+)
+8 jobs
 Astoria
 (
 7
 )
 7 jobs
-Berlin
+El Segundo
 (
 7
 )
 7 jobs
 Iasi
-(
-7
-)
-7 jobs
-Mexico City
 (
 7
 )
@@ -2029,22 +1992,12 @@ Detroit
 6
 )
 6 jobs
-El Segundo
-(
-6
-)
-6 jobs
-Jersey City
-(
-6
-)
-6 jobs
 Luxembourg
 (
 6
 )
 6 jobs
-Mountain View
+Mexico City
 (
 6
 )
@@ -2054,27 +2007,32 @@ Pune
 6
 )
 6 jobs
+Tempe
+(
+6
+)
+6 jobs
 Boulder
 (
 5
 )
 5 jobs
-Madrid
+Jersey City
+(
+5
+)
+5 jobs
+Madison
+(
+5
+)
+5 jobs
+Mountain View
 (
 5
 )
 5 jobs
 Raleigh
-(
-5
-)
-5 jobs
-Tempe
-(
-5
-)
-5 jobs
-Zurich
 (
 5
 )
@@ -2089,17 +2047,12 @@ Edinburgh
 4
 )
 4 jobs
-Gdansk
+Madrid
 (
 4
 )
 4 jobs
-Madison
-(
-4
-)
-4 jobs
-Pasadena
+Santa Monica
 (
 4
 )
@@ -2109,11 +2062,11 @@ Zapopan
 4
 )
 4 jobs
-Annapolis Junction
+Zurich
 (
-3
+4
 )
-3 jobs
+4 jobs
 Beijing
 (
 3
@@ -2129,17 +2082,12 @@ Dresden
 3
 )
 3 jobs
-Houston
+Pasadena
 (
 3
 )
 3 jobs
 San Luis Obispo
-(
-3
-)
-3 jobs
-Santa Monica
 (
 3
 )
@@ -2154,6 +2102,11 @@ Wilmington
 3
 )
 3 jobs
+Annapolis Junction
+(
+2
+)
+2 jobs
 Atlanta
 (
 2
@@ -2169,12 +2122,17 @@ Bucharest
 2
 )
 2 jobs
+Gdansk
+(
+2
+)
+2 jobs
 Hawthorne
 (
 2
 )
 2 jobs
-Irving
+Houston
 (
 2
 )
@@ -2254,17 +2212,17 @@ Chandausi Sub-District
 1
 )
 1 job
-Chicago
-(
-1
-)
-1 job
 Frankfurt
 (
 1
 )
 1 job
 Geneva
+(
+1
+)
+1 job
+Irving
 (
 1
 )
@@ -2279,17 +2237,7 @@ Merritt Island
 1
 )
 1 job
-Miami
-(
-1
-)
-1 job
 Perth
-(
-1
-)
-1 job
-Pittsburgh
 (
 1
 )
@@ -2326,8 +2274,8 @@ Walldorf
 1 job
 Skip to job results
 TEAM
-(17 shown)
-TEAM (17 shown) filters
+(16 shown)
+TEAM (16 shown) filters
 Amazon Web Services
 (
 500+
@@ -2335,19 +2283,19 @@ Amazon Web Services
 500+ jobs
 Alexa and Amazon Devices
 (
-327
+324
 )
-327 jobs
-Amazon Ads
-(
-89
-)
-89 jobs
+324 jobs
 Amazon Security
 (
 88
 )
 88 jobs
+Amazon Ads
+(
+86
+)
+86 jobs
 eCommerce Foundation
 (
 70
@@ -2365,9 +2313,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-59
+62
 )
-59 jobs
+62 jobs
 Skip to job results
 CATEGORY
 (4 shown)
@@ -2379,9 +2327,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-64
+65
 )
-64 jobs
+65 jobs
 Fulfillment Center
 (
 1

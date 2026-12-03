@@ -1,7 +1,22 @@
-Groq is the premier neocloud for fast inference
-Groq Closes $350 million Series A, Building the World's Leading AI Inference Cloud
+Groq | Fast, Secure, Reliable AI Infrastructure
+Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO
 Read more
 >
+Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud
+Read more
+>
+Fast, secure, reliable infrastructure for production AI
+Groq is the inference cloud built for speed, security, and reliability. We invented the LPU, and are expanding with the latest NVIDIA Groq 3 LPX and Vera Rubin systems.
+Start building
+Talk to sales
+Fast
+Built by the company that invented the LPU.
+Secure
+Designed for security from the ground up and SOC 2 Type II compliant.
+Reliable
+About 54 MW live across 13 data centers. Capacity you can count on and scale with.
+Flexible
+Consume how you want, from bare metal to model-as-a-service. From short to long term offtake.
 Every
 customer
 served.
@@ -48,72 +63,66 @@ built
 for
 this.
 We
-pioneered
+invented
 the
 LPU.
-Now,
+Fast.
+Secure.
+Reliable.
+No
+tradeoffs.
+About
+54
+MW
+live
+across
+13
+data
+centers
+today,
+and
+growing
 with
-LPX,
-it
-works
-alongside
-NVIDIA’s
-next-generation
-GPUs
-to
-deliver
-unparalleled
-inference
-capability,
-reliably,
-affordably,
-at
-scale.
-Fast
-or
-affordable
-is
-no
-longer
-a
-tradeoff.
-We’re
-building
-hundreds
-of
-megawatts
-of
-capacity,
-with
-many
-more
-on
-the
-way.
+customer
+demand.
 Groq
-makes
-inference
-work
-at
-scale.
-premier
-neocloud
+is
+the
+AI
+cloud
+built
 for
-fast
-inference
+speed,
+security,
+and
+reliability.
+fast,
+secure,
+reliable
+AI
+infrastructure
 Terms and policies
-Platform
+AI Cloud
 Blog
 Careers
 Contact
 Start building
-Platform
+AI Cloud
 Blog
 Careers
 Contact
 Start building
-Platform
+AI Cloud
 Blog
 Careers
 Contact
 Start building
+Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO
+Read more
+>
+Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud
+Read more
+>
+Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO
+Read more
+>

@@ -3,6 +3,7 @@ New: Brand Kit & Character Library →
 It’s here! Luma is now in Claude and ChatGPT →
 Luma company logo
 Product
+Apps
 Pricing
 API
 Enterprise
@@ -125,6 +126,7 @@ Where are Luma offices located?
 Still have questions?
 Get in touch
 Luma
+Apps
 Product
 Pricing
 Ray

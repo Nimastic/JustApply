@@ -19,7 +19,7 @@ Operations
 12
 Openings
 Technology
-78
+80
 Openings
 Trading
 16
@@ -41,10 +41,10 @@ Singapore
 15
 Openings
 United Kingdom
-45
+48
 Openings
 United States
-70
+69
 Openings
 Who we are
 Work at DRW

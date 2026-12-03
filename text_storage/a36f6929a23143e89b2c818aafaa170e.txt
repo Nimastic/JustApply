@@ -120,7 +120,7 @@ offices.
 Viewing
 4
 of
-95
+94
 Jobs
 No jobs available for your search, please try something else.
 Add job to your application bundle
@@ -229,11 +229,6 @@ New York
 icon
 Management Company Accounting Senior Associate
 : The D. E. Shaw group seeks an analytical and self-directed accounting professional to join its Management Company Accounting team within Financial Operations (FinOp). The team…
-Financial Operations
-New York
-icon
-MBOSS Strategy and Execution Lead, Financial Operations
-: The D. E. Shaw group seeks a strategy and execution lead to join the Middle/Back Office Strategy and Support (MBOSS) team within Financial Operations. MBOSS drives…
 Financial Operations
 New York
 icon
@@ -600,7 +595,7 @@ icon
 Start-up Ventures: Senior Software Engineer at Wisable
 : Wisable, a tech-enabled business brokerage that spun out from D. E. Shaw’s venture studio, seeks a senior software engineer to help design and build its core internal technology…
 +
-91
+90
 Jobs
 Recruiting Security:
 Emails from genuine D. E. Shaw group recruiters who are employees of the firm will always come from the @deshaw.com domain or related subdomains (

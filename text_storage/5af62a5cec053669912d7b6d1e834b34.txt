@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-29
+30
 )
 Business Operations
 San Francisco
@@ -76,6 +76,12 @@ New York City
 Apply
 Executive Assistant, Sales Leadership
 San Francisco
+Apply
+Federal Public Policy (Administration)
+Washington DC
+Apply
+Federal Public Policy (Congressional)
+Washington DC
 Apply
 Founding GTM Recruiter - Japan
 Tokyo
@@ -133,6 +139,9 @@ Apply
 Recruiting Sourcer - UK
 London
 Apply
+State Public Policy
+Washington DC
+Apply
 Strategic Finance Lead, GTM
 San Francisco
 Apply
@@ -144,12 +153,6 @@ Singapore
 Apply
 Technical Recruiter - Japan
 Tokyo
-Apply
-Workplace & Engagement Coordinator
-New York City
-Apply
-Workplace & Engagement Coordinator
-London
 Apply
 Workplace & Engagement Coordinator
 Washington DC

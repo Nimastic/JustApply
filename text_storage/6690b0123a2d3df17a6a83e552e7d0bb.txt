@@ -99,6 +99,14 @@ Investigations Manager - Global Security
 San Carlos
 ,
 California
+Project Controls Manager - Facilities and Construction
+San Carlos
+,
+California
+Workstation Design Technician
+San Carlos
+,
+California
 Hardware Engineering
 Integration Engineer - Hands
 San Carlos
@@ -202,6 +210,10 @@ San Carlos
 ,
 California
 Senior Workplace Platforms Lead - IT and Business Systems
+San Carlos
+,
+California
+Staff Wireless Network Engineer
 San Carlos
 ,
 California
@@ -365,6 +377,10 @@ San Carlos
 California
 People
 HR Business Partner
+San Carlos
+,
+California
+People Operations Coordinator
 San Carlos
 ,
 California

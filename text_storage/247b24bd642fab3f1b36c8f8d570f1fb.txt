@@ -82,11 +82,16 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-273
+276
 roles across
-16
+17
 departments
 Expand all
+Business Operations
+1 role
+Vice President, Chief of Staff to the CEO
+San Francisco, CA
+Apply →
 Data Science and Analytics
 2 roles
 Finance Systems Integration Lead
@@ -107,10 +112,10 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 San Francisco, CA
@@ -161,10 +166,10 @@ Security Engineer, Product Security
 Washington, DC
 Apply →
 Senior Applied AI Engineer
-Kuwait City, Kuwait
+London, UK
 Apply →
 Senior Applied AI Engineer
-London, UK
+Kuwait City, Kuwait
 Apply →
 Senior Engineering Manager, Kuwait
 Kuwait City, Kuwait
@@ -496,7 +501,10 @@ Support Systems Specialist (Zendesk, Routing & Analytics)
 India
 Apply →
 People
-3 roles
+4 roles
+Executive Assistant, Enterprise GTM
+San Francisco, CA
+Apply →
 Global Head of Workplace
 San Francisco, CA
 Apply →
@@ -524,12 +532,15 @@ US Policy and International Engagement Lead
 Washington, DC
 Apply →
 Product and Design
-19 roles
+20 roles
 AI Product Manager (Coding/Multimodal)
 San Francisco, CA
 Apply →
 Forward Deployed Product Manager, Enterprise
 New York, NY
+Apply →
+Forward Deployed Product Manager, Enterprise
+London, UK
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Doha, Qatar
@@ -547,10 +558,10 @@ Product Manager, Core Platform
 San Francisco, CA
 Apply →
 Senior Product Design Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Senior Product Design Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer
 New York, NY

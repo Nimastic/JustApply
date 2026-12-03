@@ -3,9 +3,7 @@ Your Privacy
 Welcome to Kodiak. We respect your privacy and your right to control how we collect, use, and share your personal data. Please read our
 Privacy Policy
 to learn about our privacy practices.
-Accept
-Reject
-Manage
+I understand
 Skip to main content
 Technology
 Industries
@@ -68,9 +66,9 @@ Senior Field Truck Technician
 Kermit, TX
 Safety Drivers
 Class A CDL Driver
-Lancaster, TX
-Class A CDL Driver
 Kermit, TX
+Class A CDL Driver
+Lancaster, TX
 Class A Safety Driver
 Kermit, TX
 Class A Safety Driver
@@ -79,14 +77,14 @@ Class A Safety Driver
 Lancaster, TX
 Safety Driver, Commercial
 Lancaster, TX
+General & Administrative
+Information Technology
+DevOps Engineer - Infrastructure
+Mountain View, CA
+Finance
+Payroll Accounting Manager
+Mountain View, CA
 Engineering
-Infrastructure
-Data Scientist
-Mountain View, CA
-Fullstack Engineer, UI Tools
-Mountain View, CA
-Senior Onboard Infrastructure
-Mountain View, CA
 Manufacturing
 Director of Supply Chain
 Mountain View, CA
@@ -100,6 +98,8 @@ Staff Vehicle Manufacturing Engineer
 Mountain View, CA
 Electrical
 Electrical Engineering Technician
+Mountain View, CA
+Staff, Hardware Electrical Engineer
 Mountain View, CA
 Embedded
 Embedded Software Manager
@@ -124,6 +124,9 @@ Mechanical
 Senior Mechanical Engineer
 Mountain View, CA
 Senior Mechanical Harness Engineer
+Mountain View, CA
+Infrastructure
+Senior Onboard Infrastructure
 Mountain View, CA
 Motion Planning
 Senior Software Engineer, Behavior & Motion Planning
@@ -153,10 +156,6 @@ Software Quality Triage Specialist
 Mountain View, CA
 Perception
 Staff Autonomy Engineer, Perception
-Mountain View, CA
-General & Administrative
-Finance
-Payroll Accounting Manager
 Mountain View, CA
 Product/Program
 Product Management
