@@ -1,4 +1,17 @@
 Careers at Figma
+This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
+privacy policy.
+California Residents:
+learn how personal information is
+collected
+, including how it is
+used
+, whether it is
+“sold” or “shared”
+, and how long it is
+retained
+.
+Opt-Out
 Skip to main content
 Products
 What you can do in figma
@@ -147,8 +160,8 @@ São Paulo
 Tel Aviv
 Job Openings
 Business Development
-Distribution Partner Manager
 Manager, Distribution Partnerships
+Product Partner Manager, Emerging & Enterprise
 Product Partner Manager, Scaled
 Business Operations
 AI Engineer, Internal Tools
@@ -162,7 +175,7 @@ Customer Operations and Support
 Business Systems Analyst
 Manager, Trust & Safety
 Product Support Specialist (Bengaluru, India)
-Support Engineer, AI Infrastructure & Tooling
+Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
 Voice of the Customer Program Manager
 Design
@@ -219,9 +232,8 @@ Technical Program Manager - Infrastructure
 Figma Weave
 Account Executive - Figma Weave (London, United Kingdom)
 Customer Success Manager - Figma Weave  (London, United Kingdom)
-Customer Success Manager - Figma Weave (New York, United States)
 Manager, Customer Success - Figma Weave (New York, United States)
-Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)
+Manager, Designer Advocates - Figma Weave (New York, United States)
 Manager, Sales - Figma Weave (London, United Kingdom)
 Motion Designer - Figma Weave (Tel Aviv, Israel)
 Product Designer - Figma Weave (Tel Aviv, Israel)
@@ -237,6 +249,7 @@ Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
 Director, Creative Brand Experience
+Director, Marketing (London, United Kingdom)
 Video Strategist
 People
 Director, People Partners - Product, Design & Engineering
@@ -253,12 +266,10 @@ Account Executive, Enterprise (Berlin, Germany)
 Account Executive, Enterprise (London, United Kingdom)
 Account Executive, Enterprise (São Paulo, Brazil)
 Account Executive, Enterprise (Tokyo, Japan)
-Account Executive, Mid-Market
 Account Executive, Mid-Market (Berlin, Germany)
 Account Executive, Mid-Market (London, United Kingdom)
 Account Executive, Mid-Market, Mandarin Speaking (Singapore)
 Account Executive, Mid-Market (Paris, France)
-Account Executive, Mid-Market (Sydney, Australia)
 Account Executive, Public Sector - State & Local
 Account Executive, SMB
 Account Executive, SMB (Berlin, Germany)
@@ -385,4 +396,5 @@ Customers
 Careers
 Newsroom
 Brand assets
+Do Not Sell/Share My Personal Info + Opt-Out
 English

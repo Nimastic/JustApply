@@ -89,6 +89,8 @@ One team
 Nuro only succeeds if we are all working toward a common goal.
 Welcome to Nuro.
 Our company & culture
+01:17
+01:17
 Come as you are.
 Diversity. Equity. & Inclusion
 We’re committed to creating a business that reflects our belief in the importance of a world in which everyone is welcomed, everyone is accepted, and everyone is valued.
@@ -155,7 +157,6 @@ Machine Learning Infrastructure
 Onboard Infrastructure
 Product Engineering
 Robot Reliability
-Security
 Simulation & Eval
 Software Operations
 Systems
@@ -247,14 +248,8 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-80
+77
 AI Platform General
-Senior/Staff Software Engineer, AI Agent Infrastructure
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, Applied AI Infrastructure
-Mountain View, California (HQ)
-Full-Time
 Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
 Full-Time
@@ -444,10 +439,6 @@ Mountain View, California (HQ)
 Full-Time
 Robot Reliability
 Senior Software Reliability Engineer
-Mountain View, California (HQ)
-Full-Time
-Security
-Security Engineer, Infrastructure
 Mountain View, California (HQ)
 Full-Time
 Simulation & Eval

@@ -262,7 +262,6 @@ Locations
 Locations
 Austin, United States
 Beijing, China
-Bengaluru, India
 Budapest, Hungary
 Chicago, United States
 Geneva, Switzerland
@@ -290,7 +289,6 @@ Zug, Switzerland
 Locations
 Austin, United States
 Beijing, China
-Bengaluru, India
 Budapest, Hungary
 Chicago, United States
 Geneva, Switzerland
@@ -357,7 +355,7 @@ Singapore or Sydney, Australia
 Portfolio Manager, Agentic Systems
 West Palm Beach or New York or Old Greenwich, United States or London, United Kingdom
 Research
-19
+18
 +
 ×
 BRAIN Researcher
@@ -370,8 +368,6 @@ Quantitative Researcher
 Beijing or Shanghai, China
 Quantitative Research Intern
 Beijing or Shanghai, China
-Executive Assistant and Office Manager
-Bengaluru, India
 Quantitative Researcher
 Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN Researcher
@@ -409,7 +405,7 @@ Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN User Success Specialist
 Ho Chi Minh City, Vietnam
 Technology
-42
+44
 +
 ×
 AI Software Developer
@@ -426,10 +422,14 @@ Senior C++ Software Engineer
 Budapest, Hungary
 Senior Java Software Engineer
 Budapest, Hungary
+Senior Platform Engineer
+Budapest, Hungary
 Senior Python Software Engineer
 Budapest, Hungary
 Software Engineer (Java/Python)
 Budapest, Hungary
+Senior Software Engineer - Middle Office Technology
+Chicago or New York or Old Greenwich, United States
 Backend Engineer
 Hanoi or Ho Chi Minh City, Vietnam
 Full Stack Engineer

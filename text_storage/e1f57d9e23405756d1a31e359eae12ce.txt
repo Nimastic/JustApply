@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-147
+150
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-147
+150
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -650,33 +650,37 @@ link
 Copy link
 email
 Email a friend
-Senior Software Engineer, D Management Layer
+Senior Software Engineer, Infrastructure, Google Cloud Platforms
 corporate_fare
 Google
 place
-New York, NY, USA
+Sunnyvale, CA, USA
+; Cambridge, MA, USA
+; +2 more
+; +1 more
 bar_chart
 Mid
 Mid
 Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
 Google |
-New York, NY, USA
+Sunnyvale, CA, USA
+; Cambridge, MA, USA
+; +2 more
+; +1 more
 Minimum qualifications
 Bachelor’s degree or equivalent practical experience.
-5 years of experience with software development in one or more programming languages.
+5 years of experience programming in C++ or Go.
 3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies or storage.
-Experience in storage systems, large-scale distributed systems.
-Experience with data analytics.
+3 years of experience developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
 Learn more
 share
-Share Senior Software Engineer, D Management Layer
+Share Senior Software Engineer, Infrastructure, Google Cloud Platforms
 link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 147 rows
-1‑20 of 147
+Showing 1 to 20 of 150 rows
+1‑20 of 150
 navigate_next
 Go to next page
 Follow Life at Google on

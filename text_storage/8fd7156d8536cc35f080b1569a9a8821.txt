@@ -145,7 +145,7 @@ What to expect
 This step often includes meetings with team members, technical exercises, and discussions about your experience and how it aligns with Verkada’s needs. Your recruiter will guide you on what to expect during the visit, so you can put your best foot forward.
 Job openings
 If you’d like to use your energy for good, we’d love to hear from you.
-341 Openings
+340 Openings
 Search
 Filter by
 Clear All
@@ -166,6 +166,7 @@ Germany
 Houston, TX United States
 Ireland
 Italy
+Japan
 London
 Los Angeles, CA United States
 Manchester
@@ -176,6 +177,7 @@ Nashville, TN United States
 New Jersey, United States
 New York City, NY United States
 New Zealand
+Osaka, Japan
 Paris, France
 Philadelphia, PA United States
 Phoenix, AZ United States
@@ -264,7 +266,6 @@ Cameras
 Software Engineering Admin
 Security
 Access Control
-Infrastructure/Platform
 Core Services
 Mobile
 Other
@@ -273,6 +274,7 @@ Alarms
 Workplace Products
 Connectivity
 Business Systems
+Infrastructure/Platform
 All Technical Support Engineering - Dept
 Technical Support Engineering
 Department
@@ -321,6 +323,8 @@ Workplace Operations Manager
 New York City, NY United States
 Finance
 (Sr) Associate / Manager, Corporate Finance - Capital Markets
+San Mateo, CA United States
+(Sr) Associate / Manager, Strategic Finance & Business Operations
 San Mateo, CA United States
 Stock Administrator
 San Mateo, CA United States
@@ -497,9 +501,9 @@ Pricing and Commercial Operations
 Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)
 London
 Senior Associate, Pricing & Commercial Operations
-San Mateo, CA United States
-Senior Associate, Pricing & Commercial Operations
 New York City, NY United States
+Senior Associate, Pricing & Commercial Operations
+San Mateo, CA United States
 Product Management
 Group Product Manager, Video Platform
 San Mateo, CA United States
@@ -577,6 +581,8 @@ Account Executive, France
 London
 Account Executive, New Zealand
 New Zealand
+Account Executive (Osaka)
+Japan
 Account Executive, Seoul
 South Korea
 Account Executive, Sydney
@@ -639,21 +645,21 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-Tempe, AZ United States
+New York City, NY United States
 Account Executive, Territory (Mid-Market)
 San Mateo, CA United States
-Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
-Account Executive, Territory (Mid-Market)
-Philadelphia, PA United States
-Account Executive, Territory (Mid-Market)
-Atlanta, GA United States
-Account Executive, Territory (Mid-Market)
-New York City, NY United States
 Account Executive, Territory (Mid-Market)
 Salt Lake City, UT United States
 Account Executive, Territory (Mid-Market)
 St. Petersburg, FL United States
+Account Executive, Territory (Mid-Market)
+Philadelphia, PA United States
+Account Executive, Territory (Mid-Market)
+Tempe, AZ United States
+Account Executive, Territory (Mid-Market)
+Atlanta, GA United States
+Account Executive, Territory (Mid-Market)
+Los Angeles, CA United States
 Account Executive, Territory (Mid-Market)
 Austin, TX United States
 Solutions Engineering
@@ -662,17 +668,17 @@ San Mateo, CA United States
 Associate Solutions Engineer, San Mateo
 San Mateo, CA United States
 Channel Solutions Engineer
-Atlanta, GA United States
-Channel Solutions Engineer
-Seattle, WA United States
-Channel Solutions Engineer
 Toronto, Canada
 Channel Solutions Engineer
 Denver, CO United States
 Channel Solutions Engineer
-San Mateo, CA United States
-Channel Solutions Engineer
 Chicago, IL United States
+Channel Solutions Engineer
+Atlanta, GA United States
+Channel Solutions Engineer
+Seattle, WA United States
+Channel Solutions Engineer
+San Mateo, CA United States
 Channel Solutions Engineer, ANZ
 Sydney, Australia
 Enterprise Solutions Engineer
@@ -690,9 +696,9 @@ Melbourne, Australia
 Enterprise Solutions Engineer, Quebec
 Quebec, Canada
 Enterprise Solutions Engineer, State
-Austin, TX United States
-Enterprise Solutions Engineer, State
 Chicago, IL United States
+Enterprise Solutions Engineer, State
+Austin, TX United States
 Federal Solutions Engineer, West Coast
 San Mateo, CA United States
 Global Solutions Engineer
@@ -722,8 +728,6 @@ Channel Sales Manager, Colombia
 Mexico City, Mexico
 Channel Sales Manager, France
 Paris, France
-Channel Sales Manager, Japan
-Tokyo, Japan
 Channel Sales Manager, LATAM
 Mexico City, Mexico
 Channel Sales Manager, Los Angeles
@@ -732,6 +736,8 @@ Channel Sales Manager, Ohio Valley
 Cleveland, OH United States
 Channel Sales Manager, Ohio Valley
 Pittsburgh, PA United States
+Channel Sales Manager - Osaka, Japan
+Osaka, Japan
 Channel Sales Manager, Sweden
 Stockholm, Sweden
 Channel Sales Manager, Sydney (NSW)
@@ -739,8 +745,6 @@ Sydney, Australia
 Sales Development
 Dec 2026 Grads: Sales Development Representative (AAE), Salt Lake City
 Salt Lake City, UT United States
-Enterprise Development Representative
-Austin, TX United States
 Enterprise Development Representative (December 2026 Grads)
 Austin, TX United States
 Enterprise Development Representative, LATAM
@@ -781,9 +785,9 @@ Enterprise Development Representative - German Speaking
 London
 Enablement
 Enterprise Sales Enablement Manager
-New York City, NY United States
-Enterprise Sales Enablement Manager
 San Mateo, CA United States
+Enterprise Sales Enablement Manager
+New York City, NY United States
 Sr. Manager Mid Market Field Enablement
 San Mateo, CA United States
 Sales Admin
@@ -854,15 +858,11 @@ Senior Embedded Engineer - Camera Platform
 San Mateo, CA United States
 Senior Embedded Engineer - Cameras BSP
 San Mateo, CA United States
-Senior Embedded Engineer - Command Connector
-San Mateo, CA United States
 Senior Frontend Engineer - Fleet Management
 San Mateo, CA United States
 Senior Manager - Imaging Systems
 San Mateo, CA United States
 Senior Software Engineer - C++
-San Mateo, CA United States
-Senior Software Engineer - Command Connector
 San Mateo, CA United States
 Senior Software Engineer - Computer Vision
 San Mateo, CA United States
@@ -891,6 +891,8 @@ QA Automation Engineer
 Poland
 Security
 Embedded Linux Security Engineer
+San Mateo, CA United States
+GRC Engineer
 San Mateo, CA United States
 GRC Engineer
 San Mateo, CA United States
@@ -924,21 +926,6 @@ San Mateo, CA United States
 Senior Frontend Engineer - Access Control
 San Mateo, CA United States
 Senior iOS Engineer
-San Mateo, CA United States
-Infrastructure/Platform
-Engineering Manager, Agentic Workflows
-San Mateo, CA United States
-Senior Software Engineer, Data Platform
-San Mateo, CA United States
-Senior/Staff Software Engineer, Developer AI
-San Mateo, CA United States
-Senior-Staff Software Engineer, Engineering Productivity
-San Mateo, CA United States
-Senior/Staff Software Engineer, Platform Infrastructure
-San Mateo, CA United States
-Senior-Staff Software Engineer, Tooling
-San Mateo, CA United States
-Software Engineer, Cloud Infrastructure
 San Mateo, CA United States
 Core Services
 Engineering Manager, Core Platform
@@ -1008,14 +995,27 @@ Senior Software Engineer, Business Systems - Data Trust
 San Mateo, CA United States
 Senior Software Engineer, Business Systems - GTM
 San Mateo, CA United States
+Infrastructure/Platform
+Senior Software Engineer, Data Platform
+San Mateo, CA United States
+Senior/Staff Software Engineer, Developer AI
+San Mateo, CA United States
+Senior-Staff Software Engineer, Engineering Productivity
+San Mateo, CA United States
+Senior/Staff Software Engineer, Platform Infrastructure
+San Mateo, CA United States
+Senior-Staff Software Engineer, Tooling
+San Mateo, CA United States
+Software Engineer, Cloud Infrastructure
+San Mateo, CA United States
 Technical Support Engineering - Dept
 Technical Support Engineering
 Senior Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-San Mateo, CA United States
-Technical Support Engineer
 Sydney, Australia
+Technical Support Engineer
+San Mateo, CA United States
 Technical Support Engineer (Bilingual English/Japanese)
 Tokyo, Japan
 Technical Support Engineer (Bilingual English/Spanish)

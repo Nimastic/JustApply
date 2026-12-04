@@ -66,10 +66,13 @@ All teams
 All locations
 General & Administrative
 (
-30
+34
 )
 Business Operations
 San Francisco
+Apply
+Central Policy Leader
+North America | San Francisco, Washington DC, New York City
 Apply
 Commercial Counsel
 New York City
@@ -83,12 +86,6 @@ Apply
 Federal Public Policy (Congressional)
 Washington DC
 Apply
-Founding GTM Recruiter - Japan
-Tokyo
-Apply
-Founding Recruiting Operations Coordinator - APJ
-Singapore
-Apply
 Front Desk Coordinator
 San Francisco
 Apply
@@ -99,9 +96,6 @@ GTM Operations
 San Francisco
 •
 New York City
-Apply
-GTM Recruiter - APAC
-Singapore
 Apply
 GTM Systems Engineer
 San Francisco
@@ -133,11 +127,16 @@ Apply
 Recruiter - UK
 London
 Apply
-Recruiting Coordinator - UK
-London
+Recruiter, GTM/Sales
+San Francisco
+•
+New York City
 Apply
-Recruiting Sourcer - UK
-London
+Recruiter, GTM/Sales - APAC
+Singapore
+Apply
+Recruiter, GTM/Sales - Japan
+Tokyo
 Apply
 State Public Policy
 Washington DC
@@ -145,8 +144,20 @@ Apply
 Strategic Finance Lead, GTM
 San Francisco
 Apply
+Talent Engineer
+San Francisco
+Apply
 Talent Operations Coordinator
 San Francisco
+Apply
+Talent Operations Coordinator - APJ
+Singapore
+Apply
+Talent Operations Coordinator - UK
+London
+Apply
+Talent Sourcer - UK
+London
 Apply
 Technical Recruiter - APAC
 Singapore
@@ -154,15 +165,18 @@ Apply
 Technical Recruiter - Japan
 Tokyo
 Apply
+Technical Recruiter, Core Engineering
+San Francisco
+Apply
+Technical Recruiter, Security
+San Francisco
+Apply
 Workplace & Engagement Coordinator
 Washington DC
 Apply
-Workplace & Facilities Lead (West Coast)
-San Francisco
-Apply
 Marketing
 (
-25
+26
 )
 ABM/Enterprise Demand
 San Francisco
@@ -210,6 +224,11 @@ Head of LATAM Marketing
 Sao Paulo
 Apply
 Integrated Campaign Manager, Brand
+San Francisco
+•
+New York City
+Apply
+Integrated Campaign Manager, Product Launches
 San Francisco
 •
 New York City
@@ -272,8 +291,6 @@ New York City
 Apply
 AI Support Engineer
 Tokyo
-•
-New York City
 Apply
 AI Support Engineer
 Singapore
@@ -368,7 +385,7 @@ San Francisco
 Apply
 Sales
 (
-26
+25
 )
 Account Director
 San Francisco
@@ -410,13 +427,6 @@ New York City
 San Francisco
 •
 Austin
-Apply
-Applied AI Transformation Manager - MENA
-Riyadh
-•
-Doha
-•
-Dubai
 Apply
 Country Leader - South Korea
 South Korea

@@ -46,7 +46,7 @@ Accelerator Software Engineer (Taiwan)
 ASIC
 RTL Design Engineer
 Architecture
-MTS, Inference Performance Visibility
+Software Engineer, Inference Profiling Tools
 ASIC
 Design Verification Engineer - SoC
 ASIC

@@ -82,7 +82,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-276
+278
 roles across
 17
 departments
@@ -112,13 +112,13 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
+San Francisco, CA
+Apply →
+Frontier Agent Engineering Manager, Enterprise
 New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 London, UK
-Apply →
-Frontier Agent Engineering Manager, Enterprise
-San Francisco, CA
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -533,8 +533,8 @@ Washington, DC
 Apply →
 Product and Design
 20 roles
-AI Product Manager (Coding/Multimodal)
-San Francisco, CA
+Staff Product Designer, Global Public Sector
+London, UK
 Apply →
 Forward Deployed Product Manager, Enterprise
 New York, NY
@@ -570,10 +570,10 @@ Staff Product Designer
 Washington, DC
 Apply →
 Staff Product Designer, Enterprise
-London, UK
+New York, NY
 Apply →
 Staff Product Designer, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer, Global Public Sector
 Doha, Qatar
@@ -594,7 +594,7 @@ Staff Product Manager, Agentic Platform
 Washington, DC
 Apply →
 Public Sector
-63 roles
+62 roles
 Account Executive, Air Force
 Colorado Springs, CO
 Apply →
@@ -626,9 +626,6 @@ Account Executive, Space Force
 Los Angeles, CA
 Apply →
 Account Executive, Space Force
-Washington, DC
-Apply →
-Contracts Lead
 Washington, DC
 Apply →
 DevOps Engineer, Infrastructure & Security
@@ -785,7 +782,7 @@ Technical Program Manager, Public Sector
 Washington, DC
 Apply →
 Research
-21 roles
+24 roles
 Machine Learning Research Scientist, Evaluations
 San Francisco, CA
 Apply →
@@ -811,6 +808,15 @@ ML Research Engineer, ML Systems
 Seattle, WA
 Apply →
 ML Research Engineer, ML Systems
+New York, NY
+Apply →
+NeurIPS 2026 - Job Application
+San Francisco, CA
+Apply →
+NeurIPS 2026 - Job Application
+Seattle, WA
+Apply →
+NeurIPS 2026 - Job Application
 New York, NY
 Apply →
 Research Scientist, AI Safety and Alignment
@@ -972,6 +978,12 @@ Security
 Terms
 Privacy
 Modern Slavery Statement
+Research
+Research Papers
+Frontier Leaderboards
+Labs
+Research Blog
+Research Careers
 Resources
 Blog
 Contact Us
@@ -980,13 +992,6 @@ Partnerships
 Data Partnerships
 Documentation
 Brand Guidelines
-Guides
-Data Labeling
-ML Model Training
-Diffusion Models
-Guide to AI for eCommerce
-Computer Vision Applications
-Large Language Models
 Reliable AI for the world’s most important decisions
 Manage your
 cookie preferences

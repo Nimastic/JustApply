@@ -16,7 +16,7 @@ Cryptoassets
 2
 Openings
 Operations
-12
+13
 Openings
 Technology
 80
@@ -44,7 +44,7 @@ United Kingdom
 48
 Openings
 United States
-69
+70
 Openings
 Who we are
 Work at DRW

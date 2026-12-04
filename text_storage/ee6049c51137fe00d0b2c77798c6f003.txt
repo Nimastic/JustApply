@@ -248,7 +248,19 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-198 Open Roles
+199 Open Roles
+ROLE
+International Trade Support Analyst
+FOCUS
+Operations
+LOCATION
+Warsaw, PL
+ROLE
+System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
 ROLE
 Point72 Academy Analyst Program for Experienced Professionals — Greater China
 FOCUS
@@ -1073,12 +1085,6 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
-ROLE
-Software Engineer, Enterprise Systems
-FOCUS
-Software & System Engineering
-LOCATION
-Warsaw, PL
 ROLE
 Data Engineer
 FOCUS

@@ -279,13 +279,13 @@ London
 Clear
 Apply Filters
 Business Management
+Talent Acquisition Specialist
+London
 HR Placement Year
 London
 Technology Operations Manager
 London
 Security Operations and Risk Analyst
-London
-Talent Acquisition Specialist
 London
 Liquidity Program Manager
 London
@@ -317,11 +317,11 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
+Linux Platform Engineer
+London
 Platform Engineering Manager
 London
 Platform Engineer
-London
-Linux Platform Engineer
 London
 Network Engineer
 London
@@ -332,8 +332,6 @@ London
 Network Automation Engineer
 London
 Kubernetes Platform Engineer
-London
-Lead Network Reliability Engineer
 London
 OpenStack Engineer (Contractor)
 London
@@ -358,23 +356,23 @@ Natural Language Processing Internship
 London
 Quant Research Internship
 London
+Quantitative Researcher – Experienced
+London
 Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Fundamental Equity Research
-London
-Quantitative Researcher – Experienced
-London
 Quantitative Researcher – Postgraduate
 London
+Quantitative Researcher – Fundamental Equity Research
+London
 Machine Learning Researcher
+London
+APAC Market Research and Business Development Manager
 London
 EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
-London
-APAC Market Research and Business Development Manager
 London
 Quantitative Analyst
 London
@@ -419,9 +417,9 @@ Performance Engineering Manager
 London
 Software Engineer – Trade Technology
 London
-Quantitative Developer
-London
 Machine Learning Engineer
+London
+Quantitative Developer
 London
 C++ Software Engineer
 London

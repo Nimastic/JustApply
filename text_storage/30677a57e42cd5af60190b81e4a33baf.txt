@@ -152,7 +152,7 @@ View opportunity
 Compute Operations Engineer
 London
 View opportunity
-Corporate Events Lead
+Corporate Events Manager
 Paris
 View opportunity
 Corvil Engineer
@@ -195,34 +195,34 @@ Data Scientist - Commodities
 London
 View opportunity
 Data Scientist - Macro
-Paris
+London
 View opportunity
 Data Scientist - Macro
-London
+Paris
 View opportunity
 Data Scientist - Market Data
 Hong Kong
 View opportunity
 Data Scientist - Market Data
-London
+Paris
 View opportunity
 Data Scientist - Market Data
-Paris
+London
 View opportunity
 Data Scientist - Options
 Paris
 View opportunity
 Data Support Engineer
-Sydney
-View opportunity
-Data Support Engineer
 London
 View opportunity
-Data Support Specialist
-Paris
+Data Support Engineer
+Sydney
 View opportunity
 Data Support Specialist
 New York
+View opportunity
+Data Support Specialist
+Paris
 View opportunity
 DevOps Engineer
 Hong Kong
@@ -284,6 +284,9 @@ View opportunity
 Junior Quantitative Trader - APAC Delta One
 Sydney
 View opportunity
+Lead Market Access Developer - C++
+Hong Kong
+View opportunity
 Lead Production Engineer
 Hong Kong
 View opportunity
@@ -320,12 +323,12 @@ Market Data Manager
 Sydney
 View opportunity
 Market Microstructure Researcher
+Amsterdam
+View opportunity
+Market Microstructure Researcher
 Chicago
 ,
 New York
-View opportunity
-Market Microstructure Researcher
-Amsterdam
 View opportunity
 Network Architecture Lead
 London
@@ -352,13 +355,13 @@ Network Operations Lead
 London
 View opportunity
 Network SRE - Cloud
+Singapore
+View opportunity
+Network SRE - Cloud
 London
 View opportunity
 Network SRE - Cloud
 Hong Kong
-View opportunity
-Network SRE - Cloud
-Singapore
 View opportunity
 Operations Analyst – Energy Trading
 Sydney
@@ -382,10 +385,10 @@ Production Support Engineer - AI & LLM
 Wrocław
 View opportunity
 Production Support Engineer — LLM Platform
-Singapore
+Hong Kong
 View opportunity
 Production Support Engineer — LLM Platform
-Hong Kong
+Singapore
 View opportunity
 Production Support Engineer (Risk and P&L)
 Hong Kong
@@ -403,19 +406,19 @@ Quantitative Analyst
 Paris
 View opportunity
 Quantitative Data Engineer
-London
+Hong Kong
 View opportunity
 Quantitative Data Engineer
-Hong Kong
+London
 View opportunity
 Quantitative Developer - C#
 Hong Kong
 View opportunity
 Quantitative Developer - C++
-London
+Singapore
 View opportunity
 Quantitative Developer - C++
-Singapore
+London
 View opportunity
 Quantitative Developer - C++
 Paris
@@ -469,13 +472,13 @@ Quantitative Production Strategist
 Paris
 View opportunity
 Quantitative Researcher
-Dubai
-View opportunity
-Quantitative Researcher
 Mumbai
 View opportunity
 Quantitative Researcher
 Zurich
+View opportunity
+Quantitative Researcher
+Dubai
 View opportunity
 Quantitative Researcher
 Paris
@@ -503,10 +506,10 @@ Quantitative Strategist
 Paris
 View opportunity
 Quantitative Strategist
-London
+Hong Kong
 View opportunity
 Quantitative Strategist
-Hong Kong
+London
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -570,13 +573,13 @@ Senior Low-Latency C++ Software Engineer
 New York
 View opportunity
 Senior Network Engineer
+Hong Kong
+View opportunity
+Senior Network Engineer
 Singapore
 View opportunity
 Senior Network Engineer
 Shanghai
-View opportunity
-Senior Network Engineer
-Hong Kong
 View opportunity
 Senior Network Infrastructure Engineer
 London
@@ -588,10 +591,10 @@ Senior Product Security Engineer
 Hong Kong
 View opportunity
 Senior Quantitative Developer - Python
-Paris
+Dubai
 View opportunity
 Senior Quantitative Developer - Python
-Dubai
+Paris
 View opportunity
 Senior Security Engineer
 Hong Kong
@@ -621,10 +624,10 @@ Software Engineer - Data Infrastructure
 Hong Kong
 View opportunity
 Software Engineer - Data Lifecycle
-Amsterdam
+London
 View opportunity
 Software Engineer - Data Lifecycle
-London
+Amsterdam
 View opportunity
 Software Engineer - Data & Lifecycle (Derivatives)
 Hong Kong
@@ -636,10 +639,10 @@ Software Engineer - Data & Lifecycle (Equities/CA)
 London
 View opportunity
 Software Engineer - Data Platform
-London
+Hong Kong
 View opportunity
 Software Engineer - Data Platform
-Hong Kong
+London
 View opportunity
 Software Engineer - Machine Learning
 Paris
@@ -657,10 +660,10 @@ Software Engineer – Site Reliability Engineering
 Amsterdam
 View opportunity
 Software Engineer – Systems & Infrastructure
-Paris
+London
 View opportunity
 Software Engineer – Systems & Infrastructure
-London
+Paris
 View opportunity
 Storage Engineer
 London

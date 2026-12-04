@@ -25,7 +25,6 @@ Case studies
 Models
 Model Library
 Open source models. Deploy in seconds.
-FLUX.2 Klein 4B
 GLM 5.3
 GLM 5.3 Flash
 MiniMax M3.1 Flash
@@ -110,13 +109,13 @@ Corporate perks
 Current Job Openings
 Come and be part of a world-class team that is rebuilding AI for everyone. We welcome applications from all backgrounds and communities.
 All
-(28)
+(25)
 Mojo
-(17)
+(15)
 Product Management
 (3)
 MAX
-(3)
+(2)
 Developer Relations
 (2)
 Technical Program Management
@@ -148,29 +147,23 @@ Apply now
 Developer Relations Engineer, Mojo
 United States / Canada · Remote
 Apply now
-Senior AI Inference Tools Engineer
-United Kingdom · Remote
-Apply now
 Engineering Principal, Hardware Bringup
 United States / Canada · Remote
+Apply now
+Staff AI Framework Engineer
+Los Altos, CA · Hybrid
 Apply now
 AI Runtime Engineer
 Edinburgh · Hybrid
 Apply now
-Staff Mojo Back-End Compiler Engineer
-United States / Canada / Europe · Remote
-Apply now
 Staff ASIC Kernel Engineer
-Europe · Remote
+Remote · Remote
 Apply now
 Senior Staff Mojo Debugger Engineer
 United States · Remote
 Apply now
 Technical Program Manager, Platform Engineering
 SF Bay Area · Remote
-Apply now
-Staff AI Inference Tools Engineer
-United Kingdom · Remote
 Apply now
 Director of Business Development & Operations, Modular Alliance Program
 Japan · Remote
@@ -186,9 +179,6 @@ United States / Canada · Remote
 Apply now
 Senior Staff Manager, Hardware Bringup
 United States / Canada · Remote
-Apply now
-Senior Staff Mojo Back-End Compiler Engineer
-United States / Canada / Europe · Remote
 Apply now
 Staff Mojo Tooling Engineer
 United States / Canada · Remote
