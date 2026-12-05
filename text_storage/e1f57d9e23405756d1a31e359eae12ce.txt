@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-150
+146
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-150
+146
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -275,34 +275,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Search Security Engineering
-corporate_fare
-Google
-place
-Mountain View, CA, USA
-; Cambridge, MA, USA
-; +3 more
-; +2 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Mountain View, CA, USA
-; Cambridge, MA, USA
-; +3 more
-; +2 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
-2 years of experience building software for data privacy or security (e.g., identity and access management).
-Learn more
-share
-Share Software Engineer III, Search Security Engineering
-link
-Copy link
-email
-Email a friend
 Staff Software Engineer, Infrastructure
 corporate_fare
 Google
@@ -325,30 +297,6 @@ Bachelor's degree in Computer Science, a related technical field, or equivalent 
 Learn more
 share
 Share Staff Software Engineer, Infrastructure
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
-corporate_fare
-Google
-place
-Sunnyvale, CA, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Sunnyvale, CA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++, Python, or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
 link
 Copy link
 email
@@ -497,6 +445,52 @@ link
 Copy link
 email
 Email a friend
+Software Engineer III, Infrastructure, Google Cloud Networking
+corporate_fare
+Google
+place
+Sunnyvale, CA, USA
+; New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Sunnyvale, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++, Python or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networking, or experience with compute technologies or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Cloud Networking
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Infrastructure, Search
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Search
+link
+Copy link
+email
+Email a friend
 Software Engineer III, Infrastructure, Google Ads
 corporate_fare
 Google
@@ -576,28 +570,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Front End
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
-2 years of experience with front-end and user interface development.
-Learn more
-share
-Share Software Engineer III, Front End
-link
-Copy link
-email
-Email a friend
 Senior Software Engineer, Infrastructure, Geo
 corporate_fare
 Google
@@ -650,37 +622,59 @@ link
 Copy link
 email
 Email a friend
-Senior Software Engineer, Infrastructure, Google Cloud Platforms
+Staff Software Engineer, Search and Shopping ProxyBidder
+corporate_fare
+Google
+place
+New York, NY, USA
+; Mountain View, CA, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+; Mountain View, CA, USA
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+8 years of experience programming in C++, Java, Python, Kotlin or Go.
+5 years of experience testing, and launching software products.
+3 years of experience with software design and architecture.
+Experience integrating generative AI tools or LLM interfaces into workflows.
+Learn more
+share
+Share Staff Software Engineer, Search and Shopping ProxyBidder
+link
+Copy link
+email
+Email a friend
+Software Engineer III, AI/ML GenAI, Google Workspace
 corporate_fare
 Google
 place
 Sunnyvale, CA, USA
-; Cambridge, MA, USA
-; +2 more
-; +1 more
+; New York, NY, USA
 bar_chart
 Mid
 Mid
 Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
 Google |
 Sunnyvale, CA, USA
-; Cambridge, MA, USA
-; +2 more
-; +1 more
+; New York, NY, USA
 Minimum qualifications
 Bachelor’s degree or equivalent practical experience.
-5 years of experience programming in C++ or Go.
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+2 years of experience programming in Python or C++.
+1 year of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
+Experience with core GenAI concepts (LLM, Multi-Modal, Large Vision Models) and experience with text, image, video, or audio generation.
 Learn more
 share
-Share Senior Software Engineer, Infrastructure, Google Cloud Platforms
+Share Software Engineer III, AI/ML GenAI, Google Workspace
 link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 150 rows
-1‑20 of 150
+Showing 1 to 20 of 146 rows
+1‑20 of 146
 navigate_next
 Go to next page
 Follow Life at Google on

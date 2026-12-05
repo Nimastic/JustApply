@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-34
+35
 )
 Business Operations
 San Francisco
@@ -76,6 +76,9 @@ North America | San Francisco, Washington DC, New York City
 Apply
 Commercial Counsel
 New York City
+Apply
+Contracts Manger, Federal
+Washington DC
 Apply
 Executive Assistant, Sales Leadership
 San Francisco
@@ -129,8 +132,6 @@ London
 Apply
 Recruiter, GTM/Sales
 San Francisco
-•
-New York City
 Apply
 Recruiter, GTM/Sales - APAC
 Singapore
@@ -139,7 +140,7 @@ Recruiter, GTM/Sales - Japan
 Tokyo
 Apply
 State Public Policy
-Washington DC
+North America | Washington DC, San Francisco
 Apply
 Strategic Finance Lead, GTM
 San Francisco
@@ -176,7 +177,7 @@ Washington DC
 Apply
 Marketing
 (
-26
+27
 )
 ABM/Enterprise Demand
 San Francisco
@@ -201,6 +202,9 @@ New York City
 Apply
 Developer Community Manager
 San Francisco
+Apply
+Developer Field Marketer
+North America | San Francisco, New York City
 Apply
 Editorial
 San Francisco
@@ -474,7 +478,7 @@ Riyadh
 Apply
 Research & Development
 (
-09
+10
 )
 Data Engineer
 San Francisco
@@ -483,6 +487,9 @@ Global Security Manager
 San Francisco
 Apply
 Head of Safety
+San Francisco
+Apply
+Product Designer
 San Francisco
 Apply
 Product Engineer

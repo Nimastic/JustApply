@@ -13,7 +13,7 @@ Office
 Select...
 Experience Level
 Select...
-12 jobs
+11 jobs
 BizOps
 Job
 Financial Analyst
@@ -38,8 +38,6 @@ Network Engineer
 Chicago, New York, London
 Software Engineer, Core Data
 Chicago, New York, London
-Software Engineer, Intern (Summer 2027)
-Chicago
 Software Engineer, Production Platform
 Chicago, London
 Systems Engineer

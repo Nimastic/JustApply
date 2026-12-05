@@ -79,12 +79,14 @@ Class A Safety Driver
 Lancaster, TX
 Safety Driver, Commercial
 Lancaster, TX
+General & Administrative
+Information Technology
+DevOps Engineer - Infrastructure
+Mountain View, CA
+Finance
+Payroll Accounting Manager
+Mountain View, CA
 Engineering
-Infrastructure
-Data Scientist
-Mountain View, CA
-Senior Onboard Infrastructure
-Mountain View, CA
 Manufacturing
 Director of Supply Chain
 Mountain View, CA
@@ -120,6 +122,9 @@ Mountain View, CA
 Mechanical
 Senior Mechanical Harness Engineer
 Mountain View, CA
+Infrastructure
+Senior Onboard Infrastructure
+Mountain View, CA
 Motion Planning
 Senior Software Engineer, Behavior & Motion Planning
 Mountain View, CA
@@ -149,21 +154,12 @@ Mountain View, CA
 Perception
 Staff Autonomy Engineer, Perception
 Mountain View, CA
-General & Administrative
-Information Technology
-DevOps Engineer - Infrastructure
-Mountain View, CA
-Finance
-Payroll Accounting Manager
-Mountain View, CA
 Product/Program
 Product Management
 Product Strategy & Operations Associate
 Mountain View, CA
 Sr Product Manager, Command and Field Operations
 Lancaster, TX
-Staff Product Manager
-Mountain View, CA
 Staff Product Manager - Autonomy Hardware
 Mountain View, CA
 Program Management

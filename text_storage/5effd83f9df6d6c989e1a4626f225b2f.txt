@@ -18,13 +18,13 @@ Join the Team
 Join the Team
 Platform
 Production
+Software
 People
 All
 Architecture
 GTM
 Operations
 ASIC
-Infrastructure
 Finance
 Other
 Architecture
@@ -35,13 +35,13 @@ ASIC
 Design Verification Engineer - Internal IP
 Platform
 SI/PI Engineer
-Infrastructure
+Software
 Supercomputing Engineer, Fleet Software
 ASIC
 Physical Design Engineer
 ASIC
 Design Verification Engineer - Interface IP
-Infrastructure
+Software
 Accelerator Software Engineer (Taiwan)
 ASIC
 RTL Design Engineer

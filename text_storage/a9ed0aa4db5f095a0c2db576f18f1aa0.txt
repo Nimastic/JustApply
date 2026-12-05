@@ -109,7 +109,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-325
+321
 Open
 Roles
 2026-2027 New Grad
@@ -349,16 +349,16 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -390,12 +390,12 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -578,6 +578,14 @@ Full-Stack Software Engineer -  Command & Control
 Sunnyvale
 Sunnyvale
 Apply
+Head of Program Delivery, Defense
+Sunnyvale
+Sunnyvale
+Apply
+Head of Program Delivery, Defense
+Washington, D.C.
+Washington, D.C.
+Apply
 Information Security System Officer (ISSO)
 Poway, CA
 Poway, CA
@@ -590,19 +598,19 @@ Operational Safety Lead - Defense
 Sunnyvale
 Sunnyvale
 Apply
+Platform Security Engineering Lead, Defense
+Sunnyvale
+Sunnyvale
+Apply
+Platform Security Engineering Lead, Defense
+Washington, D.C.
+Washington, D.C.
+Apply
 Product Manager - DefenseOS
 Sunnyvale
 Sunnyvale
 Apply
 Product Manager - Digital Proving Grounds
-Sunnyvale
-Sunnyvale
-Apply
-Security Engineering Accreditation Lead, Defense
-Washington, D.C.
-Washington, D.C.
-Apply
-Security Engineering Accreditation Lead, Defense
 Sunnyvale
 Sunnyvale
 Apply
@@ -658,10 +666,6 @@ Software Engineer
 London
 London
 Apply
-Software Engineer - Data Pipeline
-Sunnyvale
-Sunnyvale
-Apply
 Software Engineer - Defense Tooling
 Seoul
 Seoul
@@ -702,10 +706,6 @@ Solution Engineer - Maritime
 London
 London
 Apply
-Solutions Architect - Maritime Defense
-Sunnyvale
-Sunnyvale
-Apply
 Solutions Architect - Modeling & Simulation (Defense)
 Sunnyvale
 Sunnyvale
@@ -720,17 +720,13 @@ Ann Arbor
 Ann Arbor
 Apply
 Design
-8
+7
 open roles
 Associate Editor
 Sunnyvale
 Sunnyvale
 Apply
 Brand Designer
-Sunnyvale
-Sunnyvale
-Apply
-Industrial Designer
 Sunnyvale
 Sunnyvale
 Apply
@@ -904,19 +900,19 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Software Engineer - Cloud Infrastructure
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Frontend Platform
 Sunnyvale
 Sunnyvale
 Apply
 Legal
-11
+10
 open roles
 Legal Counsel - Commercial
 Sunnyvale
@@ -927,36 +923,32 @@ Munich
 Munich
 Apply
 Legal Counsel - EMEA
-Stuttgart
-Stuttgart
+London
+London
 Apply
 Legal Counsel - EMEA
-London
-London
-Apply
-Legal Counsel, Government and Defense
-Sunnyvale
-Sunnyvale
+Stuttgart
+Stuttgart
 Apply
 Legal Counsel, Government and Defense
 Washington, D.C.
 Washington, D.C.
 Apply
-Product Counsel
+Legal Counsel, Government and Defense
 Sunnyvale
 Sunnyvale
 Apply
 Regulatory Counsel
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Regulatory Counsel
 London
 London
 Apply
 Regulatory Counsel
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Safety Programs Lead
 Sunnyvale
@@ -1020,16 +1012,16 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
 Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Network Manager
 Sunnyvale
@@ -1040,7 +1032,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-44
+45
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -1192,6 +1184,10 @@ Software Engineer - Systems Engineering AI Tooling
 Sunnyvale
 Sunnyvale
 Apply
+Software Integration Engineer, Self-Driving
+Tokyo
+Tokyo
+Apply
 System Engineer
 Tokyo
 Tokyo
@@ -1285,7 +1281,7 @@ Riyadh
 Riyadh
 Apply
 Vehicle OS
-50
+47
 open roles
 Associate Customer Technical Program Manager - Vehicle OS
 Sunnyvale
@@ -1348,16 +1344,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Integration Engineer
-Stockholm
-Stockholm
+Tokyo
+Tokyo
 Apply
 Software Integration Engineer
-Tokyo
-Tokyo
-Apply
-Solution Engineer
-Tokyo
-Tokyo
+Stockholm
+Stockholm
 Apply
 System Integration and Validation Engineer
 Stuttgart
@@ -1483,15 +1475,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Vehicle System Integration
-Senior Software Integration Engineer, Vehicle OS
-Sunnyvale
-Sunnyvale
-Apply
 Software Engineer - AUTOSAR
-Tokyo
-Tokyo
-Apply
-Software Integration Engineer, Self-Driving
 Tokyo
 Tokyo
 Apply

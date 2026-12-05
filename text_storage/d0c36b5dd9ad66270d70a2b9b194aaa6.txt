@@ -139,6 +139,17 @@ Mountain View, California
 Administration
 As an Executive Business Partner (Lead) at Intrinsic, you are the Strategic Architect of our leadership operations and a driving force behind our administrative community. Partnering directly with senior VPs, you use independent judgment and absolute discretion to prescribe operational improvements, navigate highly complex stakeholder landscapes, and prevent organizational collisions before they materialize.
 Apply now
+Forward Deployed Robotics Application Engineer
+Mountain View, California
+Software
+As a Forward Deployed Robotics Application Engineer, you will partner closely with our customers to drive the end-to-end delivery of complex robotic automation systems. You will contribute to high-impact initiatives across the North America region, from architecting technical solutions to delivering first-of-a-kind production deployments and managing long-term lifecycle success. By both enabling users to fully leverage Intrinsic’s product suite and co-developing software features for our customers, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
+Apply now
+Forward Deployed Robotics Application Engineer
+Munich, Germany
+Software
+As a Forward Deployed Robotics Application Engineer, you will partner closely with external organizations to enable them to build, deliver, and scale their own robotic automation solutions on the Intrinsic platform. Rather than driving customer solutions directly, you will act as a technical advisor and co-developer, supporting partner teams across the APAC region in architecting solutions, integrating core capabilities, and maintaining long-term technical success.
+By enabling users to fully leverage Intrinsic’s product suite, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
+Apply now
 Full Stack Software Engineer - Rust
 Mountain View, California
 Software
@@ -160,11 +171,6 @@ Product Manager, Agentic Platform
 Mountain View, California
 Product
 As a Product Manager for Intrinsic’s Agentic Tooling, you will own the strategy, and execution of the AI tooling portfolio for acceleration of solutions with industrial robots. Your primary user is the Software Engineer (SWE). You will build an enterprise-grade cloud-managed SaaS platform powered by autonomous agents that guides these engineers through the complex journey of turning a raw robotics prototype into a fully productized, site-hardened, and deployed solution.
-Apply now
-Robotics Application Engineer, Customer Success
-Mountain View, California
-Software
-As a Robotics Application Engineer for Customer Success, you will partner closely with our customers to drive the end-to-end delivery of complex robotic automation systems. You will contribute to high-impact initiatives across the North America region, from architecting technical solutions to delivering first-of-a-kind production deployments and managing long-term lifecycle success. By both enabling users to fully leverage Intrinsic’s product suite and co-developing software features for our customers, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
 Apply now
 Robotics & Automation Technician
 Munich, Germany

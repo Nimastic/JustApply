@@ -394,7 +394,7 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-25 open roles
+24 open roles
 Open Roles
 All departments
 Commercial Ops - AS
@@ -439,7 +439,7 @@ Recruiting
 )
 Software Engineering
 (
-6
+5
 )
 All locations
 Abu Dhabi
@@ -456,7 +456,7 @@ Houston
 )
 New York City
 (
-12
+11
 )
 Pittsburgh
 (
@@ -589,10 +589,6 @@ Full Stack Software Engineer | Robotics
 Software Engineering
 Pittsburgh
 Full Stack Software Engineering Intern
-↗
-Software Engineering
-New York City
-Software Engineer | Data Backend
 ↗
 Software Engineering
 New York City

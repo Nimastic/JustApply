@@ -27,30 +27,28 @@ University
 Internships, New Grad Roles
 All Departments
 All Offices
-Customer - Operations
-Automotive
-Business Development Lead Autonomy APAC
-Asia; Japan; Korea; Singapore
+AI Hardware
+Tensix
+Principal CPU Microarchitect - RISC-V & AI Compute
+Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada
 Apply
-Experience
-GTM
-Chief of Staff, GTM
-Singapore
-Apply
-AI SW
-DC Deployment
-Infrastructure Operations Engineer / SRE
-Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland
+Architecture
+Chiplet Physical Design Engineer
+Santa Clara, California, United States
 Apply
 Silicon
-DFT and Test
-DFT Engineer
+Physical Design
+Physical Design Engineer - STA
 Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States
 Apply
-Operations
-Strategic Operations & Corporate Development
-Manager, Corporate Development
-Singapore
+Customer - Operations
+Automotive
+Design Verification Engineer, Automotive Robotics
+Munich, Germany
+Apply
+Architecture
+DFT Engineer
+Santa Clara, California, United States
 Apply
 Show all postings
 Open Future

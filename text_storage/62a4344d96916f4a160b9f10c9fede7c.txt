@@ -405,7 +405,7 @@ Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN User Success Specialist
 Ho Chi Minh City, Vietnam
 Technology
-44
+45
 +
 ×
 AI Software Developer
@@ -453,6 +453,8 @@ London, United Kingdom
 Senior Python Software Engineer
 London, United Kingdom
 C++ Developer
+Montevideo, Uruguay
+Data Operations Engineer
 Montevideo, Uruguay
 Linux Systems Engineer
 Montevideo, Uruguay

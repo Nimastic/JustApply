@@ -3,17 +3,17 @@ You need to enable JavaScript to run this app.
 Careers
 Join a team who is pushing the envelope in the autonomous logistic industry !
 Open Positions
-(37)
+(38)
 Filters:
 Reset filters
 Department
 All Departments
-Engineering (33)
+Engineering (34)
 Operations (3)
 People (1)
 Employment Type
 All Employment Types
-Full time (20)
+Full time (21)
 Intern (16)
 Part time (1)
 Location
@@ -21,7 +21,7 @@ All Locations
 California (3)
 Chicago (3)
 Mississippi (2)
-Singapore (32)
+Singapore (33)
 Texas (3)
 Location Type
 All Location Types
@@ -58,6 +58,8 @@ Control Engineer
 Engineering • Singapore • Full time
 Data Annotation Intern
 Engineering • Singapore • Intern
+Data Curation Specialist
+Engineering • Singapore • Full time
 Full-Stack Software Engineer Intern
 Engineering • Singapore • Intern
 Localization and Mapping Research Scientist Intern

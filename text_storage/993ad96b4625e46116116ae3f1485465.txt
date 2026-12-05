@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-343 Items
+342 Items
 Save this search
 Sort by
 Relevance
@@ -38,6 +38,21 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Head of Audio Strategy, Executive Communications
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Global Operations
+Public Policy
+Research Scientist - FAIR
+New York, NY
+AI Research
+Artificial Intelligence
+Research Scientist - FAIR
+Research
+Artificial Intelligence
 Research Scientist, Demography and Survey Sciences (PhD)
 Menlo Park, CA
 ⋅
@@ -112,36 +127,6 @@ San Francisco, CA
 Business Development & Partnerships
 Business Development
 Marketing
-Software Engineer, Infrastructure
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+6 more
-Software Engineering
-Engineering
-Connectivity Systems Engineer - Edge & Network Systems - Foundation Design
-New York, NY
-Data Center
-Data Center Design, Engineering, & Construction
-Data Center Operations
-Data Engineering
-Software Engineer (Technical Leadership)
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-Software Engineering
-Engineering
 Page 1 of 35
 Job Search
 Technology Teams

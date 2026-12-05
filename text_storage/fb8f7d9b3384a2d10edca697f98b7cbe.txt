@@ -380,10 +380,8 @@ Read More
 Back
 Support & Training
 Support & Training
-(opens in new tab)
 Support Center
 Review documentation and connect with expert support
-(opens in new tab)
 Read More
 Boston Dynamics University
 Access training to build and certify your skills
@@ -546,6 +544,7 @@ R&D
 Sales
 Software
 Support
+Training
 Reset
 Manager, Technical Content & Curriculum
 (opens in new tab)

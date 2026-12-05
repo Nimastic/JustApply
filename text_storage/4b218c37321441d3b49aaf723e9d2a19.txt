@@ -285,9 +285,9 @@ HR Placement Year
 London
 Technology Operations Manager
 London
-Security Operations and Risk Analyst
-London
 Liquidity Program Manager
+London
+Security Operations and Risk Analyst
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -348,15 +348,13 @@ EMEA Market Research and Business Development Manager
 London
 APAC Market Research and Business Development Manager
 London
-Data Science Internship
-London
-Machine Learning Research Internship
-London
 Natural Language Processing Internship
 London
 Quant Research Internship
 London
-Quantitative Researcher – Experienced
+Data Science Internship
+London
+Machine Learning Research Internship
 London
 Natural Language Processing Researcher
 London
@@ -364,15 +362,17 @@ Quantitative Analyst
 London
 Quantitative Researcher – Postgraduate
 London
+Quantitative Researcher – Experienced
+London
 Quantitative Researcher – Fundamental Equity Research
 London
 Machine Learning Researcher
 London
-APAC Market Research and Business Development Manager
-London
 EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
+London
+APAC Market Research and Business Development Manager
 London
 Quantitative Analyst
 London
@@ -405,11 +405,11 @@ Research Engineer
 London
 Engineering Manager
 London
-Software Engineer – Compute Orchestration
-London
 Observability Engineer
 London
 Machine Learning Engineer
+London
+Software Engineer – Compute Orchestration
 London
 Machine Learning Workflow Engineer
 London

@@ -248,7 +248,13 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-199 Open Roles
+200 Open Roles
+ROLE
+Product Manager, Intelligence
+FOCUS
+Intelligence
+LOCATION
+New York
 ROLE
 International Trade Support Analyst
 FOCUS

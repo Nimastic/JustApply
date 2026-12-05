@@ -162,7 +162,6 @@ Job Openings
 Business Development
 Manager, Distribution Partnerships
 Product Partner Manager, Emerging & Enterprise
-Product Partner Manager, Scaled
 Business Operations
 AI Engineer, Internal Tools
 Business Systems Architect
@@ -173,7 +172,6 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
-Manager, Trust & Safety
 Product Support Specialist (Bengaluru, India)
 Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
@@ -244,15 +242,14 @@ Legal
 Senior Counsel (London, United Kingdom)
 Marketing
 Brand Designer, Web
-Content Strategist, Product
 Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
 Director, Creative Brand Experience
 Director, Marketing (London, United Kingdom)
+Events Manager
 Video Strategist
 People
-Director, People Partners - Product, Design & Engineering
 Executive Assistant, People
 People Partner
 Product

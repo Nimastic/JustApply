@@ -324,7 +324,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 04, 2026
+Dec 05, 2026
 Location
 Various Locations within United States
 Actions
@@ -339,303 +339,310 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
 Submit Resume
-RF System Integration Engineer
-Hardware
-Dec 04, 2026
+Systems Software Engineer, Vision Products Team
+Software and Services
+Dec 05, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Systems Software Engineer, Vision Products Team 200698017-3956
+Role Number:
+200698017-3956
+Weekly Hours:
+40 Hours
+We are looking for a passionate software developer to help us with the development of some of Apple’s most advanced technologies and to build and maintain system features that power the next generation of our platforms. Our team is working in close collaboration with cross-functional teams across the SW and HW stack. As a member of our organization you will take part in creating and maintaining robust services and features that enable a broad range of functionality in our products that will delight, inspire and empower millions of people.
+Submit Resume
+Apple University Production Designer
+Corporate Functions
+Dec 05, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-RF System Integration Engineer 200555687-0836
+Apple University Production Designer 200697349-0836
 Role Number:
-200555687-0836
+200697349-0836
 Weekly Hours:
 40 Hours
-Do you have a passion for wireless technologies? Do you want to impact the wireless experience for billions of users? Come and join us! You will become part of a hands-on development team that furthers engineering perfection, creativity, and innovation with a prime focus on wireless accuracy and performance. Dynamic, encouraging people and innovative technologies are the norm here. Bring passion and dedication to your job and there's no telling what you could accomplish! You will have the opportunity to contribute to the design and validation of RF and wireless systems across Apple’s newest...
+At Apple, extraordinary ideas become products, services, and experiences that improve lives. Bring passion and precision to your craft, and this company offers the promise of doing your best work. But getting there will require understanding Apple’s culture and an investment in your own capabilities. Apple University creates learning — by Apple and for Apple — to help everyone at Apple fulfill their potential and to strengthen our culture and values.
 Submit Resume
-RF System Integration Engineer
+Graphics (GPU) Driver Development Engineer
 Hardware
-Dec 04, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-RF System Integration Engineer 200555687-3543
-Role Number:
-200555687-3543
-Weekly Hours:
-40 Hours
-Do you have a passion for wireless technologies? Do you want to impact the wireless experience for billions of users? Come and join us! You will become part of a hands-on development team that furthers engineering perfection, creativity, and innovation with a prime focus on wireless accuracy and performance. Dynamic, encouraging people and innovative technologies are the norm here. Bring passion and dedication to your job and there's no telling what you could accomplish! You will have the opportunity to contribute to the design and validation of RF and wireless systems across Apple’s newest...
-Submit Resume
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services
-Software and Services
-Dec 04, 2026
+Dec 05, 2026
 Location
 Austin
 Actions
 See full role description
 Share
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services 200697834-0157
+Graphics (GPU) Driver Development Engineer 200698030-0157
 Role Number:
-200697834-0157
+200698030-0157
 Weekly Hours:
 40 Hours
-Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.
-Do you love building solutions to handle global complexity ...
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
 Submit Resume
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services
+Graphics (GPU) Driver Development Engineer
+Hardware
+Dec 05, 2026
+Location
+Orlando
+Actions
+See full role description
+Share
+Graphics (GPU) Driver Development Engineer 200698030-2907
+Role Number:
+200698030-2907
+Weekly Hours:
+40 Hours
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
+Submit Resume
+Graphics (GPU) Driver Development Engineer
+Hardware
+Dec 05, 2026
+Location
+Santa Clara
+Actions
+See full role description
+Share
+Graphics (GPU) Driver Development Engineer 200698030-3760
+Role Number:
+200698030-3760
+Weekly Hours:
+40 Hours
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
+Submit Resume
+Graphics (GPU) Driver Development Engineer
+Hardware
+Dec 05, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Graphics (GPU) Driver Development Engineer 200698029-0157
+Role Number:
+200698029-0157
+Weekly Hours:
+40 Hours
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
+Submit Resume
+Graphics (GPU) Driver Development Engineer
+Hardware
+Dec 05, 2026
+Location
+Orlando
+Actions
+See full role description
+Share
+Graphics (GPU) Driver Development Engineer 200698029-2907
+Role Number:
+200698029-2907
+Weekly Hours:
+40 Hours
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
+Submit Resume
+Graphics (GPU) Driver Development Engineer
+Hardware
+Dec 05, 2026
+Location
+Santa Clara
+Actions
+See full role description
+Share
+Graphics (GPU) Driver Development Engineer 200698029-3760
+Role Number:
+200698029-3760
+Weekly Hours:
+40 Hours
+Do you love creating elegant solutions to highly complex challenges? In our Silicon Technologies group we help design and manufacture our next-generation, high-performance, power-efficient processor, system-on-chip (SoC). You’ll ensure Apple products and services can seamlessly and efficiently handle the tasks that make them beloved by millions. Joining this group means you’ll be responsible for crafting and building the technology that fuels Apple’s devices!
+Together, you and your team will enable our customers to do all the things they love with their devices. In this role as part of th...
+Submit Resume
+ASIC Design Engineer
+Hardware
+Dec 05, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+ASIC Design Engineer 200698013-0836
+Role Number:
+200698013-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, new insights have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Sophisticated, hard-working people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices strengthening our dedication to leave the world better than we found it. Join u...
+Submit Resume
+Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity
 Software and Services
-Dec 04, 2026
+Dec 05, 2026
 Location
-Denver
+San Diego
 Actions
 See full role description
 Share
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services 200697834-0953
+Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity 200697971-3543
 Role Number:
-200697834-0953
+200697971-3543
 Weekly Hours:
 40 Hours
-Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.
-Do you love building solutions to handle global complexity ...
+The Headphone and Accessories AppliedML team builds machine learning features for next-generation headphones and accessories, including AirPods, which millions of people use every day. We're a small team of specialized engineers, and we own features end to end, from prototype to shipping product. Our work spans machine learning, audio engineering, connectivity, and computer vision.
+We're looking for an engineer who is strong in both software development and machine learning, and who enjoys picking up new skills.
 Submit Resume
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services
-Software and Services
-Dec 04, 2026
-Location
-Elk Grove
-Actions
-See full role description
-Share
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services 200697834-0776
-Role Number:
-200697834-0776
-Weekly Hours:
-40 Hours
-Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.
-Do you love building solutions to handle global complexity ...
-Submit Resume
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services
-Software and Services
-Dec 04, 2026
-Location
-Seattle
-Actions
-See full role description
-Share
-Software Engineer (Distributed Systems & Reliability), Infrastructure Services 200697834-3337
-Role Number:
-200697834-3337
-Weekly Hours:
-40 Hours
-Do you want to help build some of the largest and most consequential enterprise and customer technology systems in the world? Join Apple’s Information Systems and Technology (IS&T) organization. IS&T is the engine behind everything Apple does for customers and for the people who build for them. It’s Apple’s central nervous system. Supporting 2.5 billion active Apple devices, processing billions of secure transactions, and keeping the technology that defines modern life running flawlessly, IS&T makes the impossible feel effortless.
-Do you love building solutions to handle global complexity ...
-Submit Resume
-Account Manager, Apple News Ad Sales
-Sales and Business Development
-Dec 04, 2026
-Location
-San Francisco
-Actions
-See full role description
-Share
-Account Manager, Apple News Ad Sales 200697832-3577
-Role Number:
-200697832-3577
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.  Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertisin...
-Submit Resume
-Audio Firmware Engineering Manager
-Software and Services
-Dec 04, 2026
-Location
-Boulder
-Actions
-See full role description
-Share
-Audio Firmware Engineering Manager 200697377-0365
-Role Number:
-200697377-0365
-Weekly Hours:
-40 Hours
-Imagine what you could do at Apple! Every day, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. We are looking for an experienced, technically grounded Audio Firmware Engineering Manager to lead our team in Boulder, Colorado.
-The Media, Graphics, and Compute (MGC) Audio team delivers the low-level firmware and software foundation powering audio experiences across Apple’s ecosystem—including AirPods, Apple Watch, Mac, iPhone, iPad, HomePod, and Apple TV.
-As the Boulder site lead, you will manage a focused, high-leverage team of senior ...
-Submit Resume
-Senior Engineering Manager, GenAI Collaboration & Internal Platforms - Employee Experience & Productivity
-Software and Services
-Dec 04, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Senior Engineering Manager, GenAI Collaboration & Internal Platforms - Employee Experience & Productivity 200697838-3956
-Role Number:
-200697838-3956
-Weekly Hours:
-40 Hours
-Employee Experience and Productivity (EEP) is part of IS&T and delivers some of the most widely used communication and productivity technology and services across Apple — from tools that enable collaboration to the support teams that keep Apple's workforce running. EEP also leads user experience design and research, and manages the systems behind Apple's original content studios.
-Employee Experience & Engineering is looking for a Senior Engineering Manager to lead the design, architecture, and delivery of GenAI-powered collaboration and internal platform applications for Apple employees. Y...
-Submit Resume
-Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure
+Administrative Assistant, Hardware Technology
 Corporate Functions
-Dec 04, 2026
+Dec 05, 2026
 Location
-Sunnyvale
+Cupertino
 Actions
 See full role description
 Share
-Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure 200697870-3956
+Administrative Assistant, Hardware Technology 200698032-0836
 Role Number:
-200697870-3956
+200698032-0836
 Weekly Hours:
 40 Hours
-AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.
-The Applied Machine Learning team in AI and Data Platform organization is building the foundation for Apple's enterprise-wide machine learning and data capabilities. Our Applied Machine Learning team designs, builds, and operates mission-critic...
+Do you love helping people and acting as a trusted resource to others? Do you enjoy building deep expertise as well as navigating new and different tasks every day? As an Administrative Assistant in Hardware Technology, you’ll serve as the center hub of our department, coordinating between Apple’s employees and the outside world. You’ll help keep people organized and focused across multiple dynamic environments. Your work will present ever-changing opportunities, from greeting and guiding Apple employees and visitors to coordinating a group’s day-to-day needs. More importantly, you’ll becom...
 Submit Resume
-Design Verification Engineer
+ Audio System Specialist - ANC
 Hardware
-Dec 04, 2026
+Dec 05, 2026
+Location
+Los Angeles
+Actions
+See full role description
+Share
+ Audio System Specialist - ANC 200698027-2605
+Role Number:
+200698027-2605
+Weekly Hours:
+40 Hours
+At Apple, extraordinary ideas have a way of quickly becoming extraordinary products, services, and customer experiences. Sound is an essential and compelling facet of the customer experience. Apple has assembled an elite Acoustics team that enables our customers to experience music with delight, communicate with clarity, and enjoy elegant sound throughout our product line. In Apple Acoustics, we work with the utmost attention to detail, directly impacting the design of products that millions of people around the world love!
+The Audio Technology team at Beats Electronics drives the design a...
+Submit Resume
+Manufacturing Quality Engineer (MQE) - Mac Enclosures
+Operations and Supply Chain
+Dec 05, 2026
 Location
 Austin
 Actions
 See full role description
 Share
-Design Verification Engineer 200697741-0157
+Manufacturing Quality Engineer (MQE) - Mac Enclosures  200697523-0157
 Role Number:
-200697741-0157
+200697523-0157
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better...
 Submit Resume
-Design Verification Engineer
-Hardware
-Dec 04, 2026
+Manufacturing Quality Engineer (MQE) - Mac Enclosures
+Operations and Supply Chain
+Dec 05, 2026
 Location
-San Diego
+Cupertino
 Actions
 See full role description
 Share
-Design Verification Engineer 200697741-3543
+Manufacturing Quality Engineer (MQE) - Mac Enclosures  200697523-0836
 Role Number:
-200697741-3543
+200697523-0836
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better...
 Submit Resume
-Design Verification Engineer
-Hardware
-Dec 04, 2026
+Incubation Software Engineer - Proactive
+Software and Services
+Dec 05, 2026
 Location
-Sunnyvale
+Cupertino
 Actions
 See full role description
 Share
-Design Verification Engineer 200697741-3956
+Incubation Software Engineer - Proactive 200698026-0836
 Role Number:
-200697741-3956
+200698026-0836
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+Join a fast-moving incubation team exploring the future of software experiences across Apple platforms. In this role, you will help prototype and architect next-generation applications, frameworks, and intelligent systems that explore emerging technologies including AI-driven and multimodal experiences. You will collaborate closely with designers, prototypers, ML engineers, and software engineers to rapidly turn ambitious ideas into tangible, high-quality prototypes that help shape future product directions.
 Submit Resume
-Embedded Real Time Critical Control Firmware Engineer
-Hardware
-Dec 04, 2026
+Software Engineering Manager, Windowing & Foundations, Intelligent System Experience
+Software and Services
+Dec 05, 2026
 Location
-San Diego
+Cupertino
 Actions
 See full role description
 Share
-Embedded Real Time Critical Control Firmware Engineer 200697761-3543
+Software Engineering Manager, Windowing & Foundations, Intelligent System Experience 200697866-0836
 Role Number:
-200697761-3543
+200697866-0836
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+The Windowing Foundations team builds foundational frameworks and functionality that every Apple platform depends on. We are looking for a creative, customer-focused engineering manager to help push the iOS, iPadOS and macOS user experience forward. LaunchServices, ExtensionKit and related technologies are the connective tissue between apps, extensions and the operating system.
+We’re looking for an engineering manager to lead a team of systems software engineers working in this space. You’ll own the roadmap, quality and delivery of frameworks that billions of devices rely on daily. This r...
 Submit Resume
-Embedded Real Time Critical Control Firmware Engineer
-Hardware
-Dec 04, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Embedded Real Time Critical Control Firmware Engineer 200697761-3956
-Role Number:
-200697761-3956
-Weekly Hours:
-40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
-Submit Resume
-Embedded Real Time Critical Control Firmware Engineer
-Hardware
-Dec 04, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-Embedded Real Time Critical Control Firmware Engineer 200697764-3543
-Role Number:
-200697764-3543
-Weekly Hours:
-40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
-Submit Resume
-Embedded Real Time Critical Control Firmware Engineer
-Hardware
-Dec 04, 2026
+Senior Engineering Manager, IS&T Enablement Engineering
+Software and Services
+Dec 05, 2026
 Location
 Sunnyvale
 Actions
 See full role description
 Share
-Embedded Real Time Critical Control Firmware Engineer 200697764-3956
+Senior Engineering Manager, IS&T Enablement Engineering 200698003-3956
 Role Number:
-200697764-3956
+200698003-3956
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+Apple is a place where extraordinary people gather to do their best work. Together, we craft products and experiences people once couldn’t imagine, and now can’t imagine living without. If you want to make a real impact on a team that values diversity and inclusion, a career with Apple might be your dream job.
+G&A Solutions Engineering (GSE) is IS&T's dedicated technology partner for Apple's general and administrative functions — including people, finance, facilities, legal, and security. The team builds and delivers integrated technology solutions that keep these functions running efficie...
 Submit Resume
-Design Verification Engineer
-Hardware
-Dec 04, 2026
+Sr Manager, IS&T Engineering Program Management
+Software and Services
+Dec 05, 2026
 Location
-Austin
+Sunnyvale
 Actions
 See full role description
 Share
-Design Verification Engineer 200697746-0157
+Sr Manager, IS&T Engineering Program Management 200697975-3956
 Role Number:
-200697746-0157
+200697975-3956
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+As a leader within Apple's Information Systems and Technology (IS&T) organization, you will play a significant role in shaping the technology that runs Apple's global operations — across enterprise and customer systems, server and data infrastructure, retail and sales software, G&A corporate solutions, AI & Data Platforms, and infrastructure and cybersecurity services. You'll help drive the programs that keep Apple's technology running at scale, with over 2.5 billion active devices and billions of secure transactions.
+We're seeking a Program Management leader who can build and lead teams ...
 Submit Resume
-Design Verification Engineer
-Hardware
+AIML - Senior ML Engineer, Responsible AI and Safety
+Machine Learning and AI
 Dec 04, 2026
 Location
-San Diego
+New York City
 Actions
 See full role description
 Share
-Design Verification Engineer 200697746-3543
+AIML - Senior ML Engineer, Responsible AI and Safety 200698022-2459
 Role Number:
-200697746-3543
+200698022-2459
 Weekly Hours:
 40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
+Join Us in Shaping the Future of Generative AI at Apple!  Are you passionate about making AI systems safer, more inclusive, and globally representative?
+Apple is seeking an expert Machine Learning Engineer to shape the future of responsible AI for the next generation of generative features.  In this role, you will lead the responsible AI lifecycle end-to-end: assessing risks, defining policies, developing mitigation strategies, and driving continuous improvements. Your work will directly influence how we evaluate, align, and monitor the safety of large language and multimodal models.
+...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page
 Of
-235
+237
 Apple Footer
 Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics.
 Learn more about your EEO rights as an applicant

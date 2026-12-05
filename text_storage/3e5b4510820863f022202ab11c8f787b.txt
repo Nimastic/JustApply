@@ -47,10 +47,6 @@ Singapore
 Warsaw
 Zug
 Corporate
-Assistant Controller - Broker Dealer
-London, New York, Montreal, Warsaw
-Apply
-Corporate
 Assistant Controller — CLO Products
 London, New York
 Apply
@@ -344,7 +340,7 @@ Montreal , London , Warsaw
 Apply
 Technology
 Software Developer - Risk Data Pipelines
-Bangalore, Montreal, Warsaw
+London, Montreal, Warsaw, Bangalore
 Apply
 Technology
 Software Developer - Risk Reliability

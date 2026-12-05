@@ -494,7 +494,7 @@ Software Engineer, Cloud Infrastructure and Observability
 Mountain View, California (HQ)
 Full-Time
 Technical Program Management
-06
+04
 Autonomy
 Staff Autonomy Program Manager
 Mountain View, California (HQ)
@@ -504,16 +504,10 @@ Senior Hardware Technical Program Manager, Sensors
 Mountain View, California (HQ)
 Full-Time
 Software TPM
-Manager, Technical Program Manager, AI Platform
-Mountain View, California (HQ)
-Full-Time
-Senior Senior Technical Program Manager, Driverless Readiness & AI Platform Reliability
-Mountain View, California (HQ)
-Full-Time
 Senior Technical Program Manager - AI Platform Performance & Reliability
 Mountain View, California (HQ)
 Full-Time
-Technical Program Manager Lead, AI Platform
+Senior Technical Program Manager, Driverless Readiness & AI Platform Reliability
 Mountain View, California (HQ)
 Full-Time
 Technology
@@ -544,6 +538,8 @@ Terms of Use
 •
 Legal
 © 2026 Nuro, Inc.
-By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
-Cookies Settings
-Accept All Cookies
+We use cookies on this site to enhance site navigation, analyze site usage and assist with our marketing efforts.  By clicking "X" or continuing to use this site, you consent to our use of cookies.  To learn more, visit our
+Privacy Policy
+.
+Allow All
+Manage Settings

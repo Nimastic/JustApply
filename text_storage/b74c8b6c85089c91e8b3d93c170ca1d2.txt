@@ -27,6 +27,7 @@ Kitsap, WA
 Laurel, MD
 London, United Kingdom
 Madrid, Spain
+Miami, FL
 New York, NY
 Norfolk, VA
 North America
@@ -147,11 +148,6 @@ Operations Analyst - US Government
 On-site —
 Full-time
 Washington, D.C.
-Apply
-Operations Analyst - US Government Security
-On-site —
-Full-time
-Palo Alto, CA
 Apply
 Operations Analyst - US Government Security
 On-site —
@@ -1062,6 +1058,11 @@ Apply
 Deployment Strategist - US Government
 On-site —
 Full-time
+Miami, FL
+Apply
+Deployment Strategist - US Government
+On-site —
+Full-time
 Kitsap, WA
 Apply
 Deployment Strategist - US Government
@@ -1157,16 +1158,6 @@ Full-time
 Palo Alto, CA
 Apply
 International Tax Manager
-Hybrid —
-Full-time
-Palo Alto, CA
-Apply
-Mobility Tax Analyst
-Hybrid —
-Full-time
-London, United Kingdom
-Apply
-Mobility Tax Analyst
 Hybrid —
 Full-time
 Palo Alto, CA
@@ -1458,7 +1449,7 @@ Apply
 Industrial Security Specialist
 On-site —
 Full-time
-New York, NY
+Washington, D.C.
 Apply
 Information Systems Security Engineer
 On-site —

@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-648 jobs
+668 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -61,8 +61,6 @@ Research Engineer, Cybersecurity RL (Reinforcement Learning)
 San Francisco, CA | New York City, NY
 Research Engineer, Discovery
 San Francisco, CA
-Research Engineer, Finetuning
-San Francisco, CA | New York City, NY | Seattle, WA
 Research Engineer, Interpretability
 San Francisco, CA
 Research Engineer, Knowledge Team
@@ -91,6 +89,10 @@ Research Engineer, Production Model Post-Training
 San Francisco, CA | New York City, NY | Seattle, WA
 Research Engineer, Production Model Post-Training
 Zürich, CH
+Research Engineer/Research Scientist, Computer Use
+San Francisco, CA | New York City, NY | Seattle, WA
+Research Engineer / Research Scientist, Finetuning
+San Francisco, CA | New York City, NY | Seattle, WA
 Research Engineer / Research Scientist, RL Frontiers
 San Francisco, CA | New York City, NY | Seattle, WA
 Research Engineer / Research Scientist, Tokens
@@ -109,13 +111,11 @@ Research Operations Lead, Biology
 Boston, MA
 Research Scientist, Discovery (Engineering & Applied Sciences)
 San Francisco, CA
-Research Scientist, Interpretability
-San Francisco, CA
 1
 2
 3
 4
 ...
-13
+14
 Powered by
 Greenhouse

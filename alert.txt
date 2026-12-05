@@ -1,180 +1,177 @@
-<b>Two Sigma</b>
-+ Engineering Recruiter - Experienced
-<a href="https://careers.twosigma.com/">open the board</a>
+<b>Optiver</b>
+closed: Software Engineer
+<a href="https://optiver.com/working-at-optiver/career-opportunities/">open the board</a>
 
 <b>BlackRock</b>
-closed: Solutions Engineer, Director
++ Data Platform Architect, Architecture – Aladdin Data
++ Software Engineering
 <a href="https://careers.blackrock.com/">open the board</a>
 
 <b>WorldQuant</b>
-+ Senior Platform Engineer
-+ Senior Software Engineer - Middle Office Technology
++ Data Operations Engineer
 <a href="https://www.worldquant.com/career-listing/">open the board</a>
 
-<b>Point72</b>
-+ System Engineer, Endpoint Engineering - Windows Desktop SCCM Intune
-closed: Software Engineer, Enterprise Systems
-<a href="https://careers.point72.com/">open the board</a>
-
-<b>Qube RT</b>
-+ Lead Market Access Developer - C++
-<a href="https://www.qube-rt.com/careers/">open the board</a>
-
-<b>G-Research</b>
-closed: Lead Network Reliability Engineer
-<a href="https://www.gresearch.com/vacancies/">open the board</a>
-
 <b>Cloudflare</b>
-+ Zero Day Engineer
-+ Senior Customer Engineer, Digital Natives
-+ Senior Software Engineer, CockroachDB
-+ Senior Customer Engineer, Central &amp; Eastern Europe - Lithuanian speaking
-closed: Senior Customer Engineer, Digital Native Enterprise
-closed: Senior Director, Security Engineering (PSIRT)
++ Senior Network Engineer
++ Engineering · Infrastructure
++ Senior Customer Engineer, Denver/Las Vegas/Utah
++ Senior Customer Engineer, Enterprise - Philadelphia
++ Senior Customer Engineer, Enterprise - NYC Metro
+closed: Zero Day Engineer
+closed: Senior Customer Engineer, Digital Natives
+closed: Senior Software Engineer, CockroachDB
+closed: Senior Customer Engineer, Central &amp; Eastern Europe - Lithuanian speaking
 <a href="https://www.cloudflare.com/careers/">open the board</a>
 
 <b>Airwallex</b>
-+ Senior Software Engineer, Data Platform &amp; AI Enablement
-+ Director, Solutions Engineering EMEA
-+ Product Lead, Agentic Payments Platform
-+ Senior Software Engineer, Global Payments
-+ Senior Product Security Engineer
-+ Senior Software Engineer, Backend – Org &amp; Identity, SG
-closed: Senior Frontend Engineer, Growth
-closed: Senior Product Engineer, CoE
-closed: Staff Software Engineer Backend, Billing
-closed: Senior Software Engineer Backend, Billing
-closed: Platform Account Executive, Enterprise
-closed: 1 more
++ Senior Software Engineer, Infrastructure (Cloud Platform)
++ Corporate Security Engineer
++ Staff Software Engineer, AI Tooling
++ Senior Software Engineer, Machine Learning Platform
++ Staff Corporate Security Engineer
+closed: Senior Software Engineer, Data Platform &amp; AI Enablement
+closed: Director, Solutions Engineering EMEA
+closed: Product Lead, Agentic Payments Platform
+closed: Senior Software Engineer, Global Payments
+closed: Senior Product Security Engineer
+closed: 2 more
 <a href="https://careers.airwallex.com/">open the board</a>
 
+<b>Anthropic</b>
++ Research Engineer/Research Scientist, Computer Use
++ Research Engineer / Research Scientist, Finetuning
+closed: Research Engineer, Finetuning
+closed: Research Scientist, Interpretability
+<a href="https://job-boards.greenhouse.io/anthropic">open the board</a>
+
 <b>OpenAI</b>
-+ Value Engineering Lead, East
-+ Value Engineering Lead, West
-+ Quantitative Intelligence Analyst, Agentic Risks
-+ Quantitative Intelligence Analyst, Child Safety
-+ Quantitative Intelligence Analyst, Violent Activities
-+ Applied Scientist, Life Sciences
-+ Research Engineer / Research Scientist, Life Sciences
-+ Hardware Design Engineer, AI for Chip Design
-+ Software Engineer, Inference Services - Multicloud
-closed: Camera Software Engineer, Consumer Devices
-closed: People Research Scientist
-closed: Fire Protection Engineer
-closed: Network Infrastructure Lead
++ Engineering Manager, AI for Law
++ Data Scientist, Experimentation Partnerships
++ Software Engineer, Safety Data Flywheel
+closed: BIM Designer &amp; Coordinator: Civil
+closed: Technical Threat Investigator, Threat Intel Engineering
 <a href="https://jobs.ashbyhq.com/openai">open the board</a>
 
 <b>Cognition</b>
-+ Talent Engineer
-+ Technical Recruiter, Core Engineering
++ Developer Field Marketer
++ Product Designer
 <a href="https://cognition.ai/careers">open the board</a>
 
 <b>Figma</b>
-+ Support Engineer, AI &amp; Automations
-+ Manager, Designer Advocates - Figma Weave (New York, United States)
-closed: Support Engineer, AI Infrastructure &amp; Tooling
-closed: Manager, Designer Advocates - Figma Weave (Tel Aviv, Israel)
+closed: Director, People Partners - Product, Design &amp; Engineering
 <a href="https://www.figma.com/careers/">open the board</a>
 
-<b>Figure AI</b>
-+ Senior/Staff Software Engineer, Development Productivity
-<a href="https://www.figure.ai/careers">open the board</a>
+<b>Scale AI</b>
+closed: Staff Full-Stack Software Engineer, (Forward Deployed), GPS
+<a href="https://scale.com/careers">open the board</a>
+
+<b>Venti</b>
++ Engineering (34)
+closed: Engineering (33)
+<a href="https://jobs.ashbyhq.com/GoVenti">open the board</a>
 
 <b>Agility Robotics</b>
-closed: Brand Designer III
-closed: Apply for Brand Designer III in Marketing, Remote
+closed: Senior Enterprise Applications Developer
 <a href="https://www.agilityrobotics.com/careers">open the board</a>
 
+<b>Applied Intuition</b>
++ Platform Security Engineering Lead, Defense
+closed: Security Engineering Accreditation Lead, Defense
+closed: Software Engineer - Data Pipeline
+closed: Industrial Designer
+closed: Senior Software Integration Engineer, Vehicle OS
+<a href="https://appliedintuition.com/careers">open the board</a>
+
+<b>Zoox</b>
+closed: Advanced Hardware Engineering
+closed: Automation Engineer - Compute Software Performance
+closed: Software Systems
+closed: Body Structures Engineer
+closed: CAE Engineer - Safety occupant
+closed: 6 more
+<a href="https://zoox.com/careers">open the board</a>
+
 <b>Nuro</b>
-closed: Senior/Staff Software Engineer, AI Agent Infrastructure
-closed: Software Engineer, Applied AI Infrastructure
-closed: Security Engineer, Infrastructure
++ Senior Technical Program Manager, Driverless Readiness &amp; AI Platform Reliability
+closed: Manager, Technical Program Manager, AI Platform
+closed: Senior Senior Technical Program Manager, Driverless Readiness &amp; AI Platform Reliability
+closed: Technical Program Manager Lead, AI Platform
 <a href="https://www.nuro.ai/careers">open the board</a>
 
 <b>Kodiak</b>
-+ Data Scientist
-closed: Senior Autonomy Engineer
-closed: Senior Mechanical Engineer
+closed: Data Scientist
 <a href="https://kodiak.ai/careers">open the board</a>
 
+<b>Intrinsic</b>
++ Forward Deployed Robotics Application Engineer
+closed: Robotics Application Engineer, Customer Success
+<a href="https://www.intrinsic.ai/careers">open the board</a>
+
+<b>Gecko Robotics</b>
+closed: Software Engineer | Data Backend
+<a href="https://www.geckorobotics.com/careers">open the board</a>
+
 <b>Verkada</b>
-closed: Senior Embedded Engineer - Command Connector
-closed: Senior Software Engineer - Command Connector
-closed: Engineering Manager, Agentic Workflows
++ Solutions Engineer
 <a href="https://www.verkada.com/careers/">open the board</a>
 
-<b>Modular</b>
-+ Staff AI Framework Engineer
-closed: Senior AI Inference Tools Engineer
-closed: Staff Mojo Back-End Compiler Engineer
-closed: Staff AI Inference Tools Engineer
-closed: Senior Staff Mojo Back-End Compiler Engineer
-<a href="https://www.modular.com/careers">open the board</a>
+<b>Cerebras</b>
++ Senior Staff Electrical Engineer
+closed: PCB Layout Engineering Lead
+closed: Lead Systems Signal Integrity/Power Integrity Engineer
+<a href="https://www.cerebras.ai/open-positions">open the board</a>
 
 <b>Tenstorrent</b>
-+ Infrastructure Operations Engineer / SRE
-+ DFT Engineer
-closed: Field Application Engineer - AI Software &amp; Hardware
-closed: CAD Infra Engineer
++ Chiplet Physical Design Engineer
++ Physical Design Engineer - STA
++ Design Verification Engineer, Automotive Robotics
+closed: Infrastructure Operations Engineer / SRE
 <a href="https://tenstorrent.com/careers/">open the board</a>
 
-<b>Etched</b>
-+ Software Engineer, Inference Profiling Tools
-closed: MTS, Inference Performance Visibility
-<a href="https://www.etched.com/careers">open the board</a>
-
 <b>Google NYC</b>
-+ Senior Software Engineer, Infrastructure, Google Cloud Platforms
-+ Share Senior Software Engineer, Infrastructure, Google Cloud Platforms
-closed: Senior Software Engineer, D Management Layer
-closed: Share Senior Software Engineer, D Management Layer
++ Software Engineer III, Infrastructure, Google Cloud Networking
++ Share Software Engineer III, Infrastructure, Google Cloud Networking
++ Software Engineer III, Infrastructure, Search
++ Share Software Engineer III, Infrastructure, Search
++ Staff Software Engineer, Search and Shopping ProxyBidder
++ Share Staff Software Engineer, Search and Shopping ProxyBidder
++ Software Engineer III, AI/ML GenAI, Google Workspace
++ Share Software Engineer III, AI/ML GenAI, Google Workspace
+closed: Software Engineer III, Search Security Engineering
+closed: Share Software Engineer III, Search Security Engineering
+closed: Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
+closed: Share Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
+closed: Software Engineer III, Front End
+closed: 3 more
 <a href="https://www.google.com/about/careers/applications/jobs/results?location=New%20York%2C%20NY%2C%20USA&amp;q=software%20engineer">open the board</a>
 
 <b>Meta NYC</b>
-+ Research Scientist, Demography and Survey Sciences (PhD)
-+ Production Engineering
-+ AI Infrastructure
-+ Software Engineer (Leadership) - Infrastructure
-+ Software Engineer, Infrastructure
-+ Connectivity Systems Engineer - Edge &amp; Network Systems - Foundation Design
-+ Data Center Design, Engineering, &amp; Construction
-+ Software Engineer (Technical Leadership)
-closed: Director, Data Engineering
-closed: Front End Software Engineer, Applied AI
-closed: Technical Program Manager, Network Infrastructure
-closed: Network Engineering
-closed: Social Media Lead, Infrastructure
++ Research Scientist - FAIR
+closed: Software Engineer, Infrastructure
+closed: Connectivity Systems Engineer - Edge &amp; Network Systems - Foundation Design
+closed: Data Center Design, Engineering, &amp; Construction
+closed: Data Engineering
+closed: Software Engineer (Technical Leadership)
 <a href="https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY">open the board</a>
 
 <b>Apple NYC</b>
-+ RF System Integration Engineer
-+ RF System Integration Engineer 200555687-0836
-+ RF System Integration Engineer 200555687-3543
-+ Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services
-+ Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services 200697834-0157
-+ Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services 200697834-0953
-+ Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services 200697834-0776
-+ Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services 200697834-3337
-+ Audio Firmware Engineering Manager
-+ Audio Firmware Engineering Manager 200697377-0365
-+ Senior Site Reliability Engineer – Cloud Platform &amp; ML Infrastructure
-+ Senior Site Reliability Engineer – Cloud Platform &amp; ML Infrastructure 200697870-3956
-+ 11 more
-closed: Sr Software Engineer - LLM Evaluation and Test Infrastructure
-closed: Sr Software Engineer - LLM Evaluation and Test Infrastructure 200695921-0836
-closed: Battery Management Systems - Electrical Engineer
-closed: Battery Management Systems - Electrical Engineer 200668017-0836
-closed: Battery Management Systems - Electrical Engineer 200668017-3543
-closed: 17 more
++ Systems Software Engineer, Vision Products Team
++ Systems Software Engineer, Vision Products Team 200698017-3956
++ Apple University Production Designer
++ Apple University Production Designer 200697349-0836
++ Graphics (GPU) Driver Development Engineer
++ Graphics (GPU) Driver Development Engineer 200698030-0157
++ Graphics (GPU) Driver Development Engineer 200698030-2907
++ Graphics (GPU) Driver Development Engineer 200698030-3760
++ Graphics (GPU) Driver Development Engineer 200698029-0157
++ Graphics (GPU) Driver Development Engineer 200698029-2907
++ Graphics (GPU) Driver Development Engineer 200698029-3760
++ ASIC Design Engineer
++ 17 more
+closed: RF System Integration Engineer
+closed: RF System Integration Engineer 200555687-0836
+closed: RF System Integration Engineer 200555687-3543
+closed: Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services
+closed: Software Engineer (Distributed Systems &amp; Reliability), Infrastructure Services 200697834-0157
+closed: 18 more
 <a href="https://jobs.apple.com/en-us/search?location=new-york-NY-USA">open the board</a>
-
-<b>Amazon NYC</b>
-+ Sr. Software Engineer
-+ 5+ years of programming with at least one software programming language experience
-+ Experience as a mentor, tech lead or leading an engineering team
-+ Robotics Software Engineer, Velocity
-+ 4+ years of software development engineer or related occupational experience
-+ Bachelor's degree or foreign equivalent in Computer Science, Engineering, Mathematics, or a related field
-closed: Embedded Software Engineer, Ring
-closed: Software Engineer, EC2 Nitro
-<a href="https://www.amazon.jobs/en/search?base_query=software%20engineer&amp;loc_query=New%20York">open the board</a>

@@ -11,6 +11,7 @@ Careers
 All
 1X World Model Lab
 Artificial Intelligence
+Executive
 Finance
 Fleet Operations
 Global infrastructure & Services
@@ -26,6 +27,7 @@ Supply Chain Operations
 All
 1X World Model Lab
 Artificial Intelligence
+Executive
 Finance
 Fleet Operations
 Global infrastructure & Services
@@ -61,6 +63,11 @@ San Carlos
 ,
 California
 Simulation Engineer - Physics Modeling
+San Carlos
+,
+California
+Executive
+Executive Business Partner - Chief Design Officer
 San Carlos
 ,
 California
