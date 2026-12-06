@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-342 Items
+338 Items
 Save this search
 Sort by
 Relevance
@@ -38,50 +38,7 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Head of Audio Strategy, Executive Communications
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-Global Operations
-Public Policy
-Research Scientist - FAIR
-New York, NY
-AI Research
-Artificial Intelligence
-Research Scientist - FAIR
-Research
-Artificial Intelligence
-Research Scientist, Demography and Survey Sciences (PhD)
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-AI Research
-Research
-Engagement Business Partner
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-⋅
-Remote, US
-People & Recruiting
-HR
-Partnerships
-Program Manager, Risk & Compliance
-Burlingame, CA
-⋅
-New York, NY
-Artificial Intelligence
-Security
-Program Management
-Production Engineering
-Sunnyvale, CA
-⋅
+Production Engineer
 Bellevue, WA
 ⋅
 Menlo Park, CA
@@ -90,12 +47,91 @@ Seattle, WA
 ⋅
 Boston, MA
 ⋅
+New York, NY
+⋅
 +2 more
 AI Infrastructure
+Infrastructure
 Engineering
-Software Engineer (Leadership) - Infrastructure
+Director, Developer Marketing
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Sales & Marketing
+Marketing
+Production Engineer
 Sunnyvale, CA
 ⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Burlingame, CA
+⋅
+New York, NY
+⋅
++1 more
+Infrastructure
+Production Engineering
+Business Development Manager
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Business Development & Partnerships
+Business Development
+Software Engineer (Technical Leadership) - Machine Learning
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
++1 more
+Software Engineering
+Engineering
+Machine Learning
+Product Manager, Central Product
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Remote, US
+⋅
+New York, NY
+⋅
++1 more
+Artificial Intelligence
+Facebook
+Product Management
+Security
+Business Integrity
+Product Strategy
+Software Engineer, Machine Learning RecSys
+Sunnyvale, CA
+⋅
+San Mateo, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
++6 more
+Software Engineering
+Machine Learning
+Engineering
+Full Stack Software Engineer, Applied AI
 Bellevue, WA
 ⋅
 Redmond, WA
@@ -104,30 +140,35 @@ Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-+4 more
-Artificial Intelligence
-Instagram
-Facebook
-Generative AI
+New York, NY
 Software Engineering
-WhatsApp
 Engineering
-Strategic Sourcing Manager - Marketing
+Software Engineer, Machine Learning
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Burlingame, CA
+⋅
++4 more
+Software Engineering
+Engineering
+Software Engineer, Systems
+Redmond, WA
+⋅
 Menlo Park, CA
 ⋅
 New York, NY
-Legal, Finance, Facilities & Admin
-Finance
-Strategic Partner Manager, Ads Partnerships
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-Business Development & Partnerships
-Business Development
-Marketing
-Page 1 of 35
+AI Infrastructure
+Infrastructure
+AR/VR
+Engineering
+Hardware
+Page 1 of 34
 Job Search
 Technology Teams
 Technology Teams

@@ -27,27 +27,26 @@ University
 Internships, New Grad Roles
 All Departments
 All Offices
-AI Hardware
-Tensix
-Principal CPU Microarchitect - RISC-V & AI Compute
-Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada
+AI Systems: Architecture
+Datacenter Liquid Cooling Architect
+Toronto, Ontario, Canada
 Apply
-Architecture
-Chiplet Physical Design Engineer
-Santa Clara, California, United States
+Infrastructure
+IT
+Senior Identity Management Engineer
+Santa Clara, California, United States; Toronto, Ontario, Canada
 Apply
-Silicon
-Physical Design
-Physical Design Engineer - STA
-Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States
+AI Systems: System Enablement
+System Hardware Technician
+Austin, Texas, United States; Toronto, Ontario, Canada
 Apply
-Customer - Operations
-Automotive
-Design Verification Engineer, Automotive Robotics
-Munich, Germany
+AI Systems: Silicon Enablement
+Sr. Engineer, Silicon Enablement
+Toronto, Ontario, Canada; Vancouver, British Columbia, Canada
 Apply
-Architecture
-DFT Engineer
+Operations
+Supply Chain
+Americas Regional Logistics Manager
 Santa Clara, California, United States
 Apply
 Show all postings

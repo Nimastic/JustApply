@@ -81,9 +81,9 @@ Software Development
 500+ jobs
 Systems, Quality, & Security Engineering
 (
-30
+31
 )
-30 jobs
+31 jobs
 Operations, IT, & Support Engineering
 (
 18
@@ -112,14 +112,14 @@ United States
 500+ jobs
 India
 (
-261
+260
 )
-261 jobs
+260 jobs
 Canada
 (
-99
+100
 )
-99 jobs
+100 jobs
 Israel
 (
 45
@@ -190,12 +190,12 @@ Spain
 4
 )
 4 jobs
-Italy
-(
-3
-)
-3 jobs
 Japan
+(
+4
+)
+4 jobs
+Italy
 (
 3
 )
@@ -242,9 +242,9 @@ Washington
 500+ jobs
 California
 (
-308
+306
 )
-308 jobs
+306 jobs
 Karnataka
 (
 165
@@ -252,14 +252,14 @@ Karnataka
 165 jobs
 Virginia
 (
-148
+147
 )
-148 jobs
+147 jobs
 Texas
 (
-135
+134
 )
-135 jobs
+134 jobs
 New York
 (
 106
@@ -267,19 +267,19 @@ New York
 106 jobs
 Massachusetts
 (
-87
+86
 )
-87 jobs
+86 jobs
 Telangana
 (
-78
+77
 )
-78 jobs
+77 jobs
 British Columbia
 (
-60
+61
 )
-60 jobs
+61 jobs
 Colorado
 (
 46
@@ -410,6 +410,11 @@ Nouvelle-Aquitaine
 4
 )
 4 jobs
+Tokyo
+(
+4
+)
+4 jobs
 Zurich
 (
 4
@@ -421,11 +426,6 @@ Ile-de-France
 )
 3 jobs
 Saxony
-(
-3
-)
-3 jobs
-Tokyo
 (
 3
 )
@@ -537,9 +537,9 @@ Bengaluru
 165 jobs
 Austin
 (
-119
+118
 )
-119 jobs
+118 jobs
 Bellevue
 (
 116
@@ -552,9 +552,9 @@ New York
 106 jobs
 Arlington
 (
-97
+96
 )
-97 jobs
+96 jobs
 Cupertino
 (
 81
@@ -562,9 +562,9 @@ Cupertino
 81 jobs
 Hyderabad
 (
-78
+77
 )
-78 jobs
+77 jobs
 Santa Clara
 (
 77
@@ -572,19 +572,19 @@ Santa Clara
 77 jobs
 Herndon
 (
-69
+68
 )
-69 jobs
+68 jobs
 Vancouver
 (
-60
+61
 )
-60 jobs
+61 jobs
 Sunnyvale
 (
-55
+53
 )
-55 jobs
+53 jobs
 Dublin
 (
 44
@@ -597,9 +597,9 @@ Denver
 41 jobs
 Boston
 (
-40
+39
 )
-40 jobs
+39 jobs
 Toronto
 (
 39
@@ -672,9 +672,9 @@ Minneapolis
 13 jobs
 East Palo Alto
 (
-11
+12
 )
-11 jobs
+12 jobs
 Gurugram
 (
 11
@@ -705,11 +705,6 @@ El Segundo
 10
 )
 10 jobs
-Palo Alto
-(
-9
-)
-9 jobs
 Portland
 (
 9
@@ -736,6 +731,11 @@ Jessup
 )
 8 jobs
 Nashville
+(
+8
+)
+8 jobs
+Palo Alto
 (
 8
 )
@@ -1061,19 +1061,19 @@ Alexa and Amazon Devices
 319 jobs
 Amazon Security
 (
-90
+89
 )
-90 jobs
+89 jobs
 Amazon Ads
 (
-80
+78
 )
-80 jobs
+78 jobs
 eCommerce Foundation
 (
-68
+67
 )
-68 jobs
+67 jobs
 more
 Skip to job results
 ROLE TYPE
@@ -1100,9 +1100,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-65
+66
 )
-65 jobs
+66 jobs
 Fulfillment Center
 (
 1
@@ -1115,19 +1115,6 @@ Sort by:
 Sort by: Most relevant
 Most relevant
 Most recent
-Sr. Software Engineer
-Locations
-Bengaluru, KA, IND
-|
-Job ID: 10617966
-Posted December  4, 2026
-(Updated 4 days ago)
-Basic qualifications:
-5+ years of non-internship professional software development experience
-5+ years of programming with at least one software programming language experience
-5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-Experience as a mentor, tech lead or leading an engineering team
-...Read more
 Software Engineer
 Locations
 Sydney, NSW, AUS
@@ -1140,6 +1127,19 @@ Bachelor's degree in Computer Science or other technical degree or related exper
 3+ years of software development experience
 Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
 Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments
+...Read more
+Sr. Software Engineer
+Locations
+Bengaluru, KA, IND
+|
+Job ID: 10617966
+Posted December  4, 2026
+(Updated 5 days ago)
+Basic qualifications:
+5+ years of non-internship professional software development experience
+5+ years of programming with at least one software programming language experience
+5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+Experience as a mentor, tech lead or leading an engineering team
 ...Read more
 Software Engineer I
 Locations
@@ -1154,16 +1154,6 @@ Minimum of Bachelor’s degree in Computer Science or prior relevant engineering
 1+ years of professional engineering experience building consumer-facing products at scale
 A track record of thinking through and shipping quality user experiences
 Enthusiasm for AI driven engineering practices and a continuous desire to optimize development lifecycles using modern automated tools.
-...Read more
-Principal Software Engineer
-Locations
-Seattle, WA, USA
-+2 other locations
-|
-Job ID: 10583518
-Posted October 19, 2026
-(Updated about 1 month ago)
-12+ years of non-internship professional software development experience 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience as a mentor, tech lead or leading an engineering team 12+ years of programming with at least one software programming language experience
 ...Read more
 Principal Software Engineer
 Locations
@@ -1182,14 +1172,13 @@ Track record of successful tapeouts and silicon bring-up in volume production
 Experience with design methodologies for IP portability and reuse across multiple process nodes
 Strong understanding of semiconductor physics, device modelling, and process technology
 ...Read more
-5
 Principal Software Engineer
 Locations
 Berlin, BE, DEU
 |
 Job ID: 3133471
 Posted November 27, 2025
-(Updated 7 months ago)
+(Updated 8 months ago)
 Basic qualifications:
 Bachelor’s degree in computer science or related technical field
 10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
@@ -1200,13 +1189,24 @@ Experience leading development life cycle process and best practices
 Experience with Agile Management (SCRUM, RUP, XP), OO Modeling, working on internet, UNIX, Middleware, and database related projects
 Experience mentoring/training the engineering community on complex technical issues
 ...Read more
+5
+Principal Software Engineer
+Locations
+Seattle, WA, USA
++2 other locations
+|
+Job ID: 10583518
+Posted October 19, 2026
+(Updated about 1 month ago)
+12+ years of non-internship professional software development experience 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience as a mentor, tech lead or leading an engineering team 12+ years of programming with at least one software programming language experience
+...Read more
 Robotics Software Engineer, Velocity
 Locations
 Westborough, MA, USA
 |
 Job ID: 10620583
 Posted December  3, 2026
-(Updated about 17 hours ago)
+(Updated 1 day ago)
 Basic qualifications:
 4+ years of non-internship professional software development experience
 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
@@ -1222,7 +1222,7 @@ San Francisco, CA, USA
 |
 Job ID: 10608848
 Posted November 18, 2026
-(Updated 17 days ago)
+(Updated 18 days ago)
 Basic qualifications:
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
@@ -1238,7 +1238,7 @@ Tel Aviv, ISR
 |
 Job ID: 10599728
 Posted November  9, 2026
-(Updated 26 days ago)
+(Updated 27 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 Experience in embedded development in C/C++, or experience writing low level drivers
@@ -1306,9 +1306,9 @@ Software Development
 500+ jobs
 Systems, Quality, & Security Engineering
 (
-30
+31
 )
-30 jobs
+31 jobs
 Operations, IT, & Support Engineering
 (
 18
@@ -1337,14 +1337,14 @@ United States
 500+ jobs
 India
 (
-261
+260
 )
-261 jobs
+260 jobs
 Canada
 (
-99
+100
 )
-99 jobs
+100 jobs
 Israel
 (
 45
@@ -1415,12 +1415,12 @@ Spain
 4
 )
 4 jobs
-Italy
-(
-3
-)
-3 jobs
 Japan
+(
+4
+)
+4 jobs
+Italy
 (
 3
 )
@@ -1467,9 +1467,9 @@ Washington
 500+ jobs
 California
 (
-308
+306
 )
-308 jobs
+306 jobs
 Karnataka
 (
 165
@@ -1477,14 +1477,14 @@ Karnataka
 165 jobs
 Virginia
 (
-148
+147
 )
-148 jobs
+147 jobs
 Texas
 (
-135
+134
 )
-135 jobs
+134 jobs
 New York
 (
 106
@@ -1492,19 +1492,19 @@ New York
 106 jobs
 Massachusetts
 (
-87
+86
 )
-87 jobs
+86 jobs
 Telangana
 (
-78
+77
 )
-78 jobs
+77 jobs
 British Columbia
 (
-60
+61
 )
-60 jobs
+61 jobs
 Colorado
 (
 46
@@ -1635,6 +1635,11 @@ Nouvelle-Aquitaine
 4
 )
 4 jobs
+Tokyo
+(
+4
+)
+4 jobs
 Zurich
 (
 4
@@ -1646,11 +1651,6 @@ Ile-de-France
 )
 3 jobs
 Saxony
-(
-3
-)
-3 jobs
-Tokyo
 (
 3
 )
@@ -1762,9 +1762,9 @@ Bengaluru
 165 jobs
 Austin
 (
-119
+118
 )
-119 jobs
+118 jobs
 Bellevue
 (
 116
@@ -1777,9 +1777,9 @@ New York
 106 jobs
 Arlington
 (
-97
+96
 )
-97 jobs
+96 jobs
 Cupertino
 (
 81
@@ -1787,9 +1787,9 @@ Cupertino
 81 jobs
 Hyderabad
 (
-78
+77
 )
-78 jobs
+77 jobs
 Santa Clara
 (
 77
@@ -1797,19 +1797,19 @@ Santa Clara
 77 jobs
 Herndon
 (
-69
+68
 )
-69 jobs
+68 jobs
 Vancouver
 (
-60
+61
 )
-60 jobs
+61 jobs
 Sunnyvale
 (
-55
+53
 )
-55 jobs
+53 jobs
 Dublin
 (
 44
@@ -1822,9 +1822,9 @@ Denver
 41 jobs
 Boston
 (
-40
+39
 )
-40 jobs
+39 jobs
 Toronto
 (
 39
@@ -1897,9 +1897,9 @@ Minneapolis
 13 jobs
 East Palo Alto
 (
-11
+12
 )
-11 jobs
+12 jobs
 Gurugram
 (
 11
@@ -1930,11 +1930,6 @@ El Segundo
 10
 )
 10 jobs
-Palo Alto
-(
-9
-)
-9 jobs
 Portland
 (
 9
@@ -1961,6 +1956,11 @@ Jessup
 )
 8 jobs
 Nashville
+(
+8
+)
+8 jobs
+Palo Alto
 (
 8
 )
@@ -2286,19 +2286,19 @@ Alexa and Amazon Devices
 319 jobs
 Amazon Security
 (
-90
+89
 )
-90 jobs
+89 jobs
 Amazon Ads
 (
-80
+78
 )
-80 jobs
+78 jobs
 eCommerce Foundation
 (
-68
+67
 )
-68 jobs
+67 jobs
 more
 Skip to job results
 ROLE TYPE
@@ -2325,9 +2325,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-65
+66
 )
-65 jobs
+66 jobs
 Fulfillment Center
 (
 1
