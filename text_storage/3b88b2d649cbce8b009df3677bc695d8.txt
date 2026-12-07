@@ -72,8 +72,8 @@ Part Time
 6 jobs
 Skip to job results
 JOB CATEGORY
-(12 shown)
-JOB CATEGORY (12 shown) filters
+(11 shown)
+JOB CATEGORY (11 shown) filters
 Software Development
 (
 500+
@@ -112,14 +112,14 @@ United States
 500+ jobs
 India
 (
-260
+258
 )
-260 jobs
+258 jobs
 Canada
 (
-100
+99
 )
-100 jobs
+99 jobs
 Israel
 (
 45
@@ -130,12 +130,12 @@ Ireland
 44
 )
 44 jobs
-Brazil
-(
-21
-)
-21 jobs
 United Kingdom
+(
+23
+)
+23 jobs
+Brazil
 (
 21
 )
@@ -165,6 +165,11 @@ Romania
 8
 )
 8 jobs
+China
+(
+7
+)
+7 jobs
 France
 (
 7
@@ -176,11 +181,6 @@ Luxembourg
 )
 6 jobs
 Switzerland
-(
-5
-)
-5 jobs
-China
 (
 5
 )
@@ -242,14 +242,14 @@ Washington
 500+ jobs
 California
 (
-306
+305
 )
-306 jobs
+305 jobs
 Karnataka
 (
-165
+163
 )
-165 jobs
+163 jobs
 Virginia
 (
 147
@@ -257,9 +257,9 @@ Virginia
 147 jobs
 Texas
 (
-134
+133
 )
-134 jobs
+133 jobs
 New York
 (
 106
@@ -272,14 +272,14 @@ Massachusetts
 86 jobs
 Telangana
 (
-77
+78
 )
-77 jobs
+78 jobs
 British Columbia
 (
-61
+60
 )
-61 jobs
+60 jobs
 Colorado
 (
 46
@@ -517,9 +517,9 @@ Western Australia
 1 job
 Skip to job results
 City
-(105 shown)
+(106 shown)
 Search in
-City (105 shown) filters
+City (106 shown) filters
 Seattle
 (
 500+
@@ -532,19 +532,19 @@ Redmond
 215 jobs
 Bengaluru
 (
-165
+163
 )
-165 jobs
-Austin
-(
-118
-)
-118 jobs
+163 jobs
 Bellevue
 (
-116
+121
 )
-116 jobs
+121 jobs
+Austin
+(
+117
+)
+117 jobs
 New York
 (
 106
@@ -562,9 +562,9 @@ Cupertino
 81 jobs
 Hyderabad
 (
-77
+78
 )
-77 jobs
+78 jobs
 Santa Clara
 (
 77
@@ -577,9 +577,9 @@ Herndon
 68 jobs
 Vancouver
 (
-61
+60
 )
-61 jobs
+60 jobs
 Sunnyvale
 (
 53
@@ -657,9 +657,9 @@ Sao Paulo
 20 jobs
 London
 (
-15
+16
 )
-15 jobs
+16 jobs
 Dallas
 (
 14
@@ -672,9 +672,9 @@ Minneapolis
 13 jobs
 East Palo Alto
 (
-12
+11
 )
-12 jobs
+11 jobs
 Gurugram
 (
 11
@@ -720,6 +720,11 @@ Brooklyn
 8
 )
 8 jobs
+Cambridge
+(
+8
+)
+8 jobs
 Carle Place
 (
 8
@@ -741,11 +746,6 @@ Palo Alto
 )
 8 jobs
 Astoria
-(
-7
-)
-7 jobs
-Cambridge
 (
 7
 )
@@ -870,6 +870,11 @@ Pasadena
 3
 )
 3 jobs
+Shanghai
+(
+3
+)
+3 jobs
 Swansea
 (
 3
@@ -931,11 +936,6 @@ San Jose
 )
 2 jobs
 San Luis Obispo
-(
-2
-)
-2 jobs
-Shanghai
 (
 2
 )
@@ -1030,6 +1030,11 @@ Seoul
 1
 )
 1 job
+Shenzhen
+(
+1
+)
+1 job
 Thane
 (
 1
@@ -1047,8 +1052,8 @@ Walldorf
 1 job
 Skip to job results
 TEAM
-(16 shown)
-TEAM (16 shown) filters
+(15 shown)
+TEAM (15 shown) filters
 Amazon Web Services
 (
 500+
@@ -1056,19 +1061,19 @@ Amazon Web Services
 500+ jobs
 Alexa and Amazon Devices
 (
-319
+325
 )
-319 jobs
+325 jobs
 Amazon Security
 (
-89
+88
 )
-89 jobs
+88 jobs
 Amazon Ads
 (
-78
+79
 )
-78 jobs
+79 jobs
 eCommerce Foundation
 (
 67
@@ -1086,9 +1091,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-59
+60
 )
-59 jobs
+60 jobs
 Skip to job results
 CATEGORY
 (3 shown)
@@ -1100,9 +1105,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-66
+68
 )
-66 jobs
+68 jobs
 Fulfillment Center
 (
 1
@@ -1115,31 +1120,31 @@ Sort by:
 Sort by: Most relevant
 Most relevant
 Most recent
-Software Engineer
-Locations
-Sydney, NSW, AUS
-|
-Job ID: 10386857
-Posted April  9, 2026
-(Updated 3 months ago)
-Basic qualifications:
-Bachelor's degree in Computer Science or other technical degree or related experience
-3+ years of software development experience
-Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
-Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments
-...Read more
 Sr. Software Engineer
 Locations
 Bengaluru, KA, IND
 |
 Job ID: 10617966
 Posted December  4, 2026
-(Updated 5 days ago)
+(Updated 6 days ago)
 Basic qualifications:
 5+ years of non-internship professional software development experience
 5+ years of programming with at least one software programming language experience
 5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
 Experience as a mentor, tech lead or leading an engineering team
+...Read more
+Software Engineer
+Locations
+Sydney, NSW, AUS
+|
+Job ID: 10386857
+Posted April  9, 2026
+(Updated 4 months ago)
+Basic qualifications:
+Bachelor's degree in Computer Science or other technical degree or related experience
+3+ years of software development experience
+Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
+Experience working with algorithms, data structures, complexity analysis, and object-oriented software design in Linux/Unix environments
 ...Read more
 Software Engineer I
 Locations
@@ -1206,7 +1211,7 @@ Westborough, MA, USA
 |
 Job ID: 10620583
 Posted December  3, 2026
-(Updated 1 day ago)
+(Updated 3 days ago)
 Basic qualifications:
 4+ years of non-internship professional software development experience
 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
@@ -1222,7 +1227,7 @@ San Francisco, CA, USA
 |
 Job ID: 10608848
 Posted November 18, 2026
-(Updated 18 days ago)
+(Updated 19 days ago)
 Basic qualifications:
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
@@ -1238,7 +1243,7 @@ Tel Aviv, ISR
 |
 Job ID: 10599728
 Posted November  9, 2026
-(Updated 27 days ago)
+(Updated 28 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 Experience in embedded development in C/C++, or experience writing low level drivers
@@ -1297,8 +1302,8 @@ Part Time
 6 jobs
 Skip to job results
 JOB CATEGORY
-(12 shown)
-JOB CATEGORY (12 shown) filters
+(11 shown)
+JOB CATEGORY (11 shown) filters
 Software Development
 (
 500+
@@ -1337,14 +1342,14 @@ United States
 500+ jobs
 India
 (
-260
+258
 )
-260 jobs
+258 jobs
 Canada
 (
-100
+99
 )
-100 jobs
+99 jobs
 Israel
 (
 45
@@ -1355,12 +1360,12 @@ Ireland
 44
 )
 44 jobs
-Brazil
-(
-21
-)
-21 jobs
 United Kingdom
+(
+23
+)
+23 jobs
+Brazil
 (
 21
 )
@@ -1390,6 +1395,11 @@ Romania
 8
 )
 8 jobs
+China
+(
+7
+)
+7 jobs
 France
 (
 7
@@ -1401,11 +1411,6 @@ Luxembourg
 )
 6 jobs
 Switzerland
-(
-5
-)
-5 jobs
-China
 (
 5
 )
@@ -1467,14 +1472,14 @@ Washington
 500+ jobs
 California
 (
-306
+305
 )
-306 jobs
+305 jobs
 Karnataka
 (
-165
+163
 )
-165 jobs
+163 jobs
 Virginia
 (
 147
@@ -1482,9 +1487,9 @@ Virginia
 147 jobs
 Texas
 (
-134
+133
 )
-134 jobs
+133 jobs
 New York
 (
 106
@@ -1497,14 +1502,14 @@ Massachusetts
 86 jobs
 Telangana
 (
-77
+78
 )
-77 jobs
+78 jobs
 British Columbia
 (
-61
+60
 )
-61 jobs
+60 jobs
 Colorado
 (
 46
@@ -1742,9 +1747,9 @@ Western Australia
 1 job
 Skip to job results
 City
-(105 shown)
+(106 shown)
 Search in
-City (105 shown) filters
+City (106 shown) filters
 Seattle
 (
 500+
@@ -1757,19 +1762,19 @@ Redmond
 215 jobs
 Bengaluru
 (
-165
+163
 )
-165 jobs
-Austin
-(
-118
-)
-118 jobs
+163 jobs
 Bellevue
 (
-116
+121
 )
-116 jobs
+121 jobs
+Austin
+(
+117
+)
+117 jobs
 New York
 (
 106
@@ -1787,9 +1792,9 @@ Cupertino
 81 jobs
 Hyderabad
 (
-77
+78
 )
-77 jobs
+78 jobs
 Santa Clara
 (
 77
@@ -1802,9 +1807,9 @@ Herndon
 68 jobs
 Vancouver
 (
-61
+60
 )
-61 jobs
+60 jobs
 Sunnyvale
 (
 53
@@ -1882,9 +1887,9 @@ Sao Paulo
 20 jobs
 London
 (
-15
+16
 )
-15 jobs
+16 jobs
 Dallas
 (
 14
@@ -1897,9 +1902,9 @@ Minneapolis
 13 jobs
 East Palo Alto
 (
-12
+11
 )
-12 jobs
+11 jobs
 Gurugram
 (
 11
@@ -1945,6 +1950,11 @@ Brooklyn
 8
 )
 8 jobs
+Cambridge
+(
+8
+)
+8 jobs
 Carle Place
 (
 8
@@ -1966,11 +1976,6 @@ Palo Alto
 )
 8 jobs
 Astoria
-(
-7
-)
-7 jobs
-Cambridge
 (
 7
 )
@@ -2095,6 +2100,11 @@ Pasadena
 3
 )
 3 jobs
+Shanghai
+(
+3
+)
+3 jobs
 Swansea
 (
 3
@@ -2156,11 +2166,6 @@ San Jose
 )
 2 jobs
 San Luis Obispo
-(
-2
-)
-2 jobs
-Shanghai
 (
 2
 )
@@ -2255,6 +2260,11 @@ Seoul
 1
 )
 1 job
+Shenzhen
+(
+1
+)
+1 job
 Thane
 (
 1
@@ -2272,8 +2282,8 @@ Walldorf
 1 job
 Skip to job results
 TEAM
-(16 shown)
-TEAM (16 shown) filters
+(15 shown)
+TEAM (15 shown) filters
 Amazon Web Services
 (
 500+
@@ -2281,19 +2291,19 @@ Amazon Web Services
 500+ jobs
 Alexa and Amazon Devices
 (
-319
+325
 )
-319 jobs
+325 jobs
 Amazon Security
 (
-89
+88
 )
-89 jobs
+88 jobs
 Amazon Ads
 (
-78
+79
 )
-78 jobs
+79 jobs
 eCommerce Foundation
 (
 67
@@ -2311,9 +2321,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-59
+60
 )
-59 jobs
+60 jobs
 Skip to job results
 CATEGORY
 (3 shown)
@@ -2325,9 +2335,9 @@ Corporate
 500+ jobs
 Student Programs
 (
-66
+68
 )
-66 jobs
+68 jobs
 Fulfillment Center
 (
 1

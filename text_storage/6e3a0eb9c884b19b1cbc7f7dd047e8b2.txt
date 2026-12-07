@@ -44,13 +44,29 @@ Latest roles
 Role
 Team and location
 Date posted
+Senior Customer Engineer - Named, France
+(opens in a new tab)
+Sales
+·
+,
+Paris, France
+today
+Date posted: December 7, 2026
+Manager, Customer Engineering (China)
+(opens in a new tab)
+Information Technology · Sales
+·
+,
+Beijing, China
+yesterday
+Date posted: December 6, 2026
 Senior Network Engineer
 (opens in a new tab)
 Engineering · Infrastructure
 ·
 ,
 Sydney, Australia
-yesterday
+2 days ago
 Date posted: December 5, 2026
 Senior Growth Marketing Manager
 (opens in a new tab)
@@ -58,7 +74,7 @@ Sales · Strategy
 ·
 ,
 Austin, US · New York, US · San Francisco, US
-2 days ago
+3 days ago
 Date posted: December 4, 2026
 Senior Enterprise Account Executive - Brazil
 (opens in a new tab)
@@ -66,7 +82,7 @@ Sales
 ·
 ,
 Austin, US · Miami, US
-2 days ago
+3 days ago
 Date posted: December 4, 2026
 Senior Customer Engineer, Denver/Las Vegas/Utah
 (opens in a new tab)
@@ -74,25 +90,9 @@ Sales
 ·
 ,
 Denver, CO · Las Vegas, NV · Salt Lake City, UT
-2 days ago
+3 days ago
 Date posted: December 4, 2026
-Senior Customer Engineer, Enterprise - Philadelphia
-(opens in a new tab)
-Sales
-·
-,
-Philadelphia, PA
-2 days ago
-Date posted: December 4, 2026
-Senior Customer Engineer, Enterprise - NYC Metro
-(opens in a new tab)
-Sales
-·
-,
-New York, NY
-2 days ago
-Date posted: December 4, 2026
-See all 539 roles
+See all 540 roles
 Cloudflare Capabilities
 The behaviors we value and reference when measuring success, giving feedback, and rewarding performance. They serve as the building blocks of an inclusive company culture.
 Be curious to learn and grow

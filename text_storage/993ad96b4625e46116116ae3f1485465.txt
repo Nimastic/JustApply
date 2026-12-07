@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-338 Items
+337 Items
 Save this search
 Sort by
 Relevance
@@ -53,6 +53,10 @@ New York, NY
 AI Infrastructure
 Infrastructure
 Engineering
+Partner Solutions Manager, ISV Ecosystem
+New York, NY
+Business Development & Partnerships
+Partnerships
 Director, Developer Marketing
 Menlo Park, CA
 ⋅
@@ -157,17 +161,6 @@ Burlingame, CA
 +4 more
 Software Engineering
 Engineering
-Software Engineer, Systems
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-AI Infrastructure
-Infrastructure
-AR/VR
-Engineering
-Hardware
 Page 1 of 34
 Job Search
 Technology Teams

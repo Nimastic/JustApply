@@ -27,27 +27,26 @@ University
 Internships, New Grad Roles
 All Departments
 All Offices
-AI Systems: Architecture
-Datacenter Liquid Cooling Architect
-Toronto, Ontario, Canada
+AI Hardware
+IP Hardware
+Physical Design Methodology Engineer, AI HW IP
+Austin, Texas, United States; Belgrade, Serbia; Toronto, Ontario, Canada
 Apply
-Infrastructure
-IT
-Senior Identity Management Engineer
-Santa Clara, California, United States; Toronto, Ontario, Canada
+RISC V
+CPU Core Design Verification Testbench Lead
+Austin, Texas, United States; Santa Clara, California, United States
 Apply
-AI Systems: System Enablement
-System Hardware Technician
-Austin, Texas, United States; Toronto, Ontario, Canada
+RISC V
+CPU Core Design Verification Manager
+Bengaluru, Karnataka, India
 Apply
-AI Systems: Silicon Enablement
-Sr. Engineer, Silicon Enablement
-Toronto, Ontario, Canada; Vancouver, British Columbia, Canada
+AI Hardware
+Senior Design Verification Engineer, AI Hardware
+Belgrade, Serbia
 Apply
-Operations
-Supply Chain
-Americas Regional Logistics Manager
-Santa Clara, California, United States
+Architecture
+Verification Engineer
+Japan
 Apply
 Show all postings
 Open Future

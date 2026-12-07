@@ -3,25 +3,25 @@ You need to enable JavaScript to run this app.
 Careers
 Join a team who is pushing the envelope in the autonomous logistic industry !
 Open Positions
-(38)
+(36)
 Filters:
 Reset filters
 Department
 All Departments
-Engineering (34)
+Engineering (32)
 Operations (3)
 People (1)
 Employment Type
 All Employment Types
-Full time (21)
-Intern (16)
-Part time (1)
+Full time (19)
+Intern (15)
+Part time (2)
 Location
 All Locations
 California (3)
 Chicago (3)
 Mississippi (2)
-Singapore (33)
+Singapore (31)
 Texas (3)
 Location Type
 All Location Types
@@ -29,7 +29,7 @@ On-site (7)
 No filters applied
 Engineering
 Autonomous Driving Data Analysis Intern
-Engineering • Singapore • Intern • On-site
+Engineering • Singapore • Part time • On-site
 Autonomous Vehicle Control Engineer Intern
 Engineering • Singapore • Intern
 Autonomous Vehicle Engineer (Electrical)
@@ -68,8 +68,6 @@ Map Annotation Intern
 Engineering • Singapore • Intern
 Map Simulation Intern
 Engineering • Singapore • Intern
-Mapping Specialist
-Engineering • Singapore • Full time
 Onsite Validation Engineer
 Engineering • California; Chicago; Texas • Full time • On-site
 Principal Autonomy Solution Architect, Project Technical Lead
@@ -81,8 +79,6 @@ Engineering • Mississippi • Full time • On-site
 Senior Autonomous Vehicle Production & Integration Engineer
 Engineering • Mississippi • Full time • On-site
 Senior Infrastructure Engineer
-Engineering • Singapore • Full time
-Senior Mapping Specialist
 Engineering • Singapore • Full time
 Senior Planning Research Scientist
 Engineering • Singapore • Full time

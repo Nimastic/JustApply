@@ -159,7 +159,6 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
-Product Support Specialist (Bengaluru, India)
 Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
 Voice of the Customer Program Manager
@@ -249,6 +248,7 @@ Account Executive, Enterprise (Bengaluru, India)
 Account Executive, Enterprise (Berlin, Germany)
 Account Executive, Enterprise (London, United Kingdom)
 Account Executive, Enterprise (São Paulo, Brazil)
+Account Executive, Enterprise (Seoul, South Korea)
 Account Executive, Enterprise (Tokyo, Japan)
 Account Executive, Mid-Market (Berlin, Germany)
 Account Executive, Mid-Market (London, United Kingdom)
@@ -281,7 +281,6 @@ Senior Account Executive, SMB
 Senior Inside Sales Representative
 Senior Inside Sales Representative (Berlin, Germany)
 Senior Inside Sales Representative (Paris, France)
-Senior Manager, Enterprise Sales (London, United Kingdom)
 Senior Solutions Consultant (Seoul, South Korea)
 Solutions Consultant, Mid-Market
 Solutions Consultant, SMB (London, United Kingdom)

@@ -1,31 +1,33 @@
 AMI Jobs
 You need to enable JavaScript to run this app.
 Open Positions
-(7)
+(9)
 Filters:
 Reset filters
 Department
 All Departments
 All Departments (1)
-General and Administration (1)
-Technical Staff (5)
+General and Administration (2)
+Technical Staff (6)
 Employment Type
 All Employment Types
-Full time (7)
+Full time (9)
 Location
 All Locations
 Montreal (6)
-New York (5)
-Paris (5)
+New York (7)
+Paris (6)
 Singapore (5)
 Location Type
 All Location Types
-On-site (7)
+On-site (9)
 No filters applied
 All Departments
 General Application
 All Departments • Paris; Montreal; New York; Singapore • Full time • On-site
 General and Administration
+Lead Counsel, AI, Data & IP
+General and Administration • Paris; New York • Full time • On-site
 Office Manager/ Executive Assistant - Montreal
 General and Administration • Montreal • Full time • On-site
 Technical Staff
@@ -37,6 +39,8 @@ AMI Scientist - Geometry and 3D Vision
 Technical Staff • Paris; Montreal; New York; Singapore • Full time • On-site
 AMI Software Engineer
 Technical Staff • Singapore; Paris • Full time • On-site
+IT Operations Manager
+Technical Staff • New York • Full time • On-site
 Robot Operator
 Technical Staff • New York; Montreal • Full time • On-site
 Powered by
