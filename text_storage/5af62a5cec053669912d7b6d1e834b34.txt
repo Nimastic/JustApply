@@ -77,7 +77,7 @@ Apply
 Commercial Counsel
 New York City
 Apply
-Contracts Manger, Federal
+Contracts Manager, Federal
 Washington DC
 Apply
 Executive Assistant, Sales Leadership
@@ -279,7 +279,7 @@ Apply
 Social Media Lead
 New York City
 Apply
-Strategy & Operations Manager, GTM
+Strategy & Operation, Customer Marketing
 San Francisco
 •
 New York City
@@ -478,12 +478,9 @@ Riyadh
 Apply
 Research & Development
 (
-10
+09
 )
 Data Engineer
-San Francisco
-Apply
-Global Security Manager
 San Francisco
 Apply
 Head of Safety

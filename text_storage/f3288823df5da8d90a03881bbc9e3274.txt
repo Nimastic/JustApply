@@ -1,202 +1,406 @@
-Careers at Kodiak AI | Autonomous Tech Jobs & Innovation Roles – Kodiak AI
+Kodiak AI: Physical AI careers and jobs
+Skip to content
 Your Privacy
 Welcome to Kodiak. We respect your privacy and your right to control how we collect, use, and share your personal data. Please read our
 Privacy Policy
 to learn about our privacy practices.
-I understand
-Skip to main content
-Technology
-Industries
-A turnkey solution that brings autonomy to your fleet.
-A driver for any mission.
-No job too dull, dirty, or dangerous.
-Company
-News
-Careers
-Build your career with us.
-We’re transforming the autonomous industry.
-Join us as we work to make self-driving safer, more efficient, and more sustainable.
-As a member of our tight-knit, collaborative team, you’ll be part of our culture of curiosity and principled debate. We believe that good ideas can come from anywhere and that we’re all responsible for delivering on our commitment to safety.
-We love what we do, and we have a lot of fun doing it.
-We’re driven by our values.
+Accept
+Reject
+Manage
+Intelligence
+Operations
+Trucking
+Industrial
+Defense
 Safety
-Safety first and always. Reinforce safe choices as a community. Behave responsibly.
-Integrity
+Company
+Insights
+Careers
+Investors
+Help transform
+how the world moves
+View Open Roles
+01
+Meet
+Estelle
+Program Management
+Meet
+Estelle
+Program Management
+Video unavailable
+Our Physical AI is already at work on highways and industrial sites, solving a problem every industry feels: too few drivers for too much freight. Explore autonomous vehicle jobs and come build what it does next.
+01
+Small team. Real impact.
+Team
+380+
+Where we work
+Headquarters
+Mountain View, CA
+Operations
+Lancaster, TX
+Operations
+Odessa, TX
+Founded
+2018
+02
+Our values fuel innovation
+01
+Safety
+Build procedures to support responsible decision-making. Reinforce safe choices as a community. No breaks, no exceptions.
+Safety
+first
+always.
+02
+Intellectual Honesty
 Seek the truth, especially when it’s inconvenient. Speak with passion, but respect diverse points of view to move towards execution.
-Innovation
+Seek truth. Speak with conviction.
+03
+Disciplined Innovation
 Focus, efficiency, and elegance. Learn from experience. Implement breakthrough solutions to solve meaningful problems.
-Teamwork
-Seek out best-in-class collaborators. Embrace the strength of different perspectives—across teammates, customers, and the motoring public.
-Trust and accountability
+Build with purpose. Solve boldly.
+04
+Exceed Expectations
 Deliver seamless experiences wherever possible. Build trust through action. Be consistently and constantly accountable.
-A Culture of Respect and Belonging
-We’re committed to hiring exceptional people and treating every team member with respect. We’re building a workplace where everyone feels valued, supported, and able to contribute. Every Kodiaker plays a role in maintaining this environment—and we encourage active participation in the culture we’re creating together.
-“When making my decision, finding a workplace where people love what they do was a top priority. I wanted to make sure that I landed somewhere that fostered a supportive and enjoyable environment. Kodiak AI fulfilled that requirement and so much more.”
-– Angela Rosas, Software Quality Triage Specialist
-As a Kodiak AI intern, you’ll work shoulder-to-shoulder with the best.
-As a Kodiak AI intern, you’ll work and learn alongside the AV industry’s top talent. The best way to jump start your career is to spend time with the best of the best in a supportive culture that values mentoring and growth.
-Kodiak AI offers interns the ability to work on robotics projects that could soon be cruising on highways and through military missions. Our interns have the independence to design solutions for their projects and then work with their team members on how to integrate into the software stack.
-Our internships last between 12 and 16 weeks. We have 8 interns per class working within different subject matter areas like Systems Engineering, Perception, Product, Hardware, Motion Planning & Controls, Simulation, and more. There are three intern classes per year:
-Winter: January–April
-Summer: May–August
-Fall: September–December
-The benefits you expect. And the perks you don’t.
-Medical (PPO/HMO/HDHP), dental, vision, and FSA plans
-Additional wellness perks
-Flexible PTO policy
-Free EV charging
-401k
-Hybrid work environment
-Life insurance
-Dog-friendly office
-Short and long-term disability insurance
-Beautiful, newly renovated facilities
-Interested in joining our team?
+Build trust. Own every outcome.
+05
+Better Together
+Seek out best-in-class collaborators. Embrace the strength of different perspectives across teammates, customers, and the motoring public.
+Different perspectives. Stronger together.
+03
+Investing in people
+Work Flexibility
+Hybrid work, free EV charging and a dog-friendly office.
+Health + Wellness
+Medical coverage that helps you stay your best.
+Time to Refuel
+Flexible PTO, paid holidays, sick days, events and off-sites.
+Parental Leave
+Fertility support & 12 weeks fully paid parental leave.
+Mental Health
+Access to Spring Health, Headspace, Rula and more.
+Our
+hiring
+process
+A fair, transparent process built to show us how you think, whatever the role. Need an accommodation at any step? Tell your recruiter.
+01
+Recruiter Screen
+Conversation
+A conversation about your background, the role, and what you’re looking for. It’s also a good time to ask about hiring timeline and to share other factors that matter to you as you navigate the next step of your career.
+02
+Role-Based Rounds
+1–2 Conversations
+Time with a future teammate or manager, often with an assessment, case study or coding challenge. Ask clarifying questions first, then talk us through your reasoning.
+03
+Onsite
+4–6 Conversations
+Meet the team and the cross-functional partners you’d work with. Expect technical depth and teamwork. Some roles include a short presentation on a project that mattered to you. What you choose to share matters. It tells us what’s important to you and starts to give us insight into how you think and approach problems.
+04
+Offer
+If you’re the right fit, your recruiter walks you through the offer, compensation and everything you need to get started.
+AI in hiring
+We
+want
+to
+see
+how
+you
+think
+AI is part of everyday work at Kodiak, and probably yours too. In hiring, we need to see your thinking, not a model’s. Here’s where we draw the line.
+Applications
+Polish, yes. Invent, no.
+Use AI to tighten your résumé’s grammar or phrasing. The experience it describes should be yours.
+Preparing
+Research and rehearse freely.
+Use AI to learn about Kodiak or practice telling your own stories. Just don’t walk in with AI-scripted answers.
+Assessments
+Your work, your reasoning.
+Complete assessments and take-homes without AI unless we say otherwise. If AI helped along the way, be ready to tell us how.
+Live Interviews
+Just you in the room.
+No AI copilots or assistants in any interview, for any role, including help from off-screen during a video call. We want to see how you think in real time.
+Our Side
+We use AI too, and say so.
+We use AI across the company, from engineering to legal to operations. In recruiting, it helps us review applications more efficiently, and people make every decision along the way.
+Open
+roles
+Department
 All Departments
+All Departments
+Engineering - AI & Machine Learning
+Engineering - Autonomy Safety
+Engineering - Controls
+Engineering - Electrical
+Engineering - Embedded
+Engineering - Infrastructure
+Engineering - Integration
+Engineering - Manufacturing
+Engineering - Mapping & Localization
+Engineering - Mechanical
+Engineering - Motion Planning
+Engineering - Perception
+Engineering - Software Quality
+Engineering - Systems Engineering
+General & Administrative - Finance
+General & Administrative - Information Technology
+Operations
+Operations - Safety Drivers
+Product/Program - Product Management
+Product/Program - Program Management
+Sales & Marketing - Business Development
+Location
 All Locations
-Operations
-Operations
-Autonomous Fleet Specialist
-Lancaster, TX
-Learning & Development Coordinator
-Lancaster, TX
-Operations Supervisor, Testing
-Lancaster, TX
-Senior Field Truck Technician
+All Locations
 Kermit, TX
-Safety Drivers
-Class A CDL Driver
-Kermit, TX
-Class A CDL Driver
 Lancaster, TX
-Class A Safety Driver
-Kermit, TX
-Class A Safety Driver
-Lancaster, TX
-Class A Safety Driver
-Lancaster, TX
-Safety Driver, Commercial
-Lancaster, TX
-General & Administrative
-Information Technology
-DevOps Engineer - Infrastructure
 Mountain View, CA
-Finance
-Payroll Accounting Manager
-Mountain View, CA
-Engineering
-Manufacturing
-Director of Supply Chain
-Mountain View, CA
-Hardware Quality Industrialization Engineer
-Lancaster, TX
-Hardware Quality Industrialization Engineer
-Mountain View, CA
-Manufacturing Test Engineer
-Mountain View, CA
-Staff Vehicle Manufacturing Engineer
-Mountain View, CA
-Electrical
-Electrical Engineering Technician
-Mountain View, CA
-Staff, Hardware Electrical Engineer
-Mountain View, CA
-Embedded
-Embedded Software Manager
+Odessa, TX
+Remote United States
 San Francisco Bay Area
-Systems Engineering
-Functional Safety Engineer, Software
-Mountain View, CA
+45 open roles
+Clear Filters
+No open roles match these filters.
+Engineering
+28
+28 open roles
+Engineering
 AI & Machine Learning
 Senior AI Infrastructure Engineer - Model Training
 Mountain View, CA
-Mapping & Localization
-Senior Autonomy Software Engineer, Calibration
+Apply
+opens in a new tab
+Autonomy Safety
+Senior Autonomy Engineer
 Mountain View, CA
-Senior Autonomy Software Engineer, Mapping
-Mountain View, CA
-Staff Autonomy Software Engineer, Localization
-Mountain View, CA
-Mechanical
-Senior Mechanical Harness Engineer
-Mountain View, CA
-Infrastructure
-Senior Onboard Infrastructure
-Mountain View, CA
-Motion Planning
-Senior Software Engineer, Behavior & Motion Planning
-Mountain View, CA
-Staff Software Engineer, Behavior Planning
-Mountain View, CA
-Staff Software Engineer, Learned & Hybrid Behavior Planning
-Mountain View, CA
-Tech Lead Manager, Motion Planning
-Mountain View, CA
-Integration
-Senior Vehicle Integration Engineer
-Lancaster, TX
-Senior, Vehicle Integration Engineer
-Mountain View, CA
-Senior, Vehicle Integration Engineer
-Mountain View, CA
-Vehicle Electrical Integration Technician
-Odessa, TX
-Vehicle Integration Engineer
-Mountain View, CA
+Apply
+opens in a new tab
 Controls
 Software Engineer, Controls (C++)
 Mountain View, CA
-Software Quality
-Software Quality Triage Specialist
+Apply
+opens in a new tab
+Electrical
+Electrical Engineering Technician
 Mountain View, CA
+Apply
+opens in a new tab
+Staff, Hardware Electrical Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Embedded
+Embedded Software Manager
+San Francisco Bay Area
+Apply
+opens in a new tab
+Infrastructure
+Senior Onboard Infrastructure
+Mountain View, CA
+Apply
+opens in a new tab
+Integration
+Senior Vehicle Integration Engineer
+Lancaster, TX
+Apply
+opens in a new tab
+Senior, Vehicle Integration Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Senior, Vehicle Integration Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Vehicle Electrical Integration Technician
+Odessa, TX
+Apply
+opens in a new tab
+Vehicle Integration Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Manufacturing
+Director of Supply Chain
+Mountain View, CA
+Apply
+opens in a new tab
+Hardware Quality Industrialization Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Hardware Quality Industrialization Engineer
+Lancaster, TX
+Apply
+opens in a new tab
+Manufacturing Test Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Staff Vehicle Manufacturing Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Mapping & Localization
+Senior Autonomy Software Engineer, Calibration
+Mountain View, CA
+Apply
+opens in a new tab
+Senior Autonomy Software Engineer, Mapping
+Mountain View, CA
+Apply
+opens in a new tab
+Staff Autonomy Software Engineer, Localization
+Mountain View, CA
+Apply
+opens in a new tab
+Mechanical
+Senior Mechanical Harness Engineer
+Mountain View, CA
+Apply
+opens in a new tab
+Motion Planning
+Senior Software Engineer, Behavior & Motion Planning
+Mountain View, CA
+Apply
+opens in a new tab
+Staff Software Engineer, Behavior Planning
+Mountain View, CA
+Apply
+opens in a new tab
+Staff Software Engineer, Learned & Hybrid Behavior Planning
+Mountain View, CA
+Apply
+opens in a new tab
+Tech Lead Manager, Motion Planning
+Mountain View, CA
+Apply
+opens in a new tab
 Perception
 Staff Autonomy Engineer, Perception
 Mountain View, CA
+Apply
+opens in a new tab
+Software Quality
+Software Quality Triage Specialist
+Mountain View, CA
+Apply
+opens in a new tab
+Systems Engineering
+Functional Safety Engineer, Software
+Mountain View, CA
+Apply
+opens in a new tab
+General & Administrative
+2
+2 open roles
+General & Administrative
+Finance
+Payroll Accounting Manager
+Mountain View, CA
+Apply
+opens in a new tab
+Information Technology
+DevOps Engineer - Infrastructure
+Mountain View, CA
+Apply
+opens in a new tab
+Operations
+10
+10 open roles
+Operations
+Autonomous Fleet Specialist
+Lancaster, TX
+Apply
+opens in a new tab
+Learning & Development Coordinator
+Lancaster, TX
+Apply
+opens in a new tab
+Operations Supervisor, Testing
+Lancaster, TX
+Apply
+opens in a new tab
+Senior Field Truck Technician
+Kermit, TX
+Apply
+opens in a new tab
+Safety Drivers
+Class A CDL Driver
+Kermit, TX
+Apply
+opens in a new tab
+Class A CDL Driver
+Lancaster, TX
+Apply
+opens in a new tab
+Class A Safety Driver
+Kermit, TX
+Apply
+opens in a new tab
+Class A Safety Driver
+Lancaster, TX
+Apply
+opens in a new tab
+Class A Safety Driver
+Lancaster, TX
+Apply
+opens in a new tab
+Safety Driver, Commercial
+Lancaster, TX
+Apply
+opens in a new tab
+Product/Program
+4
+4 open roles
 Product/Program
 Product Management
 Product Strategy & Operations Associate
 Mountain View, CA
+Apply
+opens in a new tab
 Sr Product Manager, Command and Field Operations
 Lancaster, TX
+Apply
+opens in a new tab
 Staff Product Manager - Autonomy Hardware
 Mountain View, CA
+Apply
+opens in a new tab
 Program Management
 Program Manager, Test Operations
 Lancaster, TX
+Apply
+opens in a new tab
+Sales & Marketing
+1
+1 open role
 Sales & Marketing
 Business Development
 Vice President of Commercialization
 Remote United States
-Don't see an opening that fits?
-Website URL
-Email
-First Name
-Last Name
-Subject
-Message
-Upload Your PDF Resume
-Accepted file types: PDF       Max file size: 5 MB
-CHOOSE FILE
-No File Chosen
-Submit
-Get the latest updates from Kodiak AI
-Website URL
-Email
-Submit
-Technology
-Trucking
-Defense
-Industrial
+Apply
+opens in a new tab
+Movement without compromise.
+Explore
+Intelligence
+Operations
+Safety
+Insights
+About
 Company
-News
 Careers
 Contact
 Investors
-First Responders
+Connect
+LinkedIn
+Facebook
+X
+YouTube
+Instagram
 Privacy Policy
-Privacy Settings
 Terms of Use
+First Responders
 Safety Report
-©
-2026
-Kodiak AI, Inc. All rights reserved.
+Privacy Settings
+© 2026 Kodiak AI, Inc.
+Stay up to date
+Thanks for signing up to receive updates from Kodiak.

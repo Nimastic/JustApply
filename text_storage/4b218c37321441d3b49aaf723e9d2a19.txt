@@ -283,11 +283,11 @@ HR Placement Year
 London
 Technology Operations Manager
 London
-Security Operations and Risk Analyst
-London
 Talent Acquisition Specialist
 London
 Liquidity Program Manager
+London
+Security Operations and Risk Analyst
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -302,9 +302,9 @@ Senior Red Team Operator
 London
 Red Team Operations Manager
 London
-Security Assurance Specialist
-London
 Chief Business Risk Officer
+London
+Security Assurance Specialist
 London
 Security Threat Specialist
 London
@@ -319,15 +319,13 @@ Infrastructure Software Engineering Internship
 London
 Linux Platform Engineer
 London
-Platform Engineering Manager
-London
 Platform Engineer
 London
-Network Engineer
-London
-Network Security Engineer (Contract)
+Platform Engineering Manager
 London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Network Automation Engineer
 London
@@ -337,9 +335,9 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Quant Research
 US Market Research and Business Development Manager
@@ -348,21 +346,21 @@ EMEA Market Research and Business Development Manager
 London
 APAC Market Research and Business Development Manager
 London
-Natural Language Processing Internship
-London
 Quant Research Internship
 London
 Data Science Internship
 London
 Machine Learning Research Internship
 London
+Natural Language Processing Internship
+London
 Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Experienced
-London
 Quantitative Researcher – Fundamental Equity Research
+London
+Quantitative Researcher – Experienced
 London
 Quantitative Researcher – Postgraduate
 London
@@ -397,19 +395,19 @@ Software Engineer — Observability Instrumentation
 London
 Contract Software Engineer – TAG
 London
-Core AI Engineer
-London
 Applied AI Engineer
+London
+Core AI Engineer
 London
 Research Engineer
 London
 Engineering Manager
 London
+Machine Learning Engineer
+London
 Software Engineer – Compute Orchestration
 London
 Observability Engineer
-London
-Machine Learning Engineer
 London
 Machine Learning Workflow Engineer
 London

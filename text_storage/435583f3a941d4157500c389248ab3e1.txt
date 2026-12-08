@@ -21,7 +21,7 @@ Pricing
 Company
 Contact us
 Get Started
-Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference >>
+Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil >>
 Open positions
 All locations
 All departments
@@ -79,8 +79,6 @@ Sunnyvale, CA
 Staff Software Engineer, Inference Platform
 Sunnyvale, CA, Toronto, CAN
 Senior Software Engineer, Inference Cloud
-Sunnyvale, CA
-Senior Manager - Cluster Security
 Sunnyvale, CA
 Software Engineer, GPU Inference
 Sunnyvale, CA, Toronto, CAN
@@ -206,7 +204,7 @@ Deployment Network Manager – Global Data Center Build and Deploy
 Sunnyvale, CA, Remote
 Datacenter Engineer - Norway
 Norway
-Sr. Data Center Network Development Engineer
+Sr. Network Development Engineer
 Sunnyvale, CA, Norway, Toronto, CAN, Finland
 Senior Datacenter Construction Manager
 Finland, Remote (US)

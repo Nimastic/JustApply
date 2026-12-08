@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-337 Items
+334 Items
 Save this search
 Sort by
 Relevance
@@ -38,55 +38,40 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Production Engineer
+Software Engineer (Leadership) - Infrastructure
+Sunnyvale, CA
+⋅
+Remote, US
+⋅
 Bellevue, WA
 ⋅
+Redmond, WA
+⋅
 Menlo Park, CA
 ⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-⋅
-+2 more
-AI Infrastructure
-Infrastructure
++5 more
+Artificial Intelligence
+Instagram
+Facebook
+Generative AI
+Software Engineering
+WhatsApp
 Engineering
-Partner Solutions Manager, ISV Ecosystem
-New York, NY
-Business Development & Partnerships
-Partnerships
-Director, Developer Marketing
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Sales & Marketing
-Marketing
-Production Engineer
+Software Engineer, Systems ML
 Sunnyvale, CA
 ⋅
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
-Burlingame, CA
-⋅
-New York, NY
-⋅
-+1 more
-Infrastructure
-Production Engineering
-Business Development Manager
-Menlo Park, CA
-⋅
 Seattle, WA
 ⋅
 New York, NY
-Business Development & Partnerships
-Business Development
+Infrastructure
+Software Engineering
+AI Infrastructure
+Artificial Intelligence
+Engineering
 Software Engineer (Technical Leadership) - Machine Learning
 Sunnyvale, CA
 ⋅
@@ -102,51 +87,10 @@ New York, NY
 Software Engineering
 Engineering
 Machine Learning
-Product Manager, Central Product
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Remote, US
-⋅
+Marketing Science Partner - Mid Market NA
 New York, NY
-⋅
-+1 more
-Artificial Intelligence
-Facebook
-Product Management
-Security
-Business Integrity
-Product Strategy
-Software Engineer, Machine Learning RecSys
-Sunnyvale, CA
-⋅
-San Mateo, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+6 more
-Software Engineering
-Machine Learning
-Engineering
-Full Stack Software Engineer, Applied AI
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Software Engineering
-Engineering
+Sales & Marketing
+Marketing Science
 Software Engineer, Machine Learning
 Sunnyvale, CA
 ⋅
@@ -161,6 +105,65 @@ Burlingame, CA
 +4 more
 Software Engineering
 Engineering
+Production Engineering
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Boston, MA
+⋅
++2 more
+Infrastructure
+Production Engineering
+Customer Engagement Lead, Enterprise Platform
+Menlo Park, CA
+⋅
+New York, NY
+Sales & Marketing
+Sales
+Business Development
+Forward Deployed Engineer, Enterprise AI
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Boston, MA
+⋅
+New York, NY
+Enterprise Engineering
+Engineering
+Software Engineer, Systems ML
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Remote, US
+⋅
+New York, NY
+Artificial Intelligence
+AI Infrastructure
+Infrastructure
+Software Engineering
+Engineering
+Machine Learning
+Data Scientist, Product Analytics
+Bellevue, WA
+⋅
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Burlingame, CA
+⋅
++3 more
+Data & Analytics
+Analytics
 Page 1 of 34
 Job Search
 Technology Teams

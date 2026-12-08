@@ -74,7 +74,7 @@ Artificial Intelligence Computing Leadership from NVIDIA
 Main Menu
 Products
 Cloud Services
-Creating
+Creator Tools
 Data Center
 Embedded Systems
 Gaming
@@ -97,7 +97,7 @@ DSX Platform
 Build AI factories optimized for lowest cost tokens per megawatt
 Virtual GPU
 Virtual solutions for scalable, high-performance computing
-Creating
+Creator Tools
 NVIDIA Studio
 High performance GeForce RTX PCs, purpose-built for creators
 NVIDIA Broadcast App
@@ -113,20 +113,22 @@ AI assistant to optimize and control your GeForce RTX PC
 Data Center
 Overview
 Modernizing data centers with AI and accelerated computing
-DGX Platform
-Enterprise AI factory for model development and deployment
-Grace CPU
-Architecture for data centers that transform data into intelligence
+Vera Rubin Platform
+Infrastructure for scalable AI reasoning
+Vera CPU
+The CPU for agents.
+RTX PRO Server
+Universal data center platform for enterprise AI and industrial AI
 HGX Platform
 A supercomputer purpose-built for AI and HPC
-IGX Platform
-Advanced functional safety and security for edge AI
+DGX Platform
+Enterprise AI factory for model development and deployment
 MGX Platform
 Accelerated computing with modular servers
-OVX Systems
-Scalable data center infrastructure for high-performance AI
 DSX Platform
 Build AI factories optimized for lowest cost tokens per megawatt
+NVLink and NVLink Switch
+High-speed interconnect for multi-GPU communication and large AI models
 Embedded Systems
 Jetson
 Leading platform for autonomous machines and embedded applications
@@ -396,7 +398,7 @@ DSX Platform
 Build AI factories optimized for lowest cost tokens per megawatt
 Virtual GPU
 Virtual solutions for scalable, high-performance computing
-Creating
+Creator Tools
 NVIDIA Studio
 High performance GeForce RTX PCs, purpose-built for creators
 NVIDIA Broadcast App
@@ -412,20 +414,22 @@ AI assistant to optimize and control your GeForce RTX PC
 Data Center
 Overview
 Modernizing data centers with AI and accelerated computing
-DGX Platform
-Enterprise AI factory for model development and deployment
-Grace CPU
-Architecture for data centers that transform data into intelligence
+Vera Rubin Platform
+Infrastructure for scalable AI reasoning
+Vera CPU
+The CPU for agents.
+RTX PRO Server
+Universal data center platform for enterprise AI and industrial AI
 HGX Platform
 A supercomputer purpose-built for AI and HPC
-IGX Platform
-Advanced functional safety and security for edge AI
+DGX Platform
+Enterprise AI factory for model development and deployment
 MGX Platform
 Accelerated computing with modular servers
-OVX Systems
-Scalable data center infrastructure for high-performance AI
 DSX Platform
 Build AI factories optimized for lowest cost tokens per megawatt
+NVLink and NVLink Switch
+High-speed interconnect for multi-GPU communication and large AI models
 Embedded Systems
 Jetson
 Leading platform for autonomous machines and embedded applications
@@ -763,7 +767,7 @@ Webinars
 NVIDIA GTC
 This site requires Javascript in order to view all its content. Please enable Javascript in order to access all the functionality of this web site. Here are the
 instructions how to enable JavaScript in your web browser.
-Like No Place You’ve Ever Worked
+Do Your Life's Work
 Find Your Next Job
 Overview
 Find Your Team
@@ -779,7 +783,7 @@ Find Your Team
 Explore Life At NVIDIA
 Get Started
 Search Open Positions
-Do Your Life's Work
+Help Us Shape the Future
 When you join Team Green, you’ll solve some of the world’s hardest problems and discover never-before-seen ways to improve the quality of life for people everywhere. From healthcare to robots. Self-driving cars to blockbuster movies. And a growing list of new opportunities every single day.
 Open Positions
 How We Hire

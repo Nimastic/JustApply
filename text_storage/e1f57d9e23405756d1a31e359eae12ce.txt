@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-137
+141
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-137
+141
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -271,6 +271,34 @@ Experience in machine learning infrastructure.
 Learn more
 share
 Share Software Engineer, AI Infrastructure, Core
+link
+Copy link
+email
+Email a friend
+Software Engineer, Generative Media AI, Apparel ML
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
+1 year of experience with ML infrastructure (e.g., model deployment, model evaluation, optimization, data processing, debugging).
+Learn more
+share
+Share Software Engineer, Generative Media AI, Apparel ML
 link
 Copy link
 email
@@ -417,6 +445,30 @@ link
 Copy link
 email
 Email a friend
+Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+8 years of experience programming in C++, Java, Python, Kotlin or Go.
+5 years of experience testing, and launching software products.
+3 years of experience with software design and architecture.
+Experience integrating generative AI tools or LLM interfaces into workflows.
+Learn more
+share
+Share Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+link
+Copy link
+email
+Email a friend
 Staff Software Engineer, AI/ML GenAI, Google Workspace
 corporate_fare
 Google
@@ -440,54 +492,6 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Staff Software Engineer, AI/ML GenAI, Google Workspace
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Google Cloud Networking
-corporate_fare
-Google
-place
-Sunnyvale, CA, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Sunnyvale, CA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++, Python or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networking, or experience with compute technologies or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Networking
-link
-Copy link
-email
-Email a friend
-Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-8 years of experience programming in C++, Java, Python, Kotlin or Go.
-5 years of experience testing, and launching software products.
-3 years of experience with software design and architecture.
-Experience integrating generative AI tools or LLM interfaces into workflows.
-Learn more
-share
-Share Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
 link
 Copy link
 email
@@ -625,31 +629,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Infrastructure, Google Cloud Security
-corporate_fare
-Google
-place
-Reston, VA, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Reston, VA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++, Python or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or security event domains.
-2 years of experience AI/Machine Learning.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Security
-link
-Copy link
-email
-Email a friend
 Senior Staff Software Engineer, High Performance Networking, Platforms Infrastructure Engineering
 corporate_fare
 Google
@@ -675,8 +654,33 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 137 rows
-1‑20 of 137
+Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+7 years of experience leading technical project strategy, ML design, and working with end-to-end applied machine learning (e.g., model deployment, model evaluation, data processing, debugging).
+5 years of experience with design and architecture; and testing/launching software products.
+Experience in AI/ML quality evaluation and improvement.
+Experience integrating generative AI tools or LLM interfaces into workflows.
+Learn more
+share
+Share Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
+link
+Copy link
+email
+Email a friend
+Showing 1 to 20 of 141 rows
+1‑20 of 141
 navigate_next
 Go to next page
 Follow Life at Google on

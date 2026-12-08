@@ -28,6 +28,9 @@ New York
 Title
 Team
 Location
+Trading Analyst
+Trading
+New York
 Quality Engineer, Data Center Operations
 Datacentre
 Finland

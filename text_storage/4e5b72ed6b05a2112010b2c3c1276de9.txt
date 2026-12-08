@@ -25,7 +25,7 @@ Singapore (31)
 Texas (3)
 Location Type
 All Location Types
-On-site (7)
+On-site (8)
 No filters applied
 Engineering
 Autonomous Driving Data Analysis Intern
@@ -59,7 +59,7 @@ Engineering • Singapore • Full time
 Data Annotation Intern
 Engineering • Singapore • Intern
 Data Curation Specialist
-Engineering • Singapore • Full time
+Engineering • Singapore • Full time • On-site
 Full-Stack Software Engineer Intern
 Engineering • Singapore • Intern
 Localization and Mapping Research Scientist Intern

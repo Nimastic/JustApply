@@ -1,26 +1,26 @@
 AMI Jobs
 You need to enable JavaScript to run this app.
 Open Positions
-(9)
+(10)
 Filters:
 Reset filters
 Department
 All Departments
 All Departments (1)
-General and Administration (2)
+General and Administration (3)
 Technical Staff (6)
 Employment Type
 All Employment Types
-Full time (9)
+Full time (10)
 Location
 All Locations
-Montreal (6)
+Montreal (7)
 New York (7)
 Paris (6)
 Singapore (5)
 Location Type
 All Location Types
-On-site (9)
+On-site (10)
 No filters applied
 All Departments
 General Application
@@ -29,6 +29,8 @@ General and Administration
 Lead Counsel, AI, Data & IP
 General and Administration • Paris; New York • Full time • On-site
 Office Manager/ Executive Assistant - Montreal
+General and Administration • Montreal • Full time • On-site
+Office Manager/ Executive Assistant - Singapore
 General and Administration • Montreal • Full time • On-site
 Technical Staff
 AMI Research Engineer

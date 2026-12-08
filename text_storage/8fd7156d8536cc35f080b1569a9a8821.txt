@@ -1,4 +1,3 @@
-Come Work at Verkada!
 Demo
 EN (US)
 English (United States)
@@ -145,7 +144,7 @@ What to expect
 This step often includes meetings with team members, technical exercises, and discussions about your experience and how it aligns with Verkada’s needs. Your recruiter will guide you on what to expect during the visit, so you can put your best foot forward.
 Job openings
 If you’d like to use your energy for good, we’d love to hear from you.
-341 Openings
+342 Openings
 Search
 Filter by
 Clear All
@@ -442,13 +441,13 @@ Field Marketing & Events
 Field Marketing Manager - France
 Paris, France
 Regional Field Marketing Manager, Canada
-Calgary, Canada
-Regional Field Marketing Manager, Canada
 Vancouver, Canada
-Senior Regional Field Marketing Manager, East
-New York City, NY United States
+Regional Field Marketing Manager, Canada
+Calgary, Canada
 Senior Regional Field Marketing Manager, East
 Philadelphia, PA United States
+Senior Regional Field Marketing Manager, East
+New York City, NY United States
 Senior Regional Field Marketing Manager, East
 Tampa, FL United States
 Growth
@@ -501,9 +500,9 @@ Pricing and Commercial Operations
 Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)
 London
 Senior Associate, Pricing & Commercial Operations
-New York City, NY United States
-Senior Associate, Pricing & Commercial Operations
 San Mateo, CA United States
+Senior Associate, Pricing & Commercial Operations
+New York City, NY United States
 Product Management
 Group Product Manager, Video Platform
 San Mateo, CA United States
@@ -628,7 +627,7 @@ Global Enterprise Account Executive
 Phoenix, AZ United States
 Mid-Market Account Executive, México
 Mexico City, Mexico
-Regional Sales Manager, LATAM
+Regional Sales Manager, México
 Mexico City, Mexico
 Mid-Market Select
 Account Executive, Select, Austin
@@ -645,28 +644,28 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
+New York City, NY United States
 Account Executive, Territory (Mid-Market)
-Philadelphia, PA United States
+Los Angeles, CA United States
 Account Executive, Territory (Mid-Market)
 Atlanta, GA United States
 Account Executive, Territory (Mid-Market)
-St. Petersburg, FL United States
-Account Executive, Territory (Mid-Market)
 San Mateo, CA United States
+Account Executive, Territory (Mid-Market)
+St. Petersburg, FL United States
 Account Executive, Territory (Mid-Market)
 Tempe, AZ United States
 Account Executive, Territory (Mid-Market)
-New York City, NY United States
+Philadelphia, PA United States
 Account Executive, Territory (Mid-Market)
 Salt Lake City, UT United States
 Account Executive, Territory (Mid-Market)
 Austin, TX United States
 Solutions Engineering
-Associate Solutions Engineering Program Manager
-San Mateo, CA United States
 Associate Solutions Engineer, San Mateo
 San Mateo, CA United States
+Channel Solutions Engineer
+Atlanta, GA United States
 Channel Solutions Engineer
 San Mateo, CA United States
 Channel Solutions Engineer
@@ -676,15 +675,13 @@ Denver, CO United States
 Channel Solutions Engineer
 Seattle, WA United States
 Channel Solutions Engineer
-Atlanta, GA United States
-Channel Solutions Engineer
 Toronto, Canada
 Channel Solutions Engineer, ANZ
 Sydney, Australia
 Enterprise Solutions Engineer
-Ireland
-Enterprise Solutions Engineer
 Italy
+Enterprise Solutions Engineer
+Ireland
 Enterprise Solutions Engineer, Central Corp
 Nashville, TN United States
 Enterprise Solutions Engineer - Finnish Speaking
@@ -705,6 +702,8 @@ Global Solutions Engineer
 United States
 Global Solutions Engineer, LATAM
 Mexico City, Mexico
+Senior Solutions Engineering Recruiter
+San Mateo, CA United States
 Solutions Engineer
 Salt Lake City, UT United States
 Solutions Engineer, Auckland
@@ -712,11 +711,11 @@ New Zealand
 Solutions Engineering Manager, EMEA
 London
 Solutions Engineering Manager, Select & Territory
+Tempe, AZ United States
+Solutions Engineering Manager, Select & Territory
 San Mateo, CA United States
 Solutions Engineering Manager, Select & Territory
 St. Petersburg, FL United States
-Solutions Engineering Manager, Select & Territory
-Tempe, AZ United States
 Solutions Engineer, Sydney
 Sydney, Australia
 Technical Content Delivery Manager
@@ -735,9 +734,9 @@ Mexico City, Mexico
 Channel Sales Manager, Los Angeles
 Los Angeles, CA United States
 Channel Sales Manager, Ohio Valley
-Cleveland, OH United States
-Channel Sales Manager, Ohio Valley
 Pittsburgh, PA United States
+Channel Sales Manager, Ohio Valley
+Cleveland, OH United States
 Channel Sales Manager - Osaka, Japan
 Osaka, Japan
 Channel Sales Manager, Sweden
@@ -762,8 +761,6 @@ Enterprise Sales Development Representative
 Sydney, Australia
 Sales Development Representative (AAE), Bay Area
 San Mateo, CA United States
-Sales Development Representative (AAE), New York City
-New York City, NY United States
 Sales Development Representative (AAE), Phoenix
 Tempe, AZ United States
 Sales Development Representative (AAE), Salt Lake City
@@ -860,11 +857,15 @@ Senior Embedded Engineer - Camera Platform
 San Mateo, CA United States
 Senior Embedded Engineer - Cameras BSP
 San Mateo, CA United States
+Senior Embedded Engineer - Command Connector
+San Mateo, CA United States
 Senior Frontend Engineer - Fleet Management
 San Mateo, CA United States
 Senior Manager - Imaging Systems
 San Mateo, CA United States
 Senior Software Engineer - C++
+San Mateo, CA United States
+Senior Software Engineer - Command Connector
 San Mateo, CA United States
 Senior Software Engineer - Computer Vision
 San Mateo, CA United States
@@ -1088,6 +1089,7 @@ CA Privacy
 Legal Center
 Privacy Center
 Terms of Service
+Come Work at Verkada!
 Your Privacy Choices
 We use cookies and similar technologies to deliver the site, provide security, improve and personalize your experience (including delivering more relevant ads), and provide advertising-related analytics (e.g., optimizing our ad campaigns).  Some of these uses may be considered "selling" or "sharing” for targeted, online advertising purposes under certain laws. You may opt out of our “sale” or “sharing” of your data through cookies. If you select “Reject All,” we will not “share” or “sell” your personal information through cookies, but we will continue to use other cookies as defined in our Cookie Policy. If you take no action or select “Confirm My Choices,” we will continue to use cookies for purposes that may be considered a “share” or “sale” of your data. To learn more, see our Cookie Policy.
 We may also make available certain contact information, such as name, email address, phone number, and mailing address, to other businesses in a way that is considered a sale, or share/use for targeted ads. Depending on where you reside, you may have the right to opt out of this activity. To opt out of these sales/sharing, please visit the opt-out form

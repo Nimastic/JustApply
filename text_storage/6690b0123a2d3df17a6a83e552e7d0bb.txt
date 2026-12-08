@@ -98,6 +98,14 @@ EHS Coordinator
 San Carlos
 ,
 California
+Facilities Electrical Engineer
+San Carlos
+,
+California
+Facilities Mechanical Engineer
+San Carlos
+,
+California
 Infrastructure Manager- Design & Construction
 San Carlos
 ,
@@ -262,10 +270,6 @@ Inventory Control Analyst
 San Carlos
 ,
 California
-Inventory Control Manager
-San Carlos
-,
-California
 Manufacturing Process Engineer, Hands
 San Carlos
 ,
@@ -318,10 +322,6 @@ Quality Engineering Technician Polymer
 San Carlos
 ,
 California
-Senior Harness Manufacturing Engineer
-Hayward
-,
-California
 Senior Manager Quality Engineering
 Hayward
 ,
@@ -368,10 +368,6 @@ San Carlos
 California
 Staff Engineer ERP Systems
 Hayward
-,
-California
-Test and Validation Lead
-San Carlos
 ,
 California
 Test Engineer
@@ -527,15 +523,19 @@ Materials Planner
 San Carlos
 ,
 California
-Sourcing Manager- Facilities and Construction
-San Carlos
-,
-California
 Sr. Buyer- Structures
 San Carlos
 ,
 California
 Supplier Development Engineer- Motors and Magnets
+San Carlos
+,
+California
+Supplier Development Engineer- PCBA and Electrical Components
+San Carlos
+,
+California
+Supplier Development Engineer- Structures
 San Carlos
 ,
 California

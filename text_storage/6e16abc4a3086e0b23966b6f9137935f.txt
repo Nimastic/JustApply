@@ -142,7 +142,6 @@ AV Hardware Engineering
 OPERATIONS
 In-Vehicle Operations
 PEOPLE
-HR
 Recruiting
 PUBLIC TRUST
 Legal
@@ -153,7 +152,6 @@ Autonomy
 Controls, Pose, and Embedded Software
 Core Infrastructure
 Data Platform
-Machine Learning Infrastructure
 Onboard Infrastructure
 Product Engineering
 Robot Reliability
@@ -219,11 +217,7 @@ Autonomous Vehicle Operator - PM
 Los Angeles, CA
 Temporary
 People
-03
-HR
-Compensation and Benefits Analyst
-Mountain View, California (HQ)
-Full-Time
+02
 Recruiting
 Autonomy Engineering Recruiting Manager
 Mountain View, California (HQ)
@@ -248,7 +242,7 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-77
+69
 AI Platform General
 Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
@@ -357,31 +351,6 @@ Senior Software Engineer, Autonomy Visualization
 Mountain View, California (HQ)
 Full-Time
 Software Engineer, Autonomy Visualization
-Mountain View, California (HQ)
-Full-Time
-Machine Learning Infrastructure
-Senior Software Engineer, ML Infrastructure
-Mountain View, California (HQ)
-Full-Time
-Senior Software Engineer, ML Infrastructure Platform
-Mountain View, California (HQ)
-Full-Time
-Senior/Staff Software Engineer, ML Inference Platform
-Mountain View, California (HQ)
-Full-Time
-Senior/Staff Software Engineer, ML Infrastructure, Optimization
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, ML Inference Platform
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, ML Infrastructure
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, ML Infrastructure, Optimization
-Mountain View, California (HQ)
-Full-Time
-Software Engineer, ML Infrastructure Platform
 Mountain View, California (HQ)
 Full-Time
 Onboard Infrastructure

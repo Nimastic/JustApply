@@ -159,6 +159,7 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
+Director, Trust & Safety
 Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
 Voice of the Customer Program Manager
@@ -216,6 +217,7 @@ Technical Program Manager - Infrastructure
 Figma Weave
 Account Executive - Figma Weave (London, United Kingdom)
 Customer Success Manager - Figma Weave  (London, United Kingdom)
+Growth Marketing Manager - Figma Weave (New York, United States)
 Manager, Customer Success - Figma Weave (New York, United States)
 Manager, Designer Advocates - Figma Weave (New York, United States)
 Manager, Sales - Figma Weave (London, United Kingdom)
@@ -232,6 +234,7 @@ Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
 Director, Creative Brand Experience
+Director, Creative Brand Expression
 Director, Marketing (London, United Kingdom)
 Events Manager
 Video Strategist
@@ -254,6 +257,7 @@ Account Executive, Mid-Market (Berlin, Germany)
 Account Executive, Mid-Market (London, United Kingdom)
 Account Executive, Mid-Market, Mandarin Speaking (Singapore)
 Account Executive, Mid-Market (Paris, France)
+Account Executive, Mid Market (Seoul, South Korea)
 Account Executive, Public Sector - State & Local
 Account Executive, SMB
 Account Executive, SMB (Berlin, Germany)
@@ -262,7 +266,9 @@ Account Executive, Strategic
 Account Executive, Strategic (London, United Kingdom)
 Account Executive, Strategic (Paris, France)
 Account Executive, Strategic (São Paulo, Brazil)
+Account Executive, Strategic (Seoul, South Korea)
 Customer Activation Manager (São Paulo, Brazil)
+Customer Activation Manager (Seoul, South Korea)
 Customer Activation Manager (Tokyo, Japan)
 Customer Success Manager (São Paulo, Brazil)
 Director, SMB Sales (London, United Kingdom)

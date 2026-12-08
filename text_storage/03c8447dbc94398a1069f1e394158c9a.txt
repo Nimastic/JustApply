@@ -13,7 +13,7 @@ Office
 Select...
 Experience Level
 Select...
-11 jobs
+10 jobs
 BizOps
 Job
 Financial Analyst
@@ -26,8 +26,6 @@ Quantitative Researcher
 Chicago; New York; London
 Quantitative Researcher, Early Career
 Chicago; New York
-Quantitative Researcher, Intern (Summer 2027)
-Chicago; London
 Quantitative Researcher, PhD
 Chicago; New York
 Technology
@@ -39,7 +37,7 @@ Chicago, New York, London
 Software Engineer, Core Data
 Chicago, New York, London
 Software Engineer, Production Platform
-Chicago, London
+London
 Systems Engineer
 Chicago
 Powered by

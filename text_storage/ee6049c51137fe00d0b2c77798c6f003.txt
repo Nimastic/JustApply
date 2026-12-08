@@ -248,13 +248,15 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-200 Open Roles
+198 Open Roles
 ROLE
 Product Manager, Intelligence
 FOCUS
 Intelligence
 LOCATION
 New York
+|
+Stamford
 ROLE
 International Trade Support Analyst
 FOCUS
@@ -268,7 +270,7 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
-Point72 Academy Analyst Program for Experienced Professionals — Greater China
+Point72 Academy Analyst Program for Experienced Professionals - Greater China
 FOCUS
 Point72 Academy
 LOCATION
@@ -824,12 +826,6 @@ Information Security
 LOCATION
 Bengaluru, India
 ROLE
-Enterprise Applications Engineering Lead
-FOCUS
-Software & System Engineering
-LOCATION
-New York
-ROLE
 Technical Business Analyst
 FOCUS
 Trading Research
@@ -996,11 +992,11 @@ IT Support
 LOCATION
 New York
 ROLE
-Security Automation Lead
+Global Technology Services Engineer
 FOCUS
-Information Security
+IT Support
 LOCATION
-New York
+London
 ROLE
 Software Engineer, Risk Technology
 FOCUS
@@ -1073,18 +1069,6 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
-ROLE
-Point72 Academy 2026 Investment Analyst Program for Experienced Professionals-US
-FOCUS
-Point72 Academy
-LOCATION
-New York
-|
-San Francisco
-|
-Chicago
-|
-West Palm Beach / Miami
 ROLE
 SDLC Engineer
 FOCUS

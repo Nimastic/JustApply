@@ -25,9 +25,10 @@ Architecture
 GTM
 Operations
 ASIC
+Inference
 Finance
 Other
-Architecture
+Inference
 Inference Software Engineer
 Platform
 Electrical Engineer, Hardware Systems

@@ -133,6 +133,7 @@ Foster City, CA
 San Diego, CA
 Seattle, WA
 Boston, MA
+Atlanta, GA
 Hayward, CA
 Houston, TX
 San Francisco, CA
@@ -141,8 +142,6 @@ Tel Aviv, IL
 Scottsdale, AZ
 Banbury, UK
 Dallas, TX
-Phoenix, AZ
-Atlanta, GA
 clear
 filter by
 Work type

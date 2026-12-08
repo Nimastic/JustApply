@@ -67,9 +67,9 @@ Full Time
 500+ jobs
 Part Time
 (
-6
+7
 )
-6 jobs
+7 jobs
 Skip to job results
 JOB CATEGORY
 (11 shown)
@@ -81,20 +81,20 @@ Software Development
 500+ jobs
 Systems, Quality, & Security Engineering
 (
-31
+33
 )
-31 jobs
+33 jobs
 Operations, IT, & Support Engineering
 (
-18
+17
 )
-18 jobs
-Administrative Support
-(
-7
-)
-7 jobs
+17 jobs
 Hardware Development
+(
+8
+)
+8 jobs
+Administrative Support
 (
 7
 )
@@ -112,59 +112,54 @@ United States
 500+ jobs
 India
 (
-258
+263
 )
-258 jobs
+263 jobs
 Canada
 (
-99
+98
 )
-99 jobs
+98 jobs
 Israel
+(
+46
+)
+46 jobs
+Ireland
 (
 45
 )
 45 jobs
-Ireland
-(
-44
-)
-44 jobs
 United Kingdom
 (
-23
+25
 )
-23 jobs
+25 jobs
 Brazil
 (
-21
+20
 )
-21 jobs
+20 jobs
 Australia
 (
-13
+11
 )
-13 jobs
+11 jobs
 Germany
 (
 11
 )
 11 jobs
-Mexico
-(
-10
-)
-10 jobs
 South Africa
 (
 10
 )
 10 jobs
-Romania
+Mexico
 (
-8
+9
 )
-8 jobs
+9 jobs
 China
 (
 7
@@ -175,26 +170,31 @@ France
 7
 )
 7 jobs
-Luxembourg
+Romania
 (
-6
+7
 )
-6 jobs
+7 jobs
 Switzerland
 (
 5
 )
 5 jobs
-Spain
+Luxembourg
 (
-4
+5
 )
-4 jobs
+5 jobs
 Japan
 (
 4
 )
 4 jobs
+Spain
+(
+3
+)
+3 jobs
 Italy
 (
 3
@@ -242,19 +242,19 @@ Washington
 500+ jobs
 California
 (
-305
+314
 )
-305 jobs
+314 jobs
 Karnataka
 (
-163
+166
 )
-163 jobs
+166 jobs
 Virginia
 (
-147
+149
 )
-147 jobs
+149 jobs
 Texas
 (
 133
@@ -267,14 +267,14 @@ New York
 106 jobs
 Massachusetts
 (
-86
+89
 )
-86 jobs
+89 jobs
 Telangana
 (
-78
+81
 )
-78 jobs
+81 jobs
 British Columbia
 (
 60
@@ -287,29 +287,29 @@ Colorado
 46 jobs
 Ontario
 (
-39
+38
 )
-39 jobs
+38 jobs
 Tel Aviv
 (
-31
+32
 )
-31 jobs
+32 jobs
 Haifa
 (
 21
 )
 21 jobs
-Sao Paulo
-(
-20
-)
-20 jobs
 Tamil Nadu
 (
 20
 )
 20 jobs
+Sao Paulo
+(
+19
+)
+19 jobs
 New Jersey
 (
 16
@@ -317,15 +317,10 @@ New Jersey
 16 jobs
 Minnesota
 (
-13
+15
 )
-13 jobs
+15 jobs
 Haryana
-(
-11
-)
-11 jobs
-New South Wales
 (
 11
 )
@@ -340,6 +335,11 @@ Western Cape
 10
 )
 10 jobs
+New South Wales
+(
+9
+)
+9 jobs
 Oregon
 (
 9
@@ -360,11 +360,6 @@ Arizona
 6
 )
 6 jobs
-Mexico City
-(
-6
-)
-6 jobs
 Michigan
 (
 6
@@ -375,6 +370,11 @@ Minas Gerais
 6
 )
 6 jobs
+Mexico City
+(
+5
+)
+5 jobs
 North Carolina
 (
 5
@@ -385,11 +385,6 @@ Wisconsin
 5
 )
 5 jobs
-Community of Madrid
-(
-4
-)
-4 jobs
 Georgia
 (
 4
@@ -420,6 +415,11 @@ Zurich
 4
 )
 4 jobs
+Community of Madrid
+(
+3
+)
+3 jobs
 Ile-de-France
 (
 3
@@ -527,24 +527,24 @@ Seattle
 500+ jobs
 Redmond
 (
-215
+212
 )
-215 jobs
+212 jobs
 Bengaluru
 (
-163
+166
 )
-163 jobs
+166 jobs
 Bellevue
 (
-121
+126
 )
-121 jobs
+126 jobs
 Austin
 (
-117
+118
 )
-117 jobs
+118 jobs
 New York
 (
 106
@@ -552,29 +552,29 @@ New York
 106 jobs
 Arlington
 (
-96
+95
 )
-96 jobs
+95 jobs
 Cupertino
+(
+82
+)
+82 jobs
+Hyderabad
 (
 81
 )
 81 jobs
-Hyderabad
-(
-78
-)
-78 jobs
 Santa Clara
 (
-77
+80
 )
-77 jobs
+80 jobs
 Herndon
 (
-68
+71
 )
-68 jobs
+71 jobs
 Vancouver
 (
 60
@@ -582,49 +582,49 @@ Vancouver
 60 jobs
 Sunnyvale
 (
-53
+56
 )
-53 jobs
+56 jobs
 Dublin
 (
-44
+45
 )
-44 jobs
-Denver
+45 jobs
+Boston
 (
 41
 )
 41 jobs
-Boston
+Denver
 (
-39
+40
 )
-39 jobs
+40 jobs
 Toronto
 (
-39
+38
 )
-39 jobs
+38 jobs
 North Reading
 (
-33
+32
 )
-33 jobs
+32 jobs
 Tel Aviv-Yafo
 (
-31
+32
 )
-31 jobs
+32 jobs
 San Diego
 (
-25
+26
 )
-25 jobs
+26 jobs
 Westborough
 (
-23
+24
 )
-23 jobs
+24 jobs
 Haifa
 (
 21
@@ -647,25 +647,25 @@ Chennai
 20 jobs
 San Francisco
 (
-20
+19
 )
-20 jobs
+19 jobs
 Sao Paulo
 (
-20
+19
 )
-20 jobs
+19 jobs
 London
 (
-16
+17
 )
-16 jobs
-Dallas
-(
-14
-)
-14 jobs
+17 jobs
 Minneapolis
+(
+15
+)
+15 jobs
+Dallas
 (
 13
 )
@@ -685,11 +685,6 @@ Newark
 11
 )
 11 jobs
-Sydney
-(
-11
-)
-11 jobs
 Cape Town
 (
 10
@@ -705,7 +700,22 @@ El Segundo
 10
 )
 10 jobs
+Cambridge
+(
+9
+)
+9 jobs
+Palo Alto
+(
+9
+)
+9 jobs
 Portland
+(
+9
+)
+9 jobs
+Sydney
 (
 9
 )
@@ -716,11 +726,6 @@ Berlin
 )
 8 jobs
 Brooklyn
-(
-8
-)
-8 jobs
-Cambridge
 (
 8
 )
@@ -740,17 +745,7 @@ Nashville
 8
 )
 8 jobs
-Palo Alto
-(
-8
-)
-8 jobs
 Astoria
-(
-7
-)
-7 jobs
-Iasi
 (
 7
 )
@@ -760,17 +755,17 @@ Belo Horizonte
 6
 )
 6 jobs
+Boulder
+(
+6
+)
+6 jobs
 Detroit
 (
 6
 )
 6 jobs
-Luxembourg
-(
-6
-)
-6 jobs
-Mexico City
+Iasi
 (
 6
 )
@@ -780,17 +775,22 @@ Tempe
 6
 )
 6 jobs
-Boulder
-(
-5
-)
-5 jobs
 Jersey City
 (
 5
 )
 5 jobs
+Luxembourg
+(
+5
+)
+5 jobs
 Madison
+(
+5
+)
+5 jobs
+Mexico City
 (
 5
 )
@@ -816,11 +816,6 @@ Bordeaux
 )
 4 jobs
 Edinburgh
-(
-4
-)
-4 jobs
-Madrid
 (
 4
 )
@@ -865,7 +860,17 @@ Hawthorne
 3
 )
 3 jobs
+Madrid
+(
+3
+)
+3 jobs
 Pasadena
+(
+3
+)
+3 jobs
+San Luis Obispo
 (
 3
 )
@@ -931,11 +936,6 @@ Munich
 )
 2 jobs
 San Jose
-(
-2
-)
-2 jobs
-San Luis Obispo
 (
 2
 )
@@ -1066,19 +1066,19 @@ Alexa and Amazon Devices
 325 jobs
 Amazon Security
 (
-88
+93
 )
-88 jobs
+93 jobs
 Amazon Ads
 (
-79
+78
 )
-79 jobs
+78 jobs
 eCommerce Foundation
 (
-67
+66
 )
-67 jobs
+66 jobs
 more
 Skip to job results
 ROLE TYPE
@@ -1091,9 +1091,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-60
+62
 )
-60 jobs
+62 jobs
 Skip to job results
 CATEGORY
 (3 shown)
@@ -1126,7 +1126,7 @@ Bengaluru, KA, IND
 |
 Job ID: 10617966
 Posted December  4, 2026
-(Updated 6 days ago)
+(Updated 7 days ago)
 Basic qualifications:
 5+ years of non-internship professional software development experience
 5+ years of programming with at least one software programming language experience
@@ -1152,7 +1152,7 @@ San Francisco, CA, USA
 |
 Job ID: 10573768
 Posted October  8, 2026
-(Updated about 2 months ago)
+(Updated 2 months ago)
 Basic qualifications:
 Experience conveying complex technical concepts to both technical and business audiences
 Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences
@@ -1162,12 +1162,22 @@ Enthusiasm for AI driven engineering practices and a continuous desire to optimi
 ...Read more
 Principal Software Engineer
 Locations
+Seattle, WA, USA
++2 other locations
+|
+Job ID: 10583518
+Posted October 19, 2026
+(Updated about 2 months ago)
+12+ years of non-internship professional software development experience 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience as a mentor, tech lead or leading an engineering team 12+ years of programming with at least one software programming language experience
+...Read more
+Principal Software Engineer
+Locations
 Tel Aviv, ISR
 +1 other locations
 |
 Job ID: 10586201
 Posted October 22, 2026
-(Updated about 1 month ago)
+(Updated about 2 months ago)
 Basic qualifications:
 B.Sc. in Electrical Engineering (advanced degree preferred)
 15+ years of hands-on analog/mixed-signal design experience in advanced CMOS nodes (7nm and below)
@@ -1177,6 +1187,7 @@ Track record of successful tapeouts and silicon bring-up in volume production
 Experience with design methodologies for IP portability and reuse across multiple process nodes
 Strong understanding of semiconductor physics, device modelling, and process technology
 ...Read more
+5
 Principal Software Engineer
 Locations
 Berlin, BE, DEU
@@ -1194,24 +1205,13 @@ Experience leading development life cycle process and best practices
 Experience with Agile Management (SCRUM, RUP, XP), OO Modeling, working on internet, UNIX, Middleware, and database related projects
 Experience mentoring/training the engineering community on complex technical issues
 ...Read more
-5
-Principal Software Engineer
-Locations
-Seattle, WA, USA
-+2 other locations
-|
-Job ID: 10583518
-Posted October 19, 2026
-(Updated about 1 month ago)
-12+ years of non-internship professional software development experience 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience Experience as a mentor, tech lead or leading an engineering team 12+ years of programming with at least one software programming language experience
-...Read more
 Robotics Software Engineer, Velocity
 Locations
 Westborough, MA, USA
 |
 Job ID: 10620583
 Posted December  3, 2026
-(Updated 3 days ago)
+(Updated 4 days ago)
 Basic qualifications:
 4+ years of non-internship professional software development experience
 4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
@@ -1227,7 +1227,7 @@ San Francisco, CA, USA
 |
 Job ID: 10608848
 Posted November 18, 2026
-(Updated 19 days ago)
+(Updated 20 days ago)
 Basic qualifications:
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
@@ -1237,39 +1237,38 @@ Prior experience building consumer-facing products at scale
 Proficient coding skills in modern languages and frameworks such as Go, React, Kotlin, Swift, Objective-C etc
 Proven ability with thinking though and delivering quality user experiences.
 ...Read more
+Embedded Software Engineer, Ring
+Locations
+Cambridge, GBR
+|
+Job ID: 10572329
+Posted October  7, 2026
+(Updated 3 days ago)
+Basic qualifications:
+Experience programming with at least one modern language such as Java, C++, or C# including object-oriented design
+Experience contributing to the architecture and design (architecture, design patterns, reliability and scaling) of new and current systems
+Experience in professional, non-internship software development
+Experience in embedded development in C/C++
+...Read more
 Embedded Software Engineer, Graviton
 Locations
 Tel Aviv, ISR
 |
 Job ID: 10599728
 Posted November  9, 2026
-(Updated 28 days ago)
+(Updated 29 days ago)
 Basic qualifications:
 Bachelor's degree in computer science, electrical engineering, or related field
 Experience in embedded development in C/C++, or experience writing low level drivers
 Knowledge and good understanding of HW, SW and the entire System view
 2+ years of embedded firmware development experience
 ...Read more
-Embedded Software Engineer, Graviton
-Locations
-Tel Aviv, ISR
-|
-Job ID: 10570339
-Posted October  6, 2026
-(Updated about 1 month ago)
-Basic qualifications:
-Bachelor's degree in computer science, electrical engineering, or related field
-5+ years of software development experience
-Experience in embedded development in C/C++, or experience writing low level drivers
-4+ years of embedded firmware development experience
-Knowledge and good understanding of HW, SW and the entire System view
-...Read more
 10
 1
 2
 3
 ...
-211
+213
 Load more jobs
 Filter by
 Reset
@@ -1297,9 +1296,9 @@ Full Time
 500+ jobs
 Part Time
 (
-6
+7
 )
-6 jobs
+7 jobs
 Skip to job results
 JOB CATEGORY
 (11 shown)
@@ -1311,20 +1310,20 @@ Software Development
 500+ jobs
 Systems, Quality, & Security Engineering
 (
-31
+33
 )
-31 jobs
+33 jobs
 Operations, IT, & Support Engineering
 (
-18
+17
 )
-18 jobs
-Administrative Support
-(
-7
-)
-7 jobs
+17 jobs
 Hardware Development
+(
+8
+)
+8 jobs
+Administrative Support
 (
 7
 )
@@ -1342,59 +1341,54 @@ United States
 500+ jobs
 India
 (
-258
+263
 )
-258 jobs
+263 jobs
 Canada
 (
-99
+98
 )
-99 jobs
+98 jobs
 Israel
+(
+46
+)
+46 jobs
+Ireland
 (
 45
 )
 45 jobs
-Ireland
-(
-44
-)
-44 jobs
 United Kingdom
 (
-23
+25
 )
-23 jobs
+25 jobs
 Brazil
 (
-21
+20
 )
-21 jobs
+20 jobs
 Australia
 (
-13
+11
 )
-13 jobs
+11 jobs
 Germany
 (
 11
 )
 11 jobs
-Mexico
-(
-10
-)
-10 jobs
 South Africa
 (
 10
 )
 10 jobs
-Romania
+Mexico
 (
-8
+9
 )
-8 jobs
+9 jobs
 China
 (
 7
@@ -1405,26 +1399,31 @@ France
 7
 )
 7 jobs
-Luxembourg
+Romania
 (
-6
+7
 )
-6 jobs
+7 jobs
 Switzerland
 (
 5
 )
 5 jobs
-Spain
+Luxembourg
 (
-4
+5
 )
-4 jobs
+5 jobs
 Japan
 (
 4
 )
 4 jobs
+Spain
+(
+3
+)
+3 jobs
 Italy
 (
 3
@@ -1472,19 +1471,19 @@ Washington
 500+ jobs
 California
 (
-305
+314
 )
-305 jobs
+314 jobs
 Karnataka
 (
-163
+166
 )
-163 jobs
+166 jobs
 Virginia
 (
-147
+149
 )
-147 jobs
+149 jobs
 Texas
 (
 133
@@ -1497,14 +1496,14 @@ New York
 106 jobs
 Massachusetts
 (
-86
+89
 )
-86 jobs
+89 jobs
 Telangana
 (
-78
+81
 )
-78 jobs
+81 jobs
 British Columbia
 (
 60
@@ -1517,29 +1516,29 @@ Colorado
 46 jobs
 Ontario
 (
-39
+38
 )
-39 jobs
+38 jobs
 Tel Aviv
 (
-31
+32
 )
-31 jobs
+32 jobs
 Haifa
 (
 21
 )
 21 jobs
-Sao Paulo
-(
-20
-)
-20 jobs
 Tamil Nadu
 (
 20
 )
 20 jobs
+Sao Paulo
+(
+19
+)
+19 jobs
 New Jersey
 (
 16
@@ -1547,15 +1546,10 @@ New Jersey
 16 jobs
 Minnesota
 (
-13
+15
 )
-13 jobs
+15 jobs
 Haryana
-(
-11
-)
-11 jobs
-New South Wales
 (
 11
 )
@@ -1570,6 +1564,11 @@ Western Cape
 10
 )
 10 jobs
+New South Wales
+(
+9
+)
+9 jobs
 Oregon
 (
 9
@@ -1590,11 +1589,6 @@ Arizona
 6
 )
 6 jobs
-Mexico City
-(
-6
-)
-6 jobs
 Michigan
 (
 6
@@ -1605,6 +1599,11 @@ Minas Gerais
 6
 )
 6 jobs
+Mexico City
+(
+5
+)
+5 jobs
 North Carolina
 (
 5
@@ -1615,11 +1614,6 @@ Wisconsin
 5
 )
 5 jobs
-Community of Madrid
-(
-4
-)
-4 jobs
 Georgia
 (
 4
@@ -1650,6 +1644,11 @@ Zurich
 4
 )
 4 jobs
+Community of Madrid
+(
+3
+)
+3 jobs
 Ile-de-France
 (
 3
@@ -1757,24 +1756,24 @@ Seattle
 500+ jobs
 Redmond
 (
-215
+212
 )
-215 jobs
+212 jobs
 Bengaluru
 (
-163
+166
 )
-163 jobs
+166 jobs
 Bellevue
 (
-121
+126
 )
-121 jobs
+126 jobs
 Austin
 (
-117
+118
 )
-117 jobs
+118 jobs
 New York
 (
 106
@@ -1782,29 +1781,29 @@ New York
 106 jobs
 Arlington
 (
-96
+95
 )
-96 jobs
+95 jobs
 Cupertino
+(
+82
+)
+82 jobs
+Hyderabad
 (
 81
 )
 81 jobs
-Hyderabad
-(
-78
-)
-78 jobs
 Santa Clara
 (
-77
+80
 )
-77 jobs
+80 jobs
 Herndon
 (
-68
+71
 )
-68 jobs
+71 jobs
 Vancouver
 (
 60
@@ -1812,49 +1811,49 @@ Vancouver
 60 jobs
 Sunnyvale
 (
-53
+56
 )
-53 jobs
+56 jobs
 Dublin
 (
-44
+45
 )
-44 jobs
-Denver
+45 jobs
+Boston
 (
 41
 )
 41 jobs
-Boston
+Denver
 (
-39
+40
 )
-39 jobs
+40 jobs
 Toronto
 (
-39
+38
 )
-39 jobs
+38 jobs
 North Reading
 (
-33
+32
 )
-33 jobs
+32 jobs
 Tel Aviv-Yafo
 (
-31
+32
 )
-31 jobs
+32 jobs
 San Diego
 (
-25
+26
 )
-25 jobs
+26 jobs
 Westborough
 (
-23
+24
 )
-23 jobs
+24 jobs
 Haifa
 (
 21
@@ -1877,25 +1876,25 @@ Chennai
 20 jobs
 San Francisco
 (
-20
+19
 )
-20 jobs
+19 jobs
 Sao Paulo
 (
-20
+19
 )
-20 jobs
+19 jobs
 London
 (
-16
+17
 )
-16 jobs
-Dallas
-(
-14
-)
-14 jobs
+17 jobs
 Minneapolis
+(
+15
+)
+15 jobs
+Dallas
 (
 13
 )
@@ -1915,11 +1914,6 @@ Newark
 11
 )
 11 jobs
-Sydney
-(
-11
-)
-11 jobs
 Cape Town
 (
 10
@@ -1935,7 +1929,22 @@ El Segundo
 10
 )
 10 jobs
+Cambridge
+(
+9
+)
+9 jobs
+Palo Alto
+(
+9
+)
+9 jobs
 Portland
+(
+9
+)
+9 jobs
+Sydney
 (
 9
 )
@@ -1946,11 +1955,6 @@ Berlin
 )
 8 jobs
 Brooklyn
-(
-8
-)
-8 jobs
-Cambridge
 (
 8
 )
@@ -1970,17 +1974,7 @@ Nashville
 8
 )
 8 jobs
-Palo Alto
-(
-8
-)
-8 jobs
 Astoria
-(
-7
-)
-7 jobs
-Iasi
 (
 7
 )
@@ -1990,17 +1984,17 @@ Belo Horizonte
 6
 )
 6 jobs
+Boulder
+(
+6
+)
+6 jobs
 Detroit
 (
 6
 )
 6 jobs
-Luxembourg
-(
-6
-)
-6 jobs
-Mexico City
+Iasi
 (
 6
 )
@@ -2010,17 +2004,22 @@ Tempe
 6
 )
 6 jobs
-Boulder
-(
-5
-)
-5 jobs
 Jersey City
 (
 5
 )
 5 jobs
+Luxembourg
+(
+5
+)
+5 jobs
 Madison
+(
+5
+)
+5 jobs
+Mexico City
 (
 5
 )
@@ -2046,11 +2045,6 @@ Bordeaux
 )
 4 jobs
 Edinburgh
-(
-4
-)
-4 jobs
-Madrid
 (
 4
 )
@@ -2095,7 +2089,17 @@ Hawthorne
 3
 )
 3 jobs
+Madrid
+(
+3
+)
+3 jobs
 Pasadena
+(
+3
+)
+3 jobs
+San Luis Obispo
 (
 3
 )
@@ -2161,11 +2165,6 @@ Munich
 )
 2 jobs
 San Jose
-(
-2
-)
-2 jobs
-San Luis Obispo
 (
 2
 )
@@ -2296,19 +2295,19 @@ Alexa and Amazon Devices
 325 jobs
 Amazon Security
 (
-88
+93
 )
-88 jobs
+93 jobs
 Amazon Ads
 (
-79
+78
 )
-79 jobs
+78 jobs
 eCommerce Foundation
 (
-67
+66
 )
-67 jobs
+66 jobs
 more
 Skip to job results
 ROLE TYPE
@@ -2321,9 +2320,9 @@ Individual Contributor
 500+ jobs
 People Manager
 (
-60
+62
 )
-60 jobs
+62 jobs
 Skip to job results
 CATEGORY
 (3 shown)

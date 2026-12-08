@@ -44,55 +44,55 @@ Latest roles
 Role
 Team and location
 Date posted
-Senior Customer Engineer - Named, France
+Manager, Customer Engineer, Japan
 (opens in a new tab)
 Sales
 ·
 ,
-Paris, France
+Tokyo, Japan
 today
-Date posted: December 7, 2026
-Manager, Customer Engineering (China)
+Date posted: December 8, 2026
+Director, Growth Sales (AI & Digital Natives)
 (opens in a new tab)
-Information Technology · Sales
+Sales
 ·
 ,
-Beijing, China
+New York, NY
+today
+Date posted: December 8, 2026
+Cloudforce One REACT Analyst
+(opens in a new tab)
+Security
+·
+,
+Austin, TX · Washington DC, US
 yesterday
-Date posted: December 6, 2026
-Senior Network Engineer
-(opens in a new tab)
-Engineering · Infrastructure
-·
-,
-Sydney, Australia
-2 days ago
-Date posted: December 5, 2026
-Senior Growth Marketing Manager
-(opens in a new tab)
-Sales · Strategy
-·
-,
-Austin, US · New York, US · San Francisco, US
-3 days ago
-Date posted: December 4, 2026
-Senior Enterprise Account Executive - Brazil
+Date posted: December 7, 2026
+Senior Customer Engineer, Enterprise - North Central
 (opens in a new tab)
 Sales
 ·
 ,
-Austin, US · Miami, US
-3 days ago
-Date posted: December 4, 2026
-Senior Customer Engineer, Denver/Las Vegas/Utah
+Kansas · Nebraska · North Dakota · South Dakota · Wisconsin
+yesterday
+Date posted: December 7, 2026
+Security Research Analyst, WAF Managed Rules
+(opens in a new tab)
+Engineering
+·
+,
+Austin, TX · Lisbon, Portugal · London, UK · New York, NY · San Francisco, CA
+yesterday
+Date posted: December 7, 2026
+Senior Manager, Solutions Architecture
 (opens in a new tab)
 Sales
 ·
 ,
-Denver, CO · Las Vegas, NV · Salt Lake City, UT
-3 days ago
-Date posted: December 4, 2026
-See all 540 roles
+Austin, TX · New York, NY · San Francisco, CA
+yesterday
+Date posted: December 7, 2026
+See all 538 roles
 Cloudflare Capabilities
 The behaviors we value and reference when measuring success, giving feedback, and rewarding performance. They serve as the building blocks of an inclusive company culture.
 Be curious to learn and grow
