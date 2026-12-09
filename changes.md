@@ -1,220 +1,220 @@
 # Latest role check
 
-## 2026-12-08 14:29:43
-
-<b>Akuna Capital</b>
-+ Trade Support Engineer
-<a href="https://akunacapital.com/careers/">open the board</a>
+## 2026-12-09 16:37:58
 
 <b>BlackRock</b>
-closed: Data Platform Architect, Architecture – Aladdin Data
-closed: Software Engineering
++ Associate - Analytics Engineer, Workplace Data &amp; Insights
++ Software Engineering
 <a href="https://careers.blackrock.com/">open the board</a>
 
 <b>WorldQuant</b>
-+ AI Engineer
++ Software Engineer (Data &amp; AI)
 <a href="https://www.worldquant.com/career-listing/">open the board</a>
 
 <b>Point72</b>
-+ Global Technology Services Engineer
-closed: Enterprise Applications Engineering Lead
++ System Engineer, Production Support
+closed: IT Operations Engineer, Data Center
+closed: Linux Support Engineer
+closed: Treasury Application Support Engineer
 <a href="https://careers.point72.com/">open the board</a>
 
-<b>Flow Traders</b>
-closed: Experienced Quantitative Researcher
-<a href="https://www.flowtraders.com/careers/job-search/">open the board</a>
-
 <b>Qube RT</b>
-closed: AI Solutions Engineer
-closed: Application Support Engineer – Vendor Service
-closed: AV Engineer
-closed: AWS Cloud Infrastructure and Compute Architect
-closed: AWS Cloud Network Engineer
-closed: 123 more
++ AI Developer
++ AI Solutions Engineer
++ Application Support Engineer – Vendor Service
++ AV Engineer
++ AWS Cloud Infrastructure and Compute Architect
++ AWS Cloud Network Engineer
++ C++ Developer (Market Execution)
++ Cloud Engineer
++ Cloud Engineer – AWS Specialist
++ Compute Operations Engineer
++ Corvil Engineer
++ C++ Software Engineer - Core Trading Technology
++ 118 more
 <a href="https://www.qube-rt.com/careers/">open the board</a>
 
 <b>G-Research</b>
-closed: Network Engineer
+closed: Linux Platform Engineer
+closed: Platform Engineer
+closed: Platform Engineering Manager
+closed: Kubernetes Platform Engineer
 <a href="https://www.gresearch.com/vacancies/">open the board</a>
 
+<b>Bridgewater</b>
+closed: Creative Designer
+<a href="https://www.bridgewater.com/working-at-bridgewater/job-openings">open the board</a>
+
+<b>Amazon</b>
++ Operations, IT, and Support Engineering
++ Software Development
++ Engineering Operations Technician
++ Save job Engineering Operations Technician
++ Tech Ops Engineering Manager, Global Field Ops
++ Save job Tech Ops Engineering Manager, Global Field Ops
++ Experience in engineering work, managing large-scale services
++ Mechanical Design Engineer, Data Centre Engineering
++ Save job Mechanical Design Engineer, Data Centre Engineering
+<a href="https://www.amazon.jobs/">open the board</a>
+
 <b>Cloudflare</b>
-+ Manager, Customer Engineer, Japan
-+ Senior Customer Engineer, Enterprise - North Central
-closed: Senior Customer Engineer - Named, France
-closed: Manager, Customer Engineering (China)
-closed: Senior Network Engineer
-closed: Engineering · Infrastructure
-closed: Senior Customer Engineer, Denver/Las Vegas/Utah
++ Senior Engineering Manager, Tagging &amp; Web Performance Measurement
++ Senior Systems Engineer, Zaraz and Tagging
+closed: Manager, Customer Engineer, Japan
+closed: Senior Customer Engineer, Enterprise - North Central
 <a href="https://www.cloudflare.com/careers/">open the board</a>
 
-<b>NVIDIA</b>
-+ Vera Rubin Platform
-+ Infrastructure for scalable AI reasoning
-+ Universal data center platform for enterprise AI and industrial AI
-closed: Scalable data center infrastructure for high-performance AI
-<a href="https://www.nvidia.com/en-us/about-nvidia/careers/">open the board</a>
+<b>Palantir</b>
++ Endpoint Systems Engineer
+<a href="https://jobs.lever.co/palantir">open the board</a>
 
 <b>Airwallex</b>
-+ Staff Backend Engineer, Agentic AI
-+ Staff Software Engineer, Growth
-+ Senior Data Engineer (San Francisco)
-+ Data Platform Principal Architect, Seattle/San Francisco
-+ Staff Data Scientist, Algorithm (Payments Fraud &amp; Optimization)
-closed: Senior Data Scientist, Analytics (Lending)
-closed: Product Director, Financial Markets (FX) &amp; Financial Platform
-closed: Product Design Lead, Developer Platform
-closed: Staff Product Security Engineer
++ Staff Corporate Security Engineer
++ Engineering Lead, Lending
++ Head of Engineering, Payments Platform
+closed: Staff Backend Engineer, Agentic AI
+closed: Staff Software Engineer, Growth
+closed: Senior Data Engineer (San Francisco)
+closed: Data Platform Principal Architect, Seattle/San Francisco
+closed: Staff Data Scientist, Algorithm (Payments Fraud &amp; Optimization)
 <a href="https://careers.airwallex.com/">open the board</a>
 
 <b>Anthropic</b>
-+ Product Engineer, Finetuning
-+ Research Engineer, RL Scaling Science
-+ Research Engineer, Visual Safety
-closed: Research Scientist, Discovery (Engineering &amp; Applied Sciences)
++ Data Infra Engineer, Pretraining
++ Research Engineer / Scientist, Pretraining
++ Research Engineer / Scientist,  Pretraining Alignment
+closed: Pre-training Data Infrastructure Engineer
+closed: Research Engineer, Chip Design RL
+closed: Research Engineer / Scientist, Pre-training
+closed: Research Engineer, Visual Safety
 <a href="https://job-boards.greenhouse.io/anthropic">open the board</a>
 
 <b>OpenAI</b>
-+ Forward Deployed Engineering (44)
-+ Stockholm, Sweden (3)
-+ Full-Stack Staff Software Engineer, Consumer Monetization
-+ Mobile Full-Stack Staff Software Engineer, Consumer Monetization
-+ Staff Backend Software Engineer, Financial Engineering
-+ Staff Software Engineer, Payments &amp; Billing, Consumer Monetization
-+ Controls Engineer, Power Generation &amp; Microgrid
-+ Manufacturing Optical Engineer
-+ Engineering Leader, Agent Kernel
-closed: Forward Deployed Engineering (43)
-closed: Stockholm, Sweden (4)
-closed: Full Stack Staff &amp; Software Engineer, Consumer Monetization
-closed: Mobile / Full Stack Staff &amp; Software Engineer, Consumer Monetization
-closed: Staff &amp; Software Engineer, Payments &amp; Billing, Consumer Monetization
-closed: 5 more
++ Staff Software Engineer, Identity
+closed: Full Stack Software Engineer, Codex
+closed: Senior Staff Software Engineer, Identity
+closed: Applied AI Engineer, Codex
+closed: Applied AI Engineer, Codex | Tokyo
+closed: Manager, Applied AI Engineering (Codex)
+closed: 2 more
 <a href="https://jobs.ashbyhq.com/openai">open the board</a>
 
+<b>Figma</b>
++ Marketing Engineer, GTM
+<a href="https://www.figma.com/careers/">open the board</a>
+
+<b>Scale AI</b>
++ Site Reliability Engineer, AI Systems
++ Site Reliability Engineer, Infrastructure &amp; Security
+closed: Senior Software Engineer, AI Operations, GPS
+<a href="https://scale.com/careers">open the board</a>
+
 <b>Figure AI</b>
-closed: Helix AI Engineer, Android
++ Senior PCBA Reliability Engineer
+closed: PCBA Reliability Engineer - All Levels
 <a href="https://www.figure.ai/careers">open the board</a>
 
 <b>1X</b>
-+ Facilities Electrical Engineer
-+ Facilities Mechanical Engineer
-+ Supplier Development Engineer- PCBA and Electrical Components
-+ Supplier Development Engineer- Structures
-closed: Senior Harness Manufacturing Engineer
++ Senior Manufacturing Electrical Engineer - Hands
++ Senior Manufacturing Electrical Engineer - Joints &amp; Body
++ Senior Manufacturing Engineer - Battery
++ Senior Manufacturing Engineer - Hands
+closed: Senior Manufacturing Electrical Engineer, Hands
+closed: Senior Manufacturing Electrical Engineer, Joints &amp; Body
+closed: Senior Manufacturing Engineer, Battery
+closed: Senior Manufacturing Engineer, Hands
 <a href="https://www.1x.tech/careers">open the board</a>
 
+<b>Agility Robotics</b>
+closed: Senior Mechanical Engineer
+closed: Apply for Senior Mechanical Engineer in Hardware, Hybrid- Fremont, CA
+closed: Principal People Business Partner, Software
+closed: Apply for Principal People Business Partner, Software in Human Resources , Remote
+<a href="https://www.agilityrobotics.com/careers">open the board</a>
+
+<b>Boston Dynamics</b>
++ Senior Research Scientist, Reinforcement Learning - Atlas
++ Senior SQA Engineer
+closed: Senior Staff Manufacturing Engineer
+<a href="https://bostondynamics.com/careers">open the board</a>
+
 <b>Applied Intuition</b>
-+ Engineering Manager, Applied Collaborative Autonomy
-closed: Autonomy Integration Engineer, Tech Lead
-closed: Software Engineer - Motion Planning (Fallback Stack)
-closed: Sensing Engineer
++ Head of Platform
++ Network Security Engineer
++ Engineering Technician Manager, Build
+closed: Software Engineer - Defense Tooling
+closed: Software Engineer - Multi-Agent UAV Autonomy (Defense)
+closed: System Engineer
+closed: System Validation Engineer - Autonomous Driving
+closed: Electrical Integration Engineer
+closed: 4 more
 <a href="https://appliedintuition.com/careers">open the board</a>
 
-<b>Nuro</b>
-closed: Machine Learning Infrastructure
-closed: Senior Software Engineer, ML Infrastructure
-closed: Senior Software Engineer, ML Infrastructure Platform
-closed: Senior/Staff Software Engineer, ML Inference Platform
-closed: Senior/Staff Software Engineer, ML Infrastructure, Optimization
-closed: 4 more
-<a href="https://www.nuro.ai/careers">open the board</a>
-
 <b>Kodiak</b>
-+ Use AI to learn about Kodiak or practice telling your own stories. Just don’t walk in with AI-scripted answers.
-+ Engineering - AI &amp; Machine Learning
-+ Engineering - Autonomy Safety
-+ Engineering - Controls
-+ Engineering - Electrical
-+ Engineering - Embedded
-+ Engineering - Infrastructure
-+ Engineering - Integration
-+ Engineering - Manufacturing
-+ Engineering - Mapping &amp; Localization
-+ Engineering - Mechanical
-+ Engineering - Motion Planning
-+ 4 more
-closed: – Angela Rosas, Software Quality Triage Specialist
+closed: Senior Autonomy Software Engineer, Calibration
 <a href="https://kodiak.ai/careers">open the board</a>
 
-<b>Verkada</b>
-+ Senior Solutions Engineering Recruiter
-+ Senior Embedded Engineer - Command Connector
-+ Senior Software Engineer - Command Connector
-closed: Associate Solutions Engineering Program Manager
-<a href="https://www.verkada.com/careers/">open the board</a>
+<b>Intrinsic</b>
+closed: Software Engineer, Data &amp; Cloud Infrastructure
+<a href="https://www.intrinsic.ai/careers">open the board</a>
+
+<b>Gecko Robotics</b>
+closed: Quality Engineer, Hardware
+closed: Solutions Engineer | Power
+<a href="https://www.geckorobotics.com/careers">open the board</a>
 
 <b>Modular</b>
-+ Forward Deployed Engineering
-+ Inference Optimization Engineer
-closed: Developer Relations
+closed: Staff Mojo Compiler Engineer
+closed: Engineering Principal, Hardware Bringup
 <a href="https://www.modular.com/careers">open the board</a>
 
-<b>Cerebras</b>
-+ Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil &gt;&gt;
-+ Sr. Network Development Engineer
-closed: Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference &gt;&gt;
-closed: Sr. Data Center Network Development Engineer
-<a href="https://www.cerebras.ai/open-positions">open the board</a>
-
-<b>Tenstorrent</b>
-closed: Architecture, SoC, RISC-V, Physical Engineering, Silicon, AI Hardware
-closed: Scale Out, Metal, Low Level Kernel, AI Compiler, Product Software Engineering, Infrastructure, RISC-V, Cloud
-closed: Go-to-market, Comms, Growth, Product, Customer Experience, Customer Success, Developer Relations, Sites, Creative
-closed: Physical Design Methodology Engineer, AI HW IP
-closed: Senior Design Verification Engineer, AI Hardware
-closed: 1 more
-<a href="https://tenstorrent.com/careers/">open the board</a>
-
 <b>Google NYC</b>
-+ Software Engineer, Generative Media AI, Apparel ML
-+ Share Software Engineer, Generative Media AI, Apparel ML
-+ Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
-+ 5 years of experience with design and architecture; and testing/launching software products.
-+ Share Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
-closed: Software Engineer III, Infrastructure, Google Cloud Networking
-closed: Share Software Engineer III, Infrastructure, Google Cloud Networking
-closed: Software Engineer III, Infrastructure, Google Cloud Security
-closed: 2 years of experience AI/Machine Learning.
-closed: Share Software Engineer III, Infrastructure, Google Cloud Security
++ Staff Software Engineer, Google Cloud AI
++ Share Staff Software Engineer, Google Cloud AI
+closed: Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
+closed: 5 years of experience with design and architecture; and testing/launching software products.
+closed: Share Senior Staff Software Engineer, AI Mode and AI Overviews Helpfulness
 <a href="https://www.google.com/about/careers/applications/jobs/results?location=New%20York%2C%20NY%2C%20USA&amp;q=software%20engineer">open the board</a>
 
 <b>Meta NYC</b>
-+ Software Engineer (Leadership) - Infrastructure
-+ Software Engineer, Systems ML
-+ Customer Engagement Lead, Enterprise Platform
-+ Forward Deployed Engineer, Enterprise AI
-+ Enterprise Engineering
-+ Data Scientist, Product Analytics
-closed: Production Engineer
-closed: Director, Developer Marketing
-closed: Software Engineer, Machine Learning RecSys
-closed: Full Stack Software Engineer, Applied AI
++ Software Engineer, Machine Learning - Ads Infra and Ranking
++ Research Scientist, Machine Learning for Wearables
++ Creative Lead, Infrastructure &amp; Brand Storytelling — Content Studio
+closed: Production Engineering
+closed: Customer Engagement Lead, Enterprise Platform
+closed: Forward Deployed Engineer, Enterprise AI
+closed: Enterprise Engineering
+closed: Data Scientist, Product Analytics
 <a href="https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY">open the board</a>
 
 <b>Apple NYC</b>
-+ Machine Learning and AI
-+ Hardware Systems Validation &amp; Test Automation Engineer
-+ Hardware Systems Validation &amp; Test Automation Engineer 200698391-0836
-+ Machine Learning Engineer - Proactive
-+ Machine Learning Engineer - Proactive 200686466-0836
-+ Wireless Bluetooth Software Engineer, Wireless Technologies &amp; Ecosystems
-+ Wireless Bluetooth Software Engineer, Wireless Technologies &amp; Ecosystems  200694595-3543
-+ Our team is developing a unified sales platform to simplify how sales teams manage their business, plan cus...
-+ Senior Experience Designer, Interactive Experiences
-+ Senior Experience Designer, Interactive Experiences 200697696-3956
-+ Agentic Memory Tools Engineer, Development Experience - PA&amp;T
-+ Agentic Memory Tools Engineer, Development Experience - PA&amp;T 200698293-0836
-+ 13 more
-closed: HID Interaction Algorithms Engineer
-closed: HID Interaction Algorithms Engineer 200696036-0836
-closed: HID Interaction Algorithms Engineer 200696036-3956
-closed: Engineering Manager – iCloud Product Services
-closed: Engineering Manager – iCloud Product Services 200697992-3543
-closed: 20 more
++ Hardware Systems Engineer, Multi-Physics (iPhone System Technologies)
++ Hardware Systems Engineer, Multi-Physics (iPhone System Technologies) 200698627-0836
++ Wireless Systems Engineer
++ Wireless Systems Engineer 200682520-0836
++ Power Integrity Engineer - iPhone
++ Power Integrity Engineer - iPhone  200698629-0157
++ Product Manager, Athena Case Management Platform - Applied Machine Learning
++ Product Manager, Athena Case Management Platform - Applied Machine Learning 200698291-0157
+closed: Machine Learning and AI
+closed: Hardware Systems Validation &amp; Test Automation Engineer
+closed: Hardware Systems Validation &amp; Test Automation Engineer 200698391-0836
+closed: Machine Learning Engineer - Proactive
+closed: Machine Learning Engineer - Proactive 200686466-0836
+closed: 21 more
 <a href="https://jobs.apple.com/en-us/search?location=new-york-NY-USA">open the board</a>
 
 <b>Amazon NYC</b>
-+ Embedded Software Engineer, Ring
-closed: 5+ years of software development experience
++ Save job Software Engineer
++ Save job Sr. Software Engineer
++ Save job Software Engineer I
++ Save job Principal Software Engineer
++ Save job Robotics Software Engineer, Velocity
+closed: software engineer
+closed: Software Development
+closed: Systems, Quality, &amp; Security Engineering
+closed: Operations, IT, &amp; Support Engineering
+closed: Experience mentoring/training the engineering community on complex technical issues
+closed: 5 more
 <a href="https://www.amazon.jobs/en/search?base_query=software%20engineer&amp;loc_query=New%20York">open the board</a>
 

@@ -326,11 +326,11 @@ Senior Manager Quality Engineering
 Hayward
 ,
 California
-Senior Manufacturing Electrical Engineer, Hands
+Senior Manufacturing Electrical Engineer - Hands
 San Carlos
 ,
 California
-Senior Manufacturing Electrical Engineer, Joints & Body
+Senior Manufacturing Electrical Engineer - Joints & Body
 Hayward
 ,
 California
@@ -342,11 +342,11 @@ Senior Manufacturing Engineer - Actuators
 San Carlos
 ,
 California
-Senior Manufacturing Engineer, Battery
+Senior Manufacturing Engineer - Battery
 San Carlos
 ,
 California
-Senior Manufacturing Engineer, Hands
+Senior Manufacturing Engineer - Hands
 San Carlos
 ,
 California
@@ -511,11 +511,19 @@ Global Supply Manager- Electrical Components
 San Carlos
 ,
 California
-Global Supply Manager- Structures
+Global Supply Manager- Motors & Magnets
 San Carlos
 ,
 California
-Global Supply Manager, Motors & Magnets
+Global Supply Manager- PCB/PCBA
+San Carlos
+,
+California
+Global Supply Manager- Ropes and Soft Goods
+San Carlos
+,
+California
+Global Supply Manager- Structures
 San Carlos
 ,
 California

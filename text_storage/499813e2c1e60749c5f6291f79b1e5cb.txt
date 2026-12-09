@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-679 jobs
+681 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -21,6 +21,10 @@ Applied Scientist, Engineering
 San Francisco, CA
 CMC & Manufacturing Lead, Life Sciences
 Remote-Friendly, United States
+Data Infra Engineer, Pretraining
+San Francisco, CA
+Data Operations Manager, Human Data
+San Francisco, CA | New York City, NY
 Engineering Manager, Research Data Platform
 San Francisco, CA | New York City, NY
 Engineering Manager, Research Productivity
@@ -43,8 +47,6 @@ Performance Engineer
 San Francisco, CA | New York City, NY | Seattle, WA
 Performance Engineer, Inference Systems
 San Francisco, CA | New York City, NY | Seattle, WA
-Pre-training Data Infrastructure Engineer
-San Francisco, CA
 Product Engineer, Finetuning
 New
 New York City, NY; San Francisco, CA; Seattle, WA
@@ -53,8 +55,6 @@ San Francisco, CA | New York City, NY | Seattle, WA
 Research Associate, Biology
 San Francisco, CA
 Research Engineer, Beneficial Deployments
-San Francisco, CA
-Research Engineer, Chip Design RL
 San Francisco, CA
 Research Engineer, Code RL (Reinforcement Learning)
 San Francisco, CA | New York City, NY
@@ -106,12 +106,12 @@ Research Engineer, RL Scaling Science
 London, UK
 Research Engineer / Scientist, Alignment
 San Francisco, CA
-Research Engineer / Scientist, Pre-training
+Research Engineer / Scientist, Pretraining
 Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY
-Research Engineer, Visual Knowledge Work
-New York City, NY; San Francisco, CA; Seattle, WA
-Research Engineer, Visual Safety
+Research Engineer / Scientist,  Pretraining Alignment
 New
+New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA
+Research Engineer, Visual Knowledge Work
 New York City, NY; San Francisco, CA; Seattle, WA
 1
 2

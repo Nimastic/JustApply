@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-35
+38
 )
 Business Operations
 San Francisco
@@ -99,6 +99,15 @@ GTM Operations
 San Francisco
 •
 New York City
+Apply
+GTM Operations - Europe
+London
+Apply
+GTM Operations APAC - ANZ
+Sydney
+Apply
+GTM Ops PubSec - EMEA
+London
 Apply
 GTM Systems Engineer
 San Francisco
@@ -457,7 +466,7 @@ Regional Sales Director - South East Asia
 Singapore
 Apply
 Regional Sales Director - Thailand
-International | APAC | Bangkok
+Bangkok
 Apply
 Regional Vice President of Sales - ANZ
 Sydney

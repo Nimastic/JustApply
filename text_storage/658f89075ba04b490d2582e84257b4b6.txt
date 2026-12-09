@@ -324,7 +324,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 08, 2026
+Dec 09, 2026
 Location
 Various Locations within United States
 Actions
@@ -339,311 +339,300 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
 Submit Resume
-US-Technical Specialist
+US-Genius Admin
 Apple Retail
-Dec 08, 2026
+Dec 09, 2026
 Location
-Lynnhaven Mall
+Huntsville
 Actions
 See full role description
 Share
-US-Technical Specialist 200698328-3051
+US-Genius Admin 200686749-0821
 Role Number:
-200698328-3051
+200686749-0821
 Weekly Hours:
 20 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Technical Specialist, you offer technical support and skilled troubleshooting for all customers while also generating excitement for Apple’s products and services. You deliver exceptional service and empower customers to get the most out of their Apple products.
-A Technical ...
+As a Genius Admin, you’re a service coordinator for all customer repairs, whether it’s a quick repair or a more involved procedure, and you manage customer expectations. Additionally, you coordinate an efficient repair workflow and organize the Repair Room, helping our Genius Bar t...
 Submit Resume
-Privacy-Preserving Machine Learning Researcher
-Machine Learning and AI
-Dec 08, 2026
-Location
-Chicago
-Actions
-See full role description
-Share
-Privacy-Preserving Machine Learning Researcher 200698329-1292
-Role Number:
-200698329-1292
-Weekly Hours:
-40 Hours
-Our team is new, growing, and evolving quickly, and we are hiring across multiple disciplines. We work at the intersection of machine learning, hardware, and software, creating technologies that reshape how people communicate and experience the world around them in everyday life.
-Submit Resume
-Hardware Systems Validation & Test Automation Engineer
-Hardware
-Dec 08, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Hardware Systems Validation & Test Automation Engineer 200698391-0836
-Role Number:
-200698391-0836
-Weekly Hours:
-40 Hours
-At Apple, new ideas have a way of quickly becoming extraordinary products, services, and customer experiences. Shipping a refined, polished product is a hallmark of Apple. The Engineering Support Services team consists of exceptional Engineering Program Managers, engineers, and engineering technicians who help product development engineers bring products from an idea to a final, fully polished Apple product. Supporting the entire Apple product portfolio, including Mac, iPad, iPhone, Home, Watch, Accessories, and Vision Pro, we collaborate with cross-functional teams such as electrical engin...
-Submit Resume
-AI/ML Deployment Manager
-Sales and Business Development
-Dec 08, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-AI/ML Deployment Manager 200697991-0836
-Role Number:
-200697991-0836
-Weekly Hours:
-40 Hours
-Imagine what you could do here. At Apple, great ideas have a way of becoming great products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-Are you a strategic problem solver who excels at cross-functional execution? Do you love to solve problems and have an uncanny knack for connecting the dots? As part of our Worldwide Sales Business Process Re-Engineering (BPR) group, you and your team will be responsible for planning and implementing strategies, programs, tools, and processes that enable the bu...
-Submit Resume
-Machine Learning Engineer - Proactive
-Machine Learning and AI
-Dec 08, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Machine Learning Engineer - Proactive 200686466-0836
-Role Number:
-200686466-0836
-Weekly Hours:
-40 Hours
-At Apple, machine learning powers experiences that anticipate what people need before they ask. We're looking for a Senior Machine Learning Engineer to help build the next generation of intelligent search and AI experiences technology that understands user intent, context, and personal information while preserving privacy. In this role, you'll work with large language models, semantic retrieval systems, and ranking models to design, optimize, and deploy relevant, personalized, and context-aware experiences across Apple's ecosystem.
-Submit Resume
-Subscription Growth Senior Specialist
-Marketing
-Dec 08, 2026
-Location
-Culver City
-Actions
-See full role description
-Share
-Subscription Growth Senior Specialist 200698346-0670
-Role Number:
-200698346-0670
-Weekly Hours:
-40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other’s ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It’s the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you’ll do mo...
-Submit Resume
-US-Creative
+US-Business Expert
 Apple Retail
-Dec 07, 2026
+Dec 09, 2026
 Location
-Santa Rosa
+Huntsville
 Actions
 See full role description
 Share
-US-Creative 200698343-3587
+US-Business Expert 200686750-0821
 Role Number:
-200698343-3587
+200686750-0821
 Weekly Hours:
-20 Hours
+40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Creative, you foster a learning environment for our customers by helping them set up their products and connect their interests to the Apple ecosystem. Through Apple-led sessions and events, you use your knowledge and interpersonal skills to inspire customers to discover, own, and love ...
-Submit Resume
-Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems
-Software and Services
-Dec 07, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems  200694595-3543
-Role Number:
-200694595-3543
-Weekly Hours:
-40 Hours
-Join our Wireless Software Engineering team and drive innovation that matters! We craft and seamlessly integrate technologies that enrich people’s lives such as audio, gaming, fitness, location and more; all while delivering the best user-experience. If you're a strong software engineer and are passionate about building awesome Bluetooth solutions, we may have the job for you. The Core Bluetooth team is looking for a motivated software engineer to design, implement, and maintain next generation connectivity solutions. You are responsible for crafting and developing world changing wireless p...
-Submit Resume
-US-Genius
-Apple Retail
-Dec 07, 2026
-Location
-Santa Rosa
-Actions
-See full role description
-Share
-US-Genius 200698341-3587
-Role Number:
-200698341-3587
-Weekly Hours:
-20 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Genius, you combine extensive functional troubleshooting skills with an ability to inspire excitement for Apple’s products and services. You deliver exceptional service and empower customers to get the most out of their Apple products and services. A Genius makes sure customer...
-Submit Resume
-Senior Product Manager, Sales Tooling - Apple Ads
-Software and Services
-Dec 07, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Senior Product Manager, Sales Tooling - Apple Ads 200698272-0836
-Role Number:
-200698272-0836
-Weekly Hours:
-40 Hours
-At Apple, we work every day to build products that enrich people's lives. Our Advertising Platforms group makes it possible for people around the world to easily access informative and relevant content on their devices while helping developers and businesses promote their products and services.
-The Apple Ads Product team is looking for a curious, analytical, and collaborative Product Manager to help build and evolve the internal tools that support our advertising sales organization.
-Our team is developing a unified sales platform to simplify how sales teams manage their business, plan cus...
+As a Business Expert, you’re part of a team that’s passionate about helping businesses succeed. You create owners by connecting with new and existing business customers to identify opportunities, propose solutions, forecast needs, and close sales. Your knowledge of industry trends and expert...
 Submit Resume
 US-Technical Specialist
 Apple Retail
-Dec 07, 2026
+Dec 09, 2026
 Location
-Emeryville
+Hilldale
 Actions
 See full role description
 Share
-US-Technical Specialist 200698321-1254
+US-Technical Specialist 200698737-2544
 Role Number:
-200698321-1254
+200698737-2544
 Weekly Hours:
 20 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Technical Specialist, you offer technical support and skilled troubleshooting for all customers while also generating excitement for Apple’s products and services. You deliver exceptional service and empower customers to get the most out of their Apple products.
 A Technical ...
 Submit Resume
-Senior Experience Designer, Interactive Experiences
+Senior Program Manager
+Corporate Functions
+Dec 09, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Senior Program Manager 200698571-0157
+Role Number:
+200698571-0157
+Weekly Hours:
+40 Hours
+Do you love thinking analytically? Are you passionate about using your financial knowledge to navigate complex challenges? Just as our customers find value in Apple products, the Finance group finds value for both Apple and its shareholders. As part of this group, you'll play an integral role in ensuring our day-to-day financial health. You and your team will support Apple's growth, both top and bottom line, by applying the same level of innovation toward financial matters as we do toward our products and services. You'll also collaborate with Apple teams across the world to develop more ef...
+Submit Resume
+Senior Program Manager
+Corporate Functions
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Senior Program Manager 200698571-0836
+Role Number:
+200698571-0836
+Weekly Hours:
+40 Hours
+Do you love thinking analytically? Are you passionate about using your financial knowledge to navigate complex challenges? Just as our customers find value in Apple products, the Finance group finds value for both Apple and its shareholders. As part of this group, you'll play an integral role in ensuring our day-to-day financial health. You and your team will support Apple's growth, both top and bottom line, by applying the same level of innovation toward financial matters as we do toward our products and services. You'll also collaborate with Apple teams across the world to develop more ef...
+Submit Resume
+Global Market Analyst, Market Intelligence
+Corporate Functions
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Global Market Analyst, Market Intelligence  200665950-0836
+Role Number:
+200665950-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.  We’re a diverse collective of thinkers and doers, continuously reimagining our products and practices to ...
+Submit Resume
+Capex Budget Program Manager
+Operations and Supply Chain
+Dec 09, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Capex Budget Program Manager  200693573-3956
+Role Number:
+200693573-3956
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than...
+Submit Resume
+Project Manager, WW Events
 Marketing
-Dec 07, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Senior Experience Designer, Interactive Experiences 200697696-3956
-Role Number:
-200697696-3956
-Weekly Hours:
-40 Hours
-Marcom is the creatively-led global team that oversees Apple’s consumer facing marketing. We ensure the flawless development and execution of world-class communications across all medias and platforms. Every day, hundreds of millions of Apple customers around the world interact with our products. We drive the strategy and creative work that provide both new and existing customers with simple, engaging and inspiring marketing experiences.
-The Interactive Experiences group designs the end-to-end digital experience of Apple's marketing and product ecosystem, spanning web, app, in-store, and e...
-Submit Resume
-Agentic Memory Tools Engineer, Development Experience - PA&T
-Software and Services
-Dec 07, 2026
+Dec 09, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Agentic Memory Tools Engineer, Development Experience - PA&T 200698293-0836
+Project Manager, WW Events 200697092-0836
 Role Number:
-200698293-0836
+200697092-0836
 Weekly Hours:
 40 Hours
-What can you discover about suspended or crashed programs? That’s the mission of
-the Memory & Symbolication Tools team, building tools for introspecting program
-state on Apple platforms. Working at the common Darwin OS layers beneath these
-platforms, the team owns tools like `leaks`, `heap`, `vmmap`, `sample`, and `sym-
-bols`, along with symbolication frameworks and APIs. These are foundational to OS
-services and profiling tools that report, triage, and fix memory bugs, and they must
-be efficient, robust, and secure. Symbolication is critical to billions of devices daily,
-and these tools ar...
+Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is charged with managing the end-to-end planning, production, in person experiences and all the unique details that make these events special. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a v...
 Submit Resume
-Software Engineer, Production Systems
-Software and Services
-Dec 07, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-Software Engineer, Production Systems 200698235-3543
-Role Number:
-200698235-3543
-Weekly Hours:
-40 Hours
-We are a small team that builds tools used by developers across Apple to run distributed services. We provide building blocks like monitoring and tracing, quota enforcement, and safe deployments across multiple infrastructure providers. Our goal is to build a set of deeply integrated products that solve common reliability problems in a way that’s tailored to the goals and needs of our organization.
-Submit Resume
-Senior Software Engineer: Agentic Triage and Tooling
-Software and Services
-Dec 07, 2026
-Location
-Seattle
-Actions
-See full role description
-Share
-Senior Software Engineer: Agentic Triage and Tooling 200697851-3337
-Role Number:
-200697851-3337
-Weekly Hours:
-40 Hours
-We're looking for a Triage and Tooling Engineer for Private Cloud Compute (PCC), Apple's cloud intelligence system for private AI processing, which lets Apple Intelligence draw on larger, server-based models for more complex requests. When an Apple Intelligence request that uses PCC fails or is slow on an Apple device, we find out where it went wrong (on the device, in the network or in PCC) and get it to the team that can fix it.
-A single request passes through software owned by many teams, so the job is finding which part failed and proving it, and building the tools that make that faster...
-Submit Resume
-Software Engineer, Information Systems & Technology
-Software and Services
-Dec 07, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Software Engineer, Information Systems & Technology 200685186-3956
-Role Number:
-200685186-3956
-Weekly Hours:
-40 Hours
-Join us, the team that serves as Apple’s nerve center: Apple Information Systems and Technology group! We are looking for Java Software Engineers, who will work closely with other Software Engineers, Project & Product Managers, Product Designers, and other internal & external partners.
-There are countless ways you can contribute here, from working on apple.com to software for digital & physical Apple Stores, from software for Apple Care to Apple-wide systems for identity, operations, recruiting, and people management, from software for Apple data centers to Apple-wide data processin...
-Submit Resume
-Software Engineer, Information Systems & Technology
-Software and Services
-Dec 07, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Software Engineer, Information Systems & Technology 200685188-0157
-Role Number:
-200685188-0157
-Weekly Hours:
-40 Hours
-Join us, the team that serves as Apple’s nerve center: Apple Information Systems and Technology group!
-We are looking for Java Software Engineers, who will work closely with other Software Engineers, Project & Product Managers, Product Designers, and other internal & external partners.
-There are countless ways you can contribute here, from working on apple.com to software for digital & physical Apple Stores, from software for Apple Care to Apple-wide systems for identity, operations, recruiting, and people management, from software for Apple data centers to Apple-wide data pro...
-Submit Resume
-Senior Site Reliability Engineer, Apple Data Platform
-Software and Services
-Dec 07, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Senior Site Reliability Engineer, Apple Data Platform 200690540-0157
-Role Number:
-200690540-0157
-Weekly Hours:
-40 Hours
-Apple Service Engineering (ASE) teams build and scale the platforms and infrastructure behind many of Apple's services (such as iCloud, iTunes, Siri, and Maps). We are the foundation on which Apple's software developers build the products that our customers love.
-Submit Resume
-OS Performance Engineer
-Software and Services
-Dec 07, 2026
+Project Manager, WW Events and Creator Experiences
+Marketing
+Dec 09, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-OS Performance Engineer  200697241-0836
+Project Manager, WW Events and Creator Experiences 200697088-0836
 Role Number:
-200697241-0836
+200697088-0836
 Weekly Hours:
 40 Hours
-The OS Performance team at Apple is seeking a talented engineer to drive performance improvements on Apple's next-generation hardware. This position requires optimizing performance on pre-release devices and unleashing the full potential of cutting-edge hardware. You will ensure that Apple's operating systems deliver the best-in-class, fluid and responsive experience our customers expect from every new product. Your work will shape how millions of people around the world use their devices every day.
+Worldwide Events and Experiences brings the best of Apple to life, showcasing our products, services and the values that drive our company. From global product launches and tailored creator experiences to impactful partner engagements and inspiring internal events, this team is charged with managing the end-to-end planning, production, in person experiences and all the unique details that make these events special. The team includes professionals with backgrounds in event design, management, operations, broadcast, and production. We’re looking for inventive and collaborative people from a v...
+Submit Resume
+Manufacturing Design Program Manager (MDPM)
+Operations and Supply Chain
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Manufacturing Design Program Manager (MDPM) 200698273-0836
+Role Number:
+200698273-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better ...
+Submit Resume
+Technical Program Manager - Camera/Depth
+Operations and Supply Chain
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Technical Program Manager - Camera/Depth  200685795-0836
+Role Number:
+200685795-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish! The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts!
+We are a team of Technical Program Managers who...
+Submit Resume
+Administrative Assistant - PCB Design
+Hardware
+Dec 09, 2026
+Location
+Various Locations within San Francisco Bay Area
+Actions
+See full role description
+Share
+Administrative Assistant - PCB Design 200698344-3401
+Role Number:
+200698344-3401
+Weekly Hours:
+40 Hours
+The PCB Design Team is seeking an experienced and proactive Administrative Assistant to provide comprehensive administrative and operational support to a Director and their teams. This role requires an individual who can influence beyond their immediate team and proactively drive initiatives. The successful candidate will be a collaborative team member, a steward of the organization's culture, and possess exceptional organizational skills, initiative, and a keen focus on details that produce excellence.
+Submit Resume
+Hardware Systems Engineer, Multi-Physics (iPhone System Technologies)
+Hardware
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Hardware Systems Engineer, Multi-Physics (iPhone System Technologies) 200698627-0836
+Role Number:
+200698627-0836
+Weekly Hours:
+40 Hours
+The iPhone Hardware Engineering team is seeking an electrical engineer or physicist to join our System Technologies team. In this role, you will identify, analyze, and mitigate system-level EMI coexistence, RFI desense, and coupled multi-physics interactions across compact iPhone subsystems (including electromagnetic, electromechanical, and thermal coupling), leveraging both 3D field/FEM and circuit simulations (spanning frequency and time domains) alongside hands-on hardware validation using tools such as near-field scanners, spectrum analyzers, VNAs, and mechanical/thermal sensors.
+You ...
+Submit Resume
+Wireless Systems Engineer
+Hardware
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Wireless Systems Engineer 200682520-0836
+Role Number:
+200682520-0836
+Weekly Hours:
+40 Hours
+Do you have a passion for wireless technologies? Do you want to impact the wireless experience for billions of users? Come and join us! You will become part of a hands-on development team that furthers engineering perfection, creativity, and innovation with a prime focus on wireless accuracy and performance. Dynamic, encouraging people and innovative technologies are the norm here. Bring passion and dedication to your job and there's no telling what you could accomplish!
+Join Apple’s System RF organization and drive innovation that matters! We’re looking for engineers who will re-imagine t...
+Submit Resume
+Senior Product Manager, Apple Store Online
+Sales and Business Development
+Dec 09, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Senior Product Manager, Apple Store Online 200698664-0836
+Role Number:
+200698664-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+Here on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to de...
+Submit Resume
+Power Integrity Engineer - iPhone
+Hardware
+Dec 09, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Power Integrity Engineer - iPhone  200698629-0157
+Role Number:
+200698629-0157
+Weekly Hours:
+40 Hours
+The iPhone Hardware Engineering team is seeking a hardworking and passionate Power Integrity Engineer. The ideal candidate will work with multi-functional teams to design, model, simulate and verify power distribution networks (PDN) for iPhones and iPads.
+Submit Resume
+Retail Facilities Manager
+Corporate Functions
+Dec 09, 2026
+Location
+San Jose
+Actions
+See full role description
+Share
+Retail Facilities Manager 200695852-3749
+Role Number:
+200695852-3749
+Weekly Hours:
+40 Hours
+In Places, we don't sit back and let things happen — we make things happen, and we do it in service to every Apple employee and customer. Our team is a diverse, nimble group responsible for Apple's retail stores and workplaces worldwide. We develop and manage Apple's global real estate portfolio, lead capital construction projects, deliver outstanding facilities and site services, and champion sustainability initiatives — including commute and renewable energy programs. Above all, we are committed to the health, safety, and experience of everyone who walks through our doors.
+We are seeking...
+Submit Resume
+Retail Facilities Leader, West
+Corporate Functions
+Dec 09, 2026
+Location
+San Jose
+Actions
+See full role description
+Share
+Retail Facilities Leader, West 200697112-3749
+Role Number:
+200697112-3749
+Weekly Hours:
+40 Hours
+In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages and provides services to Apple’s Retail stores and workplaces. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensu...
+Submit Resume
+Product Manager, Athena Case Management Platform - Applied Machine Learning
+Corporate Functions
+Dec 09, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Product Manager, Athena Case Management Platform - Applied Machine Learning 200698291-0157
+Role Number:
+200698291-0157
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, great ideas have a way of becoming great products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Apple's Applied Machine Learning team has built systems for a number of large-scale data science applications. We work on many high-impact projects that serve various Apple lines of business. We use the latest in open source technology and, as committers on some of these projects, we are pushing the envelope. Working with multiple lines of business, we manage ma...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page

@@ -176,10 +176,7 @@ Mexico City, MX
 Facilities Coordinator (CDMX)
 Apply Now
 Finance
-03
-São Paulo, SP, Brasil
-Finance Manager (SP)
-Apply Now
+02
 Brazil, CDMX
 Accounts Payable Specialist
 Apply Now
@@ -210,7 +207,7 @@ San Jose, CA
 Senior Gear Design Engineer
 Apply Now
 San Jose, CA
-PCBA Reliability Engineer - All Levels
+Senior PCBA Reliability Engineer
 Apply Now
 San Jose, CA
 Thermal Analysis Engineer

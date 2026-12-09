@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-334 Items
+331 Items
 Save this search
 Sort by
 Relevance
@@ -38,6 +38,34 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Revenue Controllership Manager
+Menlo Park, CA
+⋅
+New York, NY
+Legal, Finance, Facilities & Admin
+Finance
+Software Engineer, Machine Learning - Ads Infra and Ranking
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Advertising Technology
+Engineering
+Manager, Strategy & Operations
+Menlo Park, CA
+⋅
+New York, NY
+AR/VR
+Operations
+Research Scientist, Machine Learning for Wearables
+New York, NY
+AI Research
+Artificial Intelligence
 Software Engineer (Leadership) - Infrastructure
 Sunnyvale, CA
 ⋅
@@ -91,79 +119,30 @@ Marketing Science Partner - Mid Market NA
 New York, NY
 Sales & Marketing
 Marketing Science
+Creative Lead, Infrastructure & Brand Storytelling — Content Studio
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+Remote, US
+Communications & Public Policy
+Creative
+Corporate Communications
+Design
 Software Engineer, Machine Learning
 Sunnyvale, CA
 ⋅
 Bellevue, WA
 ⋅
+Redmond, WA
+⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-Burlingame, CA
-⋅
-+4 more
++5 more
 Software Engineering
 Engineering
-Production Engineering
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-+2 more
-Infrastructure
-Production Engineering
-Customer Engagement Lead, Enterprise Platform
-Menlo Park, CA
-⋅
-New York, NY
-Sales & Marketing
-Sales
-Business Development
-Forward Deployed Engineer, Enterprise AI
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-Enterprise Engineering
-Engineering
-Software Engineer, Systems ML
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Remote, US
-⋅
-New York, NY
-Artificial Intelligence
-AI Infrastructure
-Infrastructure
-Software Engineering
-Engineering
-Machine Learning
-Data Scientist, Product Analytics
-Bellevue, WA
-⋅
-Austin, TX
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Burlingame, CA
-⋅
-+3 more
-Data & Analytics
-Analytics
 Page 1 of 34
 Job Search
 Technology Teams

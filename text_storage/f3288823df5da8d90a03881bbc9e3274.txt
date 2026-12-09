@@ -156,12 +156,12 @@ Mountain View, CA
 Odessa, TX
 Remote United States
 San Francisco Bay Area
-45 open roles
+44 open roles
 Clear Filters
 No open roles match these filters.
 Engineering
-28
-28 open roles
+27
+27 open roles
 Engineering
 AI & Machine Learning
 Senior AI Infrastructure Engineer - Model Training
@@ -240,10 +240,6 @@ Mountain View, CA
 Apply
 opens in a new tab
 Mapping & Localization
-Senior Autonomy Software Engineer, Calibration
-Mountain View, CA
-Apply
-opens in a new tab
 Senior Autonomy Software Engineer, Mapping
 Mountain View, CA
 Apply

@@ -190,9 +190,12 @@ Partnerships Lead
 Mountain View, California (HQ)
 Full-Time
 Finance
-01
+02
 Finance
 Senior Manager, FP&A
+Mountain View, California (HQ)
+Full-Time
+Senior Technical Accounting Manager
 Mountain View, California (HQ)
 Full-Time
 Hardware & Manufacturing
@@ -202,7 +205,7 @@ AV Hardware Mechanical Engineer
 Mountain View, California (HQ)
 Full-Time
 Operations
-04
+05
 In-Vehicle Operations
 Autonomous Vehicle Operator
 San Francisco, CA
@@ -215,6 +218,9 @@ Los Angeles, CA
 Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
+Temporary
+Autonomous Vehicle Operator, South SF (Virtual Hiring Event)
+San Francisco, CA
 Temporary
 People
 02

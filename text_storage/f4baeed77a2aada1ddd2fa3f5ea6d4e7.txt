@@ -394,7 +394,7 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-24 open roles
+22 open roles
 Open Roles
 All departments
 Commercial Ops - AS
@@ -423,7 +423,7 @@ Marketing & Design
 )
 Operations
 (
-5
+4
 )
 People Operations
 (
@@ -431,7 +431,7 @@ People Operations
 )
 Product
 (
-4
+3
 )
 Recruiting
 (
@@ -452,15 +452,15 @@ Boston
 )
 Houston
 (
-5
+4
 )
 New York City
 (
-11
+10
 )
 Pittsburgh
 (
-16
+14
 )
 Salt Lake City
 (
@@ -532,12 +532,6 @@ NDT Level III | Middle East
 ↗
 Operations
 Abu Dhabi
-Quality Engineer, Hardware
-↗
-Operations
-Pittsburgh
-·
-Houston
 Robot Field Operator
 ↗
 Operations
@@ -559,12 +553,6 @@ Pittsburgh
 ·
 Houston
 Product Strategist | Aeromechanical Engineering
-↗
-Product
-Pittsburgh
-·
-New York City
-Solutions Engineer | Power
 ↗
 Product
 Pittsburgh

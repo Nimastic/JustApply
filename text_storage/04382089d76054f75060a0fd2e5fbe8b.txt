@@ -159,6 +159,7 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
+Customer Support Specialist (Bengaluru, India)
 Director, Trust & Safety
 Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
@@ -175,7 +176,6 @@ Researcher, AI Evaluations
 Researcher, Figma Design
 Researcher - Rapid Research
 Early Career
-Data Engineer Intern (2027)
 Early Career, Inside Sales Representative (2027)
 PhD Intern, AI Applied Scientist (2027)
 PhD Intern, Data Science (2027)
@@ -230,6 +230,7 @@ Legal
 Senior Counsel (London, United Kingdom)
 Marketing
 Brand Designer, Web
+Content Strategist
 Demand Generation Campaign Manager
 Designer Advocate (Berlin, Germany)
 Developer Advocate, Payload
@@ -237,15 +238,21 @@ Director, Creative Brand Experience
 Director, Creative Brand Expression
 Director, Marketing (London, United Kingdom)
 Events Manager
+Manager, Creative Operations
+Marketing Engineer, GTM
+Product Marketing Manager, Expressive Design
 Video Strategist
 People
 Executive Assistant, People
 People Partner
 Product
+Director, Product Management - Design Systems
 Product Manager, Billing
 Product Manager, Collaboration Tools
 Product Manager, Figma Pattern Library
+Product Manager, Wayfinding
 Sales
+Account Executive, Emerging Enterprise
 Account Executive, Enterprise
 Account Executive, Enterprise (Bengaluru, India)
 Account Executive, Enterprise (Berlin, Germany)
@@ -271,6 +278,7 @@ Customer Activation Manager (São Paulo, Brazil)
 Customer Activation Manager (Seoul, South Korea)
 Customer Activation Manager (Tokyo, Japan)
 Customer Success Manager (São Paulo, Brazil)
+Director, Sales Operations
 Director, SMB Sales (London, United Kingdom)
 Director, Strategic Sales (Berlin, Germany)
 Executive Assistant, Sales (São Paulo, Brazil)
@@ -288,8 +296,10 @@ Senior Inside Sales Representative
 Senior Inside Sales Representative (Berlin, Germany)
 Senior Inside Sales Representative (Paris, France)
 Senior Solutions Consultant (Seoul, South Korea)
+Solutions Consultant, Enterprise
 Solutions Consultant, Mid-Market
 Solutions Consultant, SMB (London, United Kingdom)
+Solutions Consultant, Strategic
 Talent
 Manager, Recruiting - Engineering
 Manager, Recruiting (London, United Kingdom)

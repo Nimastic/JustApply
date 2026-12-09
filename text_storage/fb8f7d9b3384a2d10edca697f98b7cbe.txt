@@ -545,6 +545,10 @@ Sales
 Software
 Training
 Reset
+Senior Research Scientist, Reinforcement Learning - Atlas
+(opens in new tab)
+Waltham Office (POST)
+Full time
 Manager, Technical Content & Curriculum
 (opens in new tab)
 Waltham Office (POST)
@@ -588,10 +592,6 @@ Staff Full Stack Software Engineer
 (opens in new tab)
 Waltham, MA
 Full time
-Senior Staff Manufacturing Engineer
-(opens in new tab)
-Waltham Office (POST)
-Full time
 Senior Staff Mechanical Engineer - Atlas
 (opens in new tab)
 Waltham, MA
@@ -616,13 +616,13 @@ Staff Technical Program Manager
 (opens in new tab)
 Waltham, MA
 Full time
-Staff Business Operations Project Manager
-(opens in new tab)
-Waltham Office (POST)
-Full time
 Associate Director, R&D Quality Engineering
 (opens in new tab)
 Waltham Office (POST)
+Full time
+Senior SQA Engineer
+(opens in new tab)
+Waltham, MA
 Full time
 Previous
 1

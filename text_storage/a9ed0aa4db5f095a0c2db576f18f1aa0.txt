@@ -110,7 +110,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-313
+305
 Open
 Roles
 2026-2027 New Grad
@@ -330,12 +330,12 @@ Stuttgart
 Stuttgart
 Apply
 Solution Engineer
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Solution Engineer
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -472,13 +472,17 @@ Sunnyvale
 Sunnyvale
 Apply
 Data & Compute Platform
-8
+9
 open roles
 Engineering Manager - Autonomy Data
 Sunnyvale
 Sunnyvale
 Apply
 Engineering Manager - Autonomy Storage Infra
+Sunnyvale
+Sunnyvale
+Apply
+Head of Platform
 Sunnyvale
 Sunnyvale
 Apply
@@ -509,7 +513,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Defense
-47
+44
 open roles
 Account Executive, Defence
 London
@@ -562,10 +566,6 @@ Apply
 Head of Program Delivery, Defense
 Washington, D.C.
 Washington, D.C.
-Apply
-Head of Program Delivery, Defense
-Sunnyvale
-Sunnyvale
 Apply
 Information Security System Officer (ISSO)
 Poway, CA
@@ -647,17 +647,9 @@ Software Engineer
 London
 London
 Apply
-Software Engineer - Defense Tooling
-Seoul
-Seoul
-Apply
 Software Engineering Manager (Defense/PhysicalAI)
 Washington, D.C.
 Washington, D.C.
-Apply
-Software Engineer - Multi-Agent UAV Autonomy (Defense)
-Seoul
-Seoul
 Apply
 Software Engineer - Real-Time Vehicle Telemetry & Visualization
 Sunnyvale
@@ -701,12 +693,8 @@ Ann Arbor
 Ann Arbor
 Apply
 Design
-7
+6
 open roles
-Associate Editor
-Sunnyvale
-Sunnyvale
-Apply
 Brand Designer
 Sunnyvale
 Sunnyvale
@@ -774,12 +762,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -881,12 +869,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Software Engineer - Frontend Platform
 Sunnyvale
@@ -900,16 +888,16 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
-Stuttgart
-Stuttgart
-Apply
-Legal Counsel - EMEA
 London
 London
 Apply
 Legal Counsel - EMEA
 Munich
 Munich
+Apply
+Legal Counsel - EMEA
+Stuttgart
+Stuttgart
 Apply
 Legal Counsel, Government and Defense
 Sunnyvale
@@ -970,7 +958,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Security & IT
-10
+11
 open roles
 Business Systems Engineer
 Sunnyvale
@@ -993,12 +981,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
 Sunnyvale
@@ -1008,12 +996,16 @@ Network Manager
 Sunnyvale
 Sunnyvale
 Apply
+Network Security Engineer
+Sunnyvale
+Sunnyvale
+Apply
 Product Security Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-43
+41
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -1161,10 +1153,6 @@ Software Integration Engineer, Self-Driving
 Tokyo
 Tokyo
 Apply
-System Engineer
-Tokyo
-Tokyo
-Apply
 System Safety Engineer, Autonomy Trucking
 Sunnyvale
 Sunnyvale
@@ -1177,10 +1165,6 @@ Systems Engineer, Insights and Analytics (SDS Trucking)
 Sunnyvale
 Sunnyvale
 Apply
-System Validation Engineer - Autonomous Driving
-Tokyo
-Tokyo
-Apply
 Software Quality Operations
 Scenario Engineer, Mining Autonomy
 Sunnyvale
@@ -1191,7 +1175,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Vehicle Operations
-15
+16
 open roles
 Autonomous Vehicle Test Engineer
 Tokyo
@@ -1204,6 +1188,10 @@ Apply
 Engineering Technician
 Australia Remote
 Australia Remote
+Apply
+Engineering Technician Manager, Build
+Sunnyvale
+Sunnyvale
 Apply
 Engineering Technician – Wire Harness Manufacturing
 Sunnyvale
@@ -1254,7 +1242,7 @@ Riyadh
 Riyadh
 Apply
 Vehicle OS
-46
+41
 open roles
 Associate Customer Technical Program Manager - Vehicle OS
 Sunnyvale
@@ -1267,10 +1255,6 @@ Apply
 Customer Technical Program Manager, Vehicle OS
 Sunnyvale
 Sunnyvale
-Apply
-Electrical Integration Engineer
-Bangalore
-Bangalore
 Apply
 Engineering Manager - Axion
 Sunnyvale
@@ -1317,12 +1301,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Integration Engineer
-Stockholm
-Stockholm
+Tokyo
+Tokyo
 Apply
 Software Integration Engineer
-Tokyo
-Tokyo
+Stockholm
+Stockholm
 Apply
 System Integration and Validation Engineer
 Stuttgart
@@ -1346,10 +1330,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Core OS
-Embedded Software Engineer - Core OS
-Sunnyvale
-Sunnyvale
-Apply
 Senior Software Engineer - Operating Systems
 Sunnyvale
 Sunnyvale
@@ -1414,19 +1394,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Onboard Maps and State Estimation
-Sunnyvale
-Sunnyvale
-Apply
-Validation Engineering
-Embedded Firmware Validation Engineer
-Sunnyvale
-Sunnyvale
-Apply
-OTA Validation Engineer
-Sunnyvale
-Sunnyvale
-Apply
-UX Validation Lead
 Sunnyvale
 Sunnyvale
 Apply

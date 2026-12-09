@@ -44,55 +44,55 @@ Latest roles
 Role
 Team and location
 Date posted
-Manager, Customer Engineer, Japan
+Data Analyst, Data Intelligence & Analytics (DIA)
 (opens in a new tab)
-Sales
+Data Intelligence and Analytics
 ·
 ,
-Tokyo, Japan
+Austin, TX
 today
-Date posted: December 8, 2026
-Director, Growth Sales (AI & Digital Natives)
-(opens in a new tab)
-Sales
-·
-,
-New York, NY
-today
-Date posted: December 8, 2026
-Cloudforce One REACT Analyst
-(opens in a new tab)
-Security
-·
-,
-Austin, TX · Washington DC, US
-yesterday
-Date posted: December 7, 2026
-Senior Customer Engineer, Enterprise - North Central
-(opens in a new tab)
-Sales
-·
-,
-Kansas · Nebraska · North Dakota · South Dakota · Wisconsin
-yesterday
-Date posted: December 7, 2026
-Security Research Analyst, WAF Managed Rules
+Date posted: December 9, 2026
+Senior Engineering Manager, Tagging & Web Performance Measurement
 (opens in a new tab)
 Engineering
 ·
 ,
-Austin, TX · Lisbon, Portugal · London, UK · New York, NY · San Francisco, CA
-yesterday
-Date posted: December 7, 2026
-Senior Manager, Solutions Architecture
+Lisbon, Portugal · London, UK
+today
+Date posted: December 9, 2026
+Senior Systems Engineer, Zaraz and Tagging
+(opens in a new tab)
+Engineering
+·
+,
+Lisbon, Portugal · London, UK
+today
+Date posted: December 9, 2026
+Business Development Representative - Polish Speaking
 (opens in a new tab)
 Sales
 ·
 ,
-Austin, TX · New York, NY · San Francisco, CA
-yesterday
-Date posted: December 7, 2026
-See all 538 roles
+Lisbon, Portugal · London, UK
+today
+Date posted: December 9, 2026
+Business Development Representative - Greek or Romanian Speaking
+(opens in a new tab)
+Sales
+·
+,
+Lisbon, Portugal · London, UK
+today
+Date posted: December 9, 2026
+Business Development Representative - Ukrainian Speaking
+(opens in a new tab)
+Sales
+·
+,
+Lisbon, Portugal · London, UK
+today
+Date posted: December 9, 2026
+See all 543 roles
 Cloudflare Capabilities
 The behaviors we value and reference when measuring success, giving feedback, and rewarding performance. They serve as the building blocks of an inclusive company culture.
 Be curious to learn and grow

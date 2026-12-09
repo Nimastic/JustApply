@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-198 Open Roles
+195 Open Roles
 ROLE
 Product Manager, Intelligence
 FOCUS
@@ -319,6 +319,12 @@ FOCUS
 Information Security
 LOCATION
 Bengaluru, India
+ROLE
+Global Technology Services Engineer
+FOCUS
+IT Support
+LOCATION
+London
 ROLE
 Software Engineer, Data Platform
 FOCUS
@@ -486,12 +492,6 @@ Data Sourcing & Strategy
 LOCATION
 Tokyo
 ROLE
-IT Operations Engineer, Data Center
-FOCUS
-Software & System Engineering
-LOCATION
-New York
-ROLE
 AI Product Analyst, MI
 FOCUS
 Data Sourcing & Strategy
@@ -522,7 +522,7 @@ Software & System Engineering
 LOCATION
 New York
 ROLE
-Linux Support Engineer
+System Engineer, Production Support
 FOCUS
 Software & System Engineering
 LOCATION
@@ -736,12 +736,6 @@ Compliance
 LOCATION
 Stamford
 ROLE
-Treasury Application Support Engineer
-FOCUS
-IT Support
-LOCATION
-New York
-ROLE
 International Trade Support, Analyst, Hong Kong
 FOCUS
 Operations
@@ -946,12 +940,6 @@ Community Matters  |  Corporate Communications
 LOCATION
 New York
 ROLE
-SDLC Engineer
-FOCUS
-Software & System Engineering
-LOCATION
-New York
-ROLE
 Market Data Operations
 FOCUS
 Data Science & Analytics  |  Systematic Data
@@ -1093,12 +1081,6 @@ FOCUS
 Data Insights
 LOCATION
 London
-ROLE
-Linux Security Lead
-FOCUS
-Information Security
-LOCATION
-New York
 ROLE
 It Operations Engineer, Application Support
 FOCUS
