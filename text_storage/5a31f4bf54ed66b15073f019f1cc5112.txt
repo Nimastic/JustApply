@@ -10,7 +10,7 @@ Top Keywords
 FR
 Job Categories
 Campus
-13
+12
 Openings
 Cryptoassets
 2
@@ -19,7 +19,7 @@ Operations
 12
 Openings
 Technology
-79
+77
 Openings
 Trading
 15
@@ -35,10 +35,10 @@ Israel
 4
 Openings
 Netherlands
-2
-Openings
+1
+Opening
 Singapore
-17
+16
 Openings
 United Kingdom
 45

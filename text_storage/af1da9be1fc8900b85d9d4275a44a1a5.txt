@@ -55,59 +55,57 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2716 open jobs
+2885 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2840 open jobs
+2821 open jobs
 Amazon Operations
-945 open jobs
+951 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Facility Manager II- Nights
-Save job Data Center Facility Manager II- Nights
-Jeffersonville, OH, USA
-Posted Dec 9, 2026
+Installation Technician
+Save job Installation Technician
+Wink, TX, USA
+Posted Dec 10, 2026
 Basic qualifications
-2+ years of in a managerial/supervisory role with 5 or more direct reports experience
-3+ years of in industrial electrical or mechanical systems experience
-3+ years of administrative experience including Microsoft Office products experience
-Engineering Operations Technician
-Save job Engineering Operations Technician
-Boardman, OR, USA
-Posted Dec 9, 2026
-Basic qualifications
-1+ years of electrical or mechanical, or 1+ years of data center or mission critical facilities (example: hospital, military facility, public safety facility, etc.) experience
-High school or equivalent diploma
-InfraDelivery Technician
-Save job InfraDelivery Technician
-Louisa, VA, USA
-Posted Dec 9, 2026
-Basic qualifications
-1+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-1+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
 Experience with network hardware: copper and optical fiber cabling, switches, routers
-Tech Ops Engineering Manager, Global Field Ops
-Save job Tech Ops Engineering Manager, Global Field Ops
-London, GBR
-+1 other location
-Posted Dec 9, 2026
+Installation Technician
+Save job Installation Technician
+Wink, TX, USA
+Posted Dec 10, 2026
 Basic qualifications
-Experience in people management and team development
-Experience in engineering work, managing large-scale services
-Experience maintaining SLAs through the implementation of proactive issue detection and reporting
-…
-Mechanical Design Engineer, Data Centre Engineering
-Save job Mechanical Design Engineer, Data Centre Engineering
-Madrid, M, ESP
-Posted Dec 9, 2026
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+Experience with network hardware: copper and optical fiber cabling, switches, routers
+Installation Technician
+Save job Installation Technician
+Wink, TX, USA
+Posted Dec 10, 2026
 Basic qualifications
-Experience in industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities
-Experience researching new designs, technologies, and construction methods of data center equipment and facilities
-Experience in commissioning
-…
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+Experience with network hardware: copper and optical fiber cabling, switches, routers
+Installation Technician
+Save job Installation Technician
+Wink, TX, USA
+Posted Dec 10, 2026
+Basic qualifications
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+Experience with network hardware: copper and optical fiber cabling, switches, routers
+Installation Technician
+Save job Installation Technician
+Wink, TX, USA
+Posted Dec 10, 2026
+Basic qualifications
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+Experience with network hardware: copper and optical fiber cabling, switches, routers
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -120,11 +118,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4627 open jobs
+4645 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2173 open jobs
+2180 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

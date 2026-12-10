@@ -134,7 +134,6 @@ Job Family
 Job Family
 COMMERCIALIZATION
 Founders' Office
-Partnerships
 FINANCE
 Finance
 HARDWARE & MANUFACTURING
@@ -160,7 +159,6 @@ Software Operations
 Systems
 Technical Infrastructure
 TECHNICAL PROGRAM MANAGEMENT
-Autonomy
 Robots TPM
 Software TPM
 Location/Office
@@ -171,7 +169,7 @@ Type
 Full-Time
 Temporary
 Commercialization
-05
+04
 Founders' Office
 Robotaxi Launch & Expansion Lead
 Mountain View, California (HQ)
@@ -183,10 +181,6 @@ Staff Program Manager, Strike Team
 Mountain View, California (HQ)
 Full-Time
 Staff Robotaxi Program Manager
-Mountain View, California (HQ)
-Full-Time
-Partnerships
-Partnerships Lead
 Mountain View, California (HQ)
 Full-Time
 Finance
@@ -248,7 +242,7 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-69
+70
 AI Platform General
 Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
@@ -321,6 +315,9 @@ Senior/Staff Machine Learning Engineer, Sensor Simulation
 Mountain View, California (HQ)
 Full-Time
 Senior/Staff Machine Learning Research Scientist: Generative Modeling for Planning
+Mountain View, California (HQ)
+Full-Time
+Staff Autonomy Program Manager
 Mountain View, California (HQ)
 Full-Time
 Staff/Lead Machine Learning Research Scientist, Behavior & Planning
@@ -469,11 +466,7 @@ Software Engineer, Cloud Infrastructure and Observability
 Mountain View, California (HQ)
 Full-Time
 Technical Program Management
-04
-Autonomy
-Staff Autonomy Program Manager
-Mountain View, California (HQ)
-Full-Time
+03
 Robots TPM
 Senior Hardware Technical Program Manager, Sensors
 Mountain View, California (HQ)

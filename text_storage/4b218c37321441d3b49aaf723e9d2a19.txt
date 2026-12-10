@@ -281,13 +281,13 @@ Apply Filters
 Business Management
 HR Placement Year
 London
-Talent Acquisition Specialist
-London
 Technology Operations Manager
 London
-Security Operations and Risk Analyst
+Talent Acquisition Specialist
 London
 Liquidity Program Manager
+London
+Security Operations and Risk Analyst
 London
 Technology Talent Sourcer (12 Month FTC)
 London
@@ -317,52 +317,46 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Network Automation Engineer
 London
-Infrastructure Software Engineering Internship
-London
 OpenStack Engineer (Contractor)
+London
+Infrastructure Software Engineering Internship
 London
 Network Security Engineer (Contract)
 London
 Network Automation Engineer (Contract)
 London
 Quant Research
-US Market Research and Business Development Manager
+APAC Market Research and Business Development Manager
 London
 EMEA Market Research and Business Development Manager
 London
-APAC Market Research and Business Development Manager
-London
-Natural Language Processing Internship
-London
-Quant Research Internship
+US Market Research and Business Development Manager
 London
 Data Science Internship
 London
 Machine Learning Research Internship
 London
+Natural Language Processing Internship
+London
+Quant Research Internship
+London
 Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Experienced
-London
 Quantitative Researcher – Fundamental Equity Research
+London
+Quantitative Researcher – Experienced
 London
 Quantitative Researcher – Postgraduate
 London
 Machine Learning Researcher
-London
-US Market Research and Business Development Manager
-London
-APAC Market Research and Business Development Manager
-London
-EMEA Market Research and Business Development Manager
 London
 Quantitative Analyst
 London
@@ -397,9 +391,9 @@ Software Engineer – Compute Orchestration
 London
 Engineering Manager
 London
-Machine Learning Engineer
-London
 Observability Engineer
+London
+Machine Learning Engineer
 London
 Machine Learning Workflow Engineer
 London

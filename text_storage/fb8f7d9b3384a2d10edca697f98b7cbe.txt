@@ -323,18 +323,7 @@ Read More
 Site Documentation
 Monitor and document construction progress
 Read More
-Back
 Warehouse Automation
-Warehouse Automation
-Warehouse Automation
-Automate case handling to keep goods moving
-Read More
-Container Unloading
-Speed inbound operations with automated unloading
-Read More
-Case Picking
-Build every order with power and precision
-Read More
 Research & Development
 Industries
 Back
@@ -576,7 +565,7 @@ Senior Field Service Engineer (Indianapolis, Indiana)
 (opens in new tab)
 Indiana (Remote)
 Full time
-Senior Technical Support Engineer
+Technical Support Engineer
 (opens in new tab)
 Waltham Office (POST)
 Full time

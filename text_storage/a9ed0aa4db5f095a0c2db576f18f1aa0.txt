@@ -94,7 +94,6 @@ All Locations
 Ann Arbor
 Arizona
 Australia Remote
-Bangalore
 Fort Walton Beach, FL
 Freeport, FL
 Gothenburg
@@ -103,14 +102,13 @@ Munich
 Poway, CA
 Riyadh
 San Diego, CA
-SAN-Santa_Fe
 Seoul
 Stockholm
 Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-305
+273
 Open
 Roles
 2026-2027 New Grad
@@ -289,7 +287,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Commercial
-21
+20
 open roles
 Global Account Manager - Automotive
 Stuttgart
@@ -297,10 +295,6 @@ Stuttgart
 Apply
 Business Development
 Automotive GTM
-Sunnyvale
-Sunnyvale
-Apply
-Automotive OEM Consultant
 Sunnyvale
 Sunnyvale
 Apply
@@ -346,12 +340,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer - Trucking
 Gothenburg
@@ -367,12 +361,12 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -472,17 +466,13 @@ Sunnyvale
 Sunnyvale
 Apply
 Data & Compute Platform
-9
+8
 open roles
 Engineering Manager - Autonomy Data
 Sunnyvale
 Sunnyvale
 Apply
 Engineering Manager - Autonomy Storage Infra
-Sunnyvale
-Sunnyvale
-Apply
-Head of Platform
 Sunnyvale
 Sunnyvale
 Apply
@@ -513,7 +503,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Defense
-44
+42
 open roles
 Account Executive, Defence
 London
@@ -544,8 +534,8 @@ Fort Walton Beach, FL
 Fort Walton Beach, FL
 Apply
 Engineering Manager, Applied Collaborative Autonomy
-SAN-Santa_Fe
-SAN-Santa_Fe
+Sunnyvale
+Sunnyvale
 Apply
 Engineering Program Manager
 San Diego, CA
@@ -603,14 +593,6 @@ Senior Computer Vision Engineer
 London
 London
 Apply
-Senior C++ Software Engineer - Drone Stack
-Fort Walton Beach, FL
-Fort Walton Beach, FL
-Apply
-Senior C++ Software Engineer - Drone Stack
-Washington, D.C.
-Washington, D.C.
-Apply
 Senior Fullstack Engineer
 London
 London
@@ -627,21 +609,17 @@ Senior Software Engineer
 London
 London
 Apply
-Senior Software Engineer (Cleared) - Air Combat
-Fort Walton Beach, FL
-Fort Walton Beach, FL
-Apply
 Senior Software Engineer - Data Engine
 Sunnyvale
 Sunnyvale
 Apply
+Senior Software Engineer - Defense
+Fort Walton Beach, FL
+Fort Walton Beach, FL
+Apply
 Senior Software Engineer - Robotics
 London
 London
-Apply
-Senior Technical Program Manager, Physical AI
-Sunnyvale
-Sunnyvale
 Apply
 Software Engineer
 London
@@ -687,6 +665,10 @@ Systems Engineer - Robotics
 Washington, D.C.
 Washington, D.C.
 Apply
+Technical Program Manager
+Sunnyvale
+Sunnyvale
+Apply
 VehicleSim
 Simulation Engineer - Vehiclesim
 Ann Arbor
@@ -720,7 +702,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Finance
-8
+9
 open roles
 EMEA Statutory Reporting Senior Manager
 London
@@ -746,6 +728,10 @@ Senior Cost Accountant - Government Contracting (Accounts Payable, Job Costing)
 Washington, D.C.
 Washington, D.C.
 Apply
+Strategic Finance, Dana Lead
+Sunnyvale
+Sunnyvale
+Apply
 Technical Revenue Accounting Manager
 Sunnyvale
 Sunnyvale
@@ -762,25 +748,21 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Staff Software Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Hardware
-19
+15
 open roles
 CAE Engineer
-Sunnyvale
-Sunnyvale
-Apply
-Electrical Systems Integration Engineer
 Sunnyvale
 Sunnyvale
 Apply
@@ -797,18 +779,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Hardware Reliability Engineer Technical Lead
-Sunnyvale
-Sunnyvale
-Apply
-Hardware Systems Engineer
-Sunnyvale
-Sunnyvale
-Apply
-Hardware Systems Lead, Drone
-Sunnyvale
-Sunnyvale
-Apply
-Hardware Systems Lead, Industrials
 Sunnyvale
 Sunnyvale
 Apply
@@ -854,8 +824,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Infrastructure, App & AI Platform (Dana)
-6
+7
 open roles
+Head of Platform
+Sunnyvale
+Sunnyvale
+Apply
 Senior Software Engineer - Cloud Infrastructure
 Sunnyvale
 Sunnyvale
@@ -881,56 +855,48 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal
-10
+9
 open roles
 Legal Counsel - Commercial
 Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
-London
-London
+Munich
+Munich
 Apply
 Legal Counsel - EMEA
-Munich
-Munich
+London
+London
 Apply
 Legal Counsel - EMEA
 Stuttgart
 Stuttgart
 Apply
 Legal Counsel, Government and Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Legal Counsel, Government and Defense
-Washington, D.C.
-Washington, D.C.
-Apply
-Regulatory Counsel
-Stuttgart
-Stuttgart
+Sunnyvale
+Sunnyvale
 Apply
 Regulatory Counsel
 London
 London
 Apply
 Regulatory Counsel
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
-Safety Programs Lead
-Sunnyvale
-Sunnyvale
+Regulatory Counsel
+Munich
+Munich
 Apply
 Marketing
-5
+3
 open roles
 Communications Manager
-Sunnyvale
-Sunnyvale
-Apply
-Cross Functional Producer
 Sunnyvale
 Sunnyvale
 Apply
@@ -939,10 +905,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Social Community Engagement Manager
-Sunnyvale
-Sunnyvale
-Apply
-Web Producer
 Sunnyvale
 Sunnyvale
 Apply
@@ -981,12 +943,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
 Sunnyvale
@@ -1005,7 +967,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-41
+40
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -1145,10 +1107,6 @@ Perception Engineer - Offroad
 Sunnyvale
 Sunnyvale
 Apply
-Software Engineer - Systems Engineering AI Tooling
-Sunnyvale
-Sunnyvale
-Apply
 Software Integration Engineer, Self-Driving
 Tokyo
 Tokyo
@@ -1242,24 +1200,8 @@ Riyadh
 Riyadh
 Apply
 Vehicle OS
-41
+19
 open roles
-Associate Customer Technical Program Manager - Vehicle OS
-Sunnyvale
-Sunnyvale
-Apply
-Customer Technical Program Manager, Vehicle OS
-Ann Arbor
-Ann Arbor
-Apply
-Customer Technical Program Manager, Vehicle OS
-Sunnyvale
-Sunnyvale
-Apply
-Engineering Manager - Axion
-Sunnyvale
-Sunnyvale
-Apply
 Founding Developer Tooling Engineer - Middle East
 Riyadh
 Riyadh
@@ -1292,10 +1234,6 @@ Software Engineer - Over-the-Air Updates
 Sunnyvale
 Sunnyvale
 Apply
-Software Engineer (SDS Hardware-in-the-Loop)
-Sunnyvale
-Sunnyvale
-Apply
 Software Engineer - Telematics
 Sunnyvale
 Sunnyvale
@@ -1303,18 +1241,6 @@ Apply
 Software Integration Engineer
 Tokyo
 Tokyo
-Apply
-Software Integration Engineer
-Stockholm
-Stockholm
-Apply
-System Integration and Validation Engineer
-Stuttgart
-Stuttgart
-Apply
-Technical Program Manager - Offroad
-Sunnyvale
-Sunnyvale
 Apply
 Technical Program Manager - Vehicle OS
 Sunnyvale
@@ -1329,24 +1255,6 @@ Software Engineer - Control Center
 Sunnyvale
 Sunnyvale
 Apply
-Core OS
-Senior Software Engineer - Operating Systems
-Sunnyvale
-Sunnyvale
-Apply
-Cybersecurity
-Embedded Security Engineer
-Sunnyvale
-Sunnyvale
-Apply
-Security Engineer (Purple Team)
-Sunnyvale
-Sunnyvale
-Apply
-Software Engineer - Physical AI Security
-Sunnyvale
-Sunnyvale
-Apply
 Developer Tooling
 Senior Software Engineer - AI Developer Productivity
 Sunnyvale
@@ -1356,57 +1264,16 @@ Software Engineer - Developer Infrastructure
 Sunnyvale
 Sunnyvale
 Apply
-Software Engineer - Stack (SDS) Tooling
-Sunnyvale
-Sunnyvale
-Apply
 Staff Software Engineer - AI Developer Productivity
 Sunnyvale
 Sunnyvale
 Apply
 Onboard Software
-Firmware Engineer
-Bangalore
-Bangalore
-Apply
-Firmware Validation Engineer
-Bangalore
-Bangalore
-Apply
 Senior Embedded Software Engineer - Firmware
 Sunnyvale
 Sunnyvale
 Apply
-Software Engineer - Calibration
-Sunnyvale
-Sunnyvale
-Apply
-Software Engineer - Calibration Platform
-Sunnyvale
-Sunnyvale
-Apply
 Software Engineer - Middleware
-Sunnyvale
-Sunnyvale
-Apply
-Software Engineer - Onboard Maps
-Sunnyvale
-Sunnyvale
-Apply
-Software Engineer - Onboard Maps and State Estimation
-Sunnyvale
-Sunnyvale
-Apply
-Vehicle OS Systems Engineering
-System Safety Engineer, Mining/Industrial
-Sunnyvale
-Sunnyvale
-Apply
-Systems Engineer
-Tokyo
-Tokyo
-Apply
-Systems Engineer (MBSE)
 Sunnyvale
 Sunnyvale
 Apply

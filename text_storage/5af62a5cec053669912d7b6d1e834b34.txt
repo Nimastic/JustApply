@@ -398,7 +398,7 @@ San Francisco
 Apply
 Sales
 (
-25
+31
 )
 Account Director
 San Francisco
@@ -482,20 +482,43 @@ New York City
 •
 San Francisco
 Apply
+Solutions Engineer
+San Francisco
+•
+New York City
+•
+Austin
+Apply
+Solutions Engineer - APAC
+Singapore
+Apply
+Solutions Engineer - EMEA
+London
+Apply
+Solutions Engineer Lead - APAC
+Singapore
+Apply
+Solutions Engineer Lead - EMEA
+London
+Apply
+Solutions Engineer Lead - US
+San Francisco
+•
+New York City
+•
+Austin
+Apply
 Vice President of Sales - KSA
 Riyadh
 Apply
 Research & Development
 (
-09
+08
 )
 Data Engineer
 San Francisco
 Apply
 Head of Safety
-San Francisco
-Apply
-Product Designer
 San Francisco
 Apply
 Product Engineer

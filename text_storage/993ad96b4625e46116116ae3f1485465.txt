@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-331 Items
+335 Items
 Save this search
 Sort by
 Relevance
@@ -38,68 +38,6 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Revenue Controllership Manager
-Menlo Park, CA
-⋅
-New York, NY
-Legal, Finance, Facilities & Admin
-Finance
-Software Engineer, Machine Learning - Ads Infra and Ranking
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Advertising Technology
-Engineering
-Manager, Strategy & Operations
-Menlo Park, CA
-⋅
-New York, NY
-AR/VR
-Operations
-Research Scientist, Machine Learning for Wearables
-New York, NY
-AI Research
-Artificial Intelligence
-Software Engineer (Leadership) - Infrastructure
-Sunnyvale, CA
-⋅
-Remote, US
-⋅
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-+5 more
-Artificial Intelligence
-Instagram
-Facebook
-Generative AI
-Software Engineering
-WhatsApp
-Engineering
-Software Engineer, Systems ML
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Infrastructure
-Software Engineering
-AI Infrastructure
-Artificial Intelligence
-Engineering
 Software Engineer (Technical Leadership) - Machine Learning
 Sunnyvale, CA
 ⋅
@@ -115,23 +53,104 @@ New York, NY
 Software Engineering
 Engineering
 Machine Learning
-Marketing Science Partner - Mid Market NA
-New York, NY
-Sales & Marketing
-Marketing Science
-Creative Lead, Infrastructure & Brand Storytelling — Content Studio
+Product Marketing Manager
 Menlo Park, CA
 ⋅
 New York, NY
 ⋅
-Remote, US
-Communications & Public Policy
-Creative
-Corporate Communications
-Design
-Software Engineer, Machine Learning
+San Francisco, CA
+Sales & Marketing
+Business Marketing
+Marketing
+Product Marketing Management
+Product Strategy
+Product Manager
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Washington, DC
+⋅
+New York, NY
+⋅
++1 more
+Instagram
+Product Strategy
+Account Executive, Model AI API
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Sales & Marketing
+Sales
+Product Manager
 Sunnyvale, CA
 ⋅
+Denver, CO
+⋅
+Bellevue, WA
+⋅
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
++5 more
+AI Infrastructure
+AR/VR
+Artificial Intelligence
+Data & Analytics
+Facebook
+Facebook Reality Labs
+Generative AI
+Infrastructure
+Instagram
+Messenger
+Product Management
+WhatsApp
+Product Strategy
+Product Marketing Management
+Machine Learning
+Games
+Data Science
+Hardware
+Privacy
+Research
+Software Engineer, Machine Learning RecSys
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Remote, US
+⋅
++1 more
+Software Engineering
+Machine Learning
+Account Executive, Model AI API
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+⋅
++1 more
+Sales & Marketing
+Sales
+Software Engineer, Product
 Bellevue, WA
 ⋅
 Redmond, WA
@@ -140,9 +159,42 @@ Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-+5 more
+Burlingame, CA
+⋅
++4 more
 Software Engineering
 Engineering
+Data Engineer, Product Analytics
+Remote, US
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
++2 more
+Data & Analytics
+Data Engineering
+Automation Program Manager, Legal and Compliance Operations
+Sunnyvale, CA
+⋅
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+Legal, Finance, Facilities & Admin
+Online Operations
+Product Management
+Technical Program Management
+Legal
+Physical Security
+Public Policy
+Program Management
+Technical Security
 Page 1 of 34
 Job Search
 Technology Teams

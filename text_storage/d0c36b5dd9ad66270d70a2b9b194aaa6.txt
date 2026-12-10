@@ -126,28 +126,15 @@ open roles
 Interested? Check out the open roles below.
 ALL LOCATIONS
 Mountain View, California
-Singapore
 ALL DEPARTMENTS
 Accounting & Finance
 Administration
-Hardware
 Legal
 Product
-Software
 Executive Business Partner
 Mountain View, California
 Administration
 As an Executive Business Partner (Lead) at Intrinsic, you are the Strategic Architect of our leadership operations and a driving force behind our administrative community. Partnering directly with senior VPs, you use independent judgment and absolute discretion to prescribe operational improvements, navigate highly complex stakeholder landscapes, and prevent organizational collisions before they materialize.
-Apply now
-Forward Deployed Robotics Application Engineer
-Mountain View, California
-Software
-As a Forward Deployed Robotics Application Engineer, you will partner closely with our customers to drive the end-to-end delivery of complex robotic automation systems. You will contribute to high-impact initiatives across the North America region, from architecting technical solutions to delivering first-of-a-kind production deployments and managing long-term lifecycle success. By both enabling users to fully leverage Intrinsic’s product suite and co-developing software features for our customers, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
-Apply now
-Full Stack Software Engineer - Rust
-Mountain View, California
-Software
-The Intrinsic Factory Experience is an integrated human interface to define, manage, and monitor highly orchestrated factory operations. We build tools to help forward-thinking factories deploy intelligent, flexible manufacturing workflows at scale. Our tools help manufacturing process designers to optimize their resources, factory managers to make sense of their operations, and floor workers to strategically direct their attention.
 Apply now
 Legal Operations Manager
 Mountain View, California
@@ -156,46 +143,20 @@ As the Legal Operations Lead for Intrinsic and other Alphabet portfolio projects
 Tapestry
 , you will develop and scale processes that enable legal teams to deliver efficient, consistent, and high-quality services.
 Apply now
-Mechanical Design Engineer
-Mountain View, California
-Hardware
-As a Mechanical Engineer within the Lab Infrastructure team, you will design and build robotic automation systems, with a significant focus on custom End-of-Arm Tooling and intelligent automation. You will be a key contributor throughout the entire project lifecycle, from initial concept to implementation, navigating ambiguity to solve complex engineering challenges. Your core responsibilities include translating project requirements into detailed designs, creating efficient and scalable automation solutions, performing structural analysis, reviewing designs and procuring components. You will closely collaborate with research groups and industry partners to execute physical builds and automation solutions.
-Apply now
 Product Manager, Agentic Platform
 Mountain View, California
 Product
 As a Product Manager for Intrinsic’s Agentic Tooling, you will own the strategy, and execution of the AI tooling portfolio for acceleration of solutions with industrial robots. Your primary user is the Software Engineer (SWE). You will build an enterprise-grade cloud-managed SaaS platform powered by autonomous agents that guides these engineers through the complex journey of turning a raw robotics prototype into a fully productized, site-hardened, and deployed solution.
-Apply now
-Senior Automation and Controls Engineer
-Mountain View, California
-Hardware
-As a Senior Automation and Controls Engineer, you will design, build, and deploy robotic automation systems. You will collaborate with cross-functional teams and customers to determine system requirements, suggest automation layouts, and select and source hardware. You will actively program automation workcells and bring robotics solutions from initial concept through the execution of a successful delivery. Your work will involve continuous collaboration with software developers, product managers, and researchers to invent, maintain, and refine our robotic platforms.
 Apply now
 Senior Financial Analyst
 Mountain View, California
 Accounting & Finance
 We are seeking a highly analytical and detail-oriented FP&A Analyst to join our small but dynamic finance team. This role will be instrumental in providing financial insights and strategic guidance to support Intrinsic's growth and expansion in the robotics space. You will be responsible for forecasting and budgeting, developing financial models, analyzing key performance indicators, and providing data-driven recommendations to optimize financial performance.
 Apply now
-Senior Full Stack Software Engineer, Platform
-Mountain View, California
-Software
-As a Senior Full Stack Platform Software Engineer, you and the team will own the design and implementation of a distributed cloud and on-premises system that enables users across the world to develop new robotics capabilities, share them with the community, and build and deploy real-world automation solutions. Your work will be a hub and central enabler for many other teams, partners, and users. To be successful, you will need to have an eye for architecture and interface design, be comfortable diving into and working in complex systems, and be excited to expand your experience into new areas of cloud and real-time computing and robotics software and hardware.
-Apply now
-Senior Robotics Application Engineer, Customer Success
-Singapore
-Software
-As a Senior Robotics Application Engineer, you will partner closely with our customers to drive the end-to-end delivery of complex robotic automation systems. You will lead high-impact initiatives across the APAC region, from architecting technical solutions to delivering first-of-a-kind production deployments and managing long-term lifecycle success. By enabling users to fully leverage Intrinsic’s product suite, you will accelerate the strategic adoption of next-generation industrial automation in diverse and challenging production environments.
-Apply now
 Senior UX Researcher
 Mountain View, California
 Product
 As a UX Researcher at Intrinsic, you will lead end-to-end user research to shape the developer tools, operational interfaces, and platform capabilities that enable intelligent industrial robotics in manufacturing and factory environments.  Working as part of an embedded product research team inside Intrinsic, you will partner closely with product managers, engineers, and industrial designers to turn complex technical workflows into intuitive, efficient human-machine experiences for robotics developers, system integrators, machine operators, technicians, and plant managers.
-Apply now
-Software Engineer, Data Infrastructure
-Mountain View, California
-Software
-As a Software Engineer on the Data Infrastructure team, you will be responsible for designing, building, and maintaining the data infrastructure that powers our cutting-edge robotics systems. Your software will enable design, development, and operational robotic workflows, integrating with Kubernetes based cloud and on-device services. This includes the systems that collect and process data from our robots in the real world, and feed that data into our machine learning pipelines to train and evaluate the models that make our robots intelligent.
-You will collaborate with a passionate Product and Engineering team creating software that enables fleets of robots to build better.
 Apply now
 There are no matches for the searches/filters you have applied. Please try removing some filters and/or other search terms.
 Don't see an open role that fits what you’re looking for?
@@ -214,7 +175,7 @@ Mountain View, California | Munich, Germany | Singapore
 We encourage you to apply to this role if you’re interested in roboticist roles but don’t see the right fit in our actively posted roles. When we post new roles, our recruiting team will review applicants and will reach out in case of a potential fit.
 learn more
 Software Engineering
-Mountain View, California | Munich, Germany | Singapore
+Mountain View, California; Munich, Germany; Singapore; Zurich, Switzerland
 We encourage you to apply to this post if you’re interested in software engineering roles but don’t see the right fit in our actively posted roles. When we post new roles, our recruiting team will review applicants and will reach out in case of a potential fit.
 learn more
 FAQ

@@ -180,19 +180,19 @@ Vimeo
 10
 Learn more about this provider
 __cf_ob
-Pending
+Used to support bot detection and security checks that help keep the requested content available.
 Maximum Storage Duration
 : Session
 Type
 : HTTP Cookie
 _cfPre_tabId
-Pending
+Stores a random identifier for the current browser tab so a security check works consistently when several tabs are open.
 Maximum Storage Duration
 : Session
 Type
 : HTML Local Storage
 COOKIE_ID_PICOX_ID
-Pending
+Used to track user’s interaction with embedded content.
 Maximum Storage Duration
 : 1 year
 Type
@@ -228,7 +228,7 @@ Maximum Storage Duration
 Type
 : HTML Local Storage
 SESSION_STORAGE_ID_PICOX_ID
-Pending
+Used to track user’s interaction with embedded content.
 Maximum Storage Duration
 : Session
 Type
@@ -248,7 +248,7 @@ Cross-domain consent
 [#BULK_CONSENT_TITLE#]
 List of domains your consent applies to:
 [#BULK_CONSENT_DOMAINS#]
-Cookie declaration last updated on 11/10/26 by
+Cookie declaration last updated on 12/10/26 by
 Cookiebot
 [#IABV2_TITLE#]
 [#IABV2_BODY_INTRO#]

@@ -1,4 +1,17 @@
 Careers at Figma
+This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
+privacy policy.
+California Residents:
+learn how personal information is
+collected
+, including how it is
+used
+, whether it is
+“sold” or “shared”
+, and how long it is
+retained
+.
+Opt-Out
 Skip to main content
 Products
 What you can do in figma
@@ -159,6 +172,7 @@ Manager, Strategic Finance
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
+Customer Support Specialist
 Customer Support Specialist (Bengaluru, India)
 Director, Trust & Safety
 Support Engineer, AI & Automations
@@ -248,7 +262,7 @@ People Partner
 Product
 Director, Product Management - Design Systems
 Product Manager, Billing
-Product Manager, Collaboration Tools
+Product Manager, FigJam
 Product Manager, Figma Pattern Library
 Product Manager, Wayfinding
 Sales
@@ -395,4 +409,5 @@ Customers
 Careers
 Newsroom
 Brand assets
+Do Not Sell/Share My Personal Info + Opt-Out
 English

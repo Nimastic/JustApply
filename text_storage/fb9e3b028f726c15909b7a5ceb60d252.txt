@@ -54,6 +54,13 @@ Responsible for driving business growth by expanding our products to enterprise 
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
+Product
+Product Manager (Cybersecurity)
+Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
+Responsible for defining AI products for cybersecurity and taking them from product concept and roadmap through to market launch.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English (Business)
 GTM
 Partner Alliances Manager ISV (GTM)
 Join the team behind Sakana Marlin 🐬, Sakana Fugu 🐡 and Sakana Namazu
@@ -76,13 +83,6 @@ Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English (Business)
 GTM
-Marketing Operations Manager
-Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
-Build the marketing automation and attribution infrastructure that turns interest into pipeline, on top of our CRM.
-Tokyo (Hybrid)
-Full-time
-Japanese (Business) & English
-GTM
 Global Account Executive (GTM)
 Join the team behind Sakana Marlin, Sakana Namazu, and Sakana Fugu
 Partner-led enterprise sales role: own the customer relationship and deal from first conversation through contract, and build a joint go-to-market motion with a strategic partner.
@@ -90,9 +90,23 @@ Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English (Business)
 GTM
+Marketing Operations Manager
+Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
+Build the marketing automation and attribution infrastructure that turns interest into pipeline, on top of our CRM.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English
+GTM
 Enterprise Marketing Manager
 Join the team behind Sakana Marlin 🐬, Sakana Fugu 🐡 and our API
 Generate enterprise demand and scale it with our sales team. Target audience: global enterprises. Initial focus: Japan, following the GTM footprint.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English
+GTM
+Integrated Campaign Manager
+Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
+Turn our launches, always-on channels and lifecycle programs into integrated campaigns that deliver developer signups and qualified pipeline.
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
@@ -128,12 +142,6 @@ Manages budgets, schedules, and handles external communications, enabling resear
 Tokyo
 Full-time
 Japanese (Business) & English (Business)
-Research
-Member of Technical Staff (RSI Lab)
-The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
-Tokyo
-Visiting Researcher / Internship
-English
 Product
 Product Marketing Manager
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -141,6 +149,12 @@ Own product launches from pre-launch to post-launch, and keep every product's na
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
+Research
+Member of Technical Staff (RSI Lab)
+The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
+Tokyo
+Visiting Researcher / Internship
+English
 Product
 Developer Marketing Manager
 Join the team behind Sakana Fugu 🐡, Sakana Namazu and our API
@@ -226,6 +240,12 @@ Build and run company-wide compliance, privacy, and risk management at a fast-gr
 Tokyo
 Full-time
 Japanese (Business) & English (Business)
+Corporate
+Government Relations Specialist
+Build relationships with government, lawmakers and industry bodies, and lead policy engagement and advocacy for Sakana AI.
+Tokyo
+Full-time
+Japanese (Business)
 Corporate
 Accountant
 Accountant in the Corporate Department.

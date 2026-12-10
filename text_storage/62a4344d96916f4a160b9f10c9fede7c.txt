@@ -405,7 +405,7 @@ Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN User Success Specialist
 Ho Chi Minh City, Vietnam
 Technology
-45
+44
 +
 ×
 AI Software Developer
@@ -443,8 +443,6 @@ Hanoi or Ho Chi Minh City, Vietnam
 Software Engineer (C/C++)
 Hanoi or Ho Chi Minh City, Vietnam
 Software Engineer (Java/Python)
-Hanoi or Ho Chi Minh City, Vietnam
-Technical Project Manager
 Hanoi or Ho Chi Minh City, Vietnam
 AI Engineer
 Hanoi, Vietnam

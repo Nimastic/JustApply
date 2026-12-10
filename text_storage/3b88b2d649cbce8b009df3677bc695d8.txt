@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2112 results
+2100 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2112 results, page 1
+Showing 8 of 2100 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -105,14 +105,14 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
-Robotics Software Engineer, Velocity
-Save job Robotics Software Engineer, Velocity
-Westborough, MA, USA
-Posted Dec 3, 2026
+Embedded Software Engineer, Graviton
+Save job Embedded Software Engineer, Graviton
+Tel Aviv, ISR
+Posted Nov 9, 2026
 Basic qualifications
-4+ years of non-internship professional software development experience
-4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-4+ years of software development engineer or related occupational experience
+Bachelor's degree in computer science, electrical engineering, or related field
+Experience in embedded development in C/C++, or experience writing low level drivers
+Knowledge and good understanding of HW, SW and the entire System view
 …
 1
 2
@@ -120,7 +120,7 @@ Basic qualifications
 4
 5
 ellipsis
-264
+263
 Current page 1
 Discover
 News
