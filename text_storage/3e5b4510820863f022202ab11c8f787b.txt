@@ -61,7 +61,7 @@ Montreal, London,  New York
 Investment
 Apply
 Junior Risk Manager
-New York, London
+Paris, London
 Technology
 Apply
 Network Specialist - Security
@@ -106,10 +106,6 @@ Technology
 Apply
 Platform Storage Specialist
 Singapore
-Corporate
-Apply
-FP&A Manager
-Montreal, Bangalore, Warsaw, London
 Investment
 Apply
 Graduate Quant Developer

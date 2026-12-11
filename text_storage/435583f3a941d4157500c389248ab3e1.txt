@@ -21,7 +21,7 @@ Pricing
 Company
 Contact us
 Get Started
-Scala Data Centers to Host Cerebras’ First AI Inference Deployment in Brazil >>
+Inkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>
 Open positions
 All locations
 All departments
@@ -108,11 +108,7 @@ Software Engineer, Cluster Deployment
 Sunnyvale, CA
 AI Inference Core - Senior SDET, Release Integration Testing
 Sunnyvale, CA, Toronto, CAN
-AI Inference Core - Senior Senior Software Engineer for DevOps
-Sunnyvale, CA, Toronto, CAN
 AI Inference Core - Technical Lead Manager, Release Qual & Integration
-Sunnyvale, CA, Toronto, CAN
-AI Inference Core - Senior Infrastructure Software Engineer
 Sunnyvale, CA, Toronto, CAN
 Staff Software Engineer, GPU Inference
 Toronto, CAN, Sunnyvale, CA
@@ -152,9 +148,42 @@ Staff Technical Program Manager, Cluster Software Platform
 Sunnyvale, CA
 Senior Technical Manager, Cluster Hardware and Software Lab
 Sunnyvale, CA
-Hardware
-Lead RTL Design Engineer
+Datacenters
+Staff Technical Program Manager, Data Center New Product Introduction
+Sunnyvale, CA, Remote (CAN), Remote (US)
+Regional Data Center Manager - Finland
 Sunnyvale, CA
+Regional Data Center Manager - Western Canada
+Vancouver, CAN
+Deployment Network Manager – Global Data Center Build and Deploy
+Sunnyvale, CA, Remote
+Datacenter Engineer - Norway
+Norway
+Sr. Network Development Engineer
+Sunnyvale, CA, Norway, Toronto, CAN, Finland
+Senior Datacenter Construction Manager
+Finland, Remote (US)
+Senior Manager, Service Operations & Enablement
+Sunnyvale, CA
+Senior Manager, Production & Fleet Operations
+Sunnyvale, CA
+Infrastructure Systems Engineer – Linux, Storage & Automation
+Sunnyvale, CA
+Staff Technical Program Manager, Data Center Supply Chain
+Sunnyvale, CA
+Staff TPM - Datacenter Delivery (E2E)
+Sunnyvale, CA, Remote (CAN), Remote (US), Finland
+Staff Technical Program Manager, Data Center Data & Tooling
+Sunnyvale, CA, Toronto, CAN, Remote (CAN), Remote (US)
+BMS / EPMS Controls Lead
+Remote (US)
+Lead Technical Program Manager, Critical Facility Operations
+Remote (US)
+Lead Engineer, Critical Facility Operations
+Remote (US)
+Staff Cloud Capacity Planner
+Sunnyvale, CA
+Hardware
 Senior Staff Electrical Engineer
 Sunnyvale, CA
 Senior Staff Design Verification Engineer
@@ -191,44 +220,13 @@ Manufacturing Engineer - Mechanical
 Sunnyvale, CA
 Senior Member of Technical Staff (Sr. Reliability Engineer)
 Sunnyvale, CA
-Datacenters
-Staff Technical Program Manager, Data Center New Product Introduction
-Sunnyvale, CA, Remote (CAN), Remote (US)
-Regional Data Center Manager - Finland
+Operations Technical Program Manager, NPI Manufacturing
 Sunnyvale, CA
-Regional Data Center Manager - Western Canada
-Vancouver, CAN
-Deployment Network Manager – Global Data Center Build and Deploy
-Sunnyvale, CA, Remote
-Datacenter Engineer - Norway
-Norway
-Sr. Network Development Engineer
-Sunnyvale, CA, Norway, Toronto, CAN, Finland
-Senior Datacenter Construction Manager
-Finland, Remote (US)
-Senior Manager, Service Operations & Enablement
+Lead RTL Design Engineer
 Sunnyvale, CA
-Senior Manager, Production & Fleet Operations
-Sunnyvale, CA
-Infrastructure Systems Engineer – Linux, Storage & Automation
-Sunnyvale, CA
-Staff Technical Program Manager, Data Center Supply Chain
-Sunnyvale, CA
-Staff TPM - Datacenter Delivery (E2E)
-Sunnyvale, CA, Remote (CAN), Remote (US), Finland
-Staff Technical Program Manager, Data Center Data & Tooling
-Sunnyvale, CA, Toronto, CAN, Remote (CAN), Remote (US)
-BMS / EPMS Controls Lead
-Remote (US)
-Lead Technical Program Manager, Critical Facility Operations
-Remote (US)
-Lead Engineer, Critical Facility Operations
-Remote (US)
-Staff Cloud Capacity Planner
+Metrology & Measurement Engineer
 Sunnyvale, CA
 University Departments
-Software Engineer - New Grad 2026
-Toronto, CAN
 DevOps Engineer - New Grad 2026
 Toronto, CAN
 Kernel Engineer - New Grad

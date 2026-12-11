@@ -55,57 +55,57 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2885 open jobs
+2831 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2821 open jobs
+2826 open jobs
 Amazon Operations
-951 open jobs
+953 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
 Installation Technician
 Save job Installation Technician
-Wink, TX, USA
-Posted Dec 10, 2026
+Glendale, AZ, USA
+Posted Dec 11, 2026
 Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
-Installation Technician
-Save job Installation Technician
-Wink, TX, USA
-Posted Dec 10, 2026
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+High School diploma or equivalent
+Engineering Operation Technician
+Save job Engineering Operation Technician
+Covington, GA, USA
+Posted Dec 11, 2026
 Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
-Installation Technician
-Save job Installation Technician
-Wink, TX, USA
-Posted Dec 10, 2026
+Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays
+2+ years of electrical and mechanical facilities maintenance, or 2+ years of relevant work in a data center or other critical environment experience
+-2+ years of Microsoft Office products and applications experience
+Network Install Technician
+Save job Network Install Technician
+Hermiston, OR, USA
+Posted Dec 11, 2026
 Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
-Installation Technician
-Save job Installation Technician
-Wink, TX, USA
-Posted Dec 10, 2026
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+High School diploma or equivalent
+Senior Technical Infrastructure Program Manager, Data Center Launch
+Save job Senior Technical Infrastructure Program Manager, Data Center Launch
+Seattle, WA, USA
+Posted Dec 11, 2026
 Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
-Installation Technician
-Save job Installation Technician
-Wink, TX, USA
-Posted Dec 10, 2026
+Bachelor's degree or equivalent in a technology field
+Experience communicating across technical and non-technical audiences, including executive level stakeholders or clients
+5+ years of program management or technical project management experience
+…
+Senior Technical Infrastructure Program Manager, Data Center Launch
+Save job Senior Technical Infrastructure Program Manager, Data Center Launch
+Herndon, VA, USA
+Posted Dec 11, 2026
 Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
+Bachelor's degree or equivalent in a technology field
+5+ years of program management or technical project management experience
+Experience communicating across technical and non-technical audiences, including executive level stakeholders or clients
+…
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -118,11 +118,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4645 open jobs
+4641 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2180 open jobs
+2163 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

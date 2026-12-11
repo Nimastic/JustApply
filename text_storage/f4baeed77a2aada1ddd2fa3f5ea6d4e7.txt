@@ -394,7 +394,7 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-22 open roles
+21 open roles
 Open Roles
 All departments
 Commercial Ops - AS
@@ -431,7 +431,7 @@ People Operations
 )
 Product
 (
-3
+2
 )
 Recruiting
 (
@@ -456,11 +456,11 @@ Houston
 )
 New York City
 (
-10
+9
 )
 Pittsburgh
 (
-14
+13
 )
 Salt Lake City
 (
@@ -552,12 +552,6 @@ Houston
 Pittsburgh
 ·
 Houston
-Product Strategist | Aeromechanical Engineering
-↗
-Product
-Pittsburgh
-·
-New York City
 Staff Product Designer | Spatial Experiences
 ↗
 Product

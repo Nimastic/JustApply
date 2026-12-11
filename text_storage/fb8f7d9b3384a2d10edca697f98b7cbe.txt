@@ -529,6 +529,7 @@ Product Management
 Program/Project Management
 Project Management
 Purchasing/Procurement
+Quality
 R&D
 Sales
 Software
@@ -569,7 +570,7 @@ Technical Support Engineer
 (opens in new tab)
 Waltham Office (POST)
 Full time
-Technical Project Manager (TPM), Partner Ecosystems and Integration - French Speaking
+Technical Project Manager (TPM), Customer and Partner Enablement
 (opens in new tab)
 Waltham Office (POST)
 Full time
@@ -605,13 +606,13 @@ Staff Technical Program Manager
 (opens in new tab)
 Waltham, MA
 Full time
-Associate Director, R&D Quality Engineering
-(opens in new tab)
-Waltham Office (POST)
-Full time
 Senior SQA Engineer
 (opens in new tab)
 Waltham, MA
+Full time
+Senior Sales Executive
+(opens in new tab)
+Waltham Office (POST)
 Full time
 Previous
 1

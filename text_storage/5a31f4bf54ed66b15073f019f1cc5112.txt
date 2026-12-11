@@ -16,17 +16,17 @@ Cryptoassets
 2
 Openings
 Operations
-12
+13
 Openings
 Technology
-77
+78
 Openings
 Trading
 15
 Openings
 Jobs by Country
 Canada
-5
+6
 Openings
 Hong Kong
 1
@@ -41,7 +41,7 @@ Singapore
 16
 Openings
 United Kingdom
-45
+46
 Openings
 United States
 70

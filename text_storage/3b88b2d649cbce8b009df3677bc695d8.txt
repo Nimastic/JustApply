@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2100 results
+2101 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2100 results, page 1
+Showing 8 of 2101 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -105,14 +105,14 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
-Embedded Software Engineer, Graviton
-Save job Embedded Software Engineer, Graviton
-Tel Aviv, ISR
-Posted Nov 9, 2026
+Software Engineer, DynamoDB Performance
+Save job Software Engineer, DynamoDB Performance
+Seattle, WA, USA
+Posted Dec 10, 2026
 Basic qualifications
-Bachelor's degree in computer science, electrical engineering, or related field
-Experience in embedded development in C/C++, or experience writing low level drivers
-Knowledge and good understanding of HW, SW and the entire System view
+3+ years of non-internship professional software development experience
+2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+1+ years of software development engineer or related occupational experience
 …
 1
 2

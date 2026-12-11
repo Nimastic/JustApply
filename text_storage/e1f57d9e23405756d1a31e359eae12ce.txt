@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-142
+141
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-142
+141
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -189,30 +189,6 @@ Experience in Machine Learning or Artificial Intelligence.
 Learn more
 share
 Share Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
-link
-Copy link
-email
-Email a friend
-Staff Software Engineer, Geo Makers
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-8 years of experience in software development.
-5 years of experience testing and launching software products.
-3 years of experience with software design and architecture.
-Experience designing, building, and operating large-scale distributed systems, with a focus on scalability, fault tolerance, and reliability.
-Learn more
-share
-Share Staff Software Engineer, Geo Makers
 link
 Copy link
 email
@@ -359,32 +335,25 @@ link
 Copy link
 email
 Email a friend
-Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
+Software Engineer III, Full Stack
 corporate_fare
 Google
 place
-Mountain View, CA, USA
-; San Jose, CA, USA
-; +3 more
-; +2 more
+New York, NY, USA
 bar_chart
 Mid
 Mid
 Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
 Google |
-Mountain View, CA, USA
-; San Jose, CA, USA
-; +3 more
-; +2 more
+New York, NY, USA
 Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience in low level systems programming languages (e.g., C++ or C).
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience working with embedded operating systems.
-Experience developing, debugging, or maintaining device drivers.
+Bachelor's degree or equivalent practical experience.
+2 years of experience programming in C++, Python, or Java.
+2 years of experience programming in JavaScript or TypeScript.
+2 years of experience with front-end frameworks, full-stack development, or API development.
 Learn more
 share
-Share Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
+Share Software Engineer III, Full Stack
 link
 Copy link
 email
@@ -443,6 +412,36 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Senior Software Engineer, Infrastructure, Core
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; San Jose, CA, USA
+; +3 more
+; +2 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; San Jose, CA, USA
+; +3 more
+; +2 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience in low level systems programming languages (e.g., C++ or C).
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+3 years of experience working with embedded operating systems.
+Experience developing, debugging, or maintaining device drivers.
+Learn more
+share
+Share Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
 link
 Copy link
 email
@@ -680,8 +679,8 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 142 rows
-1‑20 of 142
+Showing 1 to 20 of 141 rows
+1‑20 of 141
 navigate_next
 Go to next page
 Follow Life at Google on

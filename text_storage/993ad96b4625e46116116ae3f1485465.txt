@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-335 Items
+333 Items
 Save this search
 Sort by
 Relevance
@@ -38,6 +38,14 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Software Engineer, Ads Capacity Management (Technical Leadership)
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+New York, NY
+Software Engineering
+Engineering
 Software Engineer (Technical Leadership) - Machine Learning
 Sunnyvale, CA
 ⋅
@@ -49,7 +57,7 @@ Seattle, WA
 ⋅
 New York, NY
 ⋅
-+1 more
++2 more
 Software Engineering
 Engineering
 Machine Learning
@@ -178,23 +186,6 @@ New York, NY
 +2 more
 Data & Analytics
 Data Engineering
-Automation Program Manager, Legal and Compliance Operations
-Sunnyvale, CA
-⋅
-Austin, TX
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-Legal, Finance, Facilities & Admin
-Online Operations
-Product Management
-Technical Program Management
-Legal
-Physical Security
-Public Policy
-Program Management
-Technical Security
 Page 1 of 34
 Job Search
 Technology Teams

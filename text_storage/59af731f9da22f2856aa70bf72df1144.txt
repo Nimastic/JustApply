@@ -244,11 +244,11 @@ problem
 About
 Careers
 Newsroom
-careers
-Join the mission to scale intelligence
-View open roles
-We create cutting-edge foundation models and secure AI solutions for the world’s leading enterprises. Our ambitious team is united by one goal: making AI that solves real-world problems for businesses. Come build with us.
-800
+WORK WITH US
+The future is a team effort
+We build frontier foundation models and enterprise AI solutions that help teams do more, without giving up control. Join a crew of builders, researchers, and operators shaping what comes next.
+See open roles
+950
 +
 current employees
 34
@@ -257,7 +257,7 @@ countries represented
 10
 global offices
 OUR VALUES
-Do whatever it takes to scale intelligence and serve humanity
+What brings us together
 Momentum
 We move quickly, trust each other, and push forward with purpose.
 Openness
@@ -265,42 +265,48 @@ We embrace inclusivity and welcome diverse perspectives across our teams.
 Autonomy
 We support every team member with the flexibility and ownership they need to thrive.
 OUR BENEFITS
-What we offer
-Benefits
-Six weeks’ of paid vacation
-Equity / stock options - we are all co-owners.
-Retirement benefits/contribution
-Six months of fully paid parental leave, including adoption and surrogacy, for either parent.
-Coverage for medical, health insurance, vision, travel. This may differ depending on location
-Additional coverage for accessing mental health providers/services
-Financial support for fertility/family planning
+More than just a paycheck
+Financial wellbeing
+Six weeks’ paid vacation
+Pension/retirement plans with generous company matching*
+Life insurance fully paid by Cohere*
+Healthcare
+Healthcare, dental, and vision insurance for employees and dependents, fully paid by Cohere*
+Six months of fully paid Parental Leave, including adoption and surrogacy
+Financial support for fertility and family planning
 A monthly fitness and wellness allowance
-Culture and Growth
-A $2,000 annual education benefit for professional development or attending conferences.
-An annual arts and culture allowance
+Culture and development
+Globally dispersed company that supports a remote work culture.
+A annual education benefit for professional development
+An arts and culture allowance
 A monthly quality time allowance
-Working at Cohere
-Globally dispersed company that supports a remote work culture
-A weekly stipend for meals for everyone working remotely
-If you go into one of the Cohere offices, we provide catered lunches (and tons of great snacks and social events!)
-A one-time stipend for workplace improvement, to make your at home office great
-For remote folks, we offer a monthly co-working benefit so you can work outside of the home
-Born in Canada 🇨🇦
-Building worldwide
+*Benefits vary by country.
+RESEARCH
+At Cohere, we advance the science of AI to expand what people can do. Working with a global research community, you can explore unanswered questions, develop new models and share discoveries that others can build on.
+Build open models
+Help develop and release open-weight models that equip researchers worldwide.
+Open-weights models
+Advance the field
+Publish and present alongside colleagues who have contributed 125+ research papers to the field.
+Latest research
+Connect and contribute
+Mentor, collaborate, and exchange ideas with a global research community.
+Open Research community
+Remote-first. Connected worldwide.
 Toronto
 New York
 London
+Berlin
 San Francisco
 Montreal
 Paris
-Seoul
 Toronto
 New York
 London
+Berlin
 San Francisco
 Montreal
 Paris
-Seoul
 New York
 Montreal
 London
@@ -314,30 +320,59 @@ Seoul
 Toronto
 Paris
 Montreal
+Toronto
 London
 San Francisco
 New York
-Toronto
 Paris
+Berlin
 Montreal
+Toronto
 London
 San Francisco
 New York
-Toronto
 Paris
+Berlin
 Frequently asked questions
 What’s it like working at Cohere?
-Work life at Cohere is flexible, collaborative, and built on trust. We have offices in London, Paris, New York, San Francisco, Toronto, Montreal, and Seoul, but you can work from wherever you’re most productive. Every employee receives a workplace stipend to create a setup that suits them best, and team members in cities without a Cohere office can use our coworking benefit to stay connected and supported.
+Work life at Cohere is flexible, collaborative, and built on trust. We have offices in Toronto, Berlin, London, Paris, New York, San Francisco, Montreal, and Seoul, but you can work from wherever you’re most productive. Every employee receives a workplace stipend to create a setup that suits them best, and team members in cities without a Cohere office can use our coworking benefit to stay connected and supported.
 Do remote employees get the chance to meet team members in other cities or teams at Cohere?
 Each team gets an ‘offsite team building’ budget where teams can gather in a Cohere office and be in person - we totally get the importance of being able to meet your team in person, even if you mostly work remote.
 How does Cohere support professional development?
 We offer a $2,000 annual allowance for learning and education. You can put this towards attending conferences, taking courses, language lessons, or leadership coaching.
 What should I expect from Cohere’s interviewing process?
-We aim to keep our interview process clear, respectful, and collaborative. It’s designed to give you a chance to show your strengths and meet the people you’d be working with.
-The process starts with an application review, followed by a conversation with a recruiter. From there, you may be asked to complete a take-home assignment, meet with the hiring manager, and then connect with a few team members in your final round of interviews. If everything aligns, we’ll move forward with an offer.
+We aim to keep our interview process clear, respectful, and collaborative, giving you a real sense of the problems we solve and the people you’ll work with.
+While exact steps vary slightly by role, here is what a typical journey looks like:
+Application Review:
+Our recruiting team reviews your background and experience against the role.
+Recruiter Intro:
+A 30-minute conversation to learn about your goals, share more about Cohere, and answer your initial questions.
+Hiring Manager Chat:
+A deeper dive into your past work, approach to problem-solving, and what success looks like in the role.
+Practical Assessment (Role-Dependent):
+Depending on the team, you may complete a short technical screen, case study, or take-home exercise designed to reflect real work at Cohere.
+Final Loop:
+A series of conversations with future teammates and cross-functional partners to explore collaboration, technical or domain depth, and values alignment.
+Offer:
+If there’s a strong mutual fit, your recruiter will walk you through the offer details and next steps.
+All interviews are conducted via video conference, and we do our best to schedule sessions around your availability and time zone. If you need any accommodations during the process, just let your recruiter know.
 We’re happy to conduct interviews via video conference and to align sessions to a schedule that suits you (whenever possible).
-Beware of Scams: Cohere will never ask for payment or third-party services (e.g., CV writing) as part of our hiring process. All legitimate roles are listed on the Cohere careers page and LinkedIn only, with all communications from Cohere employees coming from an @cohere.com or @cw.cohere email alias. If jobs are viewed on other sites then please verify through our official careers page below.
-Join the company putting AI to work
+Your safety matters to us
+To help you avoid recruitment scams, know that genuine Cohere recruiters will only ever contact you from an @cohere.com email address. We will never ask you for money, fees, gift cards, or your banking details at any point in the hiring process. If a message about a Cohere role feels off — an unfamiliar domain, a request for payment, or an offer that seems too good to be true — don't click any links. Instead, go directly to cohere.com/careers to check our current open roles.
+From the frontier
+See more on the blog
+Enterprise AI
+Company News
+Crunchbase in North: Private market signals for growth-stage companies
+Nov 17, 2026
+Company News
+Sovereign AI
+Cohere Expands Its Sovereign AI Platform with AISLE and cubic
+Nov 13, 2026
+Company News
+Welcoming Jaya Baloo as Cohere's First CISO
+Nov 12, 2026
+There's a place for you here
 See open roles
 Platforms
 North

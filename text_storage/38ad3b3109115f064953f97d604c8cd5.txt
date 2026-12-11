@@ -18,10 +18,7 @@ San Jose, CA
 Systems Integration Engineer - Actuation Systems
 Apply Now
 AI - Helix Team
-05
-San Jose, CA
-Helix AI Engineer, Perception
-Apply Now
+04
 San Jose, CA
 Helix AI Engineer, Video Data Infrastructure
 Apply Now
@@ -67,7 +64,7 @@ San Jose, CA
 NPI Buyer/Planner
 Apply Now
 Commercial Operations
-15
+26
 San Jose, CA
 Fleet Launch Operator, Commercial Launch Team
 Apply Now
@@ -112,6 +109,39 @@ Business Development, Manager
 Apply Now
 San Jose, CA
 Senior Manager, Enterprise Accounts
+Apply Now
+Lathrop, CA
+Site Manager, Commercial Operations (Lathrop)
+Apply Now
+Lathrop, CA
+Shift Lead, Commercial Operations (Lathrop)
+Apply Now
+San Leandro, CA
+Shift Lead, Commercial Operations (San Leandro)
+Apply Now
+Fontana, CA
+Shift Lead, Commercial Operations (Fontana/Ontario)
+Apply Now
+Lathrop, CA
+Service Technician, Commercial Operations (Lathrop)
+Apply Now
+Dallas, TX
+Service Manager, Commercial Operations (Dallas)
+Apply Now
+Chicago, IL
+Service Manager, Commercial Operations (Chicago)
+Apply Now
+San Leandro, CA
+Site Manager, Commercial Operations (San Leandro)
+Apply Now
+Fontana, CA
+Site Manager, Commercial Operations (Fontana/Ontario)
+Apply Now
+Dallas, TX
+Site Manager, Commercial Operations (Dallas)
+Apply Now
+Chicago, IL
+Site Manager, Commercial Operations (Chicago)
 Apply Now
 Controls
 02
@@ -274,6 +304,11 @@ IT Operations Specialist (SP)
 Apply Now
 Mexico City
 IT Operations Specialist (CDMX)
+Apply Now
+Legal
+01
+Santa Clara, CA
+Product Counsel
 Apply Now
 People Operations
 03

@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-38
+40
 )
 Business Operations
 San Francisco
@@ -78,6 +78,12 @@ Commercial Counsel
 New York City
 Apply
 Contracts Manager, Federal
+Washington DC
+Apply
+Executive Assistant, CSO
+San Francisco
+Apply
+Executive Assistant, Public Sector
 Washington DC
 Apply
 Executive Assistant, Sales Leadership
@@ -456,7 +462,7 @@ Apply
 Regional Sales Director
 San Francisco, Austin, New York City
 Apply
-Regional Sales Director - Digital Native
+Regional Sales Director - Digital Native - APAC
 Singapore
 Apply
 Regional Sales Director - Enterprise Australia

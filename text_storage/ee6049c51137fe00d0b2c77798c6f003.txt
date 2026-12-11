@@ -250,6 +250,14 @@ Apply
 Find Open Roles
 195 Open Roles
 ROLE
+Assistant General Counsel, Litigation
+FOCUS
+Legal
+LOCATION
+New York
+|
+Stamford
+ROLE
 Product Manager, Intelligence
 FOCUS
 Intelligence
@@ -319,12 +327,6 @@ FOCUS
 Information Security
 LOCATION
 Bengaluru, India
-ROLE
-Global Technology Services Engineer
-FOCUS
-IT Support
-LOCATION
-London
 ROLE
 Software Engineer, Data Platform
 FOCUS
@@ -718,12 +720,6 @@ Network Engineering
 LOCATION
 New York
 ROLE
-Fund Reporting Analyst
-FOCUS
-Finance & Accounting
-LOCATION
-Warsaw, PL
-ROLE
 AI Engineer, Fundamental Equities
 FOCUS
 Data Science & Analytics
@@ -967,6 +963,12 @@ LOCATION
 New York
 |
 Stamford
+ROLE
+Storage Support Engineer
+FOCUS
+IT Support
+LOCATION
+New York
 ROLE
 Research Engineer, Knowledge Graph Intelligence
 FOCUS

@@ -16,7 +16,7 @@ Quantitative Researchers
 Quantitative researchers develop trading models and strategies. At Five Rings this is a collaborative process: quants work closely with traders to identify opportunities in the markets we trade and with software developers to implement models in our trading systems. Candidates must be exceptionally mathematically proficient, fluent with tools such as Python and R, and able to communicate mathematical concepts and research results clearly.
 Apply Now
 Internship Program
-Five Rings offers an intensive summer internship program. The program includes immersion in both hands-on projects and classroom instruction. We offer a second externship session in January.
+Five Rings offers an intensive summer internship program. The program includes immersion in both hands-on projects and classroom instruction.
 Traders
 Trading Interns have exceptional quantitative skills and a quantitative major. They will work closely with the trading team on research and development projects. Must have basic software development skills.
 Quantitative Researchers

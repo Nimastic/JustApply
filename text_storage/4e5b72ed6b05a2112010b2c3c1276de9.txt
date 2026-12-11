@@ -3,17 +3,17 @@ You need to enable JavaScript to run this app.
 Careers
 Join a team who is pushing the envelope in the autonomous logistic industry !
 Open Positions
-(36)
+(37)
 Filters:
 Reset filters
 Department
 All Departments
-Engineering (32)
+Engineering (33)
 Operations (3)
 People (1)
 Employment Type
 All Employment Types
-Full time (19)
+Full time (20)
 Intern (15)
 Part time (2)
 Location
@@ -21,7 +21,7 @@ All Locations
 California (3)
 Chicago (3)
 Mississippi (2)
-Singapore (31)
+Singapore (32)
 Texas (3)
 Location Type
 All Location Types
@@ -78,6 +78,8 @@ Senior Autonomous Vehicle Hardware Technical Specialist
 Engineering • Mississippi • Full time • On-site
 Senior Autonomous Vehicle Production & Integration Engineer
 Engineering • Mississippi • Full time • On-site
+Senior Cybersecurity & IT Engineer
+Engineering • Singapore • Full time
 Senior Infrastructure Engineer
 Engineering • Singapore • Full time
 Senior Planning Research Scientist

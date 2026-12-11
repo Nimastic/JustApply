@@ -82,7 +82,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-278
+279
 roles across
 17
 departments
@@ -101,9 +101,12 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-64 roles
+65 roles
 Applied AI Engineer
 Kuwait City, Kuwait
+Apply →
+DevOps Engineer, GPS
+Doha, Qatar
 Apply →
 Engineering Manager, Customer Platform (GenAI)
 New York, NY
@@ -112,10 +115,10 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-San Francisco, CA
+London, UK
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 New York, NY
@@ -546,19 +549,19 @@ Staff Product Designer, Global Public Sector
 London, UK
 Apply →
 Forward Deployed Product Manager, Enterprise
-New York, NY
-Apply →
-Forward Deployed Product Manager, Enterprise
 London, UK
 Apply →
-Product Manager of AI Applications, Global Public Sector
-Riyadh, Saudi Arabia
+Forward Deployed Product Manager, Enterprise
+New York, NY
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Doha, Qatar
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Dubai, UAE
+Apply →
+Product Manager of AI Applications, Global Public Sector
+Riyadh, Saudi Arabia
 Apply →
 Product Manager, Core Platform
 New York, NY

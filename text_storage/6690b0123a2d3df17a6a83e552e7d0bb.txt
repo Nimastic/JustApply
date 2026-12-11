@@ -143,15 +143,23 @@ Mechanical Engineer - Foot
 San Carlos
 ,
 California
-Mechanical Engineer - Ropes
-San Carlos
-,
-California
 Senior Camera Hardware Engineer, Robot Head
 San Carlos
 ,
 California
+Senior Controls Engineer
+San Carlos
+,
+California
 Senior Electrical Engineer - Actuators and Drives
+San Carlos
+,
+California
+Senior Equipment Engineer - Automation
+San Carlos
+,
+California
+Senior Mechanical Engineer - Ropes
 San Carlos
 ,
 California
@@ -184,6 +192,10 @@ San Carlos
 ,
 California
 Staff Engineer, Loads & Dynamics
+San Carlos
+,
+California
+Staff Manufacturing Design Engineer - Automation
 San Carlos
 ,
 California
@@ -262,6 +274,10 @@ Engineering Technician
 Hayward
 ,
 California
+Fiber Scientist - Polymer Synthesis & Spinning
+San Carlos
+,
+California
 Inventory Control Analyst
 San Carlos
 ,
@@ -280,6 +296,18 @@ Hayward
 California
 Material Handler - San Carlos
 San Carlos
+,
+California
+Materials Characterization Technician
+San Carlos
+,
+California
+Materials Scientist - Polymers
+San Carlos
+,
+California
+Metrology Technician
+Hayward
 ,
 California
 Motor Test Technician
@@ -362,12 +390,24 @@ Staff Automation Engineer - Manufacturing
 San Carlos
 ,
 California
+Staff Engineer - Rope & Braid Structures
+San Carlos
+,
+California
 Staff Engineer ERP Systems
 Hayward
 ,
 California
 Test Engineer
 Hayward
+,
+California
+Textile Technician - Braiding
+San Carlos
+,
+California
+Textile Technician - Twisting
+San Carlos
 ,
 California
 Validation Test Technician

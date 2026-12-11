@@ -120,7 +120,7 @@ offices.
 Viewing
 4
 of
-93
+92
 Jobs
 No jobs available for your search, please try something else.
 Add job to your application bundle
@@ -502,11 +502,6 @@ Systems: Senior Linux Infrastructure Engineer (New York)
 Technology
 New York
 icon
-Systems: Senior Technical Program Manager
-: The D. E. Shaw group seeks a senior technical program manager to join its Systems Program Management Office, which establishes, manages, and optimizes the firm’s technical…
-Technology
-New York
-icon
 Technical Product Manager – Compliance Technology (Vendor Relationship Management)
 : The D. E. Shaw group seeks a technical product manager to join its Middle and Back Office Technology (MBOT) team to manage the technical relationship between the firm's…
 Technology
@@ -590,7 +585,7 @@ icon
 Start-up Ventures: Senior Software Engineer at Wisable
 : Wisable, a tech-enabled business brokerage that spun out from D. E. Shaw’s venture studio, seeks a senior software engineer to help design and build its core internal technology…
 +
-89
+88
 Jobs
 Recruiting Security:
 Emails from genuine D. E. Shaw group recruiters who are employees of the firm will always come from the @deshaw.com domain or related subdomains (

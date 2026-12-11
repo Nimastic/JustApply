@@ -44,55 +44,55 @@ Latest roles
 Role
 Team and location
 Date posted
-Principal Sales Compensation & Strategy Manager
-(opens in a new tab)
-Sales
-·
-,
-US
-today
-Date posted: December 10, 2026
-Senior Customer Engineer, Majors
-(opens in a new tab)
-Sales
-·
-,
-Chicago, IL · Minneapolis, MN
-today
-Date posted: December 10, 2026
-Business Development Representative - Swedish Speaking
-(opens in a new tab)
-Sales
-·
-,
-Sweden
-today
-Date posted: December 10, 2026
-People Operations Specialist
-(opens in a new tab)
-People & Places
-·
-,
-London, UK
-today
-Date posted: December 10, 2026
-Senior Account Executive, Strategic Pursuits, Telco ANZ (Based in Sydney/Melbourne)
+Senior Named Account Executive, Melbourne
 (opens in a new tab)
 Sales
 ·
 ,
 Australia
 today
-Date posted: December 10, 2026
-Business Development Representative - Hebrew Speaking
+Date posted: December 11, 2026
+Senior Account Executive, Strategic Pursuits, Digital Platform APJC
 (opens in a new tab)
 Sales
 ·
 ,
-Lisbon, Portugal · London, UK
+Singapore
 today
-Date posted: December 10, 2026
-See all 545 roles
+Date posted: December 11, 2026
+Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)
+(opens in a new tab)
+Sales
+·
+,
+India
+today
+Date posted: December 11, 2026
+Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)
+(opens in a new tab)
+Sales
+·
+,
+Singapore
+today
+Date posted: December 11, 2026
+Senior Customer Engineer (based in New Zealand)
+(opens in a new tab)
+Sales
+·
+,
+New Zealand
+today
+Date posted: December 11, 2026
+Customer Engineer (based in Brisbane)
+(opens in a new tab)
+Sales
+·
+,
+Australia
+today
+Date posted: December 11, 2026
+See all 550 roles
 Cloudflare Capabilities
 The behaviors we value and reference when measuring success, giving feedback, and rewarding performance. They serve as the building blocks of an inclusive company culture.
 Be curious to learn and grow
@@ -189,6 +189,7 @@ Predictable pricing without surprises
 Identity-aware Zero Trust access that retires your VPN
 Battle-tested infrastructure powering millions
 CDN, WAF, and DNS faster than the public Internet
+Theme
 Getting started
 Plans
 Contact sales
@@ -209,7 +210,7 @@ Project Galileo
 Athenian Project
 Cloudflare for Campaigns
 Project Fairshot
-Impact
+Impact/ESG
 Compliance
 Compliance resources
 Trust Hub
@@ -231,8 +232,8 @@ Learning center
 Community
 Solutions
 SSE and SASE platform
-Start Building
-Log In
+Start building
+Login
 © 2026 Cloudflare, Inc.
 Privacy policy
 |
