@@ -108,11 +108,11 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-260
+259
 Open
 Roles
 2026-2027 New Grad
-6
+5
 open roles
 Cybersecurity Software Engineer - New Grad (2027)
 Sunnyvale
@@ -131,10 +131,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - New Grad (2027)
-Sunnyvale
-Sunnyvale
-Apply
-Software Integration Engineer - New Grad (2027)
 Sunnyvale
 Sunnyvale
 Apply

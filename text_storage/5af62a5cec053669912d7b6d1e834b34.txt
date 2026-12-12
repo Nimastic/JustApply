@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-40
+41
 )
 Business Operations
 San Francisco
@@ -135,6 +135,9 @@ San Francisco
 Apply
 Network Engineer
 San Francisco
+Apply
+Paralegal
+North America | San Francisco, New York City
 Apply
 People Operations
 San Francisco
@@ -294,7 +297,7 @@ Apply
 Social Media Lead
 New York City
 Apply
-Strategy & Operation, Customer Marketing
+Strategy & Operations, Customer Marketing
 San Francisco
 •
 New York City
@@ -404,7 +407,7 @@ San Francisco
 Apply
 Sales
 (
-31
+41
 )
 Account Director
 San Francisco
@@ -447,11 +450,24 @@ San Francisco
 •
 Austin
 Apply
-Country Leader - South Korea
-South Korea
-Apply
 Director, Enterprise Sales (Central)
 Austin
+Apply
+Global Head of Business Value
+San Francisco
+•
+New York City
+Apply
+GTM Enablement Program Manager (APAC)
+Singapore
+Apply
+GTM Enablement Program Manager (EMEA)
+London
+Apply
+GTM Onboarding Program Manager
+San Francisco
+•
+New York City
 Apply
 Head of Partnerships - Japan
 Tokyo
@@ -465,20 +481,38 @@ Apply
 Regional Sales Director - Digital Native - APAC
 Singapore
 Apply
+Regional Sales Director - Energy, CPG & Transportation (Japan)
+Tokyo
+Apply
 Regional Sales Director - Enterprise Australia
 Sydney
+Apply
+Regional Sales Director - Financial & IT Services (Japan)
+Tokyo
+Apply
+Regional Sales Director - Industrial (Japan)
+Tokyo
+Apply
+Regional Sales Director - Manufacturing (Japan)
+Tokyo
+Apply
+Regional Sales Director - Public Sector (Japan)
+Tokyo
 Apply
 Regional Sales Director - South East Asia
 Singapore
 Apply
+Regional Sales Director - Tech & Commercial (Japan)
+Tokyo
+Apply
+Regional Sales Director - Telecom, Internet, & Media (Japan)
+Tokyo
+Apply
 Regional Sales Director - Thailand
 Bangkok
 Apply
-Regional Vice President of Sales - ANZ
-Sydney
-Apply
-Regional Vice President of Sales - India
-India
+Regional Sales Director, Majors (Singapore)
+Singapore
 Apply
 Sales Development Manager
 San Francisco, Austin, New York City
@@ -513,6 +547,11 @@ San Francisco
 New York City
 •
 Austin
+Apply
+Technical Enablement Leader
+San Francisco
+•
+New York City
 Apply
 Vice President of Sales - KSA
 Riyadh

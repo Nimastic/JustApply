@@ -16,6 +16,18 @@ Location
 Level
 Filters
 Filters
+Quantitative Researcher
+New York
+Experienced
+Quantitative Research & Machine Learning
+Experienced
+Quantitative Research & Machine Learning
+Trader
+Chicago
+Experienced
+Trading
+Experienced
+Trading
 Accountant
 Chicago
 Experienced
@@ -100,19 +112,7 @@ Experienced
 Technology
 Experienced
 Technology
-OTC Product Control Specialist
-Amsterdam
-Experienced
-Trade Operations
-Experienced
-Trade Operations
-Supply Chain Specialist
-Austin
-Experienced
-Technology
-Experienced
-Technology
-Showing: 16 / 139
+Showing: 16 / 141
 Load 16 more
 Load 16 more
 Filter

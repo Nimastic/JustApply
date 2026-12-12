@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2101 results
+2095 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2101 results, page 1
+Showing 8 of 2095 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -68,6 +68,16 @@ Minimum of Bachelor’s degree in Computer Science or prior relevant engineering
 …
 Principal Software Engineer
 Save job Principal Software Engineer
+Seattle, WA, USA
++2 other locations
+Posted Oct 19, 2026
+Basic qualifications
+12+ years of non-internship professional software development experience
+8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+Experience as a mentor, tech lead or leading an engineering team
+…
+Principal Software Engineer
+Save job Principal Software Engineer
 Tel Aviv, ISR
 +1 other location
 Posted Oct 22, 2026
@@ -84,16 +94,6 @@ Basic qualifications
 Bachelor’s degree in computer science or related technical field
 10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
 Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
-…
-Principal Software Engineer
-Save job Principal Software Engineer
-Seattle, WA, USA
-+2 other locations
-Posted Oct 19, 2026
-Basic qualifications
-12+ years of non-internship professional software development experience
-8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-Experience as a mentor, tech lead or leading an engineering team
 …
 Software Engineer I
 Save job Software Engineer I
@@ -120,7 +120,7 @@ Basic qualifications
 4
 5
 ellipsis
-263
+262
 Current page 1
 Discover
 News

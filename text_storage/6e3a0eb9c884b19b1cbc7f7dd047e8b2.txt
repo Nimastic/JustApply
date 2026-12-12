@@ -44,13 +44,37 @@ Latest roles
 Role
 Team and location
 Date posted
+Systems Engineer
+(opens in a new tab)
+Information Technology
+·
+,
+Austin, US
+today
+Date posted: December 12, 2026
+Senior Systems Engineer, AI Search
+(opens in a new tab)
+Engineering
+·
+,
+Lisbon, Portugal
+today
+Date posted: December 12, 2026
+Revenue Operations Support Manager
+(opens in a new tab)
+Sales
+·
+,
+Austin, TX
+yesterday
+Date posted: December 11, 2026
 Senior Named Account Executive, Melbourne
 (opens in a new tab)
 Sales
 ·
 ,
 Australia
-today
+yesterday
 Date posted: December 11, 2026
 Senior Account Executive, Strategic Pursuits, Digital Platform APJC
 (opens in a new tab)
@@ -58,7 +82,7 @@ Sales
 ·
 ,
 Singapore
-today
+yesterday
 Date posted: December 11, 2026
 Senior Account Executive, Strategic Pursuits, Banking/FSI (Based in Mumbai)
 (opens in a new tab)
@@ -66,33 +90,9 @@ Sales
 ·
 ,
 India
-today
+yesterday
 Date posted: December 11, 2026
-Senior Account Executive, Strategic Pursuits, Banking/FSI APJC (Based in Singapore)
-(opens in a new tab)
-Sales
-·
-,
-Singapore
-today
-Date posted: December 11, 2026
-Senior Customer Engineer (based in New Zealand)
-(opens in a new tab)
-Sales
-·
-,
-New Zealand
-today
-Date posted: December 11, 2026
-Customer Engineer (based in Brisbane)
-(opens in a new tab)
-Sales
-·
-,
-Australia
-today
-Date posted: December 11, 2026
-See all 550 roles
+See all 551 roles
 Cloudflare Capabilities
 The behaviors we value and reference when measuring success, giving feedback, and rewarding performance. They serve as the building blocks of an inclusive company culture.
 Be curious to learn and grow

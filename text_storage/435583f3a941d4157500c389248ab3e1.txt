@@ -183,6 +183,8 @@ Lead Engineer, Critical Facility Operations
 Remote (US)
 Staff Cloud Capacity Planner
 Sunnyvale, CA
+Staff/Sr. Staff Data Center Solutions Architect - (MEP and Buildouts)
+Sunnyvale, CA
 Hardware
 Senior Staff Electrical Engineer
 Sunnyvale, CA
@@ -229,9 +231,9 @@ Sunnyvale, CA
 University Departments
 DevOps Engineer - New Grad 2026
 Toronto, CAN
-Kernel Engineer - New Grad
-Sunnyvale, CA
 Supplier Quality Engineer - New Grad
+Sunnyvale, CA
+Kernel Engineer - New Grad
 Sunnyvale, CA
 Electrical Engineer New Grad
 Sunnyvale, CA

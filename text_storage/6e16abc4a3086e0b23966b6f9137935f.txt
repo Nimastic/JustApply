@@ -199,7 +199,7 @@ AV Hardware Mechanical Engineer
 Mountain View, California (HQ)
 Full-Time
 Operations
-05
+04
 In-Vehicle Operations
 Autonomous Vehicle Operator
 San Francisco, CA
@@ -212,9 +212,6 @@ Los Angeles, CA
 Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
-Temporary
-Autonomous Vehicle Operator, South SF (Virtual Hiring Event)
-San Francisco, CA
 Temporary
 People
 02

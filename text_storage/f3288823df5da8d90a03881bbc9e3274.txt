@@ -4,7 +4,9 @@ Your Privacy
 Welcome to Kodiak. We respect your privacy and your right to control how we collect, use, and share your personal data. Please read our
 Privacy Policy
 to learn about our privacy practices.
-I understand
+Accept
+Reject
+Manage
 Intelligence
 Operations
 Trucking
@@ -391,6 +393,7 @@ Terms of Use
 First Responders
 Safety Report
 Privacy Settings
+Vehicles shown were purchased commercially and equipped with autonomous driving technology developed and installed by Kodiak. Kodiak is not affiliated with, sponsored by, or endorsed by the vehicle manufacturer. Kenworth and Peterbilt are trademarks of PACCAR Inc. Western Star is a trademark of Daimler Truck North America LLC.
 © 2026 Kodiak AI, Inc.
 Stay up to date
 Thanks for signing up to receive updates from Kodiak.

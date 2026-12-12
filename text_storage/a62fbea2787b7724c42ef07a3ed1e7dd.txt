@@ -126,6 +126,8 @@ Platform Engineer
 Remote
 Quantitative Developer
 Shanghai
+Quantitative Development & Strategy Intern, Summer 2027
+Chicago
 Quantitative Researcher
 Chicago
 Quantitative Research Intern, Summer 2027
@@ -143,9 +145,9 @@ Chicago
 Software Engineer - Python, Post Trade
 Chicago
 Systems Engineer
-Singapore
-Systems Engineer
 Sydney
+Systems Engineer
+Singapore
 Trade Support Engineer
 Sydney
 Trade Support Engineer

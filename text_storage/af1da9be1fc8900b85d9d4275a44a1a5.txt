@@ -55,57 +55,60 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2831 open jobs
+2818 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2826 open jobs
+2819 open jobs
 Amazon Operations
-953 open jobs
+947 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Installation Technician
-Save job Installation Technician
-Glendale, AZ, USA
-Posted Dec 11, 2026
+Data Center Facility Engineer, Data Center Engineering Operations, AWS
+Save job Data Center Facility Engineer, Data Center Engineering Operations, AWS
+Abu Dhabi, ARE
+Posted Dec 12, 2026
 Basic qualifications
-1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
-High School diploma or equivalent
-Engineering Operation Technician
-Save job Engineering Operation Technician
-Covington, GA, USA
-Posted Dec 11, 2026
-Basic qualifications
-Work a flexible schedule/shift/work area, including weekends, nights, and/or holidays
-2+ years of electrical and mechanical facilities maintenance, or 2+ years of relevant work in a data center or other critical environment experience
--2+ years of Microsoft Office products and applications experience
-Network Install Technician
-Save job Network Install Technician
-Hermiston, OR, USA
-Posted Dec 11, 2026
-Basic qualifications
-1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
-High School diploma or equivalent
-Senior Technical Infrastructure Program Manager, Data Center Launch
-Save job Senior Technical Infrastructure Program Manager, Data Center Launch
-Seattle, WA, USA
-Posted Dec 11, 2026
-Basic qualifications
-Bachelor's degree or equivalent in a technology field
-Experience communicating across technical and non-technical audiences, including executive level stakeholders or clients
-5+ years of program management or technical project management experience
-…
-Senior Technical Infrastructure Program Manager, Data Center Launch
-Save job Senior Technical Infrastructure Program Manager, Data Center Launch
+Bachelors Degree or equivalent, and electrical or mechanical certification, apprenticeship, or diploma in a relevant technical field
+Knowledge of electrical and mechanical systems (power distribution, HVAC, controls) – both practical and theoretical – and general computer literacy
+Fluency in English
+Design Change Manager, Design Center Engineering
+Save job Design Change Manager, Design Center Engineering
 Herndon, VA, USA
++3 other locations
 Posted Dec 11, 2026
 Basic qualifications
-Bachelor's degree or equivalent in a technology field
-5+ years of program management or technical project management experience
-Experience communicating across technical and non-technical audiences, including executive level stakeholders or clients
+4+ years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience
+4+ years of commissioning experience
+7+ years of structural design for industrial or commercial projects experience
 …
+Infra Delivery Install Technician
+Save job Infra Delivery Install Technician
+Chantilly, VA, USA
+Posted Dec 11, 2026
+Basic qualifications
+High school or equivalent diploma
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+Sr. Physical Security Engineer, Data Center Design Engineering
+Save job Sr. Physical Security Engineer, Data Center Design Engineering
+Austin, TX, USA
++3 other locations
+Posted Dec 11, 2026
+Basic qualifications
+6+ years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience
+5+ years of experience leading physical security design programs including construction drawings and specifications for access control, video surveillance, intrusion detection, perimeter security, and related systems
+5+ years of experience developing and reviewing design documentation (plans, specifications, submittals) for construction and/or permitting
+…
+Infra Delivery Install Technician, Infra Delivery
+Save job Infra Delivery Install Technician, Infra Delivery
+Ridgeland, MS, USA
+Posted Dec 11, 2026
+Basic qualifications
+2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
+2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
+Experience with network hardware: copper and optical fiber cabling, switches, routers
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -118,11 +121,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4641 open jobs
+4636 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2163 open jobs
+2152 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

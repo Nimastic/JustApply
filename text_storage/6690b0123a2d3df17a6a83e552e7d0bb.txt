@@ -98,6 +98,10 @@ EHS Coordinator
 San Carlos
 ,
 California
+Executive Protection Specialist- Receptionist
+San Carlos
+,
+California
 Facilities Electrical Engineer
 San Carlos
 ,
@@ -270,6 +274,10 @@ Electrical Harness Technician
 San Carlos
 ,
 California
+Electronics Engineering Technician
+San Carlos
+,
+California
 Engineering Technician
 Hayward
 ,
@@ -323,10 +331,6 @@ Hayward
 ,
 California
 Production Supervisor - Hands
-San Carlos
-,
-California
-Prototype Engineer - 3D Printing
 San Carlos
 ,
 California
@@ -556,10 +560,6 @@ San Carlos
 ,
 California
 Global Supply Manager- Structures
-San Carlos
-,
-California
-Materials Planner
 San Carlos
 ,
 California

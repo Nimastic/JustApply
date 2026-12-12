@@ -283,9 +283,9 @@ HR Placement Year
 London
 Technology Operations Manager
 London
-Talent Acquisition Specialist
-London
 Security Operations and Risk Analyst
+London
+Talent Acquisition Specialist
 London
 Liquidity Program Manager
 London
@@ -327,16 +327,16 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
 London
+Network Automation Engineer (Contract)
+London
 Quant Research
+APAC Market Research and Business Development Manager
+London
 EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
-London
-APAC Market Research and Business Development Manager
 London
 Machine Learning Research Internship
 London
@@ -387,13 +387,13 @@ Applied AI Engineer
 London
 Research Engineer
 London
-Software Engineer – Compute Orchestration
-London
 Engineering Manager
 London
-Machine Learning Engineer
+Software Engineer – Compute Orchestration
 London
 Observability Engineer
+London
+Machine Learning Engineer
 London
 Machine Learning Workflow Engineer
 London
