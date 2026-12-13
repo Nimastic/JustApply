@@ -327,9 +327,9 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Quant Research
 APAC Market Research and Business Development Manager
@@ -338,25 +338,25 @@ EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
 London
+Data Science Internship
+London
 Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
 Quant Research Internship
 London
-Data Science Internship
+Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Experienced
-London
-Natural Language Processing Researcher
+Machine Learning Researcher
 London
 Quantitative Researcher – Fundamental Equity Research
 London
-Quantitative Researcher – Postgraduate
+Quantitative Researcher – Experienced
 London
-Machine Learning Researcher
+Quantitative Researcher – Postgraduate
 London
 Quantitative Analyst
 London
@@ -389,19 +389,19 @@ Research Engineer
 London
 Engineering Manager
 London
-Software Engineer – Compute Orchestration
-London
 Observability Engineer
 London
 Machine Learning Engineer
 London
+Software Engineer – Compute Orchestration
+London
 Machine Learning Workflow Engineer
+London
+Machine Learning Engineer
 London
 Performance Engineering Manager
 London
 Software Engineer – Trade Technology
-London
-Machine Learning Engineer
 London
 Quantitative Developer
 London

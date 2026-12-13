@@ -108,17 +108,17 @@ Corporate perks
 Current Job Openings
 Come and be part of a world-class team that is rebuilding AI for everyone. We welcome applications from all backgrounds and communities.
 All
-(20)
+(19)
 Mojo
-(7)
+(8)
 Commercial Product Management
 (1)
-MAX Hardware
-(5)
 MAX
 (2)
 DevX
 (1)
+MAX Hardware
+(3)
 Technical Program Management
 (3)
 Alliance
@@ -127,9 +127,6 @@ Principal Mojo Libraries Engineer
 United States / Canada · Remote
 Apply now
 AI Cloud Product Manager
-United States / Canada · Remote
-Apply now
-Senior Engineer, Hardware Enablement
 United States / Canada · Remote
 Apply now
 Senior Driver Engineer
@@ -171,9 +168,6 @@ Apply now
 Staff Mojo Tooling Engineer
 United States / Canada · Remote
 Apply now
-Staff Engineer, Hardware Enablement
-United States / Canada · Remote
-Apply now
 Technical Program Manager, Hardware Alliance
 Los Altos, CA · Hybrid
 Apply now
@@ -182,6 +176,9 @@ United States / Canada · Remote
 Apply now
 Senior AI Graph Compiler Engineer
 United Kingdom · Hybrid
+Apply now
+Senior Staff Manager, Driver Engineer
+United States / Canada / Europe · Remote
 Apply now
 What you expect from the interview
 Modular has a straight-forward interview process and a large majority of the roles follow the same steps:

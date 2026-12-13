@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-333 Items
+328 Items
 Save this search
 Sort by
 Relevance
@@ -152,7 +152,7 @@ Software Engineering
 AI Infrastructure
 Artificial Intelligence
 Engineering
-Page 1 of 34
+Page 1 of 33
 Job Search
 Technology Teams
 Technology Teams

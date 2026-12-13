@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 12, 2026
+Dec 13, 2026
 Location
 Various Locations within United States
 Actions
@@ -337,6 +337,22 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+Senior iOS Engineer, Retail Demo Apps
+Software and Services
+Dec 12, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Senior iOS Engineer, Retail Demo Apps 200699432-3956
+Role Number:
+200699432-3956
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+We’re a diverse collective of thinkers and doers, continuously reimagining our products and practices to ...
 Submit Resume
 AIML Search Architect - Services Special Projects
 Software and Services
@@ -616,26 +632,10 @@ Want your code to run on billions of devices? We're hiring a Display Driver Engi
 Our Display Driver team within (Media, Graphics & Compute Technologies) is looking for a passionate, driven engineer to help shape the future of display technology across Mac, iPhone, iPad, Apple Watch, Vision Pro, and Apple TV.
 This isn't just any driver role. You'd be working on the software that powers some of the most visually stunning and advanced displays ever built — from HDR and Color Management to next-gen panel technologies and power management. Our team sits right at the heart of what...
 Submit Resume
-Community Specialist, Channel Retail
-Sales and Business Development
-Dec 11, 2026
-Location
-Katy
-Actions
-See full role description
-Share
-Community Specialist, Channel Retail 200699196-2088
-Role Number:
-200699196-2088
-Weekly Hours:
-40 Hours
-Imagine what you could do here. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.
-As a Community Specialist, you will demonstrate your passion for Apple, sales, and growing relationships with multiple partner resellers. You will create excitement and build knowledge aroun...
-Submit Resume
 Page Number
 Press Return/Enter key to go to the page
 Of
-241
+240
 Apple Footer
 Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics.
 Learn more about your EEO rights as an applicant

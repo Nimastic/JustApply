@@ -444,29 +444,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Full Stack
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-2 years of experience programming in C++, Python, or Java.
-2 years of experience programming in JavaScript or TypeScript.
-2 years of experience with front-end frameworks, full-stack development, or API development.
-Learn more
-share
-Share Software Engineer III, Full Stack
-link
-Copy link
-email
-Email a friend
 Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
 corporate_fare
 Google
@@ -493,6 +470,29 @@ Experience developing, debugging, or maintaining device drivers.
 Learn more
 share
 Share Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Full Stack
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+2 years of experience programming in C++, Python, or Java.
+2 years of experience programming in JavaScript or TypeScript.
+2 years of experience with front-end frameworks, full-stack development, or API development.
+Learn more
+share
+Share Software Engineer III, Full Stack
 link
 Copy link
 email
