@@ -82,9 +82,9 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-279
+281
 roles across
-17
+18
 departments
 Expand all
 Business Operations
@@ -101,7 +101,7 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-65 roles
+66 roles
 Applied AI Engineer
 Kuwait City, Kuwait
 Apply →
@@ -115,13 +115,13 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -243,6 +243,9 @@ Apply →
 Staff Frontier Agents Engineer (Forward Deployed Engineering)
 San Francisco, CA
 Apply →
+Staff FullStack Software Engineer, (Forward Deployed), GPS
+Doha, Qatar
+Apply →
 Staff Software Engineer, AI Developer Tooling
 San Francisco, CA
 Apply →
@@ -328,6 +331,20 @@ GPS Product
 Product Manager, AI Applications
 Kuwait City, Kuwait
 Apply →
+GPS Sales
+4 roles
+Head of Solutions Engineering, EMEA
+Doha, Qatar
+Apply →
+Head of Solutions Engineering, EMEA
+Dubai, UAE
+Apply →
+Head of Solutions Engineering, EMEA
+Riyadh, Saudia Arabia
+Apply →
+Head of Solutions Engineering, EMEA
+Doha, Qatar
+Apply →
 Human Frontier Collective
 21 roles
 AI Safety Residency — Scale Labs Preparedness & Policy (SLPreP)
@@ -407,13 +424,7 @@ Program Manager, Ethics & Compliance
 San Francisco, CA
 Apply →
 Marketing and Communications
-10 roles
-Director of Partner Marketing
-San Francisco, CA
-Apply →
-Director of Partner Marketing
-New York, NY
-Apply →
+8 roles
 Enterprise Account Based Marketing Lead
 San Francisco, CA
 Apply →
@@ -549,19 +560,19 @@ Staff Product Designer, Global Public Sector
 London, UK
 Apply →
 Forward Deployed Product Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Forward Deployed Product Manager, Enterprise
-New York, NY
+London, UK
+Apply →
+Product Manager of AI Applications, Global Public Sector
+Riyadh, Saudi Arabia
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Doha, Qatar
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Dubai, UAE
-Apply →
-Product Manager of AI Applications, Global Public Sector
-Riyadh, Saudi Arabia
 Apply →
 Product Manager, Core Platform
 New York, NY
@@ -933,15 +944,12 @@ Strategist, Qatar
 Doha, Qatar
 Apply →
 University
-8 roles
+7 roles
 Machine Learning Research Intern (Summer 2027)
 New York, NY
 Apply →
 Machine Learning Research Intern (Summer 2027)
 San Francisco, CA
-Apply →
-Software Engineer - New Grad
-London, UK
 Apply →
 Software Engineer - New Grad
 San Francisco, CA

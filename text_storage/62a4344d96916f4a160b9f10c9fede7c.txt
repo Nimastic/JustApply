@@ -355,7 +355,7 @@ Singapore or Sydney, Australia
 Portfolio Manager, Agentic Systems
 West Palm Beach or New York or Old Greenwich, United States or London, United Kingdom
 Research
-18
+17
 +
 ×
 BRAIN Researcher
@@ -369,8 +369,6 @@ Beijing or Shanghai, China
 Quantitative Research Intern
 Beijing or Shanghai, China
 Quantitative Researcher
-Hanoi or Ho Chi Minh City, Vietnam
-WQBRAIN Researcher
 Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN Researcher
 London, United Kingdom

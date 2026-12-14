@@ -46,7 +46,7 @@ Software
 Accelerator Software Engineer (Taiwan)
 ASIC
 RTL Design Engineer
-Architecture
+Inference
 Software Engineer, Inference Profiling Tools
 ASIC
 Design Verification Engineer - SoC

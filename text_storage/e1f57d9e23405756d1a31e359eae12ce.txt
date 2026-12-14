@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-141
+134
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-141
+134
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -193,6 +193,31 @@ link
 Copy link
 email
 Email a friend
+Software Engineer III, AI/ML, Core
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages.
+1 year of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
+1 year of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.
+Experience programming in Java for software development, including AI/ML applications.
+Experience with related languages and systems (e.g., Python, Node.js, Google Cloud Platform).
+Learn more
+share
+Share Software Engineer III, AI/ML, Core
+link
+Copy link
+email
+Email a friend
 Senior Software Engineer, Search Security Engineering
 corporate_fare
 Google
@@ -220,33 +245,6 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Senior Software Engineer, Search Security Engineering
-link
-Copy link
-email
-Email a friend
-Software Engineer, AI Infrastructure, Core
-corporate_fare
-Google
-place
-Austin, TX, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Austin, TX, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience with software development in Java.
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-1 year of experience with GenAI techniques (e.g., LLMs,
-Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
-Experience in machine learning infrastructure.
-Learn more
-share
-Share Software Engineer, AI Infrastructure, Core
 link
 Copy link
 email
@@ -331,6 +329,58 @@ Bachelor’s degree in Computer Science, Mathematics, or equivalent practical ex
 Learn more
 share
 Share Staff Software Engineer, Backend Infrastructure and Rapid Prototyping, Google Labs
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Infrastructure, Google Ads
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Ads
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Infrastructure, Google Cloud Platforms
+corporate_fare
+Google
+place
+New York, NY, USA
+; Sunnyvale, CA, USA
+; +2 more
+; +1 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+; Sunnyvale, CA, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++ or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Cloud Platforms
 link
 Copy link
 email
@@ -497,62 +547,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Infrastructure, Google Cloud Platforms
-corporate_fare
-Google
-place
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++ or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Platforms
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Google Ads
-corporate_fare
-Google
-place
-Mountain View, CA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Mountain View, CA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Ads
-link
-Copy link
-email
-Email a friend
 Staff Software Engineer, Search and Shopping ProxyBidder
 corporate_fare
 Google
@@ -679,8 +673,8 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 141 rows
-1‑20 of 141
+Showing 1 to 20 of 134 rows
+1‑20 of 134
 navigate_next
 Go to next page
 Follow Life at Google on

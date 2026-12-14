@@ -407,7 +407,7 @@ San Francisco
 Apply
 Sales
 (
-41
+40
 )
 Account Director
 San Francisco
@@ -470,9 +470,6 @@ San Francisco
 New York City
 Apply
 Head of Partnerships - Japan
-Tokyo
-Apply
-Partner Director - Japan
 Tokyo
 Apply
 Regional Sales Director

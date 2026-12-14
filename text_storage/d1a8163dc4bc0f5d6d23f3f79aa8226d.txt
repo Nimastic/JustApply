@@ -2,10 +2,10 @@ Careers
 Opens in a new window
 Opens an external website
 Opens an external website in a new window
+<!---->Close this dialog<!---->
 We use cookies to enhance your browsing experience, personalize content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies.
+To learn more, view the following link:
 Privacy Policy
-Accept
-Deny Non-Essential
 Manage Preferences
 Storage Preferences
 <!---->Close Cookie Preferences<!---->
@@ -80,9 +80,6 @@ Eleifend vel vestibulum tincidunt pellentesque ac mauris non fermentum dui enim 
 in massa nec.
 Browse open positions
 Campus Full-Time Crypto Researcher 2026 LDN
-London
-Full Time
-Campus Intern Crypto Researcher 2026 LDN
 London
 Full Time
 Lorem Ipsum

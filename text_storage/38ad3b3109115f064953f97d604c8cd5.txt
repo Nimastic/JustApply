@@ -272,7 +272,7 @@ Santa Clara, CA
 Shift Coordinator, Humanoid Robot Operations (Night)
 Apply Now
 Internships
-09
+10
 San Jose, CA
 Mechanical Engineer Intern [Winter 2027]
 Apply Now
@@ -299,6 +299,9 @@ Developer Productivity Intern [Winter 2027]
 Apply Now
 San Jose, CA
 Integration & Test - Mechanical Engineering Intern [Winter 2027]
+Apply Now
+San Jose, CA
+Systems Integration Engineer Intern
 Apply Now
 IT
 02

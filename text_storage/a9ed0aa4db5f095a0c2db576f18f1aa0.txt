@@ -103,12 +103,11 @@ Poway, CA
 Riyadh
 San Diego, CA
 Seoul
-Stockholm
 Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-259
+256
 Open
 Roles
 2026-2027 New Grad
@@ -178,12 +177,8 @@ Sunnyvale
 Sunnyvale
 Apply
 Application Engineering
-6
+3
 open roles
-Application Engineer - Technical Customer Lead
-Stockholm
-Stockholm
-Apply
 Application Engineer - Technical Customer Lead
 Sunnyvale
 Sunnyvale
@@ -195,14 +190,6 @@ Apply
 Forward Deployed Engineer (EMEA)
 Munich
 Munich
-Apply
-Solution Architect
-Stockholm
-Stockholm
-Apply
-Solution Engineer
-Stockholm
-Stockholm
 Apply
 Business Functions
 14
@@ -304,12 +291,12 @@ Munich
 Munich
 Apply
 Solution Engineer
-Stuttgart
-Stuttgart
+Sunnyvale
+Sunnyvale
 Apply
 Solution Engineer
-Sunnyvale
-Sunnyvale
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -320,12 +307,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer - Trucking
 Gothenburg
@@ -341,19 +328,19 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
 Ann Arbor
 Apply
 Dana for Physical AI
-19
+20
 open roles
 Product Manager
 Sunnyvale
@@ -417,6 +404,10 @@ Sunnyvale
 Sunnyvale
 Apply
 Sensor Validation Engineer (Sunnyvale, CA)
+Sunnyvale
+Sunnyvale
+Apply
+Software Engineer – Data Intelligence (Sunnyvale, CA)
 Sunnyvale
 Sunnyvale
 Apply
@@ -529,12 +520,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Platform Security Engineering Lead, Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Platform Security Engineering Lead, Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Senior Cloud Infrastructure Engineer
 London
@@ -699,19 +690,19 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Staff Software Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Hardware
-15
+14
 open roles
 CAE Engineer
 Sunnyvale
@@ -766,10 +757,6 @@ Head of Drone Hardware
 Sunnyvale
 Sunnyvale
 Apply
-Manager, Electrical Engineering
-Sunnyvale
-Sunnyvale
-Apply
 Manager, Mechanical Engineering
 Sunnyvale
 Sunnyvale
@@ -794,12 +781,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Software Engineer - Frontend Platform
 Sunnyvale
@@ -813,6 +800,10 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
+London
+London
+Apply
+Legal Counsel - EMEA
 Stuttgart
 Stuttgart
 Apply
@@ -820,17 +811,17 @@ Legal Counsel - EMEA
 Munich
 Munich
 Apply
-Legal Counsel - EMEA
-London
-London
+Legal Counsel, Government and Defense
+Washington, D.C.
+Washington, D.C.
 Apply
 Legal Counsel, Government and Defense
 Sunnyvale
 Sunnyvale
 Apply
-Legal Counsel, Government and Defense
-Washington, D.C.
-Washington, D.C.
+Regulatory Counsel
+Munich
+Munich
 Apply
 Regulatory Counsel
 London
@@ -839,10 +830,6 @@ Apply
 Regulatory Counsel
 Stuttgart
 Stuttgart
-Apply
-Regulatory Counsel
-Munich
-Munich
 Apply
 Marketing
 3
@@ -894,12 +881,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
 Sunnyvale

@@ -54,19 +54,19 @@ Engineering
 Experience Level
 Experienced
 View role
-Quantitative Researcher
-Location
-United States - NY New York
-Function
-Quantitative Research
-Experience Level
-Experienced
-View role
-Quantitative Software Engineer
+GPU Platform Engineer
 Location
 United States - NY New York
 Function
 Engineering
+Experience Level
+Experienced
+View role
+Credit Quantitative Researcher/Trader
+Location
+United States - NY New York
+Function
+Quantitative Research
 Experience Level
 Experienced
 View role

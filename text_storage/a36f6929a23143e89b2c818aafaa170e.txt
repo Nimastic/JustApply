@@ -120,7 +120,7 @@ offices.
 Viewing
 4
 of
-92
+91
 Jobs
 No jobs available for your search, please try something else.
 Add job to your application bundle
@@ -204,11 +204,6 @@ New York
 icon
 Senior Executive Assistant
 : The D. E. Shaw group seeks a highly organized, resourceful, proactive individual to provide exceptional administrative and operational support to senior executives at the firm.…
-Financial Operations / Strategy and Business Development
-New York
-icon
-Financial Analysis & Reporting Associate
-: The D. E. Shaw group seeks a highly organized, resourceful, and proactive individual to join its Financial Analysis & Reporting (FA&R) team within Financial Operations. FA&R…
 Financial Operations / Strategy and Business Development
 New York
 icon
@@ -437,6 +432,11 @@ Lead Modern Workplace Engineer
 Technology
 New York
 icon
+Linux Engineer, Cloud Compute
+: The D. E. Shaw group seeks a skilled Linux engineer to join its Systems team and help extend the firm's large on-premises compute environment into the cloud. The Systems team…
+Technology
+New York
+icon
 MBOT Chief of Staff
 : The D. E. Shaw group seeks a chief of staff to join its Middle & Back Office Technology (MBOT) group. The MBOT team is responsible for developing and supporting technology…
 Technology
@@ -479,11 +479,6 @@ Singapore
 icon
 Systems Administrator (Singapore)
 : The D. E. Shaw group seeks a motivated systems administrator with an impressive record of academic and/or professional achievement to join its Systems team. This team partners…
-Technology
-New York
-icon
-Systems: Cloud Engineer
-: The D. E. Shaw group seeks a skilled cloud platform engineer to join its Systems team. This engineer will engage directly with technologists across the firm, identifying…
 Technology
 New York
 icon
@@ -585,7 +580,7 @@ icon
 Start-up Ventures: Senior Software Engineer at Wisable
 : Wisable, a tech-enabled business brokerage that spun out from D. E. Shaw’s venture studio, seeks a senior software engineer to help design and build its core internal technology…
 +
-88
+87
 Jobs
 Recruiting Security:
 Emails from genuine D. E. Shaw group recruiters who are employees of the firm will always come from the @deshaw.com domain or related subdomains (

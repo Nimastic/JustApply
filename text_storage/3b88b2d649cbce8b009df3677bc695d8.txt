@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2092 results
+2105 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2092 results, page 1
+Showing 8 of 2105 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -95,6 +95,15 @@ Bachelor’s degree in computer science or related technical field
 10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
 Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
 …
+Software Engineer, DynamoDB Performance
+Save job Software Engineer, DynamoDB Performance
+Seattle, WA, USA
+Posted Dec 10, 2026
+Basic qualifications
+3+ years of non-internship professional software development experience
+2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+1+ years of software development engineer or related occupational experience
+…
 Software Engineer I
 Save job Software Engineer I
 San Francisco, CA, USA
@@ -105,22 +114,13 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
-Software Engineer, DynamoDB Performance
-Save job Software Engineer, DynamoDB Performance
-Seattle, WA, USA
-Posted Dec 10, 2026
-Basic qualifications
-3+ years of non-internship professional software development experience
-2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-1+ years of software development engineer or related occupational experience
-…
 1
 2
 3
 4
 5
 ellipsis
-262
+264
 Current page 1
 Discover
 News

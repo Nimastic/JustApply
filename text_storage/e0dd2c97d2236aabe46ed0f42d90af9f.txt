@@ -77,9 +77,9 @@ Experienced Candidates
 VIEW ROLES FOR STUDENTS AND NEW GRADS
 TYPE
 All Types
-Full-Time: New Grad
 Internship
 Full-Time: Experienced
+Full-Time: New Grad
 Co-Op
 Type
 LOCATION
@@ -88,8 +88,8 @@ New York
 Hong Kong
 London
 Singapore
-Chicago
 Austin
+Chicago
 Location
 DEPARTMENT
 All Departments
@@ -130,9 +130,9 @@ Students and New Grads
 VIEW ROLES FOR EXPERIENCED CANDIDATES
 TYPE
 All Types
-Full-Time: New Grad
 Internship
 Full-Time: Experienced
+Full-Time: New Grad
 Co-Op
 Type
 LOCATION
@@ -141,8 +141,8 @@ New York
 Hong Kong
 London
 Singapore
-Chicago
 Austin
+Chicago
 Location
 DEPARTMENT
 All Departments

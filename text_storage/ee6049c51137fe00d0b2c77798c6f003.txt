@@ -250,6 +250,12 @@ Apply
 Find Open Roles
 195 Open Roles
 ROLE
+Macro Data Analyst Internship
+FOCUS
+Data Science & Analytics
+LOCATION
+London
+ROLE
 Assistant General Counsel, Litigation
 FOCUS
 Legal
@@ -622,7 +628,7 @@ Systematic Investing
 LOCATION
 Hong Kong
 ROLE
-Software Engineer - Cloud Infrastructure
+DevOps Cloud Engineer, Market Intelligence
 FOCUS
 Software & System Engineering
 LOCATION
@@ -929,12 +935,6 @@ FOCUS
 Trade Support & Reporting
 LOCATION
 Warsaw, PL
-ROLE
-Digital Communications Associate
-FOCUS
-Community Matters  |  Corporate Communications
-LOCATION
-New York
 ROLE
 Market Data Operations
 FOCUS

@@ -19,7 +19,7 @@ Targeting
 Show details
 Details
 Necessary
-26
+25
 Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies.
 Google
 4
@@ -117,9 +117,8 @@ Type
 : HTTP Cookie
 globalmeet.webcasts.com
 man.kulu.net
-nr-data.net
-3
-JSESSIONID [x3]
+2
+JSESSIONID [x2]
 Preserves users states across page requests.
 Maximum Storage Duration
 : Session
@@ -205,17 +204,8 @@ Maximum Storage Duration
 Type
 : HTML Local Storage
 Statistics
-16
+15
 Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously.
-New Relic
-1
-Learn more about this provider
-NRBA_SESSION::#
-Pending
-Maximum Storage Duration
-: Persistent
-Type
-: HTML Local Storage
 Qumu
 2
 Learn more about this provider
@@ -319,7 +309,7 @@ Maximum Storage Duration
 Type
 : HTML Local Storage
 Targeting
-29
+34
 These cookies gather information about your browsing habits and allow us to better understand your interests. They remember that you've visited our website and share this information with our partners, such as social media and advertisers. The intention is to display content and ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers.
 Meta Platforms, Inc.
 3
@@ -365,13 +355,13 @@ Soundcloud
 2
 Learn more about this provider
 dd_testcookie
-Pending
+This cookie determines whether the browser accepts cookies.
 Maximum Storage Duration
 : Session
 Type
 : HTTP Cookie
 ddSession_datadome
-Pending
+Stores a session token used by a bot protection service to tell human visitors apart from automated traffic. Helps protect the website and embedded content against malicious automated activity.
 Maximum Storage Duration
 : Persistent
 Type
@@ -416,7 +406,7 @@ Maximum Storage Duration
 Type
 : HTML Local Storage
 Twitter Inc.
-3
+6
 Learn more about this provider
 i/adsct [x2]
 The cookie is used by Twitter.com in order to determine the number of visitors accessing the website through Twitter advertisement content.
@@ -430,12 +420,44 @@ Maximum Storage Duration
 : 400 days
 Type
 : HTTP Cookie
+guest_id
+Collects data related to the user's visits to the website, such as the number of visits, average time spent on the website and which pages have been loaded, with the purpose of personalising and improving the Twitter service.
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
+guest_id_ads
+Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website.
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
+guest_id_marketing
+Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website.
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
 col.man.com
 1
 _gcl_au
 Used by Google AdSense for experimenting with advertisement efficiency across websites using their services.
 Maximum Storage Duration
 : 3 months
+Type
+: HTTP Cookie
+static.ads-twitter.com
+2
+_twpid
+Stores a visitor identifier set by an advertising pixel, used to recognize the browser across visits for conversion measurement and campaign attribution.
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+_twsid
+Stores a session identifier set by an advertising pixel, used together with a visitor identifier to measure conversions and attribute them to advertising campaigns.
+Maximum Storage Duration
+: Session
 Type
 : HTTP Cookie
 www.googletagmanager.com
@@ -454,7 +476,7 @@ Maximum Storage Duration
 Type
 : HTTP Cookie
 Unclassified
-5
+3
 Unclassified cookies are cookies that we are in the process of classifying, together with the providers of individual cookies.
 Qumu
 1
@@ -465,20 +487,6 @@ Maximum Storage Duration
 : Session
 Type
 : Pixel Tracker
-static.ads-twitter.com
-2
-_twpid
-Pending
-Maximum Storage Duration
-: Session
-Type
-: HTTP Cookie
-_twsid
-Pending
-Maximum Storage Duration
-: Session
-Type
-: HTTP Cookie
 www.man.com
 2
 domain_tracker/sites/default/files/uploads/embed/numeric-landing-page-who-is-numeric/index_v5.html
@@ -498,7 +506,7 @@ Cross-domain consent
 [#BULK_CONSENT_TITLE#]
 List of domains your consent applies to:
 [#BULK_CONSENT_DOMAINS#]
-Cookie declaration last updated on 11/14/26 by
+Cookie declaration last updated on 12/14/26 by
 Cookiebot
 [#IABV2_TITLE#]
 [#IABV2_BODY_INTRO#]

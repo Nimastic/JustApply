@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-718 jobs
+716 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -48,7 +48,6 @@ San Francisco, CA | New York City, NY | Seattle, WA
 Performance Engineer, Inference Systems
 San Francisco, CA | New York City, NY | Seattle, WA
 Product Engineer, Finetuning
-New
 New York City, NY; San Francisco, CA; Seattle, WA
 Product Manager, Claude Science
 San Francisco, CA | New York City, NY | Seattle, WA

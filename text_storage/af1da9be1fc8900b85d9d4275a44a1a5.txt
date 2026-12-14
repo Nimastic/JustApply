@@ -60,55 +60,54 @@ AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2813 open jobs
+2829 open jobs
 Amazon Operations
-944 open jobs
+940 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Facility Engineer, Data Center Engineering Operations, AWS
-Save job Data Center Facility Engineer, Data Center Engineering Operations, AWS
-Abu Dhabi, ARE
-Posted Dec 12, 2026
+Data Center Security Manager, DC Security - AMER SW
+Save job Data Center Security Manager, DC Security - AMER SW
+Wink, TX, USA
++1 other location
+Posted Dec 14, 2026
 Basic qualifications
-Bachelors Degree or equivalent, and electrical or mechanical certification, apprenticeship, or diploma in a relevant technical field
-Knowledge of electrical and mechanical systems (power distribution, HVAC, controls) – both practical and theoretical – and general computer literacy
-Fluency in English
-Design Change Manager, Design Center Engineering
-Save job Design Change Manager, Design Center Engineering
-Herndon, VA, USA
+2+ years of overseeing security operations and working with security vendors/contractors experience
+Working knowledge of how access control, CCTV/video surveillance, and alarm systems function, including the ability to test, troubleshoot, and identify vulnerabilities or failures beyond end-user operation
+2+ years of physical security operations experience in a data center, critical infrastructure, or other high-security environment, including security inspections or audits and incident escalation
+Work Based Learning Program Logistics Specialist
+Save job Work Based Learning Program Logistics Specialist
+New Albany, OH, USA
 +3 other locations
-Posted Dec 11, 2026
-Basic qualifications
-4+ years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience
-4+ years of commissioning experience
-7+ years of structural design for industrial or commercial projects experience
-…
-Infra Delivery Install Technician
-Save job Infra Delivery Install Technician
-Chantilly, VA, USA
-Posted Dec 11, 2026
+Posted Dec 14, 2026
 Basic qualifications
 High school or equivalent diploma
-1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
-Sr. Physical Security Engineer, Data Center Design Engineering
-Save job Sr. Physical Security Engineer, Data Center Design Engineering
-Austin, TX, USA
-+3 other locations
-Posted Dec 11, 2026
+Are 18 years of age or older
+Willingness to participate in shift rotations to support 24/7 data center operations
+Network Install Technician
+Save job Network Install Technician
+Boardman, OR, USA
+Posted Dec 14, 2026
 Basic qualifications
-6+ years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience
-5+ years of experience leading physical security design programs including construction drawings and specifications for access control, video surveillance, intrusion detection, perimeter security, and related systems
-5+ years of experience developing and reviewing design documentation (plans, specifications, submittals) for construction and/or permitting
+1+ years of computer networking experience
+High school or equivalent diploma
+Engineering Operations Technician
+Save job Engineering Operations Technician
+Chantilly, VA, USA
+Posted Dec 14, 2026
+Basic qualifications
+2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
+2+ years of Microsoft Office products and applications experience
+Work flexible schedule including weekends, nights, and holidays
+Engineering Operations Technician – Water Engineer, Data Center Engineering Operations
+Save job Engineering Operations Technician – Water Engineer, Data Center Engineering Operations
+Huesca, ESP
+Posted Dec 14, 2026
+Basic qualifications
+Experience developing and implementing environmental compliance programs including regulated waste, water, and air regulations in accordance with applicable laws
+Experience in English-language communication skills, both written and verbal
+Extensive knowledge of water treatment technologies and processes
 …
-Infra Delivery Install Technician, Infra Delivery
-Save job Infra Delivery Install Technician, Infra Delivery
-Ridgeland, MS, USA
-Posted Dec 11, 2026
-Basic qualifications
-2+ years of data center, critical environment, computer hardware repair, infrastructure cabling, network deployment, or data center operations experience, or experience in similar technical roles
-2+ years of network cabling, fiber optics, and test equipment including VFL, power meter, and OTDR experience
-Experience with network hardware: copper and optical fiber cabling, switches, routers
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -121,11 +120,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4617 open jobs
+4633 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2136 open jobs
+2142 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

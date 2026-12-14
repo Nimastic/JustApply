@@ -350,6 +350,14 @@ Quality Engineering Technician Polymer
 San Carlos
 ,
 California
+Quality Inspector
+San Carlos
+,
+California
+Quality Inspector
+Hayward
+,
+California
 Senior Manager Quality Engineering
 Hayward
 ,
@@ -406,6 +414,10 @@ Test Engineer
 Hayward
 ,
 California
+Test Engineer
+San Carlos
+,
+California
 Textile Technician - Braiding
 San Carlos
 ,
@@ -415,6 +427,10 @@ San Carlos
 ,
 California
 Validation Test Technician
+San Carlos
+,
+California
+Warehouse Supervisor Swing Shift
 San Carlos
 ,
 California

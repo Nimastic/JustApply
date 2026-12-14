@@ -76,7 +76,6 @@ No results
 Try adjusting your search or filters to find what you are looking for.
 Careers
 Build the future of frontier AI.
-Build the future of frontier AI.
 Our mission is to make frontier AI open to all, and together solve the world's hardest problems.
 Apply now
 Discover our teams.
@@ -212,6 +211,18 @@ Data processing agreement
 Trust Center
 Legal notice
 Get Mistral Vibe
+Download for macOS
+Download for Windows
+Download for Linux
+Download for iOS
+Download for Android
+macOS
+Windows
+Linux (AppImage)
+Linux (Debian, Ubuntu)
+iOS
+Android
+All platforms
 Mistral AI © 2026
 English
 English
