@@ -87,7 +87,6 @@ London
 Shanghai
 Singapore
 Sydney
-Remote
 Reset Location
 APPLY FILTERS
 RESET FILTERS
@@ -122,15 +121,11 @@ Junior Trader
 Chicago
 Performance Engineer
 Chicago
-Platform Engineer
-Remote
 Quantitative Developer
 Shanghai
 Quantitative Development & Strategy Intern, Summer 2027
 Chicago
 Quantitative Researcher
-Chicago
-Quantitative Research Intern, Summer 2027
 Chicago
 Quant Strategist
 Chicago

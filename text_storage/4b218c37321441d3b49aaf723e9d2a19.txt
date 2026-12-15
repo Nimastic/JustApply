@@ -279,9 +279,9 @@ London
 Clear
 Apply Filters
 Business Management
-HR Placement Year
-London
 Talent Acquisition Specialist
+London
+HR Placement Year
 London
 Technology Operations Manager
 London
@@ -298,13 +298,13 @@ Security Operations Analyst
 London
 Elastic Security Engineer (Contract)
 London
+Security Assurance Specialist
+London
 Senior Red Team Operator
 London
 Red Team Operations Manager
 London
 Chief Business Risk Officer
-London
-Security Assurance Specialist
 London
 Security Threat Specialist
 London
@@ -327,32 +327,32 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
 London
+Network Automation Engineer (Contract)
+London
 Quant Research
+US Market Research and Business Development Manager
+London
 APAC Market Research and Business Development Manager
 London
 EMEA Market Research and Business Development Manager
 London
-US Market Research and Business Development Manager
+Data Science Internship
+London
+Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
 Quant Research Internship
 London
-Data Science Internship
-London
-Machine Learning Research Internship
+Quantitative Researcher – Fundamental Equity Research
 London
 Quantitative Researcher – Experienced
 London
 Natural Language Processing Researcher
 London
 Quantitative Analyst
-London
-Quantitative Researcher – Fundamental Equity Research
 London
 Machine Learning Researcher
 London
@@ -363,29 +363,29 @@ London
 Software Engineering
 Core AI Engineering Manager
 London
-Graduate Machine Learning Engineer
-London
 Quantitative Data Engineer
 London
-Machine Learning Engineer Internship
+Software Engineer
 London
 Software Engineering Internship
 London
-Software Engineer
+Graduate Machine Learning Engineer
+London
+Machine Learning Engineer Internship
 London
 Data Software Engineer
 London
 NLP Performance Engineer
 London
-Research Engineer
-London
 Software Engineer — Observability Instrumentation
+London
+Contract Software Engineer – TAG
 London
 Core AI Engineer
 London
 Applied AI Engineer
 London
-Contract Software Engineer – TAG
+Research Engineer
 London
 Engineering Manager
 London
@@ -393,11 +393,11 @@ Machine Learning Engineer
 London
 Software Engineer – Compute Orchestration
 London
-Observability Engineer
-London
 Machine Learning Workflow Engineer
 London
 Machine Learning Performance Engineer
+London
+Observability Engineer
 London
 Performance Engineering Manager
 London

@@ -131,7 +131,7 @@ Mechanical Design Engineer - Hands Structures & Integration
 San Carlos
 ,
 California
-Mechanical Design Engineer - Hands Thermal Systems
+Mechanical Engineer
 San Carlos
 ,
 California
@@ -156,6 +156,10 @@ San Carlos
 ,
 California
 Senior Electrical Engineer - Actuators and Drives
+San Carlos
+,
+California
+Senior Electrical Engineer - Hands
 San Carlos
 ,
 California
@@ -394,7 +398,7 @@ Senior Test Development Engineer
 Hayward
 ,
 California
-Soft Goods Technician
+Softgoods Technician
 San Carlos
 ,
 California
@@ -411,7 +415,7 @@ Hayward
 ,
 California
 Test Engineer
-Hayward
+San Carlos
 ,
 California
 Test Engineer

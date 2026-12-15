@@ -15,7 +15,7 @@ One
 Zoox.
 Clear
 Explore all jobs
-260
+263
 Ground-up thinking gets us places
 Ground-up
 thinking
@@ -139,6 +139,7 @@ Hayward, CA
 San Francisco, CA
 Houston, TX
 Fremont, CA
+Los Angeles, CA
 Tel Aviv, IL
 Scottsdale, AZ
 Las Vegas, NV
@@ -153,13 +154,13 @@ Internship/Co-op
 Full-time
 Contract
 clear
-260 jobs, in
+263 jobs, in
 All job functions
 in
 All locations
 and
 All work types
-Page 1 of 26. Showing jobs 1 to 10 of 260.
+Page 1 of 27. Showing jobs 1 to 10 of 263.
 AI Engineering Intern, Operational Safety [Summer 2027]
 Zoox Internships
 Safety Policy and Strategy
@@ -211,8 +212,8 @@ Software
 Autonomy Software
 Contract
 Foster City, CA
-Showing 1-10 of 260
-1 of 26
+Showing 1-10 of 263
+1 of 27
 Site Map
 How To Ride
 Where to Ride

@@ -843,30 +843,3 @@ Regulatory disclosures
 Modern slavery
 Glossary
 © 2026 Man. All rights reserved.
-User Country:
-United States (237)
-User Language:
-User Role:
-Public (Guest) (1)
-User Access Groups:
-Global All (1)
-North America All (3)
-Global Non Employees (64)
-All Unauthenticated Users (68)
-North America Unauthenticated (87)
-Global (ex AU) (121)
-Global (ex Individuals) (123)
-Global ex EEA, CH & UK (165)
-Global All (ex UK) (232)
-Global All (ex HK) (239)
-Rest of the World All (ex CH) (241)
-United States All (248)
-United States Public (250)
-North America (Unauth.) - Man.com only (254)
-Global (ex. Individuals, Retail) (272)
-North America Public (275)
-Wealth Insights (Public & Fin. prof) (300)
-Insights (Employees & Public & Insti & Fin. prof) (301)
-Global (ex. Individuals, Retail) Man only (303)
-Node Access Groups:
-1, 29

@@ -78,6 +78,7 @@ Cross Industry Solutions
 AI Agents
 AI Governance
 Cybersecurity
+Finance Department
 Marketing
 Migration & Deployment
 Data Migration
@@ -316,6 +317,7 @@ Cross Industry Solutions
 AI Agents
 AI Governance
 Cybersecurity
+Finance Department
 Marketing
 Data Migration
 Forward Deployed Engineering
@@ -334,6 +336,7 @@ Cross Industry Solutions
 AI Agents
 AI Governance
 Cybersecurity
+Finance Department
 Marketing
 Data Migration
 Forward Deployed Engineering

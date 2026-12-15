@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-716 jobs
+720 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -44,8 +44,6 @@ San Francisco, CA | New York City, NY
 ML/Research Engineer, Safeguards
 San Francisco, CA | New York City, NY
 Performance Engineer
-San Francisco, CA | New York City, NY | Seattle, WA
-Performance Engineer, Inference Systems
 San Francisco, CA | New York City, NY | Seattle, WA
 Product Engineer, Finetuning
 New York City, NY; San Francisco, CA; Seattle, WA
@@ -111,6 +109,8 @@ Research Engineer / Scientist,  Pretraining Alignment
 New
 New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA
 Research Engineer, Visual Knowledge Work
+New York City, NY; San Francisco, CA; Seattle, WA
+Research Engineer, Visual Safety
 New York City, NY; San Francisco, CA; Seattle, WA
 1
 2

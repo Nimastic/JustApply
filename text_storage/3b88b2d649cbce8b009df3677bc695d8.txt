@@ -33,12 +33,21 @@ Search jobs
 Cancel
 Clear search
 10 results
-2105 results
+2125 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2105 results, page 1
+Showing 8 of 2125 results, page 1
+Software Engineer
+Save job Software Engineer
+Sydney, NSW, AUS
+Posted Dec 14, 2026
+Basic qualifications
+Bachelor's degree in Computer Science or other technical degree or related experience
+1+ years of software development experience
+Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript
+…
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -68,26 +77,6 @@ Minimum of Bachelor’s degree in Computer Science or prior relevant engineering
 …
 Principal Software Engineer
 Save job Principal Software Engineer
-Seattle, WA, USA
-+2 other locations
-Posted Oct 19, 2026
-Basic qualifications
-12+ years of non-internship professional software development experience
-8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-Experience as a mentor, tech lead or leading an engineering team
-…
-Principal Software Engineer
-Save job Principal Software Engineer
-Tel Aviv, ISR
-+1 other location
-Posted Oct 22, 2026
-Basic qualifications
-B.Sc. in Electrical Engineering (advanced degree preferred)
-15+ years of hands-on analog/mixed-signal design experience in advanced CMOS nodes (7nm and below)
-Direct experience designing die-to-die (D2D) interconnect PHY — standard and/or advanced package
-…
-Principal Software Engineer
-Save job Principal Software Engineer
 Berlin, BE, DEU
 Posted Nov 27, 2025
 Basic qualifications
@@ -95,14 +84,15 @@ Bachelor’s degree in computer science or related technical field
 10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
 Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
 …
-Software Engineer, DynamoDB Performance
-Save job Software Engineer, DynamoDB Performance
+Principal Software Engineer
+Save job Principal Software Engineer
 Seattle, WA, USA
-Posted Dec 10, 2026
++2 other locations
+Posted Oct 19, 2026
 Basic qualifications
-3+ years of non-internship professional software development experience
-2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-1+ years of software development engineer or related occupational experience
+12+ years of non-internship professional software development experience
+8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+Experience as a mentor, tech lead or leading an engineering team
 …
 Software Engineer I
 Save job Software Engineer I
@@ -114,13 +104,22 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
+Software Engineer, DynamoDB Performance
+Save job Software Engineer, DynamoDB Performance
+Seattle, WA, USA
+Posted Dec 10, 2026
+Basic qualifications
+3+ years of non-internship professional software development experience
+2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+1+ years of software development engineer or related occupational experience
+…
 1
 2
 3
 4
 5
 ellipsis
-264
+266
 Current page 1
 Discover
 News

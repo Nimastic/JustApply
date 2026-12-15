@@ -12,7 +12,7 @@ Events & Webinars
 Podcast
 Careers
 Newsroom
-AI21 at NVIDIA GTC Berlin 2026
+Enterprise Post-Training: Your Models, Rooted in Your Data and Environments
 Talk to a training expert
 Platform
 Lab-as-a service

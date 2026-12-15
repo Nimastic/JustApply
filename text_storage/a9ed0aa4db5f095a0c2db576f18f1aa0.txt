@@ -97,6 +97,7 @@ Australia Remote
 Fort Walton Beach, FL
 Freeport, FL
 Gothenburg
+Irvine, CA
 London
 Munich
 Poway, CA
@@ -107,7 +108,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-256
+247
 Open
 Roles
 2026-2027 New Grad
@@ -287,16 +288,16 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
+Stuttgart
+Stuttgart
+Apply
+Solution Engineer
 Munich
 Munich
 Apply
 Solution Engineer
 Sunnyvale
 Sunnyvale
-Apply
-Solution Engineer
-Stuttgart
-Stuttgart
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -424,12 +425,8 @@ Sunnyvale
 Sunnyvale
 Apply
 Data & Compute Platform
-6
+5
 open roles
-Engineering Manager - Autonomy Data
-Sunnyvale
-Sunnyvale
-Apply
 Engineering Manager - Autonomy Storage Infra
 Sunnyvale
 Sunnyvale
@@ -453,7 +450,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Defense
-40
+39
 open roles
 Account Executive, Defence
 London
@@ -510,6 +507,10 @@ Apply
 Information Security System Officer (ISSO)
 Poway, CA
 Poway, CA
+Apply
+Information Security System Officer (ISSO)
+Irvine, CA
+Irvine, CA
 Apply
 Infrastructure Architect
 Sunnyvale
@@ -579,10 +580,6 @@ Software Engineer - Robotics
 London
 London
 Apply
-Software Integration Engineer - Defense
-Ann Arbor
-Ann Arbor
-Apply
 Solution Architect
 London
 London
@@ -602,10 +599,6 @@ Apply
 Solutions Architect - Modeling & Simulation (Defense)
 Sunnyvale
 Sunnyvale
-Apply
-Systems Engineer - Robotics
-Washington, D.C.
-Washington, D.C.
 Apply
 Technical Program Manager
 Sunnyvale
@@ -644,7 +637,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Finance
-9
+8
 open roles
 EMEA Statutory Reporting Senior Manager
 London
@@ -666,10 +659,6 @@ Senior Accounts Payable Manager
 Sunnyvale
 Sunnyvale
 Apply
-Senior Cost Accountant - Government Contracting (Accounts Payable, Job Costing)
-Washington, D.C.
-Washington, D.C.
-Apply
 Strategic Finance, Dana Lead
 Sunnyvale
 Sunnyvale
@@ -690,12 +679,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -762,17 +751,13 @@ Sunnyvale
 Sunnyvale
 Apply
 Infrastructure, App & AI Platform (Dana)
-7
+5
 open roles
 Head of Platform
 Sunnyvale
 Sunnyvale
 Apply
 Senior Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
-Apply
-Senior Software Engineer - Frontend Platform
 Sunnyvale
 Sunnyvale
 Apply
@@ -788,10 +773,6 @@ Software Engineer - Cloud Infrastructure
 Munich
 Munich
 Apply
-Software Engineer - Frontend Platform
-Sunnyvale
-Sunnyvale
-Apply
 Legal
 9
 open roles
@@ -800,16 +781,16 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel - EMEA
-London
-London
+Munich
+Munich
 Apply
 Legal Counsel - EMEA
 Stuttgart
 Stuttgart
 Apply
 Legal Counsel - EMEA
-Munich
-Munich
+London
+London
 Apply
 Legal Counsel, Government and Defense
 Washington, D.C.
@@ -847,12 +828,8 @@ Sunnyvale
 Sunnyvale
 Apply
 Robotics
-2
+1
 open roles
-Robot Infrastructure Engineer - Collection Tooling
-Sunnyvale
-Sunnyvale
-Apply
 Robot Learning Engineer - Manipulation
 Sunnyvale
 Sunnyvale
@@ -881,12 +858,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
 Sunnyvale
@@ -905,7 +882,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-40
+37
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -1008,14 +985,6 @@ Software Engineer - Mapping and Localization
 Stuttgart
 Stuttgart
 Apply
-Software Engineer - ML Framework
-Sunnyvale
-Sunnyvale
-Apply
-Software Engineer - Perception (Fallback Stack)
-Sunnyvale
-Sunnyvale
-Apply
 Software Engineer - Performance Optimization
 Sunnyvale
 Sunnyvale
@@ -1041,10 +1010,6 @@ Sunnyvale
 Sunnyvale
 Apply
 SDS Systems Engineering
-Perception Engineer - Offroad
-Sunnyvale
-Sunnyvale
-Apply
 Software Integration Engineer, Self-Driving
 Tokyo
 Tokyo

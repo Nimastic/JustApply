@@ -40,7 +40,7 @@ San Jose, CA
 Production Associate (Day and Swing Shift)
 Apply Now
 San Jose, CA
-Material Handler (Swing Shift)
+Material Handler (Day & Swing Shift)
 Apply Now
 San Jose, CA
 Manufacturing Equipment Technician
@@ -61,10 +61,10 @@ San Jose, CA
 Manufacturing Quality Engineer BotQ
 Apply Now
 San Jose, CA
-NPI Buyer/Planner
+NPI Buyer/Planner, PCBAs
 Apply Now
 Commercial Operations
-27
+26
 San Jose, CA
 Fleet Launch Operator, Commercial Launch Team
 Apply Now
@@ -73,9 +73,6 @@ Humanoid Robot Operator, Commercial Site Team (Reno)
 Apply Now
 San Jose, CA
 Deployment Engineer, Commercial Sites
-Apply Now
-Fontana, CA
-Field Service Technician, Commercial Site Team
 Apply Now
 Los Angeles, CA
 Humanoid Robot Operator, Commercial Site Team (LA)
@@ -155,7 +152,7 @@ San Jose, CA
 State Estimation Engineer, Data Collection Systems
 Apply Now
 Data Operations
-11
+10
 San Jose, CA
 Humanoid Robot Pilot
 Apply Now
@@ -164,9 +161,6 @@ Data Quality Analyst
 Apply Now
 San Jose, CA
 Staging Specialist
-Apply Now
-San Jose, CA
-Deployment Engineer (Data Collection)
 Apply Now
 São Paulo, Brazil
 Shift Coordinator, Data Creators (SP)
@@ -301,7 +295,7 @@ San Jose, CA
 Integration & Test - Mechanical Engineering Intern [Winter 2027]
 Apply Now
 San Jose, CA
-Systems Integration Engineer Intern
+Systems Integration Engineer Intern [Winter 2027]
 Apply Now
 IT
 02
@@ -380,7 +374,7 @@ San Jose, CA
 Warehouse Supervisor
 Apply Now
 Systems Integration & Test
-03
+04
 San Jose, CA
 Test Automation Engineer
 Apply Now
@@ -389,6 +383,9 @@ Software Integration Engineer
 Apply Now
 San Jose, CA
 Senior Engineering Technician
+Apply Now
+San Jose, CA
+RF Systems Integration Engineer
 Apply Now
 Figure is an equal opportunity employer that is committed to diversity and inclusion in the workplace. We prohibit discrimination and harassment of any kind based on race, color, sex, religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic as outlined by federal, state, or local laws.
 Keep up with us

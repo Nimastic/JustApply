@@ -323,7 +323,7 @@ Artificial Intelligence
 AI Scientist
 New York, United States
 Portfolio Management
-14
+13
 +
 ×
 Book Portfolio Manager
@@ -340,8 +340,6 @@ Experienced Quantitative Strategist
 Geneva or Zug, Switzerland or London, United Kingdom or Paris, France
 Independent Portfolio Manager
 Geneva or Zug, Switzerland or London, United Kingdom or Paris, France
-Quantitative Developer
-Hanoi or Ho Chi Minh City, Vietnam
 Independent Portfolio Manager
 Hong Kong or Singapore or Sydney, Australia
 Quantitative Researcher - IPM (India)
@@ -403,7 +401,7 @@ Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN User Success Specialist
 Ho Chi Minh City, Vietnam
 Technology
-45
+44
 +
 ×
 AI Software Developer
@@ -487,8 +485,6 @@ Ramat Gan, Israel
 Senior Python Software Engineer
 Ramat Gan, Israel
 Junior Execution Trader
-Singapore
-Quantitative Developer
 Singapore
 Senior C++ Software Engineer
 Singapore

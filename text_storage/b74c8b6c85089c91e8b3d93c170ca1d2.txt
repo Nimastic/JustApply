@@ -31,7 +31,6 @@ Miami, FL
 Munich, Germany
 New York, NY
 Norfolk, VA
-North America
 Palo Alto, CA
 Paris, France
 San Diego, CA
@@ -71,7 +70,6 @@ All
 Fixed-Term
 Full-time
 Internship
-Scholarship
 Administrative
 Apply
 Administrative Business Partner
@@ -84,16 +82,16 @@ Hybrid —
 Full-time
 Singapore, Singapore
 Apply
+Administrative Business Partner - UK Government
+Hybrid —
+Fixed-Term
+London, United Kingdom
+Apply
 Commercial Administrative Business Partner
 Hybrid —
 Full-time
 New York, NY
 Business Development
-Apply
-American Tech Fellowship
-Remote —
-Scholarship
-North America
 Apply
 Deal Team - Business Affairs
 Hybrid —
@@ -571,6 +569,16 @@ Full-time
 New York, NY
 Apply
 Full Stack Software Engineer - Application Development
+Hybrid —
+Full-time
+London, United Kingdom
+Apply
+Full Stack Software Engineer - Sovereign AI Platform
+Hybrid —
+Full-time
+New York, NY
+Apply
+Full Stack Software Engineer - Sovereign AI Platform
 Hybrid —
 Full-time
 London, United Kingdom
@@ -1451,6 +1459,11 @@ Hybrid —
 Full-time
 New York, NY
 Apply
+Senior Government Contracts Strategist
+Hybrid —
+Full-time
+Washington, D.C.
+Apply
 Site Reliability Operations Analyst - Legal
 Hybrid —
 Full-time
@@ -1487,11 +1500,6 @@ People Partner
 On-site —
 Full-time
 Washington, D.C.
-Apply
-Talent Program Manager
-On-site —
-Full-time
-London, United Kingdom
 Apply
 Talent Program Manager
 On-site —

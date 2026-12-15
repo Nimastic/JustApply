@@ -82,7 +82,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-281
+283
 roles across
 18
 departments
@@ -101,7 +101,7 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-66 roles
+68 roles
 Applied AI Engineer
 Kuwait City, Kuwait
 Apply →
@@ -118,10 +118,10 @@ Frontier Agent Engineering Manager, Enterprise
 New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-San Francisco, CA
+London, UK
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+San Francisco, CA
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -177,11 +177,17 @@ Apply →
 Senior Engineering Manager, Kuwait
 Kuwait City, Kuwait
 Apply →
+Senior Engineering Manager, Security Foundations
+San Francisco, CA
+Apply →
 Senior Frontier Agents Engineer (Applied AI)
 San Francisco, CA
 Apply →
 Senior Frontier Agents Engineer (Forward Deployed Engineering)
 San Francisco, CA
+Apply →
+Senior Full-Stack Software Engineer (Defense), GPS
+Doha, Qatar
 Apply →
 Senior Full-Stack Software Engineer, (Forward deployed), GPS
 Kuwait City, Kuwait
@@ -302,16 +308,16 @@ New York, NY
 Apply →
 Finance
 8 roles
-Director, Business Finance
-San Francisco, CA
-Apply →
-Director, Business Finance
-New York, NY
-Apply →
 Head of Corporate Accounting
 San Francisco, CA
 Apply →
+Senior Cost Accountant
+San Francisco, CA
+Apply →
 Strategic Finance Manager, BU Partnership
+San Francisco, CA
+Apply →
+Strategic Finance Manager, Corporate
 San Francisco, CA
 Apply →
 Technical Revenue Accounting Manager
@@ -593,10 +599,10 @@ Staff Product Designer
 Washington, DC
 Apply →
 Staff Product Designer, Enterprise
-London, UK
+New York, NY
 Apply →
 Staff Product Designer, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer, Global Public Sector
 Doha, Qatar

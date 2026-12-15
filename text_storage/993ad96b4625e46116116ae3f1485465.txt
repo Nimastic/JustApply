@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-332 Items
+338 Items
 Save this search
 Sort by
 Relevance
@@ -38,114 +38,94 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Product Manager, Integrity Measurement
+Software Engineering Intern
+Bellevue, WA
+⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
 New York, NY
-Product Management
-Product Strategy
-Program Manager, Compliance Assurance
-Menlo Park, CA
-⋅
-New York, NY
-Artificial Intelligence
-Data & Analytics
-Global Operations
-Security
-Legal, Finance, Facilities & Admin
-Technical Security
-Product Strategy
-Privacy
-Partnerships
-Program Manager, Demand Management
-Austin, TX
+Internship - Engineering, Tech & Design
+Engineering
+Software Engineer, iOS
+Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
+Seattle, WA
+⋅
+Cambridge, MA
+⋅
+Boston, MA
+⋅
++3 more
+Software Engineering
+Engineering
+Strategic Partner Manager, Ads Partnerships
+Menlo Park, CA
+⋅
 New York, NY
+⋅
+San Francisco, CA
 Business Development & Partnerships
-Product Management
-Sales & Marketing
-Partnerships
-Program Management
-Small Business Products & Solutions
-Software Engineer, Infrastructure
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+6 more
-Software Engineering
-Engineering
-Applied AI Architect, Meta Enterprise Platform
-Austin, TX
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-⋅
-+1 more
-Sales & Marketing
-Software Engineering
-Sales
-Solutions Engineering
-Account Executive, Model AI API
-Austin, TX
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-⋅
-+1 more
-Sales & Marketing
-Sales
-Media Manager, Corporate Marketing
-Sales & Marketing
-Consumer Marketing
-Media
+Business Development
 Marketing
-Security Strategist
-Menlo Park, CA
-⋅
-Remote, US
-⋅
-New York, NY
-Security
-Engineering
-Software Engineer (Leadership) - Infrastructure
+Product Manager (Leadership)
 Sunnyvale, CA
-⋅
-Remote, US
-⋅
-Bellevue, WA
 ⋅
 Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
-+5 more
-Artificial Intelligence
-Instagram
-Facebook
+Seattle, WA
+⋅
+New York, NY
+⋅
++2 more
+Advertising Technology
+AI Infrastructure
+Program Management
+Client Solutions Manager
+Los Angeles, CA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
+Detroit, MI
+⋅
++2 more
+Sales & Marketing
+Client Solutions
+Sales
+Research Scientist Intern, Ranking & Recommendations (PhD)
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+AI Infrastructure
+AI Research
 Generative AI
-Software Engineering
-WhatsApp
+Artificial Intelligence
+Machine Learning
+Research
+Production Engineering
+Sunnyvale, CA
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Remote, US
+⋅
++2 more
+AI Infrastructure
 Engineering
 Product Manager
 Sunnyvale, CA
@@ -179,6 +159,25 @@ Data Science
 Hardware
 Privacy
 Research
+Product Marketing Manager
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Sales & Marketing
+Business Marketing
+Marketing
+Product Marketing Management
+Product Strategy
+AI Research Scientist, MRS Knowledge
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Software Engineering
+Engineering
 Page 1 of 34
 Job Search
 Technology Teams

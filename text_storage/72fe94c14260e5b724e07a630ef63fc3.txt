@@ -1,47 +1,47 @@
 OpenAI Jobs
 You need to enable JavaScript to run this app.
 Open Positions
-(899)
+(901)
 Filters:
 Reset filters
 Department
 All Departments
 Applied AI (122)
-Consumer Devices (18)
-Core Product & Platform (8)
+Consumer Devices (15)
+Core Product & Platform (9)
 Data Science (13)
 Executive Operations (2)
-Finance (22)
-Forward Deployed Engineering (43)
+Finance (23)
+Forward Deployed Engineering (45)
 Global Affairs (5)
-Go To Market (240)
+Go To Market (246)
 Intelligence & Investigations (10)
 IT (6)
 Legal (13)
 Life Sciences (1)
-Marketing (36)
+Marketing (31)
 OpenAI for Gov (13)
 Partnerships (2)
-People (34)
-Product Design (6)
-Product Management (5)
+People (36)
+Product Design (4)
+Product Management (4)
 Product Operations (1)
 Product Partnerships (4)
 Product Policy (1)
 Research (72)
 Robotics (16)
-Scaling (90)
+Scaling (92)
 Security (31)
 Strategic Finance (9)
 Strategy & Operations (3)
 Technical Program Management (11)
 User Operations (54)
-Workplace (6)
+Workplace (5)
 XYZ - Exec (2)
 Employment Type
 All Employment Types
 Contract (1)
-Full time (898)
+Full time (900)
 Location
 All Locations
 Abu Dhabi, UAE (4)
@@ -50,35 +50,35 @@ Bangalore - Remote (6)
 Berlin, Germany (3)
 Brussels - Remote (2)
 Delhi, India (6)
-Dublin, Ireland (23)
+Dublin, Ireland (22)
 Germany - Remote (1)
 India - Remote (1)
-London, UK (47)
+London, UK (51)
 Madrid, Spain (4)
 Mountain View (17)
 Mumbai, India (7)
 Munich, Germany (16)
-New York City (145)
+New York City (144)
 Ontario - Remote (7)
 Paris, France (14)
-San Francisco (597)
+San Francisco (594)
 São Paulo (7)
 Seattle (84)
-Seoul, South Korea (14)
+Seoul, South Korea (15)
 Singapore (46)
 Stockholm, Sweden (5)
 Sydney, Australia (10)
-Tokyo, Japan (33)
+Tokyo, Japan (34)
 UAE - Remote (1)
-US - Remote (45)
+US - Remote (46)
 Vancouver (1)
-Washington, DC (36)
+Washington, DC (35)
 Zurich, Switzerland (3)
 Location Type
 All Location Types
-Hybrid (631)
-On-site (28)
-Remote (25)
+Hybrid (634)
+On-site (25)
+Remote (26)
 No filters applied
 Applied AI
 AI Systems Engineer, Codex Agents
@@ -142,6 +142,9 @@ $500K – $555K • Offers Equity
 Engineering Manager, Model Experimentation Platform
 Applied AI • San Francisco • Full time • Hybrid
 $401K – $445K • Offers Equity
+Founding Engineer, Verticals
+Applied AI • San Francisco • Full time • Hybrid
+$347K – $445K • Offers Equity
 Founding Full Stack Software Engineer, Consulting
 Applied AI • San Francisco • Full time • Hybrid
 $347K – $445K • Offers Equity
@@ -187,7 +190,7 @@ $347K – $385K • Offers Equity
 Full Stack Software Engineer, Growth
 Applied AI • San Francisco • Full time
 $266K – $385K • Offers Equity
-Full Stack Software Engineer, Monetization Platform
+Full Stack Software Engineer, Growth Pricing
 Applied AI • San Francisco; New York City • Full time • Hybrid
 Full Stack Software Engineer, Product Explorations
 Applied AI • San Francisco • Full time • Hybrid
@@ -206,7 +209,7 @@ Applied AI • San Francisco; New York City • Full time • Hybrid
 $266K – $445K • Offers Equity
 Full-Stack Software Engineer, Child Safety Tools & Systems (London)
 Applied AI • London, UK • Full time • Hybrid
-$266K – $445K • Offers Equity
+£161K – £215K • Offers Equity
 Full-Stack Software Engineer, Intelligence & Investigations
 Applied AI • San Francisco; New York City • Full time
 $266K – $385K • Offers Equity
@@ -276,8 +279,6 @@ $350K – $405K • Offers Equity
 Software Engineer, Agent Platform
 Applied AI • San Francisco • Full time • Hybrid
 $230K – $385K • Offers Equity
-Software Engineer, Applied Emerging Talent (2027)
-Applied AI • San Francisco • Full time • Hybrid
 Software Engineer, Backend — ChatGPT Voice
 Applied AI • San Francisco • Full time • Hybrid
 $347K – $445K • Offers Equity
@@ -306,10 +307,10 @@ Software Engineer, Cloud Agents
 Applied AI • San Francisco • Full time • Hybrid
 $347K – $445K • Offers Equity
 Software Engineer, Cloud Infrastructure
-Applied AI • London, UK • Full time
-Software Engineer, Cloud Infrastructure
 Applied AI • San Francisco • Full time
 $230K – $490K • Offers Equity
+Software Engineer, Cloud Infrastructure
+Applied AI • London, UK • Full time
 Software Engineer, Codex Core Agents
 Applied AI • San Francisco; New York City; Seattle • Full time
 Software Engineer, Codex Enterprise
@@ -394,7 +395,7 @@ Software Engineer, Plugin Ecosystem
 Applied AI • San Francisco • Full time • Hybrid
 Software Engineer, Presence
 Applied AI • San Francisco • Full time
-$347K – $385K • Offers Equity
+$347K – $469K • Offers Equity
 Software Engineer, Private Computing
 Applied AI • San Francisco • Full time • Hybrid
 $230K – $385K • Offers Equity
@@ -455,19 +456,16 @@ Consumer Devices • Singapore • Full time • Hybrid
 Operating Systems Engineer | Consumer Devices
 Consumer Devices • San Francisco • Full time
 $230K – $342K • Offers Equity
-Operating Systems Engineer, Linux Kernel | Consumer Devices
-Consumer Devices • San Francisco • Full time
-$230K – $385K • Offers Equity
 Operations Exploratory
 Consumer Devices • Singapore • Full time • Hybrid
 Product Manager | ChatGPT Mobile & Ecosystem
 Consumer Devices • Seattle • Full time
 $150K – $240K • Offers Equity
 Software Engineer, HSM Infrastructure Security, Consumer Devices
-Consumer Devices • San Francisco • Full time
+Consumer Devices • Seattle • Full time
 $347K – $445K • Offers Equity
 Software Engineer, HSM Infrastructure Security, Consumer Devices
-Consumer Devices • Seattle • Full time
+Consumer Devices • San Francisco • Full time
 $347K – $445K • Offers Equity
 Software Security Architect, Operating Systems | Consumer Devices
 Consumer Devices • Seattle • Full time
@@ -475,14 +473,9 @@ $268K – $342K • Offers Equity
 Software Security Architect, Operating Systems | Consumer Devices
 Consumer Devices • San Francisco • Full time
 $268K – $342K • Offers Equity
-Staff PLM & Engineering Applications Engineer, Consumer Devices
-Consumer Devices • San Francisco • Full time • On-site
-$257K – $285K • Offers Equity
 System Performance Engineer, Consumer Devices
 Consumer Devices • San Francisco • Full time • Hybrid
 $347K – $385K • Offers Equity
-Systems Integration Manager | Consumer Devices
-Consumer Devices • San Francisco • Full time • On-site
 Systems Test Engineer, End-to-End Validation | Consumer Devices
 Consumer Devices • San Francisco • Full time
 $230K – $290K • Offers Equity
@@ -490,8 +483,6 @@ Core Product & Platform
 Machine Learning Engineer, API Multicloud
 Core Product & Platform • San Francisco • Full time
 $223K – $423K • Offers Equity
-Principal Software Engineer, Model Serving Platform (Performance)
-Core Product & Platform • San Francisco • Full time • Hybrid
 Software Engineer, API Agents
 Core Product & Platform • San Francisco • Full time
 $266K – $445K • Offers Equity
@@ -510,6 +501,11 @@ $266K – $445K • Offers Equity
 Software Engineer, API Safety
 Core Product & Platform • San Francisco • Full time • Hybrid
 $266K – $445K • Offers Equity
+Software Engineer, API SDK
+Core Product & Platform • San Francisco • Full time
+$266K – $445K • Offers Equity
+Software Engineer, Model Serving Platform (Performance)
+Core Product & Platform • San Francisco • Full time • Hybrid
 Data Science
 Applied Data Scientist, Personalization & Machine Learning
 Data Science • San Francisco • Full time • Hybrid
@@ -571,6 +567,9 @@ Finance • Dublin, Ireland • Full time • Hybrid
 Financial Systems Engineer
 Finance • San Francisco • Full time • Hybrid
 $240K – $266K • Offers Equity
+GTM Pricing Lead
+Finance • San Francisco • Full time • Hybrid
+$347K – $385K • Offers Equity
 Head of Sourcing Enablement & Delivery
 Finance • San Francisco • Full time • Hybrid
 $266K – $385K • Offers Equity
@@ -629,6 +628,9 @@ Deployment Lead (DL), FDE - Seoul
 Forward Deployed Engineering • Seoul, South Korea • Full time • Hybrid
 Deployment Lead (DL), FDE - Tokyo
 Forward Deployed Engineering • Tokyo, Japan • Full time • Hybrid
+Deployment Lead, Cyber
+Forward Deployed Engineering • San Francisco • Full time
+$207K – $294K • Offers Equity
 Deployment Lead, FDE - SF
 Forward Deployed Engineering • San Francisco; New York City • Full time
 $230K – $294K • Offers Equity
@@ -640,6 +642,9 @@ Forward Deployed Engineering • San Francisco; New York City • Full time • 
 $207K – $294K • Offers Equity
 Deployment Lead, Life Sciences
 Forward Deployed Engineering • San Francisco • Full time • Hybrid
+$207K – $294K • Offers Equity
+Deployment Lead, Physical Engineering
+Forward Deployed Engineering • San Francisco • Full time
 $207K – $294K • Offers Equity
 Deployment Lead, Semiconductors - London
 Forward Deployed Engineering • London, UK • Full time • Hybrid
@@ -783,9 +788,9 @@ Go To Market • Tokyo, Japan • Full time • Hybrid
 Account Director, Digital Natives
 Go To Market • Delhi, India; Mumbai, India • Full time • Hybrid
 Account Director, Digital Natives
-Go To Market • Sydney, Australia • Full time • Hybrid
-Account Director, Digital Natives
 Go To Market • Singapore • Full time • Hybrid
+Account Director, Digital Natives
+Go To Market • Sydney, Australia • Full time • Hybrid
 Account Director, Digital Natives - France
 Go To Market • Paris, France • Full time • Hybrid
 Account Director, Digital Natives - Nordics
@@ -806,19 +811,19 @@ Account Director, Higher Education
 Go To Market • San Francisco; New York City; Seattle; US - Remote • Full time • Hybrid
 $305K – $352K • Offers Equity
 Account Director, Large Enterprise
-Go To Market • Seoul, South Korea • Full time • Hybrid
+Go To Market • Munich, Germany; Berlin, Germany • Full time • Hybrid
 Account Director, Large Enterprise
 Go To Market • Sydney, Australia • Full time
 Account Director, Large Enterprise
-Go To Market • Madrid, Spain • Full time • Remote
-Account Director, Large Enterprise
-Go To Market • Delhi, India; India - Remote • Full time • Hybrid
-Account Director, Large Enterprise
-Go To Market • London, UK • Full time
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Account Director, Large Enterprise
 Go To Market • Singapore • Full time • Hybrid
 Account Director, Large Enterprise
-Go To Market • Munich, Germany; Berlin, Germany • Full time • Hybrid
+Go To Market • Delhi, India; India - Remote • Full time • Hybrid
+Account Director, Large Enterprise
+Go To Market • Madrid, Spain • Full time • Remote
+Account Director, Large Enterprise
+Go To Market • London, UK • Full time
 Account Director, Large Enterprise - Tokyo
 Go To Market • Tokyo, Japan • Full time
 Account Director, Large Enterprise (AMER - Central)
@@ -851,6 +856,9 @@ Go To Market • San Francisco • Full time • Hybrid
 $365K • Offers Equity • Offers Commission
 Account Director, Public Sector - Tokyo
 Go To Market • Tokyo, Japan • Full time • Hybrid
+Account Director, SMB
+Go To Market • San Francisco • Full time • Hybrid
+$250K • Offers Equity • Offers Commission
 Account Director, Startups - Nordics
 Go To Market • Stockholm, Sweden • Full time • Hybrid
 Account Director, Startups | Tokyo
@@ -868,69 +876,69 @@ Go To Market • Singapore • Full time • Hybrid
 APAC Vendor Lead, Ads - Sydney
 Go To Market • Singapore • Full time • Hybrid
 Applied AI Architect
+Go To Market • New York City • Full time • Hybrid
+$156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
+Applied AI Architect
 Go To Market • Delhi, India; Bangalore - Remote; Mumbai, India • Full time • Hybrid
 Applied AI Architect
-Go To Market • Sydney, Australia • Full time • Hybrid
-Applied AI Architect
 Go To Market • Singapore • Full time • Hybrid
-Applied AI Architect
-Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Architect
 Go To Market • US - Remote • Full time • Remote
 $156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
 Applied AI Architect
-Go To Market • New York City • Full time • Hybrid
-$156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
+Go To Market • Sydney, Australia • Full time • Hybrid
 Applied AI Architect
-Go To Market • San Francisco • Full time
-$156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Architect - Tokyo
 Go To Market • Tokyo, Japan • Full time
 Applied AI Architect (Brazil)
 Go To Market • São Paulo • Full time • Hybrid
-Applied AI Architect, Cyber
-Go To Market • San Francisco; New York City • Full time • Hybrid
-$295K – $345K • Offers Equity • Offers Commission • Multiple Ranges
-Applied AI Architect, Cyber
-Go To Market • Dublin, Ireland; London, UK; Munich, Germany; Paris, France; Stockholm, Sweden • Full time • Hybrid
+Applied AI Architect- West
+Go To Market • San Francisco • Full time
+$156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
 Applied AI Architect, Cyber
 Go To Market • Vancouver • Full time • Hybrid
 CA$236K – CA$262.5K • Offers Equity • Offers Commission
+Applied AI Architect, Cyber
+Go To Market • Dublin, Ireland; London, UK; Munich, Germany; Paris, France; Stockholm, Sweden • Full time • Hybrid
+Applied AI Architect, Cyber
+Go To Market • San Francisco; New York City • Full time • Hybrid
+$295K – $345K • Offers Equity • Offers Commission • Multiple Ranges
 Applied AI Architect, Cyber | Korea
 Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Architect, Cyber Healthcare
 Go To Market • San Francisco • Full time
 $217K – $241.5K • Offers Equity
 Applied AI Architect, Digital Natives
+Go To Market • Dublin, Ireland • Full time
+Applied AI Architect, Digital Natives
 Go To Market • San Francisco • Full time • Hybrid
 $221K – $278K • Offers Equity
-Applied AI Architect, Digital Natives
-Go To Market • Dublin, Ireland • Full time
 Applied AI Architect, Education
 Go To Market • London, UK • Full time • Hybrid
 Applied AI Architect, Healthcare & Life Sciences
 Go To Market • San Francisco • Full time • Hybrid
 $221K – $278K • Offers Equity • Offers Commission
 Applied AI Architect, Large Enterprise
-Go To Market • Paris, France • Full time • Hybrid
+Go To Market • Amsterdam, Netherlands • Full time • Hybrid
+Applied AI Architect, Large Enterprise
+Go To Market • London, UK • Full time
 Applied AI Architect, Large Enterprise
 Go To Market • Munich, Germany • Full time • Hybrid
 Applied AI Architect, Large Enterprise
-Go To Market • Amsterdam, Netherlands • Full time • Hybrid
+Go To Market • Paris, France • Full time • Hybrid
 Applied AI Architect, Large Enterprise
 Go To Market • Stockholm, Sweden • Full time • Hybrid
-Applied AI Architect, Large Enterprise
-Go To Market • London, UK • Full time
 Applied AI Architect, Partner
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Delivery Lead
-Go To Market • Seoul, South Korea • Full time • Hybrid
+Go To Market • US - Remote • Full time • Remote
+$234K – $335K • Offers Equity
 Applied AI Delivery Lead
 Go To Market • San Francisco • Full time • Hybrid
 $234K – $335K • Offers Equity
 Applied AI Delivery Lead
-Go To Market • US - Remote • Full time • Remote
-$234K – $335K • Offers Equity
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Delivery Lead - London
 Go To Market • London, UK • Full time
 Applied AI Delivery Lead - Mountain View
@@ -939,21 +947,23 @@ $234K – $335K • Offers Equity
 Applied AI Delivery Lead - NYC
 Go To Market • New York City • Full time • Hybrid
 $234K – $335K • Offers Equity
-Applied AI Engineer
-Go To Market • Seoul, South Korea • Full time • Hybrid
-Applied AI Engineer
-Go To Market • Singapore • Full time • Hybrid
+Applied AI Delivery Lead, Tokyo
+Go To Market • Tokyo, Japan • Full time
 Applied AI Engineer
 Go To Market • Sydney, Australia • Full time • Hybrid
 Applied AI Engineer
 Go To Market • Delhi, India; Bangalore - Remote; Mumbai, India • Full time • Hybrid
+Applied AI Engineer
+Go To Market • Singapore • Full time • Hybrid
+Applied AI Engineer
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Engineer - Tokyo
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Engineer, API Platform, Digital Natives
-Go To Market • San Francisco; Seattle • Full time • Hybrid
+Go To Market • New York City • Full time • Hybrid
 $251K – $278K • Offers Equity
 Applied AI Engineer, API Platform, Digital Natives
-Go To Market • New York City • Full time • Hybrid
+Go To Market • San Francisco; Seattle • Full time • Hybrid
 $251K – $278K • Offers Equity
 Applied AI Engineer, Cyber
 Go To Market • Singapore • Full time • Hybrid
@@ -987,10 +997,10 @@ $197K – $280K • Offers Equity
 Applied AI Engineer, Startups
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Engineer, Startups
-Go To Market • Singapore • Full time • Hybrid
-Applied AI Engineer, Startups
 Go To Market • San Francisco; New York City • Full time
 $211K – $278K • Offers Equity
+Applied AI Engineer, Startups
+Go To Market • Singapore • Full time • Hybrid
 Applied AI Engineer, Startups (Korean-speaking)
 Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Engineer, Startups (Mandarin-speaking)
@@ -1074,16 +1084,16 @@ Early Access Deployment Engineer
 Go To Market • San Francisco • Full time • Hybrid
 $250K – $330K • Offers Equity
 Ecosystem Startups, Account Director
-Go To Market • Singapore • Full time • Hybrid
+Go To Market • Bangalore - Remote • Full time • Hybrid
 Ecosystem Startups, Account Director
 Go To Market • London, UK • Full time • Hybrid
 Ecosystem Startups, Account Director
-Go To Market • Bangalore - Remote • Full time • Hybrid
+Go To Market • Singapore • Full time • Hybrid
+Enablement Lead
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Enablement Lead
 Go To Market • New York City; San Francisco • Full time • Hybrid
 $162K – $230K • Offers Equity
-Enablement Lead
-Go To Market • Seoul, South Korea • Full time • Hybrid
 Enablement Lead - EDU
 Go To Market • San Francisco • Full time • Hybrid
 $207K – $230K • Offers Equity
@@ -1114,9 +1124,9 @@ $198K – $220K • Offers Equity
 Greenfield Startups, Account Director
 Go To Market • Seoul, South Korea • Full time • Hybrid
 Greenfield Startups, Account Director
-Go To Market • Bangalore - Remote • Full time
-Greenfield Startups, Account Director
 Go To Market • Singapore • Full time • Hybrid
+Greenfield Startups, Account Director
+Go To Market • Bangalore - Remote • Full time
 Growth Client Partner, Scaled Ads (MM - DACH Market)
 Go To Market • Dublin, Ireland • Full time • Hybrid
 Growth Client Partner, Scaled Ads (MM - French Market)
@@ -1143,7 +1153,12 @@ GTM Strategy & Operations, Sales Programs
 Go To Market • San Francisco • Full time • Hybrid
 $239K – $265K • Offers Equity
 GTM Strategy & Operations, Technical Success
+Go To Market • London, UK • Full time • Hybrid
+GTM Strategy & Operations, Technical Success
 Go To Market • San Francisco • Full time • Hybrid
+$239K – $265K • Offers Equity
+GTM Strategy & Operations, Technical Success (AAA)
+Go To Market • San Francisco; New York City • Full time • Hybrid
 $239K – $265K • Offers Equity
 Head of Applied AI Architects – Commercial Sales (Midmarket, SMB)
 Go To Market • US - Remote; San Francisco • Full time • Remote
@@ -1162,9 +1177,11 @@ $280K – $300K • Offers Equity • Offers Commission
 Manager, Applied AI Architects
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Manager, Applied AI Architects
-Go To Market • Paris, France • Full time • Hybrid
-Manager, Applied AI Architects
 Go To Market • London, UK • Full time
+Manager, Applied AI Architects
+Go To Market • Seoul, South Korea • Full time • Hybrid
+Manager, Applied AI Architects
+Go To Market • Paris, France • Full time • Hybrid
 Manager, Applied AI Architects - Digital Natives
 Go To Market • Munich, Germany • Full time • Hybrid
 Manager, Applied AI Architects (Australia)
@@ -1186,9 +1203,11 @@ Manager, Applied AI Engineering (Startups)
 Go To Market • San Francisco; Mountain View • Full time • Hybrid
 $302K – $335K • Offers Equity
 Manager, Cyber - Applied AI Architect
-Go To Market • San Francisco; Mountain View; Seattle • Full time • On-site
+Go To Market • San Francisco; Mountain View • Full time • On-site
 Manager, Cyber - Applied AI Architect
 Go To Market • Singapore • Full time • Hybrid
+Manager, Cyber - Applied AI Architect EMEA
+Go To Market • London, UK • Full time • Hybrid
 Manager, Delivery Leads - NYC
 Go To Market • New York City • Full time • Hybrid
 $302K – $335K • Offers Equity
@@ -1243,9 +1262,6 @@ $378K – $420K • Offers Equity
 Partner Director, PwC
 Go To Market • San Francisco; New York City; Seattle • Full time • On-site
 $380K – $420K • Offers Equity
-Partner Programs: Technology Program Lead
-Go To Market • San Francisco • Full time • Hybrid
-$293K – $325K • Offers Equity
 Portfolio Product Marketing Lead
 Go To Market • San Francisco • Full time • Hybrid
 $225K – $300K • Offers Equity
@@ -1255,8 +1271,6 @@ $347K – $445K • Offers Equity
 Regional Sales Manager, Scaled - Ads Solutions
 Go To Market • New York City; San Francisco • Full time • Hybrid
 $247K – $274K • Offers Equity • Offers Commission
-Regional Sales Manager, Scaled Ads Solutions
-Go To Market • Dublin, Ireland • Full time
 Sales and Partnerships
 Go To Market • London, UK; Abu Dhabi, UAE; Amsterdam, Netherlands; Berlin, Germany; Brussels - Remote; Dublin, Ireland; Germany - Remote; Madrid, Spain; Munich, Germany; Paris, France; Stockholm, Sweden; UAE - Remote; Zurich, Switzerland • Full time • Hybrid
 Sales Compensation Operations Analyst
@@ -1282,7 +1296,7 @@ Sales Manager, Global Ads Solutions - Regulated Verticals
 Go To Market • San Francisco; New York City • Full time • Hybrid
 $239K – $273K • Offers Equity • Offers Commission
 Sales Manager, Global Ads Solutions - Retail & E-Commerce
-Go To Market • San Francisco; New York City • Full time • Hybrid
+Go To Market • New York City • Full time • Hybrid
 $239K – $273K • Offers Equity • Offers Commission
 Sales Manager, Global Ads Solutions - Technology
 Go To Market • San Francisco; New York City • Full time • Hybrid
@@ -1312,9 +1326,13 @@ $266K – $295K • Offers Equity
 Technical Curriculum Developer
 Go To Market • San Francisco • Full time • Hybrid
 $207K – $230K • Offers Equity
+Technical Enablement Lead, AI Deployment, EMEA
+Go To Market • London, UK • Full time • Hybrid
 Technical Program Manager, Global Programs — Applied AI Engineering
 Go To Market • San Francisco • Full time • Hybrid
 $251K – $280K • Offers Equity
+Technical Sales Enablement Lead, Applied AI Architecture EMEA
+Go To Market • London, UK • Full time • Hybrid
 Technical Success - EMEA
 Go To Market • London, UK; Abu Dhabi, UAE; Dublin, Ireland; Madrid, Spain; Munich, Germany; Paris, France • Full time • Hybrid
 Transformation Leads Regional Manager
@@ -1384,10 +1402,10 @@ IT Systems Engineer
 IT • San Francisco • Full time • Hybrid
 $187K – $266K • Offers Equity
 Program Manager, Technology Capital Builds
-IT • London, UK • Full time • Hybrid
-Program Manager, Technology Capital Builds
 IT • San Francisco • Full time • Hybrid
 $216K – $240K • Offers Equity
+Program Manager, Technology Capital Builds
+IT • London, UK • Full time • Hybrid
 Software Engineer, Identity Infrastructure
 IT • San Francisco; New York City; Seattle • Full time • Hybrid
 $230K – $325K • Offers Equity
@@ -1441,15 +1459,6 @@ $381K – $423K • Offers Equity
 Content & Solutions Marketing Lead, Ads
 Marketing • San Francisco • Full time • Hybrid
 $227K – $252K • Offers Equity
-Creative Prototyper, Business Marketing
-Marketing • San Francisco • Full time • Hybrid
-$223K – $247K • Offers Equity
-Event Design Lead
-Marketing • New York City • Full time • Hybrid
-$223K – $247K • Offers Equity
-Executive Programs Lead, Americas
-Marketing • San Francisco • Full time • Hybrid
-$287K – $318K • Offers Equity
 Full Stack Software Engineer, DotCom
 Marketing • San Francisco; New York City • Full time • On-site
 $347K – $385K • Offers Equity
@@ -1467,9 +1476,6 @@ Marketing • San Francisco • Full time • Hybrid
 $225K – $252K • Offers Equity
 Head of Community, EMEA
 Marketing • London, UK; Berlin, Germany; Paris, France • Full time • Hybrid
-Head of Performance Marketing
-Marketing • San Francisco • Full time
-$347K – $385K • Offers Equity
 Head of SMB Ads Marketing, Japan
 Marketing • Tokyo, Japan • Full time
 Industry & Experiential Marketing Lead, Ads
@@ -1483,9 +1489,6 @@ Marketing • São Paulo • Full time • Hybrid
 Lead, Ads Prospecting & Customer Intelligence
 Marketing • San Francisco • Full time • Hybrid
 $287K – $318K • Offers Equity
-Marketing Coordinator, TBPN
-Marketing • San Francisco • Full time • Hybrid
-$120K – $133K • Offers Equity
 Marketing Science Lead, APAC
 Marketing • Singapore • Full time • Hybrid
 Marketing Scientist
@@ -1578,12 +1581,15 @@ Strategic Partnerships Manager, Korea
 Partnerships • Seoul, South Korea • Full time • Hybrid
 People
 Business Recruiter
-People • Tokyo, Japan • Full time • Hybrid
-Business Recruiter
 People • Mumbai, India • Full time • Hybrid
+Business Recruiter
+People • Tokyo, Japan • Full time • Hybrid
 Compensation Business Partner, GTM
 People • San Francisco; New York City; Seattle; Washington, DC • Full time • Hybrid
 $180K – $260K • Offers Equity
+Compensation Design & Analytics Lead
+People • San Francisco • Full time • Hybrid
+$288K – $320K • Offers Equity
 Compensation Programs & Operations Lead
 People • San Francisco • Full time • Hybrid
 $270K – $320K • Offers Equity
@@ -1609,6 +1615,9 @@ People • San Francisco • Full time • Hybrid
 $216K – $240K • Offers Equity
 Head of Employee Relations & Investigations, International
 People • Singapore • Full time • Hybrid
+Head of HR Business Partners, Go-to-Market
+People • San Francisco • Full time
+$347K – $385K • Offers Equity
 HR Business Partner, GTM
 People • San Francisco; New York City • Full time • Hybrid
 $200K – $260K • Offers Equity
@@ -1652,7 +1661,7 @@ Senior Employment Investigations Partner
 People • London, UK • Full time • Hybrid
 Senior HR Business Partner, India (Mumbai/ Bangalore)
 People • Mumbai, India • Full time • Hybrid
-Senior Labor Relations Partner
+Senior Labour Relations Partner
 People • London, UK • Full time • Hybrid
 Software Engineer, Full Stack (People Innovation Labs)
 People • US - Remote; New York City; San Francisco • Full time • Hybrid
@@ -1670,12 +1679,6 @@ Product Design
 Product Designer, Advertiser Experiences
 Product Design • San Francisco • Full time • Hybrid
 $245K – $310K • Offers Equity
-Product Designer, Consumer Verticals
-Product Design • San Francisco • Full time • Hybrid
-$245K – $310K • Offers Equity
-Product Designer, Education
-Product Design • San Francisco • Full time • Hybrid
-$287K – $334K • Offers Equity
 Product Designer, Growth
 Product Design • San Francisco • Full time • Hybrid
 $245K – $310K • Offers Equity
@@ -1691,9 +1694,6 @@ $347K – $490K • Offers Equity
 Product Manager, Financial Engineering
 Product Management • San Francisco • Full time • Hybrid
 $293K – $325K • Offers Equity
-Product Manager, Financial Services
-Product Management • San Francisco; New York City • Full time
-$401K – $530K
 Product Manager, Integrity
 Product Management • San Francisco • Full time • Hybrid
 $347K – $385K • Offers Equity
@@ -1754,17 +1754,11 @@ $163K – $347K • Offers Equity
 Data Program Manager, Human Data
 Research • San Francisco • Full time
 $207K – $230K • Offers Equity
-Data Program Manager, Science
-Research • San Francisco • Full time • Hybrid
-$162K – $285K • Offers Equity
 Model Policy Manager, Agentic Safety
 Research • San Francisco • Full time • Hybrid
 $207K – $335K • Offers Equity
 Model Policy Manager, Emerging AI Misuse
 Research • San Francisco • Full time • Hybrid
-$207K – $335K • Offers Equity
-Model Policy Manager, National Security
-Research • San Francisco; US - Remote; Washington, DC • Full time • Hybrid
 $207K – $335K • Offers Equity
 Product Manager, Agent Safety
 Research • San Francisco • Full time • On-site
@@ -1835,6 +1829,9 @@ Research Program Manager, Governance
 Research • San Francisco • Full time • Hybrid
 $239K – $328K • Offers Equity
 Research Program Manager, Human Data Campaigns
+Research • San Francisco • Full time • Hybrid
+$239K – $328K • Offers Equity
+Research Program Manager, Research Security
 Research • San Francisco • Full time • Hybrid
 $239K – $328K • Offers Equity
 Research Program Manager, Safety Measurement
@@ -1935,6 +1932,9 @@ $207K – $385K • Offers Equity
 Technical Program Manager, Cyber Preparedness
 Research • San Francisco • Full time • Hybrid
 $207K – $285K • Offers Equity
+Technical Sourcer, Research
+Research • San Francisco; New York City; Seattle; US - Remote • Full time • Hybrid
+$136.8K – $240K • Offers Equity • Multiple Ranges
 Robotics
 Compute Electrical Engineer, Robotics
 Robotics • San Francisco • Full time
@@ -1997,9 +1997,6 @@ $226K – $445K • Offers Equity
 Business Development Lead, Compute Strategy & Partnerships
 Scaling • San Francisco • Full time
 $401K – $445K • Offers Equity
-Capacity Systems Software Engineer
-Scaling • San Francisco • Full time • Hybrid
-$347K – $445K • Offers Equity
 Commissioning Project Lead, Data Center Delivery
 Scaling • San Francisco; Seattle • Full time • On-site
 $226K – $285K • Offers Equity
@@ -2020,6 +2017,9 @@ Scaling • San Francisco • Full time
 Controls Engineer, Power Generation & Microgrid
 Scaling • US - Remote • Full time • Remote
 $257K – $285K • Offers Equity
+Data Engineer, Capacity Analysis & Tooling
+Scaling • San Francisco • Full time • Hybrid
+$266K – $385K • Offers Equity
 Datacenter Networking Technician, AI Compute Deployment - Stargate
 Scaling • San Francisco • Full time
 $157K – $302K • Offers Equity
@@ -2055,6 +2055,9 @@ Scaling • San Francisco • Full time
 Host Systems Software Engineer
 Scaling • San Francisco • Full time • Hybrid
 $266K – $445K • Offers Equity
+Infrastructure Partnership Delivery Lead
+Scaling • US - Remote • Full time • Remote
+$226K – $378K • Offers Equity
 Manufacturing Optical Engineer
 Scaling • San Francisco • Full time • Hybrid
 $287K – $423K • Offers Equity
@@ -2138,6 +2141,9 @@ $266K – $445K • Offers Equity
 Software Engineer, AI for Chip Design
 Scaling • San Francisco • Full time • Hybrid
 $266K – $468K • Offers Equity
+Software Engineer, Capacity Analysis & Tooling
+Scaling • San Francisco • Full time • Hybrid
+$266K – $385K • Offers Equity
 Software Engineer, CI/CD & ML Infrastructure
 Scaling • San Francisco • Full time • Hybrid
 $318K – $485K • Offers Equity
@@ -2190,10 +2196,10 @@ Software Engineer, Model Runtime
 Scaling • San Francisco • Full time • Hybrid
 $266K – $445K • Offers Equity
 Software Engineer, Platform Systems
+Scaling • London, UK • Full time
+Software Engineer, Platform Systems
 Scaling • San Francisco • Full time
 $380K – $500K • Offers Equity
-Software Engineer, Platform Systems
-Scaling • London, UK • Full time
 Software Engineer, Research Developer Productivity
 Scaling • San Francisco • Full time
 $230K – $325K • Offers Equity
@@ -2284,13 +2290,13 @@ Security Engineer, Agent Security
 Security • San Francisco; US - Remote • Full time
 $266K – $445K • Offers Equity
 Security Engineer, Application Security
-Security • San Francisco; US - Remote • Full time • Hybrid
+Security • Seattle • Full time
 $266K – $445K • Offers Equity
 Security Engineer, Application Security
 Security • New York City • Full time • Hybrid
 $266K – $445K • Offers Equity
 Security Engineer, Application Security
-Security • Seattle • Full time
+Security • San Francisco; US - Remote • Full time • Hybrid
 $266K – $445K • Offers Equity
 Security Engineer, Host Assurance
 Security • San Francisco • Full time • Hybrid
@@ -2557,9 +2563,6 @@ Workplace • Mountain View; San Francisco • Full time • Hybrid
 $347K – $445K • Offers Equity
 Workplace Business Partner
 Workplace • San Francisco • Full time • On-site
-$203K – $225K • Offers Equity
-Workplace Operation Manager — New York City
-Workplace • New York City • Full time • On-site
 $203K – $225K • Offers Equity
 XYZ - Exec
 Engineering Manager, ChatGPT Space

@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-134
+140
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-134
+140
 jobs matched
 filter_list
 Staff Software Engineer, Verification Engineering
@@ -333,6 +333,33 @@ link
 Copy link
 email
 Email a friend
+Staff Software Engineer, AI/ML GenAI, Google Workspace
+corporate_fare
+Google
+place
+New York, NY, USA
+; Sunnyvale, CA, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+; Sunnyvale, CA, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience leading ML design and optimizing industry-scale end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging, fine tuning).
+5 years of experience testing, and launching software products.
+3 years of experience with software design and architecture.
+2 years of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+Learn more
+share
+Share Staff Software Engineer, AI/ML GenAI, Google Workspace
+link
+Copy link
+email
+Email a friend
 Software Engineer III, Infrastructure, Google Ads
 corporate_fare
 Google
@@ -353,34 +380,6 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Software Engineer III, Infrastructure, Google Ads
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Google Cloud Platforms
-corporate_fare
-Google
-place
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++ or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Platforms
 link
 Copy link
 email
@@ -414,6 +413,30 @@ link
 Copy link
 email
 Email a friend
+Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+8 years of experience programming in C++, Java, Python, Kotlin or Go.
+5 years of experience testing, and launching software products.
+3 years of experience with software design and architecture.
+Experience integrating generative AI tools or LLM interfaces into workflows.
+Learn more
+share
+Share Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+link
+Copy link
+email
+Email a friend
 Senior Software Engineer, Infrastructure, Core
 corporate_fare
 Google
@@ -443,53 +466,53 @@ link
 Copy link
 email
 Email a friend
-Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+Software Engineer III, Infrastructure, Google Cloud Platforms
 corporate_fare
 Google
 place
 New York, NY, USA
+; Sunnyvale, CA, USA
+; +2 more
+; +1 more
 bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
 Google |
 New York, NY, USA
+; Sunnyvale, CA, USA
+; +2 more
+; +1 more
 Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-8 years of experience programming in C++, Java, Python, Kotlin or Go.
-5 years of experience testing, and launching software products.
-3 years of experience with software design and architecture.
-Experience integrating generative AI tools or LLM interfaces into workflows.
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++ or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
 Learn more
 share
-Share Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
+Share Software Engineer III, Infrastructure, Google Cloud Platforms
 link
 Copy link
 email
 Email a friend
-Staff Software Engineer, AI/ML GenAI, Google Workspace
+Software Engineer III, Full Stack
 corporate_fare
 Google
 place
 New York, NY, USA
-; Sunnyvale, CA, USA
 bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
 Google |
 New York, NY, USA
-; Sunnyvale, CA, USA
 Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-8 years of experience in software development.
-5 years of experience leading ML design and optimizing industry-scale end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging, fine tuning).
-5 years of experience testing, and launching software products.
-3 years of experience with software design and architecture.
-2 years of experience with state of the art GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (language modeling, computer vision).
+Bachelor's degree or equivalent practical experience.
+2 years of experience programming in C++, Python, or Java.
+2 years of experience programming in JavaScript or TypeScript.
+2 years of experience with front-end frameworks, full-stack development, or API development.
 Learn more
 share
-Share Staff Software Engineer, AI/ML GenAI, Google Workspace
+Share Software Engineer III, Full Stack
 link
 Copy link
 email
@@ -524,29 +547,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Full Stack
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-2 years of experience programming in C++, Python, or Java.
-2 years of experience programming in JavaScript or TypeScript.
-2 years of experience with front-end frameworks, full-stack development, or API development.
-Learn more
-share
-Share Software Engineer III, Full Stack
-link
-Copy link
-email
-Email a friend
 Staff Software Engineer, Search and Shopping ProxyBidder
 corporate_fare
 Google
@@ -569,35 +569,6 @@ Experience integrating generative AI tools or LLM interfaces into workflows.
 Learn more
 share
 Share Staff Software Engineer, Search and Shopping ProxyBidder
-link
-Copy link
-email
-Email a friend
-Software Engineer III, AI Infrastructure, Core
-corporate_fare
-Google
-place
-Austin, TX, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Austin, TX, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience with GenAI techniques (e.g., LLMs, Multi-Modal, Large Vision Models) or with GenAI-related concepts (e.g., language modeling, computer vision).
-1 year of experience working with Java.
-Experience in machine learning infrastructure.
-Learn more
-share
-Share Software Engineer III, AI Infrastructure, Core
 link
 Copy link
 email
@@ -673,8 +644,31 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 134 rows
-1‑20 of 134
+Staff Software Engineer, Google Ads, Full Stack
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+3 years of experience in a technical leadership role.
+Experience building web, mobile, or desktop applications in languages like Dart, C#, JavaScript, Kotlin, Ruby, Go, Swift, and Objective-C.
+Learn more
+share
+Share Staff Software Engineer, Google Ads, Full Stack
+link
+Copy link
+email
+Email a friend
+Showing 1 to 20 of 140 rows
+1‑20 of 140
 navigate_next
 Go to next page
 Follow Life at Google on

@@ -28,6 +28,9 @@ New York
 Title
 Team
 Location
+Datacentre Operations
+Datacentre
+London
 Trading Analyst
 Trading
 New York

@@ -136,8 +136,6 @@ COMMERCIALIZATION
 Founders' Office
 FINANCE
 Finance
-HARDWARE & MANUFACTURING
-AV Hardware Engineering
 OPERATIONS
 In-Vehicle Operations
 PEOPLE
@@ -192,14 +190,8 @@ Full-Time
 Senior Technical Accounting Manager
 Mountain View, California (HQ)
 Full-Time
-Hardware & Manufacturing
-01
-AV Hardware Engineering
-AV Hardware Mechanical Engineer
-Mountain View, California (HQ)
-Full-Time
 Operations
-04
+05
 In-Vehicle Operations
 Autonomous Vehicle Operator
 San Francisco, CA
@@ -212,6 +204,9 @@ Los Angeles, CA
 Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
+Temporary
+Autonomous Vehicle Operator, South SF (Virtual Hiring Event)
+San Francisco, CA
 Temporary
 People
 03
@@ -242,7 +237,7 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-70
+69
 AI Platform General
 Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
@@ -294,9 +289,6 @@ Senior Software Engineer, Map Platform
 Mountain View, California (HQ)
 Full-Time
 Senior Software Engineer, Nuro Driver Core Software
-Mountain View, California (HQ)
-Full-Time
-Senior Software Engineer, Onboard Autonomy
 Mountain View, California (HQ)
 Full-Time
 Senior Software Engineer, Perception Data Infrastructure

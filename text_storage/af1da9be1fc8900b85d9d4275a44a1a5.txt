@@ -55,59 +55,61 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2802 open jobs
+2779 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2829 open jobs
+2869 open jobs
 Amazon Operations
-940 open jobs
+949 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Security Manager, DC Security - AMER SW
-Save job Data Center Security Manager, DC Security - AMER SW
-Wink, TX, USA
-+1 other location
-Posted Dec 14, 2026
+Program Manager Data Center Operations, JAN - MISSISSIPPI REGION
+Save job Program Manager Data Center Operations, JAN - MISSISSIPPI REGION
+Ridgeland, MS, USA
+Posted Dec 15, 2026
 Basic qualifications
-2+ years of overseeing security operations and working with security vendors/contractors experience
-Working knowledge of how access control, CCTV/video surveillance, and alarm systems function, including the ability to test, troubleshoot, and identify vulnerabilities or failures beyond end-user operation
-2+ years of physical security operations experience in a data center, critical infrastructure, or other high-security environment, including security inspections or audits and incident escalation
-Work Based Learning Program Logistics Specialist
-Save job Work Based Learning Program Logistics Specialist
-New Albany, OH, USA
-+3 other locations
-Posted Dec 14, 2026
-Basic qualifications
-High school or equivalent diploma
-Are 18 years of age or older
-Willingness to participate in shift rotations to support 24/7 data center operations
-Network Install Technician
-Save job Network Install Technician
-Boardman, OR, USA
-Posted Dec 14, 2026
-Basic qualifications
-1+ years of computer networking experience
-High school or equivalent diploma
-Engineering Operations Technician
-Save job Engineering Operations Technician
-Chantilly, VA, USA
-Posted Dec 14, 2026
-Basic qualifications
-2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
-2+ years of Microsoft Office products and applications experience
-Work flexible schedule including weekends, nights, and holidays
-Engineering Operations Technician – Water Engineer, Data Center Engineering Operations
-Save job Engineering Operations Technician – Water Engineer, Data Center Engineering Operations
-Huesca, ESP
-Posted Dec 14, 2026
-Basic qualifications
-Experience developing and implementing environmental compliance programs including regulated waste, water, and air regulations in accordance with applicable laws
-Experience in English-language communication skills, both written and verbal
-Extensive knowledge of water treatment technologies and processes
+3+ years of construction or project management, or 3+ years of electrical or mechanical engineering experience
+Experience in core project management disciplines including scope, schedule, budget, quality, risk management, and critical path management
+Bachelor's degree or equivalent, or experience in a relevant field
 …
+Regional Ergonomist Program Manager, Global Health & Safety Sciences
+Save job Regional Ergonomist Program Manager, Global Health & Safety Sciences
+Herndon, VA, USA
+Posted Dec 15, 2026
+Basic qualifications
+Bachelor's degree in Health and Safety or a related field
+2+ years of experience performing ergonomic assessments in industrial, warehouse, logistics, or similar settings
+Experience taking ergonomic measurements such as push and pull forces and applying recognized assessment methods
+…
+Data Center Technician Night Role
+Save job Data Center Technician Night Role
+Goodyear, AZ, USA
+Posted Dec 15, 2026
+Basic qualifications
+1+ years of computer/server hardware troubleshooting or related IT experience
+High school or equivalent diploma
+Work a flexible schedule including weekends, nights, and holidays
+Senior Supply Chain Manager
+Save job Senior Supply Chain Manager
+Beijing, 11, CHN
+Posted Dec 15, 2026
+Basic qualifications
+Bachelor's degree in Supply Chain, Business, Engineering, or a related field
+Experience in data analysis using tools such as Excel, Pivot Tables, SQL, Tableau, or equivalent
+Experience in global supply chain management, managing cross-functional teams in a fast-paced consumer electronics product company
+…
+Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services
+Save job Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services
+Austin, TX, USA
++2 other locations
+Posted Dec 15, 2026
+Basic qualifications
+Bachelor's degree in Engineering or a related field
+Experience working with interdisciplinary teams to execute product design from concept to production
+3 years + of experience managing change order workflows in Product Lifecycle Management (PLM) systems
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -120,11 +122,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4633 open jobs
+4659 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2142 open jobs
+2135 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

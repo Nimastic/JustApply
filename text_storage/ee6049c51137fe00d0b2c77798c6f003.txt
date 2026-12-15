@@ -248,7 +248,19 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-195 Open Roles
+191 Open Roles
+ROLE
+Database Support Engineer
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
+ROLE
+Software Engineer, Trading And Compliance Technology
+FOCUS
+Software & System Engineering
+LOCATION
+Warsaw, PL
 ROLE
 Macro Data Analyst Internship
 FOCUS
@@ -640,12 +652,6 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
-Lead Data Strategist
-FOCUS
-Data Sourcing & Strategy  |  Data Sourcing & Strategy
-LOCATION
-New York
-ROLE
 Senior Data Engineer, Proprietary Research
 FOCUS
 Data Engineering
@@ -683,12 +689,6 @@ LOCATION
 New York
 |
 Stamford
-ROLE
-Software Engineer, Corporate Systems Technology
-FOCUS
-Software & System Engineering
-LOCATION
-Warsaw, PL
 ROLE
 Security Operations Specialist
 FOCUS
@@ -1132,12 +1132,6 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
-GenAI Security Engineer
-FOCUS
-Information Security  |  Technology Innovation
-LOCATION
-New York
-ROLE
 Microstructure Quantitative Researcher
 FOCUS
 Systematic Investing
@@ -1151,12 +1145,6 @@ LOCATION
 New York
 |
 Stamford
-ROLE
-Software Engineer, Trading and Compliance Technology
-FOCUS
-Software & System Engineering  |  Trading & Execution Technology
-LOCATION
-Warsaw, PL
 ROLE
 Senior Academy Recruiter
 FOCUS
@@ -1212,12 +1200,6 @@ New York
 |
 Stamford
 ROLE
-Software Engineer, Data Platform
-FOCUS
-Data Engineering
-LOCATION
-Warsaw, PL
-ROLE
 Quantitative Researcher - Machine Learning
 FOCUS
 Systematic Investing
@@ -1235,12 +1217,6 @@ FOCUS
 Systematic Investing
 LOCATION
 Taipei City
-ROLE
-Software Engineer, Data Platform
-FOCUS
-Data Engineering
-LOCATION
-Warsaw, PL
 ROLE
 Data Scientist
 FOCUS

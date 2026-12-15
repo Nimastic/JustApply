@@ -69,8 +69,6 @@ DevX Technical Writer
 Sunnyvale, CA
 AI Engineer
 Sunnyvale, CA
-Technical Lead Manager - AI Productivity
-Sunnyvale, CA
 Software Engineering
 Principal Network Systems Architect
 Sunnyvale, CA
@@ -148,6 +146,10 @@ Staff Technical Program Manager, Cluster Software Platform
 Sunnyvale, CA
 Senior Technical Manager, Cluster Hardware and Software Lab
 Sunnyvale, CA
+Technical Lead Manager - AI Productivity
+Sunnyvale, CA
+Director / Senior Manager, Reliability Tooling
+Sunnyvale, CA
 Datacenters
 Staff Technical Program Manager, Data Center New Product Introduction
 Sunnyvale, CA, Remote (CAN), Remote (US)
@@ -205,8 +207,6 @@ Sunnyvale, CA
 Trade Compliance Operations Manager
 Sunnyvale, CA
 Design for Reliability Engineer
-Sunnyvale, CA
-Senior Hardware Reliability Test Engineer – Electrical Systems & Power Electronics
 Sunnyvale, CA
 Hardware Lab Manager
 Sunnyvale, CA
