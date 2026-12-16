@@ -127,6 +127,8 @@ Quantitative Development & Strategy Intern, Summer 2027
 Chicago
 Quantitative Researcher
 Chicago
+Quantitative Trader
+Singapore
 Quant Strategist
 Chicago
 Software Engineer - C++
@@ -140,9 +142,9 @@ Chicago
 Software Engineer - Python, Post Trade
 Chicago
 Systems Engineer
-Sydney
-Systems Engineer
 Singapore
+Systems Engineer
+Sydney
 Trade Support Engineer
 Sydney
 Trade Support Engineer

@@ -8,7 +8,7 @@ Department
 Select...
 Office
 Select...
-720 jobs
+715 jobs
 AI Research & Engineering
 Job
 Anthropic Fellows Program, AI Safety & Security
@@ -28,8 +28,6 @@ San Francisco, CA | New York City, NY
 Engineering Manager, Research Data Platform
 San Francisco, CA | New York City, NY
 Engineering Manager, Research Productivity
-San Francisco, CA | New York City, NY
-Engineering Manager, Search
 San Francisco, CA | New York City, NY
 [Expression of Interest] Research Engineer / Scientist, Alignment - London
 London, UK
@@ -106,12 +104,13 @@ San Francisco, CA
 Research Engineer / Scientist, Pretraining
 Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY
 Research Engineer / Scientist,  Pretraining Alignment
-New
 New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA
 Research Engineer, Visual Knowledge Work
 New York City, NY; San Francisco, CA; Seattle, WA
 Research Engineer, Visual Safety
 New York City, NY; San Francisco, CA; Seattle, WA
+Research Operations, External Artifacts
+Remote-Friendly, United States
 1
 2
 3

@@ -3,25 +3,25 @@ You need to enable JavaScript to run this app.
 Careers
 Join a team who is pushing the envelope in the autonomous logistic industry !
 Open Positions
-(36)
+(37)
 Filters:
 Reset filters
 Department
 All Departments
-Engineering (32)
+Engineering (33)
 Operations (3)
 People (1)
 Employment Type
 All Employment Types
 Full time (19)
-Intern (15)
+Intern (16)
 Part time (2)
 Location
 All Locations
 California (3)
 Chicago (3)
 Mississippi (2)
-Singapore (31)
+Singapore (32)
 Texas (3)
 Location Type
 All Location Types
@@ -92,6 +92,8 @@ Staff Research Scientist, Localization and Mapping
 Engineering • Singapore • Full time • On-site
 System Quality Engineer
 Engineering • Singapore • Full time
+Systems Analyst Intern – Performance Analytics
+Engineering • Singapore • Intern
 Operations
 Autonomous Vehicle Service Engineer
 Operations • Singapore • Full time

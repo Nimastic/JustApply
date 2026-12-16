@@ -55,61 +55,58 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2779 open jobs
+2775 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2869 open jobs
+2948 open jobs
 Amazon Operations
-949 open jobs
+968 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Program Manager Data Center Operations, JAN - MISSISSIPPI REGION
-Save job Program Manager Data Center Operations, JAN - MISSISSIPPI REGION
-Ridgeland, MS, USA
-Posted Dec 15, 2026
+Electrical Capacity Install Technician, DCEO Capacity Install
+Save job Electrical Capacity Install Technician, DCEO Capacity Install
+Dublin, IRL
+Posted Dec 16, 2026
 Basic qualifications
-3+ years of construction or project management, or 3+ years of electrical or mechanical engineering experience
-Experience in core project management disciplines including scope, schedule, budget, quality, risk management, and critical path management
-Bachelor's degree or equivalent, or experience in a relevant field
-…
-Regional Ergonomist Program Manager, Global Health & Safety Sciences
-Save job Regional Ergonomist Program Manager, Global Health & Safety Sciences
-Herndon, VA, USA
-Posted Dec 15, 2026
-Basic qualifications
-Bachelor's degree in Health and Safety or a related field
-2+ years of experience performing ergonomic assessments in industrial, warehouse, logistics, or similar settings
-Experience taking ergonomic measurements such as push and pull forces and applying recognized assessment methods
-…
-Data Center Technician Night Role
-Save job Data Center Technician Night Role
-Goodyear, AZ, USA
-Posted Dec 15, 2026
-Basic qualifications
-1+ years of computer/server hardware troubleshooting or related IT experience
-High school or equivalent diploma
-Work a flexible schedule including weekends, nights, and holidays
-Senior Supply Chain Manager
-Save job Senior Supply Chain Manager
-Beijing, 11, CHN
-Posted Dec 15, 2026
-Basic qualifications
-Bachelor's degree in Supply Chain, Business, Engineering, or a related field
-Experience in data analysis using tools such as Excel, Pivot Tables, SQL, Tableau, or equivalent
-Experience in global supply chain management, managing cross-functional teams in a fast-paced consumer electronics product company
-…
-Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services
-Save job Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services
-Austin, TX, USA
-+2 other locations
-Posted Dec 15, 2026
+Knowledge of safe electrical practices according to guidelines set by relevant electrical safety supervisory bodies (e.g., ECSSAI and RECI in Ireland)
+Professional Electrical or Mechanical Certification (National Craft Certificate (NCC), Registered Electrical Contractor (REC) or equivalent third level qualification in relevant field.
+Sr. Geotechnical Engineer, Global Engineering Strategy
+Save job Sr. Geotechnical Engineer, Global Engineering Strategy
+Dublin, D, IRL
+Posted Dec 16, 2026
 Basic qualifications
 Bachelor's degree in Engineering or a related field
-Experience working with interdisciplinary teams to execute product design from concept to production
-3 years + of experience managing change order workflows in Product Lifecycle Management (PLM) systems
+Knowledge of critical data center mechanical and electrical equipment
+Knowledge of building codes, regulations, and standards including IBC (International Building Code) and ASCE (American Society of Civil Engineers)
+…
+Sr. Global Expansion Manager, AWS Entity Strategy & Planning
+Save job Sr. Global Expansion Manager, AWS Entity Strategy & Planning
+Singapore, SGP
+Posted Dec 16, 2026
+Basic qualifications
+5+ years of professional or military experience
+Experience influencing multiple stakeholders and leading cross functional teams across geographies and business units
+Experience interpreting data and making business recommendations
+Data Center Security Manager, KIX DC Security
+Save job Data Center Security Manager, KIX DC Security
+Osaka, 27, JPN
+Posted Dec 16, 2026
+Basic qualifications
+High School diploma
+Experience using CCTV, access control and intrusion systems
+Speak, write, and read fluently in English, and have the ability to take direction in English
+…
+Data Center Technician, DCC Communities
+Save job Data Center Technician, DCC Communities
+Canton, MS, USA
+Posted Dec 16, 2026
+Basic qualifications
+1+ years of computer/server hardware troubleshooting or related IT experience
+Work a flexible schedule including weekends, nights, and holidays
+High school or equivalent diploma
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -122,11 +119,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4659 open jobs
+4640 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2135 open jobs
+2126 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

@@ -142,6 +142,12 @@ Manages budgets, schedules, and handles external communications, enabling resear
 Tokyo
 Full-time
 Japanese (Business) & English (Business)
+Research
+Member of Technical Staff (RSI Lab)
+The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
+Tokyo
+Visiting Researcher / Internship
+English
 Product
 Product Marketing Manager
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -149,12 +155,13 @@ Own product launches from pre-launch to post-launch, and keep every product's na
 Tokyo (Hybrid)
 Full-time
 Japanese (Business) & English
-Research
-Member of Technical Staff (RSI Lab)
-The Sakana AI Recursive Self-Improvement (RSI) Lab is a dedicated research group within Sakana AI, tasked with redesigning the AI development process itself with AI.
-Tokyo
-Visiting Researcher / Internship
-English
+Product
+Consumer Marketing Manager
+Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
+Make the Sakana AI app part of everyday life for individual users. Own how we reach, win and keep them, market by market, from the first download to a paid plan.
+Tokyo (Hybrid)
+Full-time
+Japanese (Business) & English
 Product
 Developer Marketing Manager
 Join the team behind Sakana Fugu 🐡, Sakana Namazu and our API
@@ -175,6 +182,12 @@ The Sakana AI Security Research Group is a new, founding-stage R&D team working 
 Tokyo
 Full-time
 Japanese (Conversational) & English (Business)
+Product
+User Operations Lead
+Establish and continually improve customer support operations for individuals and small teams across Sakana Chat, Sakana Translate, the Sakana AI app, Sakana Code, and the Sakana API Platform.
+Tokyo (Hybrid)
+Full-time
+Japanese (Native) & English (Business)
 Product
 Data Engineer (Product)
 Join the team behind Sakana Chat 🐟, Sakana Marlin 🐬, and Sakana Fugu 🐡
@@ -276,12 +289,6 @@ Support day-to-day corporate and HR operations (contracts, labor administration,
 Tokyo (Hybrid)
 Full-time
 Japanese (Fluent)
-Corporate
-Office & Facilities Coordinator
-Support the smooth operations of our fast-growing Tokyo office — facilities, vendors, and employee experience.
-Tokyo
-Full-time
-Japanese (Business)
 Corporate
 Internal Auditor
 Lead internal audit at a fast-growing AI startup, building risk management, internal controls, and governance from the ground up.

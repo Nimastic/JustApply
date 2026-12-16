@@ -120,7 +120,7 @@ offices.
 Viewing
 4
 of
-91
+92
 Jobs
 No jobs available for your search, please try something else.
 Add job to your application bundle
@@ -452,6 +452,11 @@ Quant Systems: Storage Engineer
 Technology
 New York
 icon
+Security Engineer, Detection and Response
+: The D. E. Shaw group seeks a security engineer with a product-building mindset to join its Information Security team and focus on detection and response tooling. This role…
+Technology
+New York
+icon
 Senior Product Manager - Generative AI Tech Services
 : The D. E. Shaw group seeks a product manager to join its Generative AI Tech Services team. This team develops and operates a wide-ranging suite of generative-AI products and…
 Technology
@@ -580,7 +585,7 @@ icon
 Start-up Ventures: Senior Software Engineer at Wisable
 : Wisable, a tech-enabled business brokerage that spun out from D. E. Shaw’s venture studio, seeks a senior software engineer to help design and build its core internal technology…
 +
-87
+88
 Jobs
 Recruiting Security:
 Emails from genuine D. E. Shaw group recruiters who are employees of the firm will always come from the @deshaw.com domain or related subdomains (

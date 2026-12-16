@@ -190,28 +190,28 @@ Data Scientist
 London
 View opportunity
 Data Scientist
-Hong Kong
+Paris
 View opportunity
 Data Scientist
-Paris
+Hong Kong
 View opportunity
 Data Scientist - Commodities
 London
 View opportunity
 Data Scientist - Macro
-Paris
+London
 View opportunity
 Data Scientist - Macro
-London
+Paris
 View opportunity
 Data Scientist - Market Data
 Paris
+View opportunity
+Data Scientist - Market Data
+London
 View opportunity
 Data Scientist - Market Data
 Hong Kong
-View opportunity
-Data Scientist - Market Data
-London
 View opportunity
 Data Scientist - Options
 Paris
@@ -298,12 +298,12 @@ Lead Windows Infrastructure Engineer
 Hong Kong
 View opportunity
 Linux Production Engineer
-Sydney
-View opportunity
-Linux Production Engineer
 Hong Kong
 ,
 Singapore
+View opportunity
+Linux Production Engineer
+Sydney
 View opportunity
 Low Latency C++ Developer - Sydney
 Sydney
@@ -338,10 +338,10 @@ Network Architecture Lead
 London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer (Service Provider WAN)
 London
@@ -353,19 +353,19 @@ Network Operations Engineer
 New York
 View opportunity
 Network Operations Lead
-London
+Hong Kong
 View opportunity
 Network Operations Lead
-Hong Kong
-View opportunity
-Network SRE - Cloud
 London
 View opportunity
 Network SRE - Cloud
-Hong Kong
+London
 View opportunity
 Network SRE - Cloud
 Singapore
+View opportunity
+Network SRE - Cloud
+Hong Kong
 View opportunity
 Platform Security Engineer (DevSecOps)
 London
@@ -386,10 +386,10 @@ Production Support Engineer - AI & LLM
 Wrocław
 View opportunity
 Production Support Engineer — LLM Platform
-Singapore
+Hong Kong
 View opportunity
 Production Support Engineer — LLM Platform
-Hong Kong
+Singapore
 View opportunity
 Production Support Engineer (Risk and P&L)
 Hong Kong
@@ -422,10 +422,10 @@ Quantitative Developer - C++
 London
 View opportunity
 Quantitative Developer - C++
-London
+Paris
 View opportunity
 Quantitative Developer - C++
-Paris
+London
 View opportunity
 Quantitative Developer - Commodities (Python)
 London
@@ -458,10 +458,10 @@ Quantitative Developer - Python
 Hong Kong
 View opportunity
 Quantitative Developer - Python
-London
+Aarhus
 View opportunity
 Quantitative Developer - Python
-Aarhus
+London
 View opportunity
 Quantitative Developer - Python
 London
@@ -479,10 +479,10 @@ Quantitative Researcher
 Zurich
 View opportunity
 Quantitative Researcher
-Paris
+Dubai
 View opportunity
 Quantitative Researcher
-Dubai
+Paris
 View opportunity
 Quantitative Researcher
 Mumbai
@@ -507,13 +507,13 @@ Shanghai
 Singapore
 View opportunity
 Quantitative Strategist
+Paris
+View opportunity
+Quantitative Strategist
 Hong Kong
 View opportunity
 Quantitative Strategist
 London
-View opportunity
-Quantitative Strategist
-Paris
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -551,10 +551,10 @@ Senior Compliance Technology Developer
 London
 View opportunity
 Senior Data Engineer
-Amsterdam
+Hong Kong
 View opportunity
 Senior Data Engineer
-Hong Kong
+Amsterdam
 View opportunity
 Senior Data Platform Engineer
 Paris
@@ -583,10 +583,10 @@ Senior Network Engineer
 Singapore
 View opportunity
 Senior Network Engineer
-Hong Kong
+Shanghai
 View opportunity
 Senior Network Engineer
-Shanghai
+Hong Kong
 View opportunity
 Senior Network Infrastructure Engineer
 London
@@ -598,10 +598,10 @@ Senior Product Security Engineer
 Hong Kong
 View opportunity
 Senior Quantitative Developer - Python
-Dubai
+Paris
 View opportunity
 Senior Quantitative Developer - Python
-Paris
+Dubai
 View opportunity
 Senior Research Engineer / Scientist - LLM Post Training
 Paris

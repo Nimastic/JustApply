@@ -409,8 +409,13 @@ San Francisco
 Apply
 Research & Development
 (
-08
+09
 )
+Data Center & Powered Land Sourcing Lead
+San Francisco
+•
+Austin
+Apply
 Data Engineer
 San Francisco
 Apply
@@ -443,7 +448,7 @@ New York City
 Apply
 Sales
 (
-45
+67
 )
 Account Director
 San Francisco
@@ -451,9 +456,6 @@ San Francisco
 New York City
 •
 Austin
-Apply
-Account Director - Europe
-London
 Apply
 Account Director - Europe
 Berlin
@@ -475,12 +477,21 @@ Sydney
 •
 Melbourne
 Apply
+Account Director, Enterprise (DACH)
+Munich
+Apply
 Account Director, Enterprise (East)
 New York City
 •
 San Francisco
 •
 Austin
+Apply
+Account Director, Majors - Germany South & Austria (DACH)
+Munich
+Apply
+Account Director, Majors - Switzerland (DACH)
+Zurich
 Apply
 Account Director, Majors (ANZ)
 Sydney
@@ -506,8 +517,26 @@ San Francisco
 •
 New York City
 Apply
+Partner Director - APAC
+Singapore
+Apply
+Partner Director - Japan
+Tokyo
+Apply
+Partner Lead - APAC
+Singapore
+Apply
+Partner Lead - Japan
+Tokyo
+Apply
 Regional Sales Director
 San Francisco, Austin, New York City
+Apply
+Regional Sales Director, Enterprise - Digital Native (Benelux)
+Benelux
+Apply
+Regional Sales Director, Enterprise - Digital Native (Nordics)
+Stockholm
 Apply
 Regional Sales Director, Enterprise - Industrial (Japan)
 Tokyo
@@ -520,20 +549,47 @@ Sydney
 •
 Melbourne
 Apply
+Regional Sales Director, Enterprise (ASEAN)
+Singapore
+Apply
+Regional Sales Director, Enterprise (France)
+France
+Apply
+Regional Sales Director, Enterprise (Iberia)
+Madrid
+Apply
 Regional Sales Director, Enterprise (India)
 Bangalore
+Apply
+Regional Sales Director, Enterprise (Italy)
+Milan
 Apply
 Regional Sales Director, Enterprise (South Korea)
 South Korea
 Apply
+Regional Sales Director, Enterprise (UKI)
+London
+Apply
 Regional Sales Director, Majors - ASEAN (MY, ID, VN, PH, & TH)
 Singapore
+Apply
+Regional Sales Director, Majors - Energy, Industry, Mobility, Retail & Tech (France)
+France
 Apply
 Regional Sales Director, Majors - Financial Services & IT Services (SIer) (Japan)
 Tokyo
 Apply
+Regional Sales Director, Majors - Financial Services, Telecom, Media, Consumer & Industrials (France)
+France
+Apply
+Regional Sales Director, Majors - FSI (UKI)
+London
+Apply
 Regional Sales Director, Majors - Manufacturing (Japan)
 Tokyo
+Apply
+Regional Sales Director, Majors - Netherlands (Benelux)
+Benelux
 Apply
 Regional Sales Director, Majors - Public Sector (Japan)
 Tokyo
@@ -547,8 +603,17 @@ Apply
 Regional Sales Director, Majors (ANZ)
 Melbourne
 Apply
+Regional Sales Director, Majors (Iberia)
+Madrid
+Apply
 Regional Sales Director, Majors (India)
 Bangalore
+Apply
+Regional Sales Director, Majors (Italy)
+Milan
+Apply
+Regional Sales Director, Majors (Nordics)
+Stockholm
 Apply
 Regional Sales Director, Majors (Singapore)
 Singapore
@@ -565,6 +630,12 @@ Regional Vice President of Sales (ANZ)
 Sydney
 •
 Melbourne
+Apply
+Regional Vice President of Sales (ASEAN)
+Singapore
+Apply
+Regional Vice President of Sales (France)
+France
 Apply
 Regional Vice President of Sales (India)
 Bangalore

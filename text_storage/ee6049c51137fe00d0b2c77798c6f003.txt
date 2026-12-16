@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-191 Open Roles
+189 Open Roles
 ROLE
 Database Support Engineer
 FOCUS
@@ -640,12 +640,6 @@ Systematic Investing
 LOCATION
 Hong Kong
 ROLE
-DevOps Cloud Engineer, Market Intelligence
-FOCUS
-Software & System Engineering
-LOCATION
-Bengaluru, India
-ROLE
 Software Engineer - Data & AI
 FOCUS
 Software & System Engineering
@@ -809,12 +803,6 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
-ROLE
-IS Administrative Assistant
-FOCUS
-Admin
-LOCATION
-Hong Kong
 ROLE
 Cloud Security Specialist
 FOCUS

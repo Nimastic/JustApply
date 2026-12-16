@@ -78,13 +78,37 @@ Latest roles
 Role
 Team and location
 Date posted
+Partner Engineer, Middle East & Turkey
+(opens in a new tab)
+Sales
+·
+,
+Dubai, UAE
+today
+Date posted: December 16, 2026
+Senior Product Manager, Data Primitives
+(opens in a new tab)
+Product
+·
+,
+Austin, US · New York, NY · San Francisco, CA
+today
+Date posted: December 16, 2026
+Senior Product Manager, Browser Run
+(opens in a new tab)
+Product
+·
+,
+Austin, US · New York, NY · San Francisco, CA
+today
+Date posted: December 16, 2026
 Senior Certificate Authority Process Engineer
 (opens in a new tab)
 Engineering
 ·
 ,
 Austin, TX · London, UK
-today
+yesterday
 Date posted: December 15, 2026
 Senior Account Executive, Startups (Bay Area)
 (opens in a new tab)
@@ -92,7 +116,7 @@ Sales
 ·
 ,
 San Francisco, US
-today
+yesterday
 Date posted: December 15, 2026
 Account Executive, Commercial
 (opens in a new tab)
@@ -100,32 +124,8 @@ Sales
 ·
 ,
 Amsterdam, Netherlands
-today
-Date posted: December 15, 2026
-Senior Forward Deployed Engineer
-(opens in a new tab)
-Engineering · Sales
-·
-,
-London, UK · Paris, France
-today
-Date posted: December 15, 2026
-Senior Majors Account Executive - Austin
-(opens in a new tab)
-Sales
-·
-,
-Austin, TX
 yesterday
-Date posted: December 14, 2026
-Forward Deployed Engineer, Professional Services - Zero Trust/CF1
-(opens in a new tab)
-Sales
-·
-,
-Amsterdam, Netherlands · Dubai, UAE · Lisbon, Portugal · London, UK · Spain
-yesterday
-Date posted: December 14, 2026
+Date posted: December 15, 2026
 No open roles right now
 New positions are posted regularly — check back soon.
 We could not load open roles

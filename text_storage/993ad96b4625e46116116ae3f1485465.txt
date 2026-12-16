@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-338 Items
+341 Items
 Save this search
 Sort by
 Relevance
@@ -38,6 +38,16 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Product Designer, Design Systems
+Menlo Park, CA
+⋅
+New York, NY
+Design & User Experience
+Design
+Software Engineer, Systems
+New York, NY
+Software Engineering
+Engineering
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -159,26 +169,7 @@ Data Science
 Hardware
 Privacy
 Research
-Product Marketing Manager
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-Sales & Marketing
-Business Marketing
-Marketing
-Product Marketing Management
-Product Strategy
-AI Research Scientist, MRS Knowledge
-Menlo Park, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-Software Engineering
-Engineering
-Page 1 of 34
+Page 1 of 35
 Job Search
 Technology Teams
 Technology Teams

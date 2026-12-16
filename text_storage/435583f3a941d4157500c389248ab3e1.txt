@@ -44,8 +44,6 @@ Senior Detection and Response Engineer
 Sunnyvale, CA
 Network Security Engineer
 Sunnyvale, CA
-ERP Engineer - Business Systems
-Sunnyvale, CA
 Security Engineer, AI Native Development
 Sunnyvale, CA
 Senior Security Operations Analyst
@@ -227,6 +225,12 @@ Sunnyvale, CA
 Lead RTL Design Engineer
 Sunnyvale, CA
 Metrology & Measurement Engineer
+Sunnyvale, CA
+Principal Ops Planning TPM
+Sunnyvale, CA
+Failure Analysis & Characterization Technician
+Sunnyvale, CA
+Packaging Assembly Engineer
 Sunnyvale, CA
 University Departments
 DevOps Engineer - New Grad 2026

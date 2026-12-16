@@ -205,7 +205,7 @@ Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
 Temporary
-Autonomous Vehicle Operator, South SF (Virtual Hiring Event)
+Autonomous Vehicle Operator, South SF
 San Francisco, CA
 Temporary
 People
@@ -237,8 +237,11 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-69
+70
 AI Platform General
+Senior/Staff Software Engineer, AI Agent Infrastructure
+Mountain View, California (HQ)
+Full-Time
 Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
 Full-Time
