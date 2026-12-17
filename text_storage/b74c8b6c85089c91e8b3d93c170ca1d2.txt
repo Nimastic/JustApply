@@ -17,7 +17,6 @@ Hybrid
 Remote
 Location
 All
-Abu Dhabi, United Arab Emirates
 Canberra, Australia
 Chicago, IL
 Denver, CO
@@ -165,11 +164,6 @@ Full-time
 New York, NY
 Core Operations
 Apply
-Workplace Operations Analyst
-On-site —
-Fixed-Term
-Abu Dhabi, United Arab Emirates
-Apply
 Workplace Operations Lead
 On-site —
 Full-time
@@ -229,6 +223,11 @@ Apply
 Forward Deployed Software Engineer
 On-site —
 Full-time
+Warsaw, Poland
+Apply
+Forward Deployed Software Engineer
+On-site —
+Full-time
 Vilnius, Lithuania
 Apply
 Forward Deployed Software Engineer
@@ -250,6 +249,11 @@ Forward Deployed Software Engineer - AUS Government
 Hybrid —
 Full-time
 Sydney, Australia
+Apply
+Forward Deployed Software Engineer - Commercial
+On-site —
+Full-time
+Warsaw, Poland
 Apply
 Forward Deployed Software Engineer - Germany Forward Deployed
 Hybrid —
@@ -1005,6 +1009,11 @@ Full-time
 Singapore, Singapore
 Apply
 Deployment Strategist
+On-site —
+Full-time
+Warsaw, Poland
+Apply
+Deployment Strategist
 Hybrid —
 Full-time
 Seoul, South Korea
@@ -1511,11 +1520,6 @@ Forward Deployed Reliability Engineer
 Hybrid —
 Full-time
 New York, NY
-Apply
-Forward Deployed Reliability Engineer
-Hybrid —
-Full-time
-London, United Kingdom
 Apply
 Forward Deployed Software Engineer  - Edge Autonomous Systems
 Hybrid —

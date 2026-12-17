@@ -133,18 +133,18 @@ Quant Strategist
 Chicago
 Software Engineer - C++
 Chicago
-Software Engineer C++
-Sydney
 Software Engineer - C++, Trading Strategies
 Chicago
 Software Engineer - Data Engineering
 Chicago
+Software Engineer - Python, Agentic Systems
+Chicago
 Software Engineer - Python, Post Trade
 Chicago
 Systems Engineer
-Singapore
-Systems Engineer
 Sydney
+Systems Engineer
+Singapore
 Trade Support Engineer
 Sydney
 Trade Support Engineer

@@ -120,10 +120,15 @@ offices.
 Viewing
 4
 of
-92
+94
 Jobs
 No jobs available for your search, please try something else.
 Add job to your application bundle
+Administration
+London
+icon
+Administrative Assistant (12-Month Assignment) (London)
+: The D. E. Shaw group seeks an administrative assistant to join its London Administration team for a 12-month assignment. This individual will play an essential role in supporting…
 Administration
 Singapore
 icon
@@ -199,6 +204,11 @@ New York
 icon
 Executive Assistant – Senior Support (Traditional, 6-Month Assignment)
 : The D. E. Shaw group seeks a highly organized, resourceful, proactive individual to provide exceptional administrative and operational support to senior executives at the firm…
+Executive Assistance
+Singapore
+icon
+Office Manager/Executive Assistant (9-Month Contract) (Singapore)
+: The D. E. Shaw group seeks an exceptionally detail-oriented and resourceful individual to manage operations and support members of its Singapore office. The role offers the…
 Executive Assistance
 New York
 icon
@@ -585,7 +595,7 @@ icon
 Start-up Ventures: Senior Software Engineer at Wisable
 : Wisable, a tech-enabled business brokerage that spun out from D. E. Shaw’s venture studio, seeks a senior software engineer to help design and build its core internal technology…
 +
-88
+90
 Jobs
 Recruiting Security:
 Emails from genuine D. E. Shaw group recruiters who are employees of the firm will always come from the @deshaw.com domain or related subdomains (

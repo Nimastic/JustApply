@@ -13,7 +13,7 @@ Office
 Select...
 Experience Level
 Select...
-8 jobs
+7 jobs
 BizOps
 Job
 Marketing & Investor Relations
@@ -28,8 +28,6 @@ Technology
 Job
 Data Strategy Specialist
 Chicago
-Network Engineer
-Chicago, New York, London
 Software Engineer, Core Data
 Chicago, New York, London
 Software Engineer, Production Platform

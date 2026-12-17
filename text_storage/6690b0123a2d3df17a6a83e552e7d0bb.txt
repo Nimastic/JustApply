@@ -45,6 +45,10 @@ AI Researcher
 San Carlos
 ,
 California
+Applied Researcher - Applied AI
+San Carlos
+,
+California
 Artificial Intelligence
 AI Researcher - Perception
 San Carlos
@@ -444,10 +448,6 @@ San Carlos
 ,
 California
 People Operations Generalist
-San Carlos
-,
-California
-Recruiter - Skilled Trades
 San Carlos
 ,
 California

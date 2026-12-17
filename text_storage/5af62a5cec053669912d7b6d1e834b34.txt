@@ -313,7 +313,7 @@ New York City
 Apply
 Customer Engineering
 (
-26
+28
 )
 AI Support Engineer
 San Francisco
@@ -371,6 +371,20 @@ Forward Deployed Engineer - Spain
 Southern Europe
 Apply
 Forward Deployed Engineer - US
+San Francisco
+•
+New York City
+•
+Austin
+Apply
+Outcomes Engineer
+San Francisco
+•
+New York City
+•
+Austin
+Apply
+Outcomes Strategist
 San Francisco
 •
 New York City
@@ -448,7 +462,7 @@ New York City
 Apply
 Sales
 (
-67
+65
 )
 Account Director
 San Francisco
@@ -456,9 +470,6 @@ San Francisco
 New York City
 •
 Austin
-Apply
-Account Director - Europe
-Berlin
 Apply
 Account Director - LATAM
 Mexico City
@@ -498,13 +509,13 @@ Sydney
 •
 Melbourne
 Apply
-Director, Enterprise Sales (Central)
-Austin
-Apply
-Global Head of Business Value
+Business Value Consultant
 San Francisco
 •
 New York City
+Apply
+Director, Enterprise Sales (Central)
+Austin
 Apply
 GTM Enablement Program Manager (APAC)
 Singapore
@@ -560,6 +571,9 @@ Madrid
 Apply
 Regional Sales Director, Enterprise (India)
 Bangalore
+Apply
+Regional Sales Director, Enterprise (Israel)
+Israel
 Apply
 Regional Sales Director, Enterprise (Italy)
 Milan
@@ -658,14 +672,8 @@ New York City
 •
 Austin
 Apply
-Solutions Engineer - APAC
-Singapore
-Apply
 Solutions Engineer - EMEA
 London
-Apply
-Solutions Engineer Lead - APAC
-Singapore
 Apply
 Solutions Engineer Lead - EMEA
 London

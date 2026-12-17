@@ -55,58 +55,54 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2775 open jobs
+2807 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-2948 open jobs
+3268 open jobs
 Amazon Operations
-968 open jobs
+962 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Electrical Capacity Install Technician, DCEO Capacity Install
-Save job Electrical Capacity Install Technician, DCEO Capacity Install
-Dublin, IRL
-Posted Dec 16, 2026
+DCEO Engineer, DCEO, BOM InfraOps
+Save job DCEO Engineer, DCEO, BOM InfraOps
+Mumbai, MH, IND
+Posted Dec 17, 2026
 Basic qualifications
-Knowledge of safe electrical practices according to guidelines set by relevant electrical safety supervisory bodies (e.g., ECSSAI and RECI in Ireland)
-Professional Electrical or Mechanical Certification (National Craft Certificate (NCC), Registered Electrical Contractor (REC) or equivalent third level qualification in relevant field.
-Sr. Geotechnical Engineer, Global Engineering Strategy
-Save job Sr. Geotechnical Engineer, Global Engineering Strategy
-Dublin, D, IRL
-Posted Dec 16, 2026
+Bachelor's degree
+Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
+Data Center Engineering Operations engineer, BOM Infraops
+Save job Data Center Engineering Operations engineer, BOM Infraops
+Mumbai, MH, IND
+Posted Dec 17, 2026
 Basic qualifications
-Bachelor's degree in Engineering or a related field
-Knowledge of critical data center mechanical and electrical equipment
-Knowledge of building codes, regulations, and standards including IBC (International Building Code) and ASCE (American Society of Civil Engineers)
-…
-Sr. Global Expansion Manager, AWS Entity Strategy & Planning
-Save job Sr. Global Expansion Manager, AWS Entity Strategy & Planning
-Singapore, SGP
-Posted Dec 16, 2026
+Bachelor's degree
+Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
+Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps
+Save job Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps
+Mumbai, MH, IND
+Posted Dec 17, 2026
 Basic qualifications
-5+ years of professional or military experience
-Experience influencing multiple stakeholders and leading cross functional teams across geographies and business units
-Experience interpreting data and making business recommendations
-Data Center Security Manager, KIX DC Security
-Save job Data Center Security Manager, KIX DC Security
-Osaka, 27, JPN
-Posted Dec 16, 2026
+Bachelor's degree
+Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
+Data Center Engineering Operations, DC Communities
+Save job Data Center Engineering Operations, DC Communities
+Jakarta, IDN
+Posted Dec 17, 2026
 Basic qualifications
-High School diploma
-Experience using CCTV, access control and intrusion systems
-Speak, write, and read fluently in English, and have the ability to take direction in English
-…
-Data Center Technician, DCC Communities
-Save job Data Center Technician, DCC Communities
-Canton, MS, USA
-Posted Dec 16, 2026
+Demonstrate skills, competencies, and capabilities in leading and managing operation of critical facilities which require in-depth knowledge in electrical, mechanical, and control system (generators, chillers, cooling towers, air handling units, UPS and DRUPS, electrical sub distribution systems, fire detection and suppression systems).
+Knowledge in leading and managing emergency situation and operation management (safety, security, availability, and efficiency).
+Bachelor’s Degree in Electrical Engineering, Mechanical Engineering or relevant discipline with 5+ years of Data Center Engineering Experience, Power Utilities or Oil & Gas.
+Data Center Logistics Specialist, Logistics
+Save job Data Center Logistics Specialist, Logistics
+Ridgeland, MS, USA
+Posted Dec 17, 2026
 Basic qualifications
-1+ years of computer/server hardware troubleshooting or related IT experience
-Work a flexible schedule including weekends, nights, and holidays
-High school or equivalent diploma
+1+ years of shipping & receiving, inventory and warehousing practices experience
+1+ years of logistics experience
+High school diploma or equivalent
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -119,11 +115,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4640 open jobs
+4634 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2126 open jobs
+2124 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2
@@ -142,6 +138,7 @@ Benefits
 Resources
 FAQ
 Hiring process
+Report a problem
 Discover
 Discover
 Jobs

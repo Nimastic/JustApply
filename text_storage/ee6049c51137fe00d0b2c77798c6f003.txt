@@ -248,7 +248,31 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-189 Open Roles
+193 Open Roles
+ROLE
+Windows Support Engineer
+FOCUS
+IT Support
+LOCATION
+Bengaluru, India
+ROLE
+User Access Certification Analyst
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
+ROLE
+Product Strategy Associate, Fundamental Equities
+FOCUS
+Fundamental Equities
+LOCATION
+New York
+ROLE
+Product Strategist, Fundamental Equities
+FOCUS
+Fundamental Equities
+LOCATION
+New York
 ROLE
 Database Support Engineer
 FOCUS
@@ -466,7 +490,7 @@ Singapore
 ROLE
 2027 MI Data Research & AI Intern
 FOCUS
-Data Sourcing & Strategy
+Data Insights
 LOCATION
 Hong Kong
 |
@@ -1042,7 +1066,7 @@ Valuation
 LOCATION
 New York
 ROLE
-Systems Engineer, Mobility, Endpoint Engineering
+Senior Intune Engineer
 FOCUS
 Software & System Engineering
 LOCATION
@@ -1072,7 +1096,7 @@ Data Insights
 LOCATION
 London
 ROLE
-It Operations Engineer, Application Support
+IT Operations Engineer, Application Support
 FOCUS
 IT Support
 LOCATION

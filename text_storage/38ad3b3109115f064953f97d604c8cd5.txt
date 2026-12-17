@@ -64,7 +64,7 @@ San Jose, CA
 NPI Buyer/Planner, PCBAs
 Apply Now
 Commercial Operations
-26
+27
 San Jose, CA
 Fleet Launch Operator, Commercial Launch Team
 Apply Now
@@ -143,6 +143,9 @@ Apply Now
 San Jose, CA
 Commercial Deployment Associate
 Apply Now
+San Jose, CA
+Manager, Special Events
+Apply Now
 Controls
 02
 San Jose, CA
@@ -152,7 +155,7 @@ San Jose, CA
 State Estimation Engineer, Data Collection Systems
 Apply Now
 Data Operations
-10
+11
 San Jose, CA
 Humanoid Robot Pilot
 Apply Now
@@ -161,6 +164,9 @@ Data Quality Analyst
 Apply Now
 San Jose, CA
 Staging Specialist
+Apply Now
+San Jose, CA
+Deployment Engineer (Data Collection)
 Apply Now
 São Paulo, Brazil
 Shift Coordinator, Data Creators (SP)
@@ -184,12 +190,15 @@ São Paulo, Brazil
 Business Development, Field Partnerships (SP)
 Apply Now
 Electrical
-02
+03
 San Jose, CA
 Electrical Engineer, Torso
 Apply Now
 San Jose, CA
 PCB Layout Designer
+Apply Now
+San Jose, CA
+AI Electrical Engineer
 Apply Now
 Facilities
 03
@@ -266,7 +275,7 @@ Santa Clara, CA
 Shift Coordinator, Humanoid Robot Operations (Night)
 Apply Now
 Internships
-10
+11
 San Jose, CA
 Mechanical Engineer Intern [Winter 2027]
 Apply Now
@@ -277,16 +286,10 @@ San Jose, CA
 Middleware Intern [Winter 2027]
 Apply Now
 San Jose, CA
-Validation Engineering Intern [Winter 2027]
-Apply Now
-San Jose, CA
 Special Projects Intern [Winter 2027]
 Apply Now
 San Jose, CA
 Commercial Operations Intern [Winter 2027]
-Apply Now
-San Jose, CA
-Embedded Software Engineering Intern [Winter 2027]
 Apply Now
 San Jose, CA
 Developer Productivity Intern [Winter 2027]
@@ -296,6 +299,15 @@ Integration & Test - Mechanical Engineering Intern [Winter 2027]
 Apply Now
 San Jose, CA
 Systems Integration Engineer Intern [Winter 2027]
+Apply Now
+San Jose, CA
+Developer Productivity Intern [Summer 2027]
+Apply Now
+San Jose, CA
+Middleware Intern [Summer 2027]
+Apply Now
+San Jose, CA
+Embedded Software Engineering Intern [Summer 2027]
 Apply Now
 IT
 02
@@ -322,7 +334,7 @@ San Jose, CA
 Senior People Operations Specialist
 Apply Now
 Platform Software
-04
+05
 San Jose, CA
 Senior Software Engineer, Middleware Productivity
 Apply Now
@@ -334,6 +346,9 @@ Firmware Integration Engineer, Asia
 Apply Now
 San Jose, CA
 Senior/Staff Software Engineer, Development Productivity
+Apply Now
+San Jose, CA
+Test Automation Intern [Summer 2027]
 Apply Now
 Prototype Development
 02

@@ -1,17 +1,4 @@
 Careers at Figma
-This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
-privacy policy.
-California Residents:
-learn how personal information is
-collected
-, including how it is
-used
-, whether it is
-“sold” or “shared”
-, and how long it is
-retained
-.
-Opt-Out
 Skip to main content
 Products
 What you can do in figma
@@ -167,12 +154,14 @@ Data & Integration Engineer, Business Systems
 Director, Governance Risk & Compliance
 Manager, Strategic Finance
 Senior Manager, Technical Revenue Accounting (Dublin, Ireland)
+Senior Revenue Accountant
 Strategic Finance
 Customer Operations and Support
 Business Systems Analyst
 Customer Support Specialist
 Director, Trust & Safety
 Manager, Technical Support (London, United Kingdom)
+Product Support Specialist (Bengaluru, India)
 Support Engineer, AI & Automations
 Technical Operations & Insights Analyst
 Voice of the Customer Program Manager
@@ -204,8 +193,8 @@ Director, Data Science
 Executive Assistant, Engineering
 Forward Deployed Engineer
 Manager, Software Engineering - AI Design Systems
-Manager, Software Engineering - AI Infrastructure
 Manager, Software Engineering - AI Observability
+Manager, Software Engineering - AI Platform
 Manager, Software Engineering - Billing
 Manager, Software Engineering - DevEx AI Tools
 Manager, Software Engineering - External Platform
@@ -232,18 +221,18 @@ Growth Marketing Manager - Figma Weave (New York, United States)
 Manager, Customer Success - Figma Weave (New York, United States)
 Manager, Designer Advocates - Figma Weave (New York, United States)
 Manager, Sales - Figma Weave (London, United Kingdom)
+Manager, Sales - Figma Weave (New York, United States)
 Motion Designer - Figma Weave (Tel Aviv, Israel)
 Product Designer - Figma Weave (Tel Aviv, Israel)
 Product Marketing Manager - Figma Weave (Tel Aviv, Israel)
 Senior Account Executive, Expansion - Figma Weave (New York, United States)
+Senior Account Executive - Figma Weave
 Senior Account Executive - Figma Weave (Singapore)
 Senior Account Executive - Figma Weave (Tokyo, Japan)
-Senior Account Executive - Figma Weave (United States)
 Software Engineer - Figma Weave (Tel Aviv, Israel)
 Legal
 Senior Counsel (London, United Kingdom)
 Marketing
-Brand Designer, Web
 Communications Manager (São Paulo, Brazil)
 Content Strategist
 Demand Generation Campaign Manager
@@ -407,5 +396,4 @@ Customers
 Careers
 Newsroom
 Brand assets
-Do Not Sell/Share My Personal Info + Opt-Out
 English

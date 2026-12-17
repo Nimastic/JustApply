@@ -394,14 +394,10 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-21 open roles
+20 open roles
 Open Roles
 All departments
 Commercial Ops - AS
-(
-1
-)
-Field Infrastructure
 (
 1
 )
@@ -460,7 +456,7 @@ New York City
 )
 Pittsburgh
 (
-13
+12
 )
 Salt Lake City
 (
@@ -475,10 +471,6 @@ NDT Advanced Services Operator | Commercial
 Commercial Ops - AS
 Houston
 ·
-Pittsburgh
-Robotics Test Release Engineer
-↗
-Field Infrastructure
 Pittsburgh
 Forward Deployed Engineer
 ↗

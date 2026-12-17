@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 16, 2026
+Dec 17, 2026
 Location
 Various Locations within United States
 Actions
@@ -338,290 +338,178 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
 Submit Resume
-Senior SOC Foundry Interface & Design Enablement Engineer
+Software Engineer, Accessibility
+Software and Services
+Dec 17, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Software Engineer, Accessibility 200700596-0836
+Role Number:
+200700596-0836
+Weekly Hours:
+40 Hours
+The Pro Accessibility Software Engineering team focuses on professional and educational use cases of Apple products to ensure that they are not only accessible but provide an exceptional experience for users with disabilities.
+Submit Resume
+SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager
 Hardware
-Dec 16, 2026
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Senior SOC Foundry Interface & Design Enablement Engineer 200699971-0836
+SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager 200700635-0836
 Role Number:
-200699971-0836
+200700635-0836
 Weekly Hours:
 40 Hours
-Can you influence, connect, get results and communicate effectively? Do you want to utilize your engineering background to make big things happen? Can you deliver on a predictable and dynamic schedule? As part of our Silicon Engineering group, you will take imaginative and revolutionary ideas and determine how to turn them into reality. You and your team will apply engineering fundamentals and start from scratch if needed, bringing forward-thinking ideas to the real world. Join us, and you will help design products that bring to our customers experiences they’ve never before envisioned.
-Yo...
+Come and join the team that crafts Apple's groundbreaking silicon. Apple makes the greatest SoCs in the world; to do that takes thousands of employees, multiple years and very significant R&D spending. To make the best use of those employees, time, and money requires excellent methodologies and structures. As we continue to expand and mature, the processes used to develop these SOCs must be improved. Join us to do your life’s best work in this rare opportunity to help define the next big thing that will surprise and delight the world!
 Submit Resume
-L&D Program Lead - AMR
-Marketing
-Dec 16, 2026
+SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager
+Hardware
+Dec 17, 2026
 Location
-San Francisco
+San Diego
 Actions
 See full role description
 Share
-L&D Program Lead - AMR 200699825-3577
+SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager 200700635-3543
 Role Number:
-200699825-3577
+200700635-3543
 Weekly Hours:
 40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.
-Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because whe...
+Come and join the team that crafts Apple's groundbreaking silicon. Apple makes the greatest SoCs in the world; to do that takes thousands of employees, multiple years and very significant R&D spending. To make the best use of those employees, time, and money requires excellent methodologies and structures. As we continue to expand and mature, the processes used to develop these SOCs must be improved. Join us to do your life’s best work in this rare opportunity to help define the next big thing that will surprise and delight the world!
 Submit Resume
-Product Quality Manager- Watch
-Operations and Supply Chain
-Dec 16, 2026
+PD Engineering Program Manager
+Hardware
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Product Quality Manager- Watch  200699124-0836
+PD Engineering Program Manager 200699988-0836
 Role Number:
-200699124-0836
+200699988-0836
 Weekly Hours:
 40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-The people here at Apple don’t just build products—we create the kind of wonder that has revolutionized entire industries. The diversity of our teams inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it.
-Apple seeks an ...
+The PD Engineering Program Manager is responsible for the technical management of engineering development projects within Apple’s Product Design organization.
 Submit Resume
-Americas Logistics-System Configuration Analyst
-Operations and Supply Chain
-Dec 16, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Americas Logistics-System Configuration Analyst 200699367-0157
-Role Number:
-200699367-0157
-Weekly Hours:
-40 Hours
-Imagine what you could do here! The people here at Apple don't just build products, they build the kind of wonder that's revolutionized entire industries. It's the community of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it!
-The AMR Logistics System Configuration Team, based in Austin, Texas, is looking for an analyst to act as the link between the business and the systems that calculate Apple's customer delivery d...
-Submit Resume
-Manufacturing Quality Engineer (MQE) - Watch
-Operations and Supply Chain
-Dec 16, 2026
+Wireless Systems Engineer
+Hardware
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Manufacturing Quality Engineer (MQE) - Watch 200699624-0836
+Wireless Systems Engineer 200682520-0836
 Role Number:
-200699624-0836
+200682520-0836
 Weekly Hours:
 40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that encourages the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world bette...
+Do you have a passion for wireless technologies? Do you want to impact the wireless experience for billions of users? Come and join us! You will become part of a hands-on development team that furthers engineering perfection, creativity, and innovation with a prime focus on wireless accuracy and performance. Dynamic, encouraging people and innovative technologies are the norm here. Bring passion and dedication to your job and there's no telling what you could accomplish!
+Join Apple’s System RF organization and drive innovation that matters! We’re looking for engineers who will re-imagine t...
 Submit Resume
-Technical Program Manager - Camera/Depth
-Operations and Supply Chain
-Dec 16, 2026
+Senior Software Engineer, AI/ML Compute Platform
+Software and Services
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Technical Program Manager - Camera/Depth  200698479-0836
+Senior Software Engineer, AI/ML Compute Platform 200700355-0836
 Role Number:
-200698479-0836
+200700355-0836
 Weekly Hours:
 40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish! The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts!
-We are a team of Technical Program Managers who...
+Imagine what you could do here. At Apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+Apple Cloud Data Infrastructure (ACDI) delivers foundational data, analytics, AI, and governance capabilities at Apple scale. Our Managed Services Platform provides the shared infrastructure, services, and engineering capabilities that enable these platforms to operate reliably, efficiently, and securely across Apple's first-party infrastructure and third-...
 Submit Resume
-CapEx Program Manager - Mac
-Operations and Supply Chain
-Dec 16, 2026
+Software Engineering Manager, ACDI
+Software and Services
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-CapEx Program Manager - Mac 200698173-0836
+Software Engineering Manager, ACDI 200700533-0836
 Role Number:
-200698173-0836
+200700533-0836
 Weekly Hours:
 40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better t...
+Join us in enabling the next generation of intelligent experiences in Apple’s products and services with the latest advancements in Data, Machine Learning, and Generative AI!
+We are seeking an experienced Software Engineering Manager to lead a team of talented engineers building foundational Workflow Orchestration capabilities for Data and ML teams at Apple. In this role, you will drive the architecture, delivery, and operational excellence of large-scale distributed systems that empower data scientists and ML engineers to reliably build, schedule, and scale end-to-end data and ML pipelin...
 Submit Resume
-WW Store Performance & Experience Strategic Program Manager
-Sales and Business Development
-Dec 16, 2026
+Technical Program Manager - Mac
+Operations and Supply Chain
+Dec 17, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-WW Store Performance & Experience Strategic Program Manager 200699946-0836
+Technical Program Manager - Mac 200698569-0836
 Role Number:
-200699946-0836
+200698569-0836
 Weekly Hours:
 40 Hours
-Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-We’re a diverse collective of thinkers and doers, continuously reimagining our products and practices to ...
+Imagine what you could do here. At Apple, we believe new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+We don’t just create products — we create the kind of wonder that’s revolutionized entire industries. It’s the diversity of our people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.
 Submit Resume
-Senior Product Manager, Forecast & Supply Automation and Analytics
-Operations and Supply Chain
-Dec 16, 2026
+Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform
+Software and Services
+Dec 17, 2026
 Location
-Cupertino
+Various Locations within Austin Metro Area
 Actions
 See full role description
 Share
-Senior Product Manager, Forecast & Supply Automation and Analytics 200699843-0836
+Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform 200700325-0240
 Role Number:
-200699843-0836
+200700325-0240
 Weekly Hours:
 40 Hours
-Apple runs one of the most complex and efficient supply chains in the world. It is powered by internal systems and tools built and managed by the GSSM Solutions & Strategy team. These tools help us manage cost and supply, and they put supply chain intelligence at the center of our decisions.
-We are looking for a Senior Product Manager who understands the supply chain and can build software products that automate it. You will own tools for forecast and supply automation and analysis. You will take a complex forecast or supply problem, design the right solution, and partner with engineering ...
+Enterprise Systems is part of IS&T and owns the technology behind Apple's SAP environment and its modernization through the SAP Landscape Modernization (SLM) initiative. The team manages the continuous operation, maintenance, and evolution of the world's largest single-instance SAP deployment — a platform that sustains Apple's global supply chain and the integrity of its core financial systems.
+Do you love building the platforms that other engineers depend on to ship software safely and confidently? Within Apple’s Information Systems and Technology (IS&T) team, the SAP Cloud Platform team ...
 Submit Resume
-Color Engineer
-Operations and Supply Chain
-Dec 16, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Color Engineer 200699861-3956
-Role Number:
-200699861-3956
-Weekly Hours:
-40 Hours
-Imagine what you could do here at Apple; new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
-The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better t...
-Submit Resume
-Senior Engineering Manager, AI
+ASE Observability - Software Engineer
 Software and Services
 Dec 16, 2026
 Location
-Cupertino
+Seattle
 Actions
 See full role description
 Share
-Senior Engineering Manager, AI 200699859-0836
+ASE Observability - Software Engineer 200699911-3337
 Role Number:
-200699859-0836
+200699911-3337
 Weekly Hours:
 40 Hours
-Turning cutting-edge foundation models into reliable, real-world intelligence requires mastery of the models themselves and the runtime systems around them. Our team pushes the boundaries of model capabilities through post-training, data, evaluation, and harness design while building the systems architecture that connects models cleanly with Apple’s software ecosystem. We're looking for a senior engineering leader with deep expertise in both AI models and systems engineering to shape this work and bring it to production with the privacy and polish people expect from Apple.
+The ASE Observability team is responsible for designing, building, and operating the core observability platforms that enable engineering organizations at Apple to monitor, debug, and optimize infrastructure and systems at scale. We develop platform solutions that provide comprehensive visibility into application performance, system health, and operational metrics across the entire technology stack.
+We are on a journey to continue building our next-generation observability platform with new capabilities like Distributed Tracing, Logging and Continuous profiling.
 Submit Resume
-iOS Software Engineering Manager (Clock App and System), Intelligent System Experience
-Software and Services
-Dec 16, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-iOS Software Engineering Manager (Clock App and System), Intelligent System Experience 200697874-0836
-Role Number:
-200697874-0836
-Weekly Hours:
-40 Hours
-The Clock app and system experience on iPhone has become a fundamental part of how many people wake up, set timers, and tell time. This system is critical to the day-to-day cadence of so many people's lives, and you will have the opportunity to shape the product's exciting long term direction.
-We're looking for a creative, product and systems-focused technical manager to drive the Clock app, the underlying alarm and timer infrastructure, and AlarmKit (our third-party framework). Our team, iOS System Experience, is responsible for a significant portion of the iOS system experience, includin...
-Submit Resume
-Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure
+EHS Content & Events Production Lead - Los Angeles
 Corporate Functions
 Dec 16, 2026
 Location
-Sunnyvale
+Culver City
 Actions
 See full role description
 Share
-Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure 200697864-3956
+EHS Content & Events Production Lead - Los Angeles 200698845-0670
 Role Number:
-200697864-3956
+200698845-0670
 Weekly Hours:
 40 Hours
-AI & Data Platforms (AiDP) is IS&T's engine for AI-powered innovation. The team brings together data, application development, and machine learning — including generative AI — along with data services and customer success functions, to help IS&T build solutions more efficiently and streamline the adoption and embedding of generative AI across Apple.
-The Applied Machine Learning team in AI and Data Platform organization is building the foundation for Apple's enterprise-wide machine learning and data capabilities. Our Applied Machine Learning team designs, builds, and operates mission-critic...
+In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure t...
 Submit Resume
-Engineering Program Manager, App Store Regulatory, Apple Services Engineering
-Software and Services
-Dec 16, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Engineering Program Manager, App Store Regulatory, Apple Services Engineering  200699207-0836
-Role Number:
-200699207-0836
-Weekly Hours:
-40 Hours
-Apple's App Store is a cultural and economic phenomenon that changed the way people live, work, and play. The engineers and dedicated Program Managers in the App Store continue to innovate the platform, now home to over 1.5 million apps — each created using the team’s own software development kit and related services. All those apps mean the store takes billions of requests from more than 500 million visitors every week, across iOS, macOS, tvOS, iPadOS, and watchOS. To deliver such a rich experience at this scale, Engineering Program Managers partner with the engineers to enable the buildin...
-Submit Resume
-System Product Design Engineer - Interconnect
-Hardware
-Dec 16, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-System Product Design Engineer - Interconnect 200699912-0836
-Role Number:
-200699912-0836
-Weekly Hours:
-40 Hours
-As a member of a multi-functional design team at Apple, you will help to create the next generation of the world's finest devices. You will conceive, design, and bring into life products that will redefine the user experience. You will work closely with many different cross-functional teams including Industrial Design, Hardware Engineering, Signal Integrity, Antenna, Reliability, Packaging, Safety, and Marketing. The team you’ll be working in has defined interconnect interfaces that have revolutionized the industry, and used on such innovative products as the Mac, iPhone, iPad, Apple Watch,...
-Submit Resume
-System Product Design Engineer - Interconnect
-Hardware
-Dec 16, 2026
-Location
-Santa Clara
-Actions
-See full role description
-Share
-System Product Design Engineer - Interconnect 200699912-3760
-Role Number:
-200699912-3760
-Weekly Hours:
-40 Hours
-As a member of a multi-functional design team at Apple, you will help to create the next generation of the world's finest devices. You will conceive, design, and bring into life products that will redefine the user experience. You will work closely with many different cross-functional teams including Industrial Design, Hardware Engineering, Signal Integrity, Antenna, Reliability, Packaging, Safety, and Marketing. The team you’ll be working in has defined interconnect interfaces that have revolutionized the industry, and used on such innovative products as the Mac, iPhone, iPad, Apple Watch,...
-Submit Resume
-Modem System Test Engineer - Wireless Technologies and Ecosystems
-Software and Services
-Dec 16, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Modem System Test Engineer - Wireless Technologies and Ecosystems 200699942-3956
-Role Number:
-200699942-3956
-Weekly Hours:
-40 Hours
-Join the Wireless Technologies and Ecosystems organization and work alongside talented engineers to build products used by millions of people worldwide. We design and integrate technologies that enrich people's lives and deliver the best user experience. In this role, you'll use AI-driven tooling and automation to validate iPhone cellular and satellite connectivity across 4G and 5G networks. We're looking for a collaborative, self-motivated engineer who thrives in a fast-paced environment. If you're passionate about building technology that makes a difference, we'd love to hear from you.
-Submit Resume
-SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems
-Software and Services
-Dec 16, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems 200699862-0836
-Role Number:
-200699862-0836
-Weekly Hours:
-40 Hours
-Join our Wireless Technologies & Ecosystems team and drive innovation that matters! We craft and seamlessly integrate technologies that enrich people's lives and deliver the best user experience. The Wi-Fi engineering team is looking for a talented and detail-oriented Software Development Engineer - Test to help ensure the highest quality wireless experience across Apple's ecosystem of devices. You will work at the intersection of software development, protocol validation, test automation, and AI-driven quality engineering partnering closely with firmware, software, and hardware teams to sh...
-Submit Resume
-Manager, Advanced Manufacturing - iPhone
+Strategic Operations Program Manager, iPhone
 Operations and Supply Chain
 Dec 16, 2026
 Location
@@ -629,17 +517,129 @@ Cupertino
 Actions
 See full role description
 Share
-Manager, Advanced Manufacturing - iPhone 200693209-0836
+Strategic Operations Program Manager, iPhone 200696311-0836
 Role Number:
-200693209-0836
+200696311-0836
 Weekly Hours:
 40 Hours
-As an AME Manager within Operations, you will build and lead a high-performing team of Advanced Manufacturing Engineers responsible for developing, qualifying, and scaling high-precision automated assembly and measurement systems for Apple products. You will guide technical architecture decisions, drive early Design for Manufacturability (DFM) with Product Design leadership, and lead strategic engagements with global automation equipment suppliers and contract manufacturers (CMs).
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple don’t just build products — they craft the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than ...
+Submit Resume
+Machine Translation Quality Engineer
+Machine Learning and AI
+Dec 16, 2026
+Location
+Seattle
+Actions
+See full role description
+Share
+Machine Translation Quality Engineer 200694940-3337
+Role Number:
+200694940-3337
+Weekly Hours:
+40 Hours
+Would you like to play a critical part in the next revolution of human-computer interaction? The
+Apple Machine Translation team is building groundbreaking technology that enables connecting
+people across language barriers. We are looking for an experienced Quality Engineer/SDET to
+own the test automation strategy for Appleʼs Translate app and client products.
+Submit Resume
+Workplace Design Standards Content Manager
+Corporate Functions
+Dec 16, 2026
+Location
+San Jose
+Actions
+See full role description
+Share
+Workplace Design Standards Content Manager 200693356-3749
+Role Number:
+200693356-3749
+Weekly Hours:
+40 Hours
+In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure t...
+Submit Resume
+Flagship Leader
+Apple Retail
+Dec 16, 2026
+Location
+Boylston Street
+Actions
+See full role description
+Share
+Flagship Leader 200700357-2480
+Role Number:
+200700357-2480
+Weekly Hours:
+40 Hours
+Do you love teaching others and empowering them to be even better? As a Flag Leader, you enjoy the challenges of developing individuals, building teams, and affecting growth across Apple Stores. You demonstrate successful leadership ability — focusing on excellence and consistent execution of Apple strategies. Even when you’re not present, you maintain a constant influence in every location — articulating the Apple vision to inspire and make an impact daily on your management teams and employees. As a Flag  Leader, you work with others to foster a culture where everyone belongs and is inspi...
+Submit Resume
+Manufacturing Quality Engineer (MQE) - Thermal
+Operations and Supply Chain
+Dec 16, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Manufacturing Quality Engineer (MQE) - Thermal 200699669-3956
+Role Number:
+200699669-3956
+Weekly Hours:
+40 Hours
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish.
+The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better ...
+Submit Resume
+Prototyping and Fabrication Specialist
+Hardware
+Dec 16, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Prototyping and Fabrication Specialist 200700543-3956
+Role Number:
+200700543-3956
+Weekly Hours:
+40 Hours
+Shape the future of Apple’s hardware products! The Applied Research and Characterization (ARC) team combines expertise in mechanical engineering, human factors, biomechanics, data analysis, statistics, software, and advanced fabrication. We deliver data-backed insights for design decisions across Apple's entire hardware portfolio, directly influencing products launched worldwide. You'll have access to cutting-edge equipment and collaborate with multidisciplinary experts across our global sites. Few teams offer this breadth of impact combined with world-class resources.
+We are looking for a...
+Submit Resume
+Senior Growth Marketing Manager, Apple Ads
+Marketing
+Dec 16, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Senior Growth Marketing Manager, Apple Ads  200700422-0836
+Role Number:
+200700422-0836
+Weekly Hours:
+5 Hours
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.
+Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adv...
+Submit Resume
+Senior Growth Marketing Manager, Apple Ads
+Marketing
+Dec 16, 2026
+Location
+New York City
+Actions
+See full role description
+Share
+Senior Growth Marketing Manager, Apple Ads  200700422-2459
+Role Number:
+200700422-2459
+Weekly Hours:
+5 Hours
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.
+Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adv...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page
 Of
-240
+237
 Apple Footer
 Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics.
 Learn more about your EEO rights as an applicant

@@ -88,6 +88,8 @@ Applied Machine Learning Research Scientist
 Toronto, CAN, Sunnyvale, CA
 Software Engineer, Inference Platform
 Sunnyvale, CA, Toronto, CAN
+Senior Inference ML API SDET
+Sunnyvale, CA, Toronto, CAN
 Staff AWS Platform Engineer
 Sunnyvale, CA, Toronto, CAN
 Software Engineer - Tools & Infrastructure / DevOps
@@ -126,6 +128,8 @@ Staff Software Engineer, Inference API
 Sunnyvale, CA, Toronto, CAN
 ML Runtime and Kernel Engineer - Core ML
 Sunnyvale, CA, Toronto, CAN
+ML Algorithm Mapping and Performance Engineer, Core ML
+Sunnyvale, CA
 Full Stack Machine Learning Engineer
 Bengaluru, IND
 AI Fleet Platform Software Engineer
@@ -138,8 +142,6 @@ Senior Software Engineer, ML API – AI Inference
 Toronto, CAN, Sunnyvale, CA
 Staff Software Engineer, Observability
 Sunnyvale, CA
-Engineering Manager, Inference Router
-Sunnyvale, CA, Toronto, CAN
 Staff Technical Program Manager, Cluster Software Platform
 Sunnyvale, CA
 Senior Technical Manager, Cluster Hardware and Software Lab
@@ -151,8 +153,6 @@ Sunnyvale, CA
 Datacenters
 Staff Technical Program Manager, Data Center New Product Introduction
 Sunnyvale, CA, Remote (CAN), Remote (US)
-Regional Data Center Manager - Finland
-Sunnyvale, CA
 Regional Data Center Manager - Western Canada
 Vancouver, CAN
 Deployment Network Manager – Global Data Center Build and Deploy
@@ -161,8 +161,6 @@ Datacenter Engineer - Norway
 Norway
 Sr. Network Development Engineer
 Sunnyvale, CA, Norway, Toronto, CAN, Finland
-Senior Datacenter Construction Manager
-Finland, Remote (US)
 Senior Manager, Service Operations & Enablement
 Sunnyvale, CA
 Senior Manager, Production & Fleet Operations
@@ -178,8 +176,6 @@ Sunnyvale, CA, Toronto, CAN, Remote (CAN), Remote (US)
 BMS / EPMS Controls Lead
 Remote (US)
 Lead Technical Program Manager, Critical Facility Operations
-Remote (US)
-Lead Engineer, Critical Facility Operations
 Remote (US)
 Staff Cloud Capacity Planner
 Sunnyvale, CA

@@ -29,7 +29,7 @@ Dream big, build bigger
 At AI21, we’re transforming ideas into reality.
 Let’s write the next chapter of your career together.
 Current openings
-2
+3
 jobs
 Locations
 Tel Aviv-Yafo
@@ -37,6 +37,7 @@ US Remote
 Departments
 Algorithms
 Business
+Engineering
 Algorithms
 Deep Learning Engineer
 Full-time
@@ -45,6 +46,10 @@ Business
 Senior Account Executive – US Market
 Full-time
 US Remote
+Engineering
+AI Platform Engineer
+Full-time
+Tel Aviv-Yafo
 </div>
 Products
 Post-Training

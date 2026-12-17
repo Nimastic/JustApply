@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-144
+146
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,38 +133,9 @@ English
 English
 Français (Canada)
 Jobs search results
-144
+146
 jobs matched
 filter_list
-Staff Software Engineer, Verification Engineering
-corporate_fare
-Google
-place
-New York, NY, USA
-; Kirkland, WA, USA
-; +2 more
-; +1 more
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-; Kirkland, WA, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-8 years of experience in software development.
-5 years of research experience in software engineering, formal methods, software verification, artificial intelligence, or machine learning research.
-Experience in formal methods, software verification, or interactive theorem proving.
-Learn more
-share
-Share Staff Software Engineer, Verification Engineering
-link
-Copy link
-email
-Email a friend
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
 corporate_fare
 Google
@@ -249,6 +220,36 @@ link
 Copy link
 email
 Email a friend
+Staff Software Engineer, Open Source Supply Chain Security
+corporate_fare
+Google
+place
+New York, NY, USA
+; Raleigh, NC, USA
+; +2 more
+; +1 more
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+; Raleigh, NC, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience building software for data privacy or security (e.g., identity and access management).
+5 years of experience testing, and launching software products.
+Experience in open source technologies.
+Learn more
+share
+Share Staff Software Engineer, Open Source Supply Chain Security
+link
+Copy link
+email
+Email a friend
 Staff Software Engineer, Infrastructure
 corporate_fare
 Google
@@ -309,8 +310,8 @@ Google
 place
 New York, NY, USA
 ; Sunnyvale, CA, USA
+; +3 more
 ; +2 more
-; +1 more
 bar_chart
 Mid
 Mid
@@ -318,8 +319,8 @@ Experience driving progress, solving problems, and mentoring more junior team me
 Google |
 New York, NY, USA
 ; Sunnyvale, CA, USA
+; +3 more
 ; +2 more
-; +1 more
 Minimum qualifications
 Bachelor’s degree or equivalent practical experience.
 2 years of experience programming in C++ or Go.
@@ -417,54 +418,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-8 years of experience programming in C++, Java, Python, Kotlin or Go.
-5 years of experience testing, and launching software products.
-3 years of experience with software design and architecture.
-Experience integrating generative AI tools or LLM interfaces into workflows.
-Learn more
-share
-Share Software Engineer, AI and Generative Web Experiences, Google Workspace Editors
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Google Ads
-corporate_fare
-Google
-place
-Mountain View, CA, USA
-; New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Mountain View, CA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Ads
-link
-Copy link
-email
-Email a friend
 Senior Software Engineer, Infrastructure, Core
 corporate_fare
 Google
@@ -490,6 +443,30 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Senior Software Engineer, Infrastructure, Core
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Infrastructure, Google Ads
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Ads
 link
 Copy link
 email
@@ -543,32 +520,6 @@ Experience developing, debugging, or maintaining device drivers.
 Learn more
 share
 Share Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
-link
-Copy link
-email
-Email a friend
-Staff Software Engineer, Search and Shopping ProxyBidder
-corporate_fare
-Google
-place
-New York, NY, USA
-; Mountain View, CA, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-; Mountain View, CA, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-8 years of experience programming in C++, Java, Python, Kotlin or Go.
-5 years of experience testing, and launching software products.
-3 years of experience with software design and architecture.
-Experience integrating generative AI tools or LLM interfaces into workflows.
-Learn more
-share
-Share Staff Software Engineer, Search and Shopping ProxyBidder
 link
 Copy link
 email
@@ -674,8 +625,59 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 144 rows
-1‑20 of 144
+Software Engineer III, Infrastructure, Google Cloud Performance
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++, Python or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Cloud Performance
+link
+Copy link
+email
+Email a friend
+Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
+corporate_fare
+Google
+place
+Kirkland, WA, USA
+; New York, NY, USA
+; +2 more
+; +1 more
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Kirkland, WA, USA
+; New York, NY, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor's degree in Computer Science, a related field, or equivalent practical experience.
+8 years of experience with software development in one or more programming languages.
+Experience with distributed databases.
+Experience with large-scale data processing.
+Learn more
+share
+Share Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
+link
+Copy link
+email
+Email a friend
+Showing 1 to 20 of 146 rows
+1‑20 of 146
 navigate_next
 Go to next page
 Follow Life at Google on

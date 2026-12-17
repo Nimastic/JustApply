@@ -279,9 +279,9 @@ London
 Clear
 Apply Filters
 Business Management
-Talent Acquisition Specialist
-London
 HR Placement Year
+London
+Talent Acquisition Specialist
 London
 Technology Operations Manager
 London
@@ -292,15 +292,15 @@ London
 Technology Talent Sourcer (12 Month FTC)
 London
 Cyber Security
+Security Operations Centre Manager
+London
 Security Operations Analyst
 London
-Security Operations Centre Manager
+Senior Red Team Operator
 London
 Red Team Operations Manager
 London
 Security Assurance Specialist
-London
-Senior Red Team Operator
 London
 Chief Business Risk Officer
 London
@@ -328,11 +328,11 @@ London
 Network Automation Engineer (Contract)
 London
 Quant Research
-US Market Research and Business Development Manager
-London
 APAC Market Research and Business Development Manager
 London
 EMEA Market Research and Business Development Manager
+London
+US Market Research and Business Development Manager
 London
 Machine Learning Research Internship
 London
@@ -346,13 +346,13 @@ Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Experienced
-London
 Quantitative Researcher – Fundamental Equity Research
 London
-Quantitative Researcher – Postgraduate
+Quantitative Researcher – Experienced
 London
 Machine Learning Researcher
+London
+Quantitative Researcher – Postgraduate
 London
 Quantitative Analyst
 London
@@ -383,25 +383,25 @@ Applied AI Engineer
 London
 Research Engineer
 London
-Software Engineer – Compute Orchestration
-London
 Engineering Manager
 London
 Machine Learning Engineer
+London
+Software Engineer – Compute Orchestration
 London
 Observability Engineer
 London
 Machine Learning Workflow Engineer
 London
-Machine Learning Performance Engineer
-London
 Performance Engineering Manager
+London
+Machine Learning Performance Engineer
 London
 Software Engineer – Trade Technology
 London
-Machine Learning Engineer
-London
 Quantitative Developer
+London
+Machine Learning Engineer
 London
 C++ Software Engineer
 London

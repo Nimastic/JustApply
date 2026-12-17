@@ -19,14 +19,14 @@ Operations
 12
 Openings
 Technology
-79
+74
 Openings
 Trading
 15
 Openings
 Jobs by Country
 Canada
-6
+7
 Openings
 Hong Kong
 1
@@ -41,10 +41,10 @@ Singapore
 17
 Openings
 United Kingdom
-49
+46
 Openings
 United States
-70
+67
 Openings
 Who we are
 Work at DRW

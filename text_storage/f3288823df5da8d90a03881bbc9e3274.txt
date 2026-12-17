@@ -4,9 +4,7 @@ Your Privacy
 Welcome to Kodiak. We respect your privacy and your right to control how we collect, use, and share your personal data. Please read our
 Privacy Policy
 to learn about our privacy practices.
-Accept
-Reject
-Manage
+I understand
 Intelligence
 Operations
 Trucking
@@ -156,12 +154,12 @@ Mountain View, CA
 Odessa, TX
 Remote United States
 San Francisco Bay Area
-44 open roles
+43 open roles
 Clear Filters
 No open roles match these filters.
 Engineering
-27
-27 open roles
+26
+26 open roles
 Engineering
 AI & Machine Learning
 Senior AI Infrastructure Engineer - Model Training
@@ -221,10 +219,6 @@ opens in a new tab
 Manufacturing
 Director of Supply Chain
 Mountain View, CA
-Apply
-opens in a new tab
-Hardware Quality Industrialization Engineer
-Lancaster, TX
 Apply
 opens in a new tab
 Hardware Quality Industrialization Engineer
@@ -321,11 +315,11 @@ Apply
 opens in a new tab
 Safety Drivers
 Class A CDL Driver
-Lancaster, TX
+Kermit, TX
 Apply
 opens in a new tab
 Class A CDL Driver
-Kermit, TX
+Lancaster, TX
 Apply
 opens in a new tab
 Class A Safety Driver

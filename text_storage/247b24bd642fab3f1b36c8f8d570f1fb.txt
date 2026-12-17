@@ -1,4 +1,6 @@
 Careers at Scale AI | Build the Future of AI | Scale AI
+Announcing the EY + Scale Partnership.
+Learn more
 Products
 Solutions
 Research
@@ -82,7 +84,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-283
+278
 roles across
 18
 departments
@@ -101,7 +103,7 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-68 roles
+67 roles
 Applied AI Engineer
 Kuwait City, Kuwait
 Apply →
@@ -118,10 +120,10 @@ Frontier Agent Engineering Manager, Enterprise
 New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-San Francisco, CA
+London, UK
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -244,9 +246,6 @@ Staff Applied AI Engineer
 London, UK
 Apply →
 Staff Frontier Agents Engineer (Applied AI)
-San Francisco, CA
-Apply →
-Staff Frontier Agents Engineer (Forward Deployed Engineering)
 San Francisco, CA
 Apply →
 Staff FullStack Software Engineer, (Forward Deployed), GPS
@@ -430,17 +429,11 @@ Program Manager, Ethics & Compliance
 San Francisco, CA
 Apply →
 Marketing and Communications
-8 roles
+6 roles
 Enterprise Account Based Marketing Lead
 San Francisco, CA
 Apply →
 Enterprise Account Based Marketing Lead
-New York, NY
-Apply →
-Field Marketing & Events Manager
-San Francisco, CA
-Apply →
-Field Marketing & Events Manager
 New York, NY
 Apply →
 Product Marketing Lead, Enterprise
@@ -456,7 +449,7 @@ Web Designer, Brand Web Experience
 San Francisco, CA
 Apply →
 Operations
-24 roles
+22 roles
 Data Acquisition Lead, Frontier Environments
 San Francisco, CA
 Apply →
@@ -514,12 +507,6 @@ Apply →
 Program Manager - Growth Operations, Contract
 New York, NY
 Apply →
-Strategic Projects Lead, Cyber
-San Francisco, CA
-Apply →
-Strategic Projects Lead, Cyber
-New York, NY
-Apply →
 Strategic Projects Lead, Generative AI
 San Francisco, CA
 Apply →
@@ -572,13 +559,13 @@ Forward Deployed Product Manager, Enterprise
 London, UK
 Apply →
 Product Manager of AI Applications, Global Public Sector
-Riyadh, Saudi Arabia
-Apply →
-Product Manager of AI Applications, Global Public Sector
 Doha, Qatar
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Dubai, UAE
+Apply →
+Product Manager of AI Applications, Global Public Sector
+Riyadh, Saudi Arabia
 Apply →
 Product Manager, Core Platform
 New York, NY
@@ -587,10 +574,10 @@ Product Manager, Core Platform
 San Francisco, CA
 Apply →
 Senior Product Design Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Senior Product Design Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer
 New York, NY
