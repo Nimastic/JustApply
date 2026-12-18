@@ -1,6 +1,4 @@
 Careers at Scale AI | Build the Future of AI | Scale AI
-Announcing the EY + Scale Partnership.
-Learn more
 Products
 Solutions
 Research
@@ -84,9 +82,9 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-278
+264
 roles across
-18
+19
 departments
 Expand all
 Business Operations
@@ -103,12 +101,9 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-67 roles
+66 roles
 Applied AI Engineer
 Kuwait City, Kuwait
-Apply →
-DevOps Engineer, GPS
-Doha, Qatar
 Apply →
 Engineering Manager, Customer Platform (GenAI)
 New York, NY
@@ -117,13 +112,13 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-New York, NY
-Apply →
-Frontier Agent Engineering Manager, Enterprise
 San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 London, UK
+Apply →
+Frontier Agent Engineering Manager, Enterprise
+New York, NY
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -171,10 +166,10 @@ Security Engineer, Product Security
 Washington, DC
 Apply →
 Senior Applied AI Engineer
-London, UK
+Kuwait City, Kuwait
 Apply →
 Senior Applied AI Engineer
-Kuwait City, Kuwait
+London, UK
 Apply →
 Senior Engineering Manager, Kuwait
 Kuwait City, Kuwait
@@ -304,6 +299,11 @@ San Francisco, CA
 Apply →
 Staff/Senior Machine Learning Research Engineer, Intelligent Systems
 New York, NY
+Apply →
+Enterprise Sales
+1 role
+European Enterprise Lead
+London, UK
 Apply →
 Finance
 8 roles
@@ -449,7 +449,7 @@ Web Designer, Brand Web Experience
 San Francisco, CA
 Apply →
 Operations
-22 roles
+21 roles
 Data Acquisition Lead, Frontier Environments
 San Francisco, CA
 Apply →
@@ -467,9 +467,6 @@ San Francisco, CA
 Apply →
 Frontier Data Strategist
 New York, NY
-Apply →
-GenAI Compliance Operations & Programs Associate
-Mexico City, MX
 Apply →
 Growth Program Manager
 San Francisco, CA
@@ -517,11 +514,8 @@ Support Systems Specialist (Zendesk, Routing & Analytics)
 India
 Apply →
 People
-4 roles
+3 roles
 Executive Assistant, Enterprise
-San Francisco, CA
-Apply →
-Global Head of Workplace
 San Francisco, CA
 Apply →
 HR Generalist
@@ -532,13 +526,13 @@ Dubai, UAE
 Apply →
 Policy
 5 roles
-AI Policy Lead
+Head of AI Policy
 New York, NY
 Apply →
-AI Policy Lead
+Head of AI Policy
 San Francisco, CA
 Apply →
-AI Policy Lead
+Head of AI Policy
 Washington, DC
 Apply →
 Head of EMEA Policy
@@ -548,12 +542,9 @@ US Policy and International Engagement Lead
 Washington, DC
 Apply →
 Product and Design
-20 roles
+17 roles
 Staff Product Designer, Global Public Sector
 London, UK
-Apply →
-Forward Deployed Product Manager, Enterprise
-New York, NY
 Apply →
 Forward Deployed Product Manager, Enterprise
 London, UK
@@ -567,17 +558,11 @@ Apply →
 Product Manager of AI Applications, Global Public Sector
 Riyadh, Saudi Arabia
 Apply →
-Product Manager, Core Platform
-New York, NY
-Apply →
-Product Manager, Core Platform
-San Francisco, CA
-Apply →
-Senior Product Design Manager, Enterprise
-New York, NY
-Apply →
 Senior Product Design Manager, Enterprise
 London, UK
+Apply →
+Senior Product Design Manager, Enterprise
+New York, NY
 Apply →
 Staff Product Designer
 New York, NY
@@ -798,7 +783,7 @@ Technical Program Manager, Public Sector
 Washington, DC
 Apply →
 Research
-24 roles
+17 roles
 Machine Learning Research Scientist, Evaluations
 San Francisco, CA
 Apply →
@@ -815,15 +800,6 @@ Machine Learning Research Scientist, Post-Training
 Seattle, WA
 Apply →
 Machine Learning Research Scientist, Post-Training
-New York, NY
-Apply →
-ML Research Engineer, ML Systems
-San Francisco, CA
-Apply →
-ML Research Engineer, ML Systems
-Seattle, WA
-Apply →
-ML Research Engineer, ML Systems
 New York, NY
 Apply →
 NeurIPS 2026 - Job Application
@@ -847,22 +823,10 @@ Apply →
 Senior / Staff Machine Learning Research Scientist, Agents
 New York, NY
 Apply →
-Senior Manager, Research Scientist
-San Francisco, CA
-Apply →
-Senior Manager, Research Scientist
-New York, NY
-Apply →
 Senior/Staff Machine Learning Research Engineer, General Agents, Enterprise GenAI
 San Francisco, CA
 Apply →
 Senior/Staff Machine Learning Research Engineer, General Agents, Enterprise GenAI
-New York, NY
-Apply →
-Tech Lead Manager- MLRE, ML Systems
-San Francisco, CA
-Apply →
-Tech Lead Manager- MLRE, ML Systems
 New York, NY
 Apply →
 VP, Research
@@ -937,7 +901,7 @@ Strategist, Qatar
 Doha, Qatar
 Apply →
 University
-7 roles
+5 roles
 Machine Learning Research Intern (Summer 2027)
 New York, NY
 Apply →
@@ -945,19 +909,13 @@ Machine Learning Research Intern (Summer 2027)
 San Francisco, CA
 Apply →
 Software Engineer - New Grad
-San Francisco, CA
+Doha, Qatar
 Apply →
 Software Engineer - New Grad
-Doha, Qatar
-Apply →
-Software Engineer, Public Sector - New Grad
 San Francisco, CA
 Apply →
 Software Engineering Intern (Summer 2027)
 Doha, Qatar
-Apply →
-Software Engineering Intern (Summer 2027)
-San Francisco, CA
 Apply →
 Join
 University

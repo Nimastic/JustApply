@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-44
+43
 )
 Business Operations
 San Francisco
@@ -128,9 +128,6 @@ GTM Systems Engineer
 San Francisco
 Apply
 Head of Global Events
-San Francisco
-Apply
-Head of Tax
 San Francisco
 Apply
 IT Engineer
@@ -215,7 +212,7 @@ San Francisco
 New York City
 Apply
 Campaigns / Webinars
-San Francisco, Austin, New York City
+San Francisco
 Apply
 Customer Community Lead
 San Francisco
@@ -239,7 +236,7 @@ San Francisco
 New York City
 Apply
 Event Marketer
-San Francisco, Austin, New York City
+San Francisco
 Apply
 Field Marketer
 San Francisco
@@ -462,7 +459,7 @@ New York City
 Apply
 Sales
 (
-65
+72
 )
 Account Director
 San Francisco
@@ -488,6 +485,9 @@ Sydney
 •
 Melbourne
 Apply
+Account Director, Enterprise (ASEAN)
+Singapore
+Apply
 Account Director, Enterprise (DACH)
 Munich
 Apply
@@ -497,6 +497,12 @@ New York City
 San Francisco
 •
 Austin
+Apply
+Account Director, Enterprise (India)
+Bangalore
+Apply
+Account Director, Enterprise (South Korea)
+South Korea
 Apply
 Account Director, Majors - Germany South & Austria (DACH)
 Munich
@@ -508,6 +514,15 @@ Account Director, Majors (ANZ)
 Sydney
 •
 Melbourne
+Apply
+Account Director, Majors (ASEAN)
+Singapore
+Apply
+Account Director, Majors (India)
+Bangalore
+Apply
+Account Director, Majors (South Korea)
+South Korea
 Apply
 Business Value Consultant
 San Francisco
@@ -534,6 +549,9 @@ Apply
 Partner Director - Japan
 Tokyo
 Apply
+Partner Director - US
+San Francisco
+Apply
 Partner Lead - APAC
 Singapore
 Apply
@@ -541,7 +559,7 @@ Partner Lead - Japan
 Tokyo
 Apply
 Regional Sales Director
-San Francisco, Austin, New York City
+San Francisco
 Apply
 Regional Sales Director, Enterprise - Digital Native (Benelux)
 Benelux
@@ -658,7 +676,7 @@ Regional Vice President of Sales (South Korea)
 South Korea
 Apply
 Sales Development Manager
-San Francisco, Austin, New York City
+San Francisco
 Apply
 Sales Development Representative
 New York City

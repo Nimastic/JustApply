@@ -511,7 +511,6 @@ Regular
 Intern
 Specialization
 Accounting
-Administrative Services
 Administrative Support
 Applications/Systems Engineering
 Artificial Intelligence

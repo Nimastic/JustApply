@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-146
+151
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-146
+151
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -304,34 +304,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Infrastructure, Google Cloud Platforms
-corporate_fare
-Google
-place
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +3 more
-; +2 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-; Sunnyvale, CA, USA
-; +3 more
-; +2 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++ or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Platforms
-link
-Copy link
-email
-Email a friend
 Staff Software Engineer, Backend Infrastructure and Rapid Prototyping, Google Labs
 corporate_fare
 Google
@@ -358,6 +330,34 @@ Bachelor’s degree in Computer Science, Mathematics, or equivalent practical ex
 Learn more
 share
 Share Staff Software Engineer, Backend Infrastructure and Rapid Prototyping, Google Labs
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Infrastructure, Google Cloud Platforms
+corporate_fare
+Google
+place
+New York, NY, USA
+; Sunnyvale, CA, USA
+; +3 more
+; +2 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+; Sunnyvale, CA, USA
+; +3 more
+; +2 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++ or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Google Cloud Platforms
 link
 Copy link
 email
@@ -676,8 +676,8 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 146 rows
-1‑20 of 146
+Showing 1 to 20 of 151 rows
+1‑20 of 151
 navigate_next
 Go to next page
 Follow Life at Google on

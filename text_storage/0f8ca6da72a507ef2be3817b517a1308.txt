@@ -15,7 +15,7 @@ One
 Zoox.
 Clear
 Explore all jobs
-270
+274
 Ground-up thinking gets us places
 Ground-up
 thinking
@@ -118,8 +118,8 @@ Manufacturing Operations
 Legal, EHS, & Security
 Experience, Communications & Marketing
 Product, Features & Homologation
-People Experience
 Supply Chain Quality and Reliability
+People Experience
 Fleet Operations
 Information Technology and Applications
 Advanced Hardware Engineering
@@ -137,6 +137,7 @@ Atlanta, GA
 Austin, TX
 Hayward, CA
 San Francisco, CA
+Phoenix, AZ
 Fremont, CA
 Houston, TX
 Tel Aviv, IL
@@ -145,7 +146,6 @@ Las Vegas, NV
 Banbury, UK
 Los Angeles, CA
 Miami, FL
-Phoenix, AZ
 Dallas, TX
 clear
 filter by
@@ -156,13 +156,13 @@ Internship/Co-op
 Full-time
 Contract
 clear
-270 jobs, in
+274 jobs, in
 All job functions
 in
 All locations
 and
 All work types
-Page 1 of 27. Showing jobs 1 to 10 of 270.
+Page 1 of 28. Showing jobs 1 to 10 of 274.
 AI Engineering Intern, Operational Safety [Summer 2027]
 Zoox Internships
 Safety Policy and Strategy
@@ -214,8 +214,8 @@ Software
 Autonomy Software
 Contract
 Foster City, CA
-Showing 1-10 of 270
-1 of 27
+Showing 1-10 of 274
+1 of 28
 Site Map
 How To Ride
 Where to Ride

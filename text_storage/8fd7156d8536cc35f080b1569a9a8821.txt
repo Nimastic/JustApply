@@ -1,3 +1,4 @@
+Come Work at Verkada!
 Demo
 EN (US)
 English (United States)
@@ -242,8 +243,8 @@ Pricing and Commercial Operations
 Product Management
 Verkada Global Services
 All Recruiting - Dept
-Sales Recruiting
 Marketing Recruiting
+Sales Recruiting
 Software Recruiting
 Product Recruiting
 All Sales - Dept
@@ -251,8 +252,8 @@ International
 Global
 Mid-Market Select
 Mid-Market Territory
-Channel
 Solutions Engineering
+Channel
 Enterprise
 Sales Development
 Manager/Director
@@ -298,9 +299,9 @@ San Mateo, CA United States
 Physical Security Operations, Senior Manager
 San Mateo, CA United States
 Senior Product Counsel
-Austin, TX United States
-Senior Product Counsel
 San Mateo, CA United States
+Senior Product Counsel
+Austin, TX United States
 IT
 IT Engineer
 San Mateo, CA United States
@@ -412,6 +413,8 @@ Hardware Engineer
 Taipei, Taiwan
 Hardware Engineering Program Manager
 San Mateo, CA United States
+NPI Project Manager
+Taipei, Taiwan
 Product Design Mechanical Engineer
 San Mateo, CA United States
 Hardware Operations
@@ -420,9 +423,9 @@ Salt Lake City, UT United States
 Customer Operations & Logistics Coordinator, Tampa
 Tampa, FL United States
 Global Sourcing Manager
-San Mateo, CA United States
-Global Sourcing Manager
 Taipei, Taiwan
+Global Sourcing Manager
+San Mateo, CA United States
 Global Sourcing - Masters Program
 San Mateo, CA United States
 Reliability Engineering and Quality Manager
@@ -452,25 +455,25 @@ Austin, TX United States
 Regional Field Marketing Manager, Central
 Chicago, IL United States
 Regional Field Marketing Manager, East
-Philadelphia, PA United States
-Regional Field Marketing Manager, East
 Tampa, FL United States
+Regional Field Marketing Manager, East
+New York City, NY United States
 Regional Field Marketing Manager, East
 Atlanta, GA United States
 Regional Field Marketing Manager, East
-New York City, NY United States
+Philadelphia, PA United States
 Senior Regional Field Marketing Manager, Central
 Chicago, IL United States
 Senior Regional Field Marketing Manager, Central
 Austin, TX United States
 Senior Regional Field Marketing Manager, East
-New York City, NY United States
-Senior Regional Field Marketing Manager, East
 Atlanta, GA United States
 Senior Regional Field Marketing Manager, East
-Philadelphia, PA United States
+New York City, NY United States
 Senior Regional Field Marketing Manager, East
 Tampa, FL United States
+Senior Regional Field Marketing Manager, East
+Philadelphia, PA United States
 Growth
 Growth Manager
 San Mateo, CA United States
@@ -546,8 +549,6 @@ Lead Product Manager, Intercom Calling
 San Mateo, CA United States
 Lead Product Manager, New Alarms Product
 San Mateo, CA United States
-Lead Product Manager, New Alarms Product
-San Mateo, CA United States
 Lead Product Manager, Perimeter & Intrusion Security
 San Mateo, CA United States
 Lead Product Manager, Security Trailers
@@ -568,6 +569,17 @@ New York City, NY United States
 Senior Project Engineer, Global Services
 New York City, NY United States
 Recruiting - Dept
+Marketing Recruiting
+Associate Recruiter - Marketing
+San Mateo, CA United States
+Recruiter
+San Mateo, CA United States
+Senior Recruiter
+San Mateo, CA United States
+Senior Recruiter - Marketing
+Austin, TX United States
+Staff Recruiter
+San Mateo, CA United States
 Sales Recruiting
 Business Recruiter, R4R
 San Mateo, CA United States
@@ -579,17 +591,6 @@ Sales Recruiting Manager
 London
 Senior Sales Recruiter, Early Careers
 San Mateo, CA United States
-Verkademy Program Coordinator
-San Mateo, CA United States
-Marketing Recruiting
-Recruiter
-San Mateo, CA United States
-Senior Recruiter
-San Mateo, CA United States
-Senior Recruiter - Marketing
-Austin, TX United States
-Staff Recruiter
-San Mateo, CA United States
 Software Recruiting
 Recruiting Program Coordinator
 San Mateo, CA United States
@@ -599,8 +600,6 @@ Staff Technical Recruiter
 San Mateo, CA United States
 Product Recruiting
 Senior Technical Recruiter - Product
-San Mateo, CA United States
-Staff Technical Recruiter - Product
 San Mateo, CA United States
 Sales - Dept
 International
@@ -674,27 +673,90 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-Salt Lake City, UT United States
-Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
-Account Executive, Territory (Mid-Market)
-Atlanta, GA United States
-Account Executive, Territory (Mid-Market)
-Philadelphia, PA United States
-Account Executive, Territory (Mid-Market)
-St. Petersburg, FL United States
-Account Executive, Territory (Mid-Market)
 San Mateo, CA United States
 Account Executive, Territory (Mid-Market)
-New York City, NY United States
+Austin, TX United States
 Account Executive, Territory (Mid-Market)
 Tempe, AZ United States
 Account Executive, Territory (Mid-Market)
-Austin, TX United States
+Salt Lake City, UT United States
+Account Executive, Territory (Mid-Market)
+St. Petersburg, FL United States
+Account Executive, Territory (Mid-Market)
+Atlanta, GA United States
+Account Executive, Territory (Mid-Market)
+Los Angeles, CA United States
+Account Executive, Territory (Mid-Market)
+New York City, NY United States
+Account Executive, Territory (Mid-Market)
+Philadelphia, PA United States
 Office Coordinator, Atlanta (Fixed-Term/ Part-Time)
 Atlanta, GA United States
 Office Coordinator, Chicago (Fixed-Term/ Part-Time)
 Chicago, IL United States
+Solutions Engineering
+Associate Solutions Engineering Program Manager
+San Mateo, CA United States
+Channel Solutions Engineer
+Seattle, WA United States
+Channel Solutions Engineer
+Chicago, IL United States
+Channel Solutions Engineer
+Atlanta, GA United States
+Channel Solutions Engineer
+San Mateo, CA United States
+Channel Solutions Engineer
+Denver, CO United States
+Channel Solutions Engineer, ANZ
+Sydney, Australia
+Enterprise Solutions Engineer
+Italy
+Enterprise Solutions Engineer
+Ireland
+Enterprise Solutions Engineer, Central Corp
+Nashville, TN United States
+Enterprise Solutions Engineer - Finnish Speaking
+Finland
+Enterprise Solutions Engineer - German Speaking
+Vienna, Austria
+Enterprise Solutions Engineering Manager, US East
+New England, United States
+Enterprise Solutions Engineer, Melbourne
+Melbourne, Australia
+Enterprise Solutions Engineer, Muni
+Los Angeles, CA United States
+Enterprise Solutions Engineer, Quebec
+Quebec, Canada
+Enterprise Solutions Engineer, State/Local
+Austin, TX United States
+Enterprise Solutions Engineer, State/Local
+Chicago, IL United States
+Federal Solutions Engineer, West Coast
+San Mateo, CA United States
+Global Solutions Engineer
+United States
+Global Solutions Engineer, LATAM
+Mexico City, Mexico
+Senior Solutions Engineering Recruiter
+San Mateo, CA United States
+Solutions Engineer
+Salt Lake City, UT United States
+Solutions Engineer, Auckland
+New Zealand
+Solutions Engineering Manager, EMEA
+London
+Solutions Engineering Manager, Select & Territory
+San Mateo, CA United States
+Solutions Engineering Manager, Select & Territory
+Tempe, AZ United States
+Solutions Engineering Manager, Select & Territory
+St. Petersburg, FL United States
+Solutions Engineer, Sydney
+Sydney, Australia
+Technical Content Delivery Manager
+San Mateo, CA United States
+Technical Trainer, VCE
+Remote
 Channel
 Channel Development Manager, State Government - East
 United States
@@ -716,67 +778,6 @@ Channel Sales Manager, Sweden
 Stockholm, Sweden
 Channel Sales Manager, Sydney (NSW)
 Sydney, Australia
-Solutions Engineering
-Channel Solutions Engineer
-Seattle, WA United States
-Channel Solutions Engineer
-San Mateo, CA United States
-Channel Solutions Engineer
-Chicago, IL United States
-Channel Solutions Engineer
-Denver, CO United States
-Channel Solutions Engineer
-Atlanta, GA United States
-Channel Solutions Engineer, ANZ
-Sydney, Australia
-Enterprise Solutions Engineer
-Italy
-Enterprise Solutions Engineer
-Ireland
-Enterprise Solutions Engineer, Central Corp
-Nashville, TN United States
-Enterprise Solutions Engineer - Finnish Speaking
-Finland
-Enterprise Solutions Engineer - German Speaking
-Vienna, Austria
-Enterprise Solutions Engineering Manager, US East
-New England, United States
-Enterprise Solutions Engineer, Melbourne
-Melbourne, Australia
-Enterprise Solutions Engineer, Muni
-Dallas, TX United States
-Enterprise Solutions Engineer, Quebec
-Quebec, Canada
-Enterprise Solutions Engineer, State
-Chicago, IL United States
-Enterprise Solutions Engineer, State
-Austin, TX United States
-Federal Solutions Engineer, West Coast
-San Mateo, CA United States
-Global Solutions Engineer
-United States
-Global Solutions Engineer, LATAM
-Mexico City, Mexico
-Senior Solutions Engineering Recruiter
-San Mateo, CA United States
-Solutions Engineer
-Salt Lake City, UT United States
-Solutions Engineer, Auckland
-New Zealand
-Solutions Engineering Manager, EMEA
-London
-Solutions Engineering Manager, Select & Territory
-St. Petersburg, FL United States
-Solutions Engineering Manager, Select & Territory
-San Mateo, CA United States
-Solutions Engineering Manager, Select & Territory
-Tempe, AZ United States
-Solutions Engineer, Sydney
-Sydney, Australia
-Technical Content Delivery Manager
-San Mateo, CA United States
-Technical Trainer, VCE
-Remote
 Enterprise
 Customer Success Manager – Federal Executive Protection and Residential Security
 Washington, D.C. United States
@@ -810,6 +811,8 @@ Director, Global Enterprise Accounts
 San Mateo, CA United States
 Director of Sales - NYC
 New York City, NY United States
+Director of Sales - SLC SLED
+Salt Lake City, UT United States
 Regional Sales Manager, Mid-Market, Atlanta
 Atlanta, GA United States
 Regional Sales Manager, Mid-Market, Austin
@@ -820,9 +823,9 @@ Regional Sales Manager, Mid-Market, Tampa
 Tampa, FL United States
 Enablement
 Enterprise Sales Enablement Manager
-San Mateo, CA United States
-Enterprise Sales Enablement Manager
 New York City, NY United States
+Enterprise Sales Enablement Manager
+San Mateo, CA United States
 Sr. Manager Mid Market Field Enablement
 San Mateo, CA United States
 Strategy/Operations
@@ -902,13 +905,13 @@ Senior Software Engineer - Command Connector
 San Mateo, CA United States
 Senior Software Engineer - Computer Vision
 San Mateo, CA United States
+Senior Software Engineer in Test (SDET), Cameras
+San Mateo, CA United States
 Senior Software Engineer – Storage Systems
 San Mateo, CA United States
 Senior Systems Engineer - Camera Platform
 San Mateo, CA United States
 Senior Systems Engineer - Streaming
-San Mateo, CA United States
-Senior Test Engineer, Cameras
 San Mateo, CA United States
 Software Engineer - Imaging Systems
 San Mateo, CA United States
@@ -927,8 +930,6 @@ QA Automation Engineer
 Poland
 Security
 Embedded Linux Security Engineer
-San Mateo, CA United States
-GRC Engineer
 San Mateo, CA United States
 GRC Engineer
 San Mateo, CA United States
@@ -1049,9 +1050,9 @@ Technical Support Engineering
 Senior Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-Sydney, Australia
-Technical Support Engineer
 London
+Technical Support Engineer
+Sydney, Australia
 Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer (Bilingual English/Japanese)
@@ -1124,7 +1125,6 @@ CA Privacy
 Legal Center
 Privacy Center
 Terms of Service
-Come Work at Verkada!
 Your Privacy Choices
 We use cookies and similar technologies to deliver the site, provide security, improve and personalize your experience (including delivering more relevant ads), and provide advertising-related analytics (e.g., optimizing our ad campaigns).  Some of these uses may be considered "selling" or "sharing” for targeted, online advertising purposes under certain laws. You may opt out of our “sale” or “sharing” of your data through cookies. If you select “Reject All,” we will not “share” or “sell” your personal information through cookies, but we will continue to use other cookies as defined in our Cookie Policy. If you take no action or select “Confirm My Choices,” we will continue to use cookies for purposes that may be considered a “share” or “sale” of your data. To learn more, see our Cookie Policy.
 We may also make available certain contact information, such as name, email address, phone number, and mailing address, to other businesses in a way that is considered a sale, or share/use for targeted ads. Depending on where you reside, you may have the right to opt out of this activity. To opt out of these sales/sharing, please visit the opt-out form

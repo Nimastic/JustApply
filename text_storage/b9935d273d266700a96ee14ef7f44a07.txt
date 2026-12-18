@@ -46,10 +46,13 @@ Controllership
 South San Francisco HQ
 AI Transformation Lead, Marketing
 Marketing
-Remote in United States
+Remote in Canada
 AI Transformation Lead, Marketing
 Marketing
-Atlanta
+Toronto
+AI Transformation Lead, Marketing
+Marketing
+Remote in United States
 AI Transformation Lead, Marketing
 Marketing
 Chicago
@@ -74,9 +77,6 @@ Tokyo
 Account Executive - LATAM (Hunter)
 Sales
 Mexico City
-Account Executive - Nordics (Hunter)
-Sales
-Stockholm
 1
 2
 3
@@ -84,10 +84,10 @@ Stockholm
 5
 6
 …
-61
+62
 Prev
-1 of 61
-61 of 61
+1 of 62
+62 of 62
 Next
 Help us improve the conditions for economic growth and prosperity
 We embrace diverse perspectives, ideas, and backgrounds at Stripe. We’re committed to providing equal employment opportunities for all applicants and employees. Stripe doesn’t discriminate on the basis of any protected characteristic, including race, color, ancestry, national origin, religion (including religious dress), creed, age, disability (mental and physical), sex, gender (including pregnancy, childbirth, breastfeeding, or related medical conditions), sexual orientation, gender identity, gender expression, medical condition, genetic information, family care or medical leave status, marital status, domestic partner status, military and veteran status (including military spouse status), or any other characteristic protected by US federal, state or local laws, or the laws of the country or jurisdiction where you work.
@@ -173,6 +173,7 @@ Customer stories
 Blog
 Community
 Sessions annual conference
+Post-quantum cryptography
 Privacy and terms
 Prohibited and restricted businesses
 Licenses

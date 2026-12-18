@@ -8,8 +8,8 @@ Investors
 Foundation
 Strategic Capital
 Menu
-AMS €22.62
-+0.02
+AMS €22.80
++0.10
 About
 About
 Where We Operate
@@ -139,7 +139,7 @@ Select a division
 Locations
 Select a location
 Search
-Displaying 10 of 40 results
+Displaying 10 of 43 results
 Hong Kong | Compliance
 Compliance Officer
 Flow Traders is looking for a Compliance Officer to join our Compliance team in Hong Kong. The ideal candidate is curious and passionate about the financial markets. This is a unique opportunity to join a leading proprietary trading firm with an entrepreneurial and innovative culture at the heart of its business.  We value quick-witted, creative minds and challenge them to make full use of their capacities. If you aim high, the sky is the limit!
@@ -148,9 +148,17 @@ New York | Data
 Core Data Engineer
 Flow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market data; and records of our trades, orders, quotes, and inquiries. High-quality data is the cornerstone of Flow Traders' strategic direction - beyond reducing complexity and BAU for stakeholders across the organization, quality data is a key requirement for our growth of quantitative trading styles.​
 About this role
+Amsterdam | Data
+Core Data Engineer
+Flow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market data; and records of our trades, orders, quotes, and inquiries. High-quality data is the cornerstone of Flow Traders' strategic direction - beyond reducing complexity and BAU for stakeholders across the organization, quality data is a key requirement for our growth of quantitative trading styles.​
+About this role
 Hong Kong | Trading
 Delta One Trader
 Flow Traders is looking for a Delta One Trader to join our growing trading team in Hong Kong. This is a unique opportunity to join a leading proprietary trading firm, working alongside some of the brightest minds in the industry.
+About this role
+Amsterdam | Legal
+Deputy Corporate Secretary
+Flow Traders is looking for a Deputy Corporate Secretary to join our Legal & Corporate Secretariat team in Amsterdam. Are you a corporate lawyer, candidate civil-law notary, in-house counsel or (deputy) corporate secretary who enjoys sharp legal work as much as making things happen? In this role, you work at a high legal level on corporate law, governance and projects at a listed company, and your work goes straight to the boardroom table.
 About this role
 Amsterdam | Trading
 Digital Assets Trader
@@ -164,21 +172,13 @@ Hong Kong | Trading
 Digital Assets Trader
 Flow Traders is looking for an Experienced Digital Assets Trader to join our global Digital Assets Trading team, with the opportunity to be based in Hong Kong. We are seeking candidates with a proven track record in low-latency (CeFi) trading and/or on-chain (DeFi) trading. The ideal candidate has demonstrated significant and consistent PnL generation through strategies deployed in production and brings deep expertise in crypto market structure.
 About this role
-Hong Kong | Trading
-Experienced MFT Quantitative Researcher
-Flow Traders is looking for an Experienced Quantitative Researcher who specializes in mid-frequency research to join us in our Hong Kong office. This is a unique opportunity to join a leading proprietary trading firm where quantitative research, technology, and an entrepreneurial culture are at the heart of our business.
+Amsterdam  | Product Development
+Engineering Manager - OTC Trading
+Flow Traders is transforming its institutional trading platform across Equities, ETFs, Fixed Income and Crypto. Within OTCTECH, we are building a new OTC Trading Engine, and we're looking for an Engineering Manager in Amsterdam to lead the team behind it.
 About this role
-Hong Kong | Trading
-Experienced Quantitative Researcher
-Flow Traders is looking for a Senior Quantitative Researcher to join us in our Hong Kong office. This is a unique opportunity to join a leading proprietary trading firm where quantitative research, technology, and an entrepreneurial culture are at the heart of our business. In this role, you will identify and develop new trading opportunities by leveraging Flow Traders’ advanced research capabilities and quantitative trading platform
-About this role
-New York | Events
-Experienced Quantitative Researcher
-Flow Traders is looking for a experienced Quantitative Researcher who specializes in high-frequency research to join us in our New York office. This is a unique opportunity to join a leading proprietary trading firm with an entrepreneurial and quantitative culture at the heart of its business.
-About this role
-Amsterdam | HR & Recruitment
-HR Operations and Data Analytics Specialist
-Flow Traders is looking for an experienced HR Operations and Data Analytics Specialist to join our HR & Recruitment team in Amsterdam. In this role, you will act as a trusted HR partner, providing operational and strategic HR support across our European offices while driving people initiatives, process improvements, and data-driven decision-making.
+Amsterdam  | Product Development
+Engineering Manager - Post-Trade Platform
+Flow Traders is transforming its institutional trading platform across Equities, ETFs, Fixed Income and Crypto. Within OTCTECH, we are building the next generation of our post-trade platform, and we're looking for an Engineering Manager in Amsterdam to lead the team behind it.
 About this role
 Show more
 We

@@ -53,6 +53,7 @@ Learn more
 Read about our partners
 Try Beam today
 Platform
+Beam requires WebGL2 graphics acceleration. Please enable it and reload the page.
 Introducing Beam: Reflection’s 501B open-weight model
 We build open models for everyone to access, use, and build on
 Try it now
@@ -94,6 +95,7 @@ Build with Beam
 Our first open-weight model is a 501B MoE model, built for coding, reasoning, and agentic workloads.
 Weights
 API
+Beam requires WebGL2 graphics acceleration. Please enable it and reload the page.
 Our Partners
 The most important technology in history has been built in the open
 Our convictions

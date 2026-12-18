@@ -265,7 +265,7 @@ Browse our model catalog, or deploy your own custom model
 Browse models
 Latest from our blog:
 New
-Accelerating hardware bringup in MAX with plugins
+MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types
 Get the latest news,
 announcements & updates:
 Join our Newsletter

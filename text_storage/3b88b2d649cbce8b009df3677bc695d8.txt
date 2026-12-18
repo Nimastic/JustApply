@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2122 results
+2149 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2122 results, page 1
+Showing 8 of 2149 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -77,15 +77,6 @@ Minimum of Bachelor’s degree in Computer Science or prior relevant engineering
 …
 Principal Software Engineer
 Save job Principal Software Engineer
-Berlin, BE, DEU
-Posted Nov 27, 2025
-Basic qualifications
-Bachelor’s degree in computer science or related technical field
-10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
-Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
-…
-Principal Software Engineer
-Save job Principal Software Engineer
 Seattle, WA, USA
 +2 other locations
 Posted Oct 19, 2026
@@ -104,6 +95,15 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
+Principal Software Engineer
+Save job Principal Software Engineer
+Berlin, BE, DEU
+Posted Nov 27, 2025
+Basic qualifications
+Bachelor’s degree in computer science or related technical field
+10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
+Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
+…
 Software Engineer, DynamoDB Performance
 Save job Software Engineer, DynamoDB Performance
 Seattle, WA, USA
@@ -119,7 +119,7 @@ Basic qualifications
 4
 5
 ellipsis
-266
+269
 Current page 1
 Discover
 News

@@ -411,9 +411,7 @@ San Francisco, CA 94104
 1-866-330-0121
 See Careers
 at Databricks
-© Databricks
-2026
-. All rights reserved. Apache, Apache Spark, Spark, the Spark Logo, Apache Iceberg, Iceberg, and the Apache Iceberg logo are trademarks of the
+© Databricks 2026. All rights reserved. Apache, Apache Spark, Spark, the Spark Logo, Apache Iceberg, Iceberg, and the Apache Iceberg logo are trademarks of the
 Apache Software Foundation
 .
 Privacy Notice

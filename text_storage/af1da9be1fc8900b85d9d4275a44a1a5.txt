@@ -55,54 +55,58 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2807 open jobs
+2823 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3268 open jobs
+3049 open jobs
 Amazon Operations
-962 open jobs
+956 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-DCEO Engineer, DCEO, BOM InfraOps
-Save job DCEO Engineer, DCEO, BOM InfraOps
+Data Center Technician (DCO), Data Center Operations
+Save job Data Center Technician (DCO), Data Center Operations
 Mumbai, MH, IND
-Posted Dec 17, 2026
+Posted Dec 18, 2026
+Basic qualifications
+2+ years of computer hardware troubleshooting and repair experience
+1+ years of computer networking experience
+High school or equivalent diploma
+Technical Operations Engineer, Data Centre Engineering Operations
+Save job Technical Operations Engineer, Data Centre Engineering Operations
+Melbourne, VIC, AUS
+Posted Dec 18, 2026
 Basic qualifications
 Bachelor's degree
-Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
-Data Center Engineering Operations engineer, BOM Infraops
-Save job Data Center Engineering Operations engineer, BOM Infraops
-Mumbai, MH, IND
+design, planning, delivery, and operation of all AWS
+Data Center Controls Engineer, Controls Team
+Save job Data Center Controls Engineer, Controls Team
+Canton, MS, USA
 Posted Dec 17, 2026
 Basic qualifications
-Bachelor's degree
-Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
-Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps
-Save job Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps
-Mumbai, MH, IND
+Experience reading and interpreting construction drawings and specifications
+2+ years of general contractor and vendor management work (request for proposals, bidding, change orders, quality control, RFI/submittal tracking) associated with construction and project execution experience
+Bachelor’s degree in Mechanical Engineering, Electrical Engineering, or an equivalent engineering science plus 3+ years of relevant controls experience, OR 8+ years of relevant controls experience in lieu of a degree.
+…
+Engineering Operation Technician, DCC Communities
+Save job Engineering Operation Technician, DCC Communities
+Jeffersonville, OH, USA
++3 other locations
 Posted Dec 17, 2026
 Basic qualifications
-Bachelor's degree
-Experience leading and managing operations of critical facilities which require in-depth knowledge in electrical, mechanical, and control systems
-Data Center Engineering Operations, DC Communities
-Save job Data Center Engineering Operations, DC Communities
-Jakarta, IDN
+2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
+Experience with Microsoft Office products and applications
+Work flexible schedule including weekends, nights, and holidays
+Data Center Manager, DCO
+Save job Data Center Manager, DCO
+Douglasville, GA, USA
 Posted Dec 17, 2026
 Basic qualifications
-Demonstrate skills, competencies, and capabilities in leading and managing operation of critical facilities which require in-depth knowledge in electrical, mechanical, and control system (generators, chillers, cooling towers, air handling units, UPS and DRUPS, electrical sub distribution systems, fire detection and suppression systems).
-Knowledge in leading and managing emergency situation and operation management (safety, security, availability, and efficiency).
-Bachelor’s Degree in Electrical Engineering, Mechanical Engineering or relevant discipline with 5+ years of Data Center Engineering Experience, Power Utilities or Oil & Gas.
-Data Center Logistics Specialist, Logistics
-Save job Data Center Logistics Specialist, Logistics
-Ridgeland, MS, USA
-Posted Dec 17, 2026
-Basic qualifications
-1+ years of shipping & receiving, inventory and warehousing practices experience
-1+ years of logistics experience
-High school diploma or equivalent
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -115,11 +119,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4634 open jobs
+4627 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2124 open jobs
+2137 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

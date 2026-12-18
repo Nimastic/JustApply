@@ -49,37 +49,6 @@ Design Verification Engineer - SoC
 ASIC
 DFT (Design For Test) Engineer
 View More
-Leadership Team
-Leadership Team
-Gavin Uberti
-Co-Founder & CEO
-Harvard Thiel Fellow. World math champion, Math 55 alumnus, expert in AI compilers, developed the Cortex-M backend for TVM.
-Robert Wachen
-Co-Founder & President
-Harvard Thiel Fellow. Co-founded Prod ($100B+ cohort valuation) and Mentor Labs (acq. by Crimson Education).
-Mark Ross
-CTO
-Ex-CTO of Cypress (acquired for $9.4B). Shipped 5 systems generating >$1B in revenue, all on A0 silicon.
-Brian Loiler
-VP of Platform
-Ex-NVIDIA for 22 years. Led platform engineering teams across NVIDIA. Built the HGX and DGX systems from scratch.
-Wayne Cao
-VP of Production
-Led 0-1 production & supply chain ramps for 24 products including the original iPhone, MacBook Air, Pixel, and Chromebook.
-Saptadeep Pal
-VP of ASIC & Architecture
-Co-founded Auradine. NVIDIA H100/A100/V100 architecture team. Qualcomm award for research on waferscale SRAM & DRAM stacking.
-David Munday
-VP of Software
-Built the TPU software team (TPU v1-v5) and led research for Project Astra at Deepmind.
-Tim Perevozchikov
-VP of Finance
-Ex-VP Quant Trading & Chief of Staff to CEO at Two Sigma Securities. Built multiple new trading desks from scratch.
-Ajat Hukkoo
-Distinguished Engineer at Broadcom & VP of Intel's Custom Silicon Group. Shipped 300 million chips across nine A0 products.
-Chris Zhu
-Co-Founder
-Harvard Thiel Fellow. Math and high performance computing researcher, Math 55 alumnus. Published novel combinatorics work.
 Legal
 Privacy
 Privacy Notice

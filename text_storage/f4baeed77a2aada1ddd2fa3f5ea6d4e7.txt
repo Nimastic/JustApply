@@ -394,10 +394,14 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-20 open roles
+22 open roles
 Open Roles
 All departments
 Commercial Ops - AS
+(
+1
+)
+Employee Experience & Facilities
 (
 1
 )
@@ -427,7 +431,7 @@ People Operations
 )
 Product
 (
-2
+3
 )
 Recruiting
 (
@@ -440,7 +444,7 @@ Software Engineering
 All locations
 Abu Dhabi
 (
-3
+4
 )
 Boston
 (
@@ -452,7 +456,7 @@ Houston
 )
 New York City
 (
-9
+10
 )
 Pittsburgh
 (
@@ -472,6 +476,10 @@ Commercial Ops - AS
 Houston
 ·
 Pittsburgh
+Workplace Experience Manager
+↗
+Employee Experience & Facilities
+New York City
 Forward Deployed Engineer
 ↗
 Forward Deployed Engineering
@@ -544,6 +552,10 @@ Houston
 Pittsburgh
 ·
 Houston
+Product Designer | Middle East
+↗
+Product
+Abu Dhabi
 Staff Product Designer | Spatial Experiences
 ↗
 Product

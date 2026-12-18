@@ -234,7 +234,7 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-70
+69
 AI Platform General
 Senior/Staff Software Engineer, AI Agent Infrastructure
 Mountain View, California (HQ)
@@ -417,9 +417,6 @@ Project Manager, Data Quality
 Mountain View, California (HQ)
 Full-Time
 Senior Program Manager, Perception Data Operations
-Mountain View, California (HQ)
-Full-Time
-Senior Program Manager, Validation Operations
 Mountain View, California (HQ)
 Full-Time
 Software Operations Specialist (12 month duration)

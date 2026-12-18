@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-193 Open Roles
+192 Open Roles
 ROLE
 Windows Support Engineer
 FOCUS
@@ -512,13 +512,7 @@ Network Engineering
 LOCATION
 New York
 ROLE
-Corporate Access Analyst
-FOCUS
-Corporate Access
-LOCATION
-London
-ROLE
-Head of Security Operations India
+SOC Manager
 FOCUS
 Information Security
 LOCATION

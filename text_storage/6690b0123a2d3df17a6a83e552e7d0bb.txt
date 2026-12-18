@@ -232,6 +232,10 @@ Device Management Engineer
 San Carlos
 ,
 California
+Enterprise IT Engineer
+San Carlos
+,
+California
 IT Technician - Hayward
 Hayward
 ,
@@ -366,6 +370,14 @@ Quality Inspector
 Hayward
 ,
 California
+Senior Battery and Materials Compliance Engineer
+San Carlos
+,
+California
+Senior Global Trade Compliance Specialist
+Hayward
+,
+California
 Senior Manager Quality Engineering
 Hayward
 ,
@@ -391,10 +403,6 @@ San Carlos
 ,
 California
 Senior Manufacturing Engineer - Hands
-San Carlos
-,
-California
-Senior Safety Compliance Engineer
 San Carlos
 ,
 California
