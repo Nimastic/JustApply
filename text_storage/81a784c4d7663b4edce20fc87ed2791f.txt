@@ -124,6 +124,7 @@ Terminal
 Treasury
 Treasury for platforms
 Usage-based billing
+Vault
 Solutions
 Enterprises
 Startups

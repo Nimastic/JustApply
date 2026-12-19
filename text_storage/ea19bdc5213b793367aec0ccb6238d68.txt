@@ -16,6 +16,18 @@ Location
 Level
 Filters
 Filters
+Graduate ASIC Front-End Design Engineer
+Amsterdam
+Graduate
+Technology
+Graduate
+Technology
+Graduate ASIC Physical Design Engineer
+Amsterdam
+Experienced
+Technology
+Experienced
+Technology
 Production Software Engineering Team Lead
 Chicago
 Experienced
@@ -36,18 +48,6 @@ Experienced
 Risk, Finance & Legal
 Trading Operations Analyst
 Sydney
-Experienced
-Trading
-Experienced
-Trading
-Quantitative Researcher
-New York
-Experienced
-Quantitative Research & Machine Learning
-Experienced
-Quantitative Research & Machine Learning
-Trader
-Chicago
 Experienced
 Trading
 Experienced
@@ -112,7 +112,7 @@ Early Careers
 Technology
 Early Careers
 Technology
-Showing: 16 / 140
+Showing: 16 / 139
 Load 16 more
 Load 16 more
 Filter

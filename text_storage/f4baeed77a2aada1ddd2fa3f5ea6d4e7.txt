@@ -394,7 +394,7 @@ Plays for
 Mitchell Felix
 Robot Field Operator
 Careers
-22 open roles
+23 open roles
 Open Roles
 All departments
 Commercial Ops - AS
@@ -413,6 +413,10 @@ Government - Software Engineering
 (
 1
 )
+Government Ops - Delivery
+(
+1
+)
 Hardware Engineering
 (
 2
@@ -423,7 +427,7 @@ Marketing & Design
 )
 Operations
 (
-4
+5
 )
 People Operations
 (
@@ -431,7 +435,7 @@ People Operations
 )
 Product
 (
-3
+2
 )
 Recruiting
 (
@@ -444,7 +448,7 @@ Software Engineering
 All locations
 Abu Dhabi
 (
-4
+5
 )
 Boston
 (
@@ -452,7 +456,7 @@ Boston
 )
 Houston
 (
-4
+3
 )
 New York City
 (
@@ -506,6 +510,10 @@ New York City
 Washington, D.C.
 ·
 Boston
+Field Services Manager | Manufacturing
+↗
+Government Ops - Delivery
+Pittsburgh
 Forward Deployed Robotics Engineer
 ↗
 Hardware Engineering
@@ -524,6 +532,10 @@ API Inspector
 ↗
 Operations
 Salt Lake City
+Head of Inspection Operations | Middle East
+↗
+Operations
+Abu Dhabi
 NDT Advanced Services Operator | Middle East
 ↗
 Operations
@@ -544,14 +556,6 @@ People Operations
 Pittsburgh
 ·
 New York City
-Deployment Lead | Oil & Gas
-↗
-Product
-Houston
-·
-Pittsburgh
-·
-Houston
 Product Designer | Middle East
 ↗
 Product

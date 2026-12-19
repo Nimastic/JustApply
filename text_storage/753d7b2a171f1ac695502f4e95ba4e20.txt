@@ -14,10 +14,10 @@ All Employment Types
 Full time (10)
 Location
 All Locations
-Montreal (7)
+Montreal (5)
 New York (7)
-Paris (6)
-Singapore (5)
+Paris (7)
+Singapore (6)
 Location Type
 All Location Types
 On-site (10)
@@ -26,12 +26,12 @@ All Departments
 General Application
 All Departments • Paris; Montreal; New York; Singapore • Full time • On-site
 General and Administration
+Group Financial Controller
+General and Administration • Paris • Full time • On-site
 Legal Counsel, AI, Data & IP
 General and Administration • Paris; New York • Full time • On-site
-Office Manager / Executive Assistant - Montreal
-General and Administration • Montreal • Full time • On-site
 Office Manager / Executive Assistant - Singapore
-General and Administration • Montreal • Full time • On-site
+General and Administration • Singapore • Full time • On-site
 Technical Staff
 AMI Research Engineer
 Technical Staff • New York; Montreal; Paris; Singapore • Full time • On-site

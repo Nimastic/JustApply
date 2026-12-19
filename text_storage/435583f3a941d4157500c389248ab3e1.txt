@@ -21,7 +21,6 @@ Pricing
 Company
 Contact us
 Get Started
-Inkling 2 Small from Thinking Machine Lab launches on Cerebras at 2,000 tokens per second >>
 Open positions
 All locations
 All departments
@@ -154,7 +153,7 @@ Datacenters
 Staff Technical Program Manager, Data Center New Product Introduction
 Sunnyvale, CA, Remote (CAN), Remote (US)
 Regional Data Center Manager - Western Canada
-Vancouver, CAN
+Vancouver, CAN, Remote (CAN)
 Deployment Network Manager – Global Data Center Build and Deploy
 Sunnyvale, CA, Remote
 Datacenter Engineer - Norway
@@ -228,21 +227,6 @@ Failure Analysis & Characterization Technician
 Sunnyvale, CA
 Packaging Assembly Engineer
 Sunnyvale, CA
-University Departments
-DevOps Engineer - New Grad 2026
-Toronto, CAN
-Supplier Quality Engineer - New Grad
-Sunnyvale, CA
-Kernel Engineer - New Grad
-Sunnyvale, CA
-Electrical Engineer New Grad
-Sunnyvale, CA
-Power Validation Engineer New Grad
-Sunnyvale, CA
-System Engineer Intern
-Sunnyvale, CA
-SI/PI Intern
-Sunnyvale, CA
 Corporate
 Accounting Manager
 Sunnyvale, CA
@@ -258,6 +242,9 @@ SEC Reporting & Technical Accounting Manager
 Sunnyvale, CA
 Customer Engineering
 Applied AI/ML Scientist
+Sunnyvale, CA
+University Departments
+Kernel Engineer
 Sunnyvale, CA
 Follow
 Get Updates
@@ -282,6 +269,7 @@ Customer Spotlight
 Blog
 Publications
 Whitepapers
+Glossary
 Performance comparisons are based on third-party benchmarking or internal testing. Observed inference speed improvements versus GPU-based systems may vary depending on workload, configuration, date and models being tested.
 info@cerebras.ai
 Your Privacy Choices

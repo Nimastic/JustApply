@@ -55,58 +55,57 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2823 open jobs
+2843 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3049 open jobs
+3076 open jobs
 Amazon Operations
-956 open jobs
+957 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
-Mumbai, MH, IND
-Posted Dec 18, 2026
-Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
-Technical Operations Engineer, Data Centre Engineering Operations
-Save job Technical Operations Engineer, Data Centre Engineering Operations
-Melbourne, VIC, AUS
-Posted Dec 18, 2026
-Basic qualifications
-Bachelor's degree
-design, planning, delivery, and operation of all AWS
-Data Center Controls Engineer, Controls Team
-Save job Data Center Controls Engineer, Controls Team
-Canton, MS, USA
-Posted Dec 17, 2026
-Basic qualifications
-Experience reading and interpreting construction drawings and specifications
-2+ years of general contractor and vendor management work (request for proposals, bidding, change orders, quality control, RFI/submittal tracking) associated with construction and project execution experience
-Bachelor’s degree in Mechanical Engineering, Electrical Engineering, or an equivalent engineering science plus 3+ years of relevant controls experience, OR 8+ years of relevant controls experience in lieu of a degree.
-…
-Engineering Operation Technician, DCC Communities
-Save job Engineering Operation Technician, DCC Communities
-Jeffersonville, OH, USA
-+3 other locations
-Posted Dec 17, 2026
+Data Center Engineering Operations Technician
+Save job Data Center Engineering Operations Technician
+Chantilly, VA, USA
+Posted Dec 19, 2026
 Basic qualifications
 2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
-Experience with Microsoft Office products and applications
+2+ years of Microsoft Office products and applications experience
 Work flexible schedule including weekends, nights, and holidays
-Data Center Manager, DCO
-Save job Data Center Manager, DCO
-Douglasville, GA, USA
-Posted Dec 17, 2026
+Electrical Design Engineer, Data Center Design Engineering
+Save job Electrical Design Engineer, Data Center Design Engineering
+Herndon, VA, USA
++1 other location
+Posted Dec 19, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Bachelor's degree in Electrical Engineering or a related field
+Knowledge of critical data center mechanical and electrical equipment
+Knowledge of Microsoft Office including Outlook, Word, and Excel
+…
+Availability TPM, GDCO Availability- Field Services
+Save job Availability TPM, GDCO Availability- Field Services
+Herndon, VA, USA
+Posted Dec 18, 2026
+Basic qualifications
+3+ years of technical product or program management experience
+Experience managing programs across cross functional teams, building processes and coordinating release schedules
+3+ years of industrial or commercial engineering in mission critical facilities including but not limited to: data centers, power generation or oil and gas facilities experience
+Logistics Specialist, ADC InfraOps Logistics
+Save job Logistics Specialist, ADC InfraOps Logistics
+Jessup, MD, USA
+Posted Dec 18, 2026
+Basic qualifications
+1+ years of logistics operations experience
+Regional Environmental Engineer, AWS Environmental Team
+Save job Regional Environmental Engineer, AWS Environmental Team
+Herndon, VA, USA
+Posted Dec 18, 2026
+Basic qualifications
+Experience developing and implementing environmental compliance programs including regulated waste, water, and air regulations in accordance with applicable laws
+3+ years of experience with applicable federal and state air quality regulations, including Clean Air Act programs such as  Title V, NSPS, and NESHAP
+3+ years of experience calculating emissions and preparing technical reports, compliance documentation, and emissions inventories
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -119,11 +118,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4627 open jobs
+4658 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2137 open jobs
+2140 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

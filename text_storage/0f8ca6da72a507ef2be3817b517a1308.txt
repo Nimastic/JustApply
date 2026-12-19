@@ -15,7 +15,7 @@ One
 Zoox.
 Clear
 Explore all jobs
-274
+272
 Ground-up thinking gets us places
 Ground-up
 thinking
@@ -124,6 +124,7 @@ Fleet Operations
 Information Technology and Applications
 Advanced Hardware Engineering
 Program Management Office
+Safety Strategy and Operations
 clear
 filter by
 Location
@@ -136,12 +137,12 @@ Boston, MA
 Atlanta, GA
 Austin, TX
 Hayward, CA
-San Francisco, CA
 Phoenix, AZ
 Fremont, CA
 Houston, TX
 Tel Aviv, IL
 Scottsdale, AZ
+San Francisco, CA
 Las Vegas, NV
 Banbury, UK
 Los Angeles, CA
@@ -156,13 +157,13 @@ Internship/Co-op
 Full-time
 Contract
 clear
-274 jobs, in
+272 jobs, in
 All job functions
 in
 All locations
 and
 All work types
-Page 1 of 28. Showing jobs 1 to 10 of 274.
+Page 1 of 28. Showing jobs 1 to 10 of 272.
 AI Engineering Intern, Operational Safety [Summer 2027]
 Zoox Internships
 Safety Policy and Strategy
@@ -193,6 +194,11 @@ Vehicle Development
 Body, Closures and Chassis
 Full-time
 Foster City, CA
+Chassis Structures Engineer
+Vehicle Development
+Body, Closures and Chassis
+Full-time
+Foster City, CA
 Commercial Operations Analyst
 Finance, Places and Build
 Finance
@@ -209,12 +215,7 @@ Contract Student Worker - Data Scientist (20 hrs wk)
 Data Science
 Contract
 Foster City, CA
-Contract Student Worker - Software Engineer (20/hrs week)
-Software
-Autonomy Software
-Contract
-Foster City, CA
-Showing 1-10 of 274
+Showing 1-10 of 272
 1 of 28
 Site Map
 How To Ride

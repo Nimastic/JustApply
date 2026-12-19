@@ -16,7 +16,7 @@ Cryptoassets
 2
 Openings
 Operations
-12
+13
 Openings
 Technology
 74
@@ -38,10 +38,10 @@ Netherlands
 1
 Opening
 Singapore
-17
+18
 Openings
 United Kingdom
-45
+46
 Openings
 United States
 67

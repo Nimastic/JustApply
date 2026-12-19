@@ -459,7 +459,7 @@ New York City
 Apply
 Sales
 (
-72
+71
 )
 Account Director
 San Francisco
@@ -674,9 +674,6 @@ Bangalore
 Apply
 Regional Vice President of Sales (South Korea)
 South Korea
-Apply
-Sales Development Manager
-San Francisco
 Apply
 Sales Development Representative
 New York City

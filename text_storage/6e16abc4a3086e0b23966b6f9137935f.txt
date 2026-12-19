@@ -154,6 +154,7 @@ Product Engineering
 Robot Reliability
 Simulation & Eval
 Software Operations
+Supply Chain
 Systems
 Technical Infrastructure
 TECHNICAL PROGRAM MANAGEMENT
@@ -234,15 +235,15 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-69
+72
 AI Platform General
 Senior/Staff Software Engineer, AI Agent Infrastructure
 Mountain View, California (HQ)
 Full-Time
-Software Engineer, Offboard Infrastructure
+Software Engineer, C++ Onboard Infrastructure
 Mountain View, California (HQ)
 Full-Time
-Software Engineer, Onboard Platform
+Software Engineer, Offboard Infrastructure
 Mountain View, California (HQ)
 Full-Time
 Software Engineer, Sensor Platform
@@ -355,6 +356,9 @@ Full-Time
 Principal Software Engineer, Performance
 Mountain View, California (HQ)
 Full-Time
+Senior Software Engineer, C++ Onboard Infrastructure
+Mountain View, California (HQ)
+Full-Time
 Senior Software Engineer, Devices Platform
 Mountain View, California (HQ)
 Full-Time
@@ -370,6 +374,9 @@ Full-Time
 Senior Software Engineer, Sensor Platform
 Mountain View, California (HQ)
 Full-Time
+Senior Software Engineer, Software Updates
+Mountain View, California (HQ)
+Full-Time
 Senior Software Engineer, Video Streaming
 Mountain View, California (HQ)
 Full-Time
@@ -379,7 +386,7 @@ Full-Time
 Software Engineer, Performance Tooling and Infrastructure
 Mountain View, California (HQ)
 Full-Time
-Staff/Senior Software Engineer, Onboard Infrastructure
+Staff Software Engineer, C++ Onboard Infrastructure
 Mountain View, California (HQ)
 Full-Time
 Staff Software Engineer, Performance
@@ -422,6 +429,10 @@ Full-Time
 Software Operations Specialist (12 month duration)
 Mountain View, California (HQ)
 Temporary
+Supply Chain
+Technology Sourcing & Vendor Management Lead
+Mountain View, California (HQ)
+Full-Time
 Systems
 Autonomous Driving System Safety Lead
 Mountain View, California (HQ)

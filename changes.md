@@ -1,176 +1,147 @@
 # Latest role check
 
-## 2026-12-18 09:42:18
+## 2026-12-19 09:21:10
 
 <b>Optiver</b>
-+ Production Software Engineering Team Lead
++ Graduate ASIC Front-End Design Engineer
++ Graduate ASIC Physical Design Engineer
+closed: Quantitative Researcher
 <a href="https://optiver.com/working-at-optiver/career-opportunities/">open the board</a>
 
-<b>Flow Traders</b>
-+ Engineering Manager - OTC Trading
-+ Engineering Manager - Post-Trade Platform
-closed: Experienced MFT Quantitative Researcher
-closed: Experienced Quantitative Researcher
-<a href="https://www.flowtraders.com/careers/job-search/">open the board</a>
+<b>Two Sigma</b>
++ Credit Quantitative Researcher/Trader
+closed: GPU Platform Engineer
+<a href="https://careers.twosigma.com/">open the board</a>
 
 <b>Qube RT</b>
-+ Solutions Engineer - Researcher Experience
-closed: Research Solutions Engineer
-closed: Software Engineer - Research Platforms
++ Machine Learning Research Scientist
++ Python Developer - AI
 <a href="https://www.qube-rt.com/careers/">open the board</a>
 
 <b>Amazon</b>
-+ Technical Operations Engineer, Data Centre Engineering Operations
-+ Save job Technical Operations Engineer, Data Centre Engineering Operations
-+ Data Center Controls Engineer, Controls Team
-+ Save job Data Center Controls Engineer, Controls Team
-+ Engineering Operation Technician, DCC Communities
-+ Save job Engineering Operation Technician, DCC Communities
-closed: DCEO Engineer, DCEO, BOM InfraOps
-closed: Save job DCEO Engineer, DCEO, BOM InfraOps
-closed: Data Center Engineering Operations engineer, BOM Infraops
-closed: Save job Data Center Engineering Operations engineer, BOM Infraops
-closed: Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps
-closed: 3 more
++ Data Center Engineering Operations Technician
++ Save job Data Center Engineering Operations Technician
++ Electrical Design Engineer, Data Center Design Engineering
++ Save job Electrical Design Engineer, Data Center Design Engineering
++ Bachelor's degree in Electrical Engineering or a related field
++ Regional Environmental Engineer, AWS Environmental Team
++ Save job Regional Environmental Engineer, AWS Environmental Team
+closed: Technical Operations Engineer, Data Centre Engineering Operations
+closed: Save job Technical Operations Engineer, Data Centre Engineering Operations
+closed: Data Center Controls Engineer, Controls Team
+closed: Save job Data Center Controls Engineer, Controls Team
+closed: Engineering Operation Technician, DCC Communities
+closed: 1 more
 <a href="https://www.amazon.jobs/">open the board</a>
 
 <b>Cloudflare</b>
-+ Technical Accounting Analyst (Infrastructure)
-closed: Senior Customer Engineer SLED (Chicago or St Louis)
-closed: Engineering Director, Deploy at Scale
-closed: Senior Systems Engineer - Revenue Engineering
++ Data Scientist, Web Security
++ Software Engineer, Application Security
+closed: Technical Accounting Analyst (Infrastructure)
 <a href="https://www.cloudflare.com/careers/">open the board</a>
 
-<b>Palantir</b>
-+ Software Engineer - Connectivity Platform and Product
-<a href="https://jobs.lever.co/palantir">open the board</a>
-
 <b>Airwallex</b>
-+ Senior Corporate Security Engineer_China
-+ Senior Software Engineer, Global Payments
-+ Senior Data Engineer (San Francisco)
-+ Product Director, Financial Markets (FX) &amp; Financial Platform (Relocation to San Francisco or Singapore)
-+ Staff Software Engineer, Growth
-+ Data Platform Principal Architect, Seattle/San Francisco
-+ Staff Corporate Security Engineer
-closed: Staff Software Engineer Backend, Billing
-closed: Staff Software Engineer, AI Tooling, Information Security
-closed: Senior Solutions Engineer (HK)
++ Senior Data Scientist, Algorithm (Account Take Over)
++ Software Engineer, Risk
++ Senior IT Engineer, Corporate Platforms
++ Engineering Lead / Manager, KYC (Relocation to Singapore)
++ Staff Product Manager, Liquidity &amp; FX Platform
+closed: Senior Corporate Security Engineer_China
+closed: Senior Software Engineer, Global Payments
+closed: Senior Data Engineer (San Francisco)
+closed: Senior Data Engineer, Data and AI, Customer Data Platform
+closed: Product Director, Financial Markets (FX) &amp; Financial Platform (Relocation to San Francisco or Singapore)
+closed: 4 more
 <a href="https://careers.airwallex.com/">open the board</a>
 
 <b>OpenAI</b>
-+ Principal Applied AI Engineer, ChatSRE
-+ Principal Full Stack Software Engineer, ChatSRE
-+ Principal Software Engineer, ChatSRE
-+ Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco
-+ Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC
-+ Workday Integrations Engineer
-+ Manufacturing &amp; Quality Engineer, Manufacturing Engineer Processes
-+ Software Engineer, Distributed Systems Reliability
-+ AI Support Engineer, Ads - San Francisco
-closed: Backend Software Engineer - Codex for Finance
-closed: Software Engineer, Search Infrastructure
-closed: Systems Test Engineer, End-to-End Validation | Consumer Devices
-closed: Quantitative Intelligence Analyst, Agentic Risks
-closed: Marketing Scientist
++ Machine Learning Engineer, Growth
++ Founding Data Scientist Lead, Forward Deployed Engineering
++ Solutions Engineer, Ads Solutions
++ Value Engineer, APAC
++ Content Designer
++ Analog Design Engineer, AI for Chip Design
++ Manufacturing &amp; Quality Engineer, Full Manufacturing Processes L6 - L10
++ Sustaining Test Engineer
++ Technical Program Manager, AI Infrastructure &amp; Software Optimization
++ AI Support Engineer, Ads - Dublin
++ AI Support Engineer, Ads - Dublin (Weekend Shift)
++ AI Support Engineer, Ads - San Francisco (Weekend Shift)
++ 2 more
+closed: Frontend Software Engineer, Codex App
+closed: Data Scientist, Forward Deployed Engineering
+closed: Lead Data Scientist, Cloud Distribution &amp; Growth
+closed: Senior Counsel, Commercial (Infrastructure)
+closed: Manufacturing Quality Engineer, Data Center Equipment
+closed: 1 more
 <a href="https://jobs.ashbyhq.com/openai">open the board</a>
 
-<b>Cohere</b>
-+ Enterprise AI coding platform
-+ Introducing North Code: The sovereign AI coding platform, built for enterprise
-+ Introducing North Code: The sovereign AI coding platform, built for enterprise control
-closed: North 2: Cohere's latest platform update — with 15+ new
-<a href="https://cohere.com/careers">open the board</a>
-
-<b>Scale AI</b>
-closed: DevOps Engineer, GPS
-closed: Product Manager, Core Platform
-closed: ML Research Engineer, ML Systems
-closed: Senior Manager, Research Scientist
-<a href="https://scale.com/careers">open the board</a>
+<b>Figma</b>
+closed: Data &amp; Integration Engineer, Business Systems
+<a href="https://www.figma.com/careers/">open the board</a>
 
 <b>1X</b>
-+ Enterprise IT Engineer
-+ Senior Battery and Materials Compliance Engineer
-closed: Senior Safety Compliance Engineer
++ Mechanical Research Engineer
++ Senior Mechanical Research Engineer
 <a href="https://www.1x.tech/careers">open the board</a>
 
-<b>Agility Robotics</b>
-closed: Staff Firmware Engineer
-closed: Apply for Staff Firmware Engineer in Hardware, Hybrid- Fremont, CA
-closed: PCB Layout and Interconnect Engineer
-closed: Apply for PCB Layout and Interconnect Engineer in Hardware, Hybrid- Salem, OR or Fremont, CA
-<a href="https://www.agilityrobotics.com/careers">open the board</a>
-
 <b>Applied Intuition</b>
-+ Engineering Manager - Dana Platform
-+ Software Integration Engineer
-closed: Full-Stack Software Engineer -  Command &amp; Control
-closed: Software Engineer - Real-Time Vehicle Telemetry &amp; Visualization
++ Network and Security Engineer, Defense
++ Vehicle Integration Engineer, Program Management
+closed: Infrastructure Architect
+closed: Software Integration Engineer
 <a href="https://appliedintuition.com/careers">open the board</a>
 
-<b>Gecko Robotics</b>
-+ Product Designer | Middle East
-<a href="https://www.geckorobotics.com/careers">open the board</a>
+<b>Zoox</b>
++ Chassis Structures Engineer
+closed: Contract Student Worker - Software Engineer (20/hrs week)
+closed: Autonomy Software
+<a href="https://zoox.com/careers">open the board</a>
+
+<b>Nuro</b>
++ Software Engineer, C++ Onboard Infrastructure
++ Senior Software Engineer, C++ Onboard Infrastructure
++ Senior Software Engineer, Software Updates
++ Staff Software Engineer, C++ Onboard Infrastructure
+closed: Software Engineer, Onboard Platform
+closed: Staff/Senior Software Engineer, Onboard Infrastructure
+<a href="https://www.nuro.ai/careers">open the board</a>
 
 <b>Verkada</b>
-+ Associate Solutions Engineering Program Manager
-+ Enterprise Solutions Engineer, State/Local
-+ Senior Software Engineer in Test (SDET), Cameras
-closed: Enterprise Solutions Engineer, State
-closed: Senior Test Engineer, Cameras
++ Product Design Mechanical Engineer (Summer Co-op)
 <a href="https://www.verkada.com/careers/">open the board</a>
 
-<b>Cerebras</b>
-closed: Software Engineer - Tools &amp; Infrastructure / DevOps
-<a href="https://www.cerebras.ai/open-positions">open the board</a>
-
-<b>Etched</b>
-closed: VP of Platform
-closed: Ex-NVIDIA for 22 years. Led platform engineering teams across NVIDIA. Built the HGX and DGX systems from scratch.
-closed: VP of Software
-closed: Built the TPU software team (TPU v1-v5) and led research for Project Astra at Deepmind.
-closed: Ex-VP Quant Trading &amp; Chief of Staff to CEO at Two Sigma Securities. Built multiple new trading desks from scratch.
-<a href="https://www.etched.com/careers">open the board</a>
-
 <b>Meta NYC</b>
-+ Data Engineer, Product Analytics
-+ Data Engineering
-+ Software Engineer, Infrastructure
-+ Software Engineer, Wearables Interfaces Engineering
-+ Machine Learning
-+ Software Engineer, Machine Learning
-+ Software Engineer - Android (Technical Leadership)
-+ Software Engineer (Technical Leadership)
-+ Software Engineer, Product
-closed: Full Stack Engineer (Technical Leadership), Instagram
-closed: Product Designer, Design Tools
-closed: Software Engineer, Ads Capacity Management (Technical Leadership)
-closed: Product Designer, Design Systems
-closed: Software Engineer, Systems
-closed: 1 more
++ Brand Designer - Instagram
++ Product Designer - Muse Charm and Human Interface
++ Software Engineer, AI Kernels &amp; Performance Optimization — MTIA Software (Technical Leadership)
++ Software Engineer, Systems ML - AI Compilers
+closed: Software Engineer, Wearables Interfaces Engineering
+closed: Software Engineer - Android (Technical Leadership)
+closed: Software Engineer (Technical Leadership)
+closed: Software Engineer, Product
 <a href="https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY">open the board</a>
 
 <b>Apple NYC</b>
-+ Senior Software Engineer
-+ Senior Software Engineer 200683061-2459
-+ SRAM Circuit Design Engineer
-+ SRAM Circuit Design Engineer 200701424-3760
-+ Physical Design Engineer
-+ Physical Design Engineer 200701119-0836
-+ Aesthetics Reasoning Scientist
-+ Aesthetics Reasoning Scientist 200696310-0836
-+ Secure Systems Engineer - Platform Architecture
-+ Secure Systems Engineer - Platform Architecture 200701108-0836
-+ Software Development Engineer Test - Customer Systems
-+ Software Development Engineer Test - Customer Systems  200700043-3956
-+ 14 more
-closed: Software Engineer, Accessibility
-closed: Software Engineer, Accessibility 200700596-0836
-closed: SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager
-closed: SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager 200700635-0836
-closed: SoC DRAM Memory Subsystem Test and Characterization Engineering Program Manager 200700635-3543
-closed: 18 more
++ Data Scientist,  Apple Wallet  Analytics
++ Machine Learning and AI
++ Data Scientist,  Apple Wallet  Analytics 200701448-0836
++ Machine Learning Systems Engineer – Video Computer Vision
++ Machine Learning Systems Engineer – Video Computer Vision 200701400-3956
++ Applied AI Engineer - Health
++ Applied AI Engineer - Health 200701684-0836
++ Data Engineering Lead  — Video Engineering
++ Data Engineering Lead  — Video Engineering 200701796-0836
++ Data Engineering Lead  — Video Engineering 200701796-3956
++ macOS/iOS Software Engineer, Sensing Software
++ macOS/iOS Software Engineer, Sensing Software 200699654-3956
++ 12 more
+closed: Senior Software Engineer
+closed: Senior Software Engineer 200683061-2459
+closed: SRAM Circuit Design Engineer
+closed: SRAM Circuit Design Engineer 200701424-3760
+closed: Physical Design Engineer
+closed: 21 more
 <a href="https://jobs.apple.com/en-us/search?location=new-york-NY-USA">open the board</a>
 
 

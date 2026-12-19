@@ -287,8 +287,6 @@ Technology Operations Manager
 London
 Liquidity Program Manager
 London
-Security Operations and Risk Analyst
-London
 Technology Talent Sourcer (12 Month FTC)
 London
 Cyber Security
@@ -328,11 +326,11 @@ London
 Network Automation Engineer (Contract)
 London
 Quant Research
-APAC Market Research and Business Development Manager
-London
 EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
+London
+APAC Market Research and Business Development Manager
 London
 Data Science Internship
 London
@@ -342,17 +340,17 @@ Natural Language Processing Internship
 London
 Quant Research Internship
 London
+Quantitative Analyst
+London
 Quantitative Researcher – Experienced
 London
 Natural Language Processing Researcher
 London
-Quantitative Analyst
-London
 Quantitative Researcher – Fundamental Equity Research
 London
-Machine Learning Researcher
-London
 Quantitative Researcher – Postgraduate
+London
+Machine Learning Researcher
 London
 Quantitative Analyst
 London
@@ -377,27 +375,27 @@ NLP Performance Engineer
 London
 Software Engineer — Observability Instrumentation
 London
+Contract Software Engineer – TAG
+London
 Applied AI Engineer
 London
 Core AI Engineer
 London
 Research Engineer
 London
-Contract Software Engineer – TAG
+Software Engineer – Compute Orchestration
 London
 Engineering Manager
 London
+Observability Engineer
+London
 Machine Learning Engineer
 London
-Software Engineer – Compute Orchestration
+Machine Learning Workflow Engineer
 London
 Machine Learning Performance Engineer
 London
-Observability Engineer
-London
 Performance Engineering Manager
-London
-Machine Learning Workflow Engineer
 London
 Software Engineer – Trade Technology
 London

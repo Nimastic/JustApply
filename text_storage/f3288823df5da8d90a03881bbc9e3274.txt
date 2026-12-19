@@ -156,12 +156,12 @@ Mountain View, CA
 Odessa, TX
 Remote United States
 San Francisco Bay Area
-43 open roles
+42 open roles
 Clear Filters
 No open roles match these filters.
 Engineering
-26
-26 open roles
+25
+25 open roles
 Engineering
 AI & Machine Learning
 Senior AI Infrastructure Engineer - Model Training
@@ -219,10 +219,6 @@ Mountain View, CA
 Apply
 opens in a new tab
 Manufacturing
-Director of Supply Chain
-Mountain View, CA
-Apply
-opens in a new tab
 Hardware Quality Industrialization Engineer
 Mountain View, CA
 Apply
@@ -307,12 +303,12 @@ Autonomous Fleet Specialist
 Lancaster, TX
 Apply
 opens in a new tab
-Operations Supervisor, Testing
-Lancaster, TX
+Field Truck Technician
+Kermit, TX
 Apply
 opens in a new tab
-Senior Field Truck Technician
-Kermit, TX
+Operations Supervisor, Testing
+Lancaster, TX
 Apply
 opens in a new tab
 Safety Drivers

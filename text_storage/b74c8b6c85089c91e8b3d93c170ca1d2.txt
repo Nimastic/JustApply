@@ -410,6 +410,11 @@ Hybrid —
 Full-time
 Seoul, South Korea
 Apply
+Forward Deployed Software Engineer, New Grad - Commercial
+Hybrid —
+Full-time
+Warsaw, Poland
+Apply
 Forward Deployed Software Engineer, New Grad - Intel, US Government
 On-site —
 Full-time
@@ -1154,15 +1159,15 @@ On-site —
 Full-time
 Washington, D.C.
 Apply
-Privacy and Civil Liberties Software Engineer, Internship
-On-site —
-Internship
-New York, NY
-Apply
 Site Reliability Engineer - US Government
 Hybrid —
 Full-time
 Washington, D.C.
+Apply
+Software Engineer, Internship - Privacy & Civil Liberties Engineering
+On-site —
+Internship
+New York, NY
 Apply
 Software Engineer, New Grad - Privacy & Civil Liberties Engineering
 Hybrid —

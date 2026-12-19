@@ -300,52 +300,52 @@ View all jobs
 Role
 Team
 Location
-Senior Manager, Sales, SME & Growth, US
+Senior Account Executive  (Shanghai)
 Sales
 Sales
+•
+Shanghai
+APAC
+,
+Shanghai
+Shanghai
+Sales Manager, SME & Growth
+Sales
+Sales
+•
+San Diego
+Americas
+,
+San Diego
+San Diego
+Senior Data Scientist, Algorithm (Account Take Over)
+Product
+Product
+•
+Singapore
+APAC
+,
+Singapore
+Singapore
+Director, Revenue Strategy & Enablement, Americas
+Strategy and Operations
+Strategy and Operations
 •
 San Francisco
 Americas
 ,
 San Francisco
 San Francisco
-Manager, Operations Strategy (AI Chatbot/CS System)
-Operations
-Operations
+Manager, Enterprise Strategy & GTM, CN
+Strategy and Operations
+Strategy and Operations
 •
 Singapore
 APAC
 ,
 Singapore
 Singapore
-Account Executive, Commercial
-Sales
-Sales
-•
-Vancouver
-Americas
-,
-Vancouver
-Vancouver
-Associate, Credit Risk Operations
-Operations
-Operations
-•
-Singapore
-APAC
-,
-Singapore
-Singapore
-Senior Corporate Security Engineer_China
-Engineering
-Engineering
-•
-Shanghai
-APAC
-,
-Shanghai
-Shanghai
-Senior Software Engineer, Global Payments
+Software Engineer, Risk
 Engineering
 Engineering
 •
@@ -354,7 +354,7 @@ APAC
 ,
 Singapore
 Singapore
-Senior Manager, Strategic Partnerships
+Financial Partnerships Operations Manager, Americas
 Financial and Strategic Partnerships
 Financial and Strategic Partnerships
 •
@@ -363,24 +363,24 @@ Americas
 ,
 New York
 New York
-Sales Development Representative, SME & Growth
-Sales
-Sales
-•
-Auckland
-APAC
-,
-Auckland
-Auckland
-Senior Data Engineer (San Francisco)
-Engineering
-Engineering
+Associate Director, Talent Acquisition (Product & Design)
+People and Talent
+People and Talent
 •
 San Francisco
 Americas
 ,
 San Francisco
 San Francisco
+Account Executive, Commercial (Eastern Time Zone)
+Sales
+Sales
+•
+Atlanta
+Americas
+,
+Atlanta
+Atlanta
 GTM Partnerships Manager, SME & Growth, CN
 Sales
 Sales
@@ -393,39 +393,39 @@ Shanghai
 ROLE
 TEAM
 LOCATION
-Regulatory Counsel, Americas
+Senior Regulatory Counsel, Americas
 Regulatory & Compliance
-Americas, San Francisco
-Senior Manager, Financial Crime Investigations & Intelligence
-Regulatory & Compliance
-Americas, Tampa
-Account Executive, SME & Growth, Benelux
-Sales
-Amsterdam, EMEA
-Senior Data Engineer, Data and AI, Customer Data Platform
-Engineering
-APAC, Singapore
-Product Director, Financial Markets (FX) & Financial Platform (Relocation to San Francisco or Singapore)
-Product
 Americas, New York
+Senior IT Engineer, Corporate Platforms
+Engineering
+Americas, San Francisco
+Engineering Lead / Manager, KYC (Relocation to Singapore)
+Engineering
+APAC, Sydney
+Staff Product Manager, Liquidity & FX Platform
+Product
+APAC, Singapore
+Implementation Manager, Embedded Finance
+Merchant Services
+EMEA, London
 ROLE
 TEAM
 LOCATION
-Staff Software Engineer, Growth
-Engineering
-Seattle
-Data Platform Principal Architect, Seattle/San Francisco
-Engineering
-San Francisco
-Staff Corporate Security Engineer
-Engineering
-Singapore
-Senior Product Engineer, CoE
-Operations
-London
-Senior Manager, Regulatory Compliance, Indonesia
+Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting
 Regulatory & Compliance
-Jakarta
+Dallas
+Senior Manager, Payment Optimization
+Merchant Services
+Seattle
+Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting
+Regulatory & Compliance
+Arizona
+Director, Product Design, Kai
+Design
+Seattle
+Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting
+Regulatory & Compliance
+Denver
 View all jobs
 Life at Airwallex
 Get to know the people and the pace behind the platform.

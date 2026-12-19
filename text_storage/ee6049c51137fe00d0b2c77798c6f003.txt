@@ -248,7 +248,13 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-192 Open Roles
+193 Open Roles
+ROLE
+Windows Support Engineer
+FOCUS
+IT Support
+LOCATION
+New York
 ROLE
 Windows Support Engineer
 FOCUS

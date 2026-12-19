@@ -1,17 +1,4 @@
 Careers at Figma
-This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. Our use of some cookies may be considered a sale, sharing for behavioral advertising, or targeted advertising. For more, see our
-privacy policy.
-California Residents:
-learn how personal information is
-collected
-, including how it is
-used
-, whether it is
-“sold” or “shared”
-, and how long it is
-retained
-.
-Opt-Out
 Skip to main content
 Products
 What you can do in figma
@@ -163,13 +150,12 @@ Product Partner Manager, Emerging & Enterprise
 Business Operations
 AI Engineer
 AI Engineer, Internal Tools
-Business Systems Architect
-Data & Integration Engineer, Business Systems
 Director, Governance Risk & Compliance
 Manager, Strategic Finance
 Senior Manager, Technical Revenue Accounting (Dublin, Ireland)
 Senior Revenue Accountant
 Strategic Finance
+Technical Program Manager, Business Systems
 Customer Operations and Support
 Business Systems Analyst
 Customer Support Specialist
@@ -195,7 +181,6 @@ Early Career
 PhD Intern, AI Applied Scientist (2027)
 PhD Intern, Data Science (2027)
 PhD Intern, Security Engineer (2027)
-PhD Intern, Software Engineer - Interaction Design (2027)
 Product Design Intern (2027)
 Software Engineer Intern (London, United Kingdom) (Summer 2027)
 Software Engineer Intern (Summer 2027)
@@ -299,8 +284,6 @@ Customer Activation Manager (Seoul, South Korea)
 Customer Activation Manager (Tokyo, Japan)
 Customer Success Manager (São Paulo, Brazil)
 Director, Sales Operations
-Director, SMB Sales (London, United Kingdom)
-Director, Strategic Sales (Berlin, Germany)
 Executive Assistant, Sales (São Paulo, Brazil)
 Field Engineer
 Manager, Customer Success (Tokyo, Japan)
@@ -311,6 +294,7 @@ Manager, Mid-Market Sales (Berlin, Germany)
 Manager, Mid-Market Sales (London, United Kingdom)
 Manager, Strategic Sales
 Sales Operations Manager
+Sales Operations Manager (London, United Kingdom)
 Senior Account Executive, SMB
 Senior Customer Success Manager (Seoul, South Korea)
 Senior Inside Sales Representative
@@ -410,5 +394,4 @@ Customers
 Careers
 Newsroom
 Brand assets
-Do Not Sell/Share My Personal Info + Opt-Out
 English
