@@ -15,7 +15,7 @@ One
 Zoox.
 Clear
 Explore all jobs
-272
+273
 Ground-up thinking gets us places
 Ground-up
 thinking
@@ -108,6 +108,7 @@ filter by
 Job function
 Clear
 Job function
+Product, Features & Homologation
 Zoox Internships
 Software
 Vehicle Development
@@ -117,7 +118,6 @@ Data Science
 Manufacturing Operations
 Legal, EHS, & Security
 Experience, Communications & Marketing
-Product, Features & Homologation
 Supply Chain Quality and Reliability
 People Experience
 Fleet Operations
@@ -153,17 +153,22 @@ filter by
 Work type
 Clear
 Work type
-Internship/Co-op
 Full-time
+Internship/Co-op
 Contract
 clear
-272 jobs, in
+273 jobs, in
 All job functions
 in
 All locations
 and
 All work types
-Page 1 of 28. Showing jobs 1 to 10 of 272.
+Page 1 of 28. Showing jobs 1 to 10 of 273.
+Administrative Business Partner, Product
+Product, Features & Homologation
+Product and Experience
+Full-time
+Foster City, CA
 AI Engineering Intern, Operational Safety [Summer 2027]
 Zoox Internships
 Safety Policy and Strategy
@@ -211,11 +216,7 @@ Contract
 Foster City, CA
 San Diego, CA
 Seattle, WA
-Contract Student Worker - Data Scientist (20 hrs wk)
-Data Science
-Contract
-Foster City, CA
-Showing 1-10 of 272
+Showing 1-10 of 273
 1 of 28
 Site Map
 How To Ride

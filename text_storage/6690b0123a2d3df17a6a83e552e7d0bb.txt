@@ -45,16 +45,20 @@ AI Researcher
 San Carlos
 ,
 California
-Applied Researcher - Applied AI
+AI Researcher — Robot Learning
+San Carlos
+,
+California
+Researcher — Applied AI
+San Carlos
+,
+California
+Software Engineer — Data Infrastructure & Tooling
 San Carlos
 ,
 California
 Artificial Intelligence
-AI Researcher - Perception
-San Carlos
-,
-California
-AI Researcher - Robot Learning
+AI Researcher — Perception
 San Carlos
 ,
 California
@@ -62,26 +66,26 @@ AI Residency
 San Carlos
 ,
 California
-Senior Software Engineer - Robotic Controls
+Senior Software Engineer — Robotic Controls
 San Carlos
 ,
 California
-Simulation Engineer - Physics Modeling
+Simulation Engineer — Physics Modeling
 San Carlos
 ,
 California
 Executive
-Executive Business Partner - Chief Design Officer
+Executive Business Partner — Chief Design Officer
 San Carlos
 ,
 California
 Finance
-Vice President Finance - Corporate Controller
+Vice President Finance — Corporate Controller
 San Carlos
 ,
 California
 Fleet Operations
-Operator - Data Collection (Swing Shift)
+Operator — Data Collection (Swing Shift)
 San Carlos
 ,
 California
@@ -102,7 +106,7 @@ EHS Coordinator
 San Carlos
 ,
 California
-Executive Protection Specialist- Receptionist
+Executive Protection Specialist — Receptionist
 San Carlos
 ,
 California
@@ -114,11 +118,11 @@ Facilities Mechanical Engineer
 San Carlos
 ,
 California
-Infrastructure Manager- Design & Construction
+Infrastructure Manager — Design & Construction
 San Carlos
 ,
 California
-Project Controls Manager - Facilities and Construction
+Project Controls Manager — Facilities and Construction
 San Carlos
 ,
 California
@@ -127,15 +131,11 @@ San Carlos
 ,
 California
 Hardware Engineering
-Integration Engineer - Hands
+Integration Engineer — Hands
 San Carlos
 ,
 California
-Mechanical Design Engineer - Hands Structures & Integration
-San Carlos
-,
-California
-Mechanical Engineer
+Mechanical Design Engineer — Hands Structures & Integration
 San Carlos
 ,
 California
@@ -143,15 +143,19 @@ Mechanical Engineer
 San Carlos
 ,
 California
-Mechanical Engineer - Actuators
+Mechanical Engineer
 San Carlos
 ,
 California
-Mechanical Engineer - Foot
+Mechanical Engineer — Actuators
 San Carlos
 ,
 California
-Senior Camera Hardware Engineer, Robot Head
+Mechanical Engineer — Foot
+San Carlos
+,
+California
+Senior Camera Hardware Engineer — Robot Head
 San Carlos
 ,
 California
@@ -159,23 +163,27 @@ Senior Controls Engineer
 San Carlos
 ,
 California
-Senior Electrical Engineer - Actuators and Drives
+Senior Electrical Engineer — Actuators and Drives
 San Carlos
 ,
 California
-Senior Electrical Engineer - Hands
+Senior Electrical Engineer — Hands
 San Carlos
 ,
 California
-Senior Equipment Engineer - Automation
+Senior Equipment Engineer — Automation
 San Carlos
 ,
 California
-Senior Mechanical Engineer - Ropes
+Senior Mechanical Engineer — Ropes
 San Carlos
 ,
 California
 Senior Motor Control Engineer
+San Carlos
+,
+California
+Senior Sensor Engineer — Productization
 San Carlos
 ,
 California
@@ -195,31 +203,31 @@ Softgoods Product Design Engineer
 San Carlos
 ,
 California
-Staff Electrical Engineer - EMI/EMC
+Staff Electrical Engineer — EMI/EMC
 San Carlos
 ,
 California
-Staff Electrical Engineer - Power Systems
+Staff Electrical Engineer — Power Systems
 San Carlos
 ,
 California
-Staff Engineer, Loads & Dynamics
+Staff Engineer — Loads & Dynamics
 San Carlos
 ,
 California
-Staff Manufacturing Design Engineer - Automation
+Staff Manufacturing Design Engineer — Automation
 San Carlos
 ,
 California
-Staff Mechanical & Thermal Engineer – Power Systems
+Staff Mechanical & Thermal Engineer — Power Systems
 San Carlos
 ,
 California
-Staff Mechanical Engineer - Robot Mechanical Systems
+Staff Mechanical Engineer — Robot Head
 San Carlos
 ,
 California
-Staff Mechanical Engineer, Robot Head
+Staff Mechanical Engineer — Robot Mechanical Systems
 San Carlos
 ,
 California
@@ -236,11 +244,11 @@ Enterprise IT Engineer
 San Carlos
 ,
 California
-IT Technician - Hayward
+IT Technician — Hayward
 Hayward
 ,
 California
-IT Technician - San Carlos
+IT Technician — San Carlos
 San Carlos
 ,
 California
@@ -248,7 +256,7 @@ Senior Detection and Response Engineer
 San Carlos
 ,
 California
-Senior Workplace Platforms Lead - IT and Business Systems
+Senior Workplace Platforms Lead — IT and Business Systems
 San Carlos
 ,
 California
@@ -262,11 +270,11 @@ San Carlos
 ,
 California
 Manufacturing Operations
-Assembly Technician - Robot Body
+Assembly Technician — Robot Body
 Hayward
 ,
 California
-Assembly Technician - Robot Hands
+Assembly Technician — Robot Hands
 San Carlos
 ,
 California
@@ -294,7 +302,7 @@ Engineering Technician
 Hayward
 ,
 California
-Fiber Scientist - Polymer Synthesis & Spinning
+Fiber Scientist — Polymer Synthesis & Spinning
 San Carlos
 ,
 California
@@ -302,7 +310,7 @@ Inventory Control Analyst
 San Carlos
 ,
 California
-Manufacturing Process Engineer, Hands
+Manufacturing Process Engineer — Hands
 San Carlos
 ,
 California
@@ -310,11 +318,11 @@ Manufacturing Test Technician
 San Carlos
 ,
 California
-Material Handler - Hayward
+Material Handler — Hayward
 Hayward
 ,
 California
-Material Handler - San Carlos
+Material Handler — San Carlos
 San Carlos
 ,
 California
@@ -322,7 +330,7 @@ Materials Characterization Technician
 San Carlos
 ,
 California
-Materials Scientist - Polymers
+Materials Scientist — Polymers
 San Carlos
 ,
 California
@@ -338,11 +346,11 @@ NPI Engineering Technician
 San Carlos
 ,
 California
-Production Supervisor - Body
+Production Supervisor — Body
 Hayward
 ,
 California
-Production Supervisor - Hands
+Production Supervisor — Hands
 San Carlos
 ,
 California
@@ -382,11 +390,11 @@ Senior Manager Quality Engineering
 Hayward
 ,
 California
-Senior Manufacturing Electrical Engineer - Hands
+Senior Manufacturing Electrical Engineer — Hands
 San Carlos
 ,
 California
-Senior Manufacturing Electrical Engineer - Joints & Body
+Senior Manufacturing Electrical Engineer — Joints & Body
 Hayward
 ,
 California
@@ -394,15 +402,15 @@ Senior Manufacturing Engineer
 Hayward
 ,
 California
-Senior Manufacturing Engineer - Actuators
+Senior Manufacturing Engineer — Actuators
 San Carlos
 ,
 California
-Senior Manufacturing Engineer - Battery
+Senior Manufacturing Engineer — Battery
 San Carlos
 ,
 California
-Senior Manufacturing Engineer - Hands
+Senior Manufacturing Engineer — Hands
 San Carlos
 ,
 California
@@ -414,11 +422,11 @@ Softgoods Technician
 San Carlos
 ,
 California
-Staff Automation Engineer - Manufacturing
+Staff Automation Engineer — Manufacturing
 San Carlos
 ,
 California
-Staff Engineer - Rope & Braid Structures
+Staff Engineer — Rope & Braid Structures
 San Carlos
 ,
 California
@@ -434,11 +442,11 @@ Test Engineer
 San Carlos
 ,
 California
-Textile Technician - Braiding
+Textile Technician — Braiding
 San Carlos
 ,
 California
-Textile Technician - Twisting
+Textile Technician — Twisting
 San Carlos
 ,
 California
@@ -463,11 +471,11 @@ Recruiting Coordinator
 San Carlos
 ,
 California
-Senior Technical Recruiter - Hardware Engineering
+Senior Technical Recruiter — Hardware Engineering
 San Carlos
 ,
 California
-Senior Technical Recruiter - Software Engineering
+Senior Technical Recruiter — Software Engineering
 San Carlos
 ,
 California
@@ -476,7 +484,7 @@ Biomechanics Researcher
 San Carlos
 ,
 California
-Materials Scientist, Polymers
+Materials Scientist — Polymers
 San Carlos
 ,
 California
@@ -484,7 +492,7 @@ Mechanical Research Engineer
 San Carlos
 ,
 California
-Open Call – Research Engineer / Scientist
+Open Call — Research Engineer / Scientist
 San Carlos
 ,
 California
@@ -497,11 +505,11 @@ San Carlos
 ,
 California
 Software Engineering
-Firmware Engineer - Testing
+Firmware Engineer — Testing
 San Carlos
 ,
 California
-Principal Tools Engineer, Simulation
+Principal Tools Engineer — Simulation
 San Carlos
 ,
 California
@@ -509,11 +517,11 @@ Product Security Engineer
 San Carlos
 ,
 California
-Senior Build Engineer, Automated Build & Release
+Senior Build Engineer — Automated Build & Release
 San Carlos
 ,
 California
-Senior Build Engineer, CI/CD Efficiency
+Senior Build Engineer — CI/CD Efficiency
 San Carlos
 ,
 California
@@ -521,39 +529,39 @@ Senior DevOps Engineer
 San Carlos
 ,
 California
-Senior Software Engineer - NEO Reliability
+Senior Software Engineer — NEO Reliability
 San Carlos
 ,
 California
-Senior Software Engineer - Product
+Senior Software Engineer — Product
 San Carlos
 ,
 California
-Software Engineer - Backend
+Software Engineer — Backend
 San Carlos
 ,
 California
-Staff Firmware Engineer - Charger
+Staff Firmware Engineer — Charger
 San Carlos
 ,
 California
-Staff Firmware Engineer - Motor Controls
+Staff Firmware Engineer — Motor Controls
 San Carlos
 ,
 California
-Staff Graphics Engineer - VR Teleoperation
+Staff Graphics Engineer — VR Teleoperation
 San Carlos
 ,
 California
-Staff Systems Engineer - Camera
+Staff Systems Engineer — Camera
 San Carlos
 ,
 California
-Staff Systems Engineer - Core
+Staff Systems Engineer — Core
 San Carlos
 ,
 California
-Staff Systems Engineer - Network
+Staff Systems Engineer — Network
 San Carlos
 ,
 California
@@ -562,7 +570,7 @@ Prototyping Fabrication Technician
 San Carlos
 ,
 California
-Senior Electrical Engineer, Prototyping
+Senior Electrical Engineer — Prototyping
 San Carlos
 ,
 California
@@ -570,16 +578,16 @@ Senior Mechanical Engineer Prototyping
 San Carlos
 ,
 California
-Staff Model Maker, Machining
+Staff Model Maker — Machining
 San Carlos
 ,
 California
 Supply Chain Operations
-Global Supply Manager- Electrical Components
+Global Supply Manager — Motors & Magnets
 San Carlos
 ,
 California
-Global Supply Manager- Motors & Magnets
+Global Supply Manager- Electrical Components
 San Carlos
 ,
 California
@@ -599,11 +607,11 @@ Production Planner
 San Carlos
 ,
 California
-Sr. Buyer- Structures
+Sr. Buyer — Structures
 San Carlos
 ,
 California
-Supplier Development Engineer- Motors and Magnets
+Supplier Development Engineer — Motors and Magnets
 San Carlos
 ,
 California
