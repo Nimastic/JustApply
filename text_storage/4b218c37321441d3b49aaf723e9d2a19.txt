@@ -276,6 +276,10 @@ Software Engineering
 TIG and Open Source
 Location
 London
+Seniority
+Experienced hires
+Graduate roles
+Internships
 Clear
 Apply Filters
 Business Management
@@ -292,28 +296,24 @@ London
 Cyber Security
 Security Operations Centre Manager
 London
-Security Operations Analyst
-London
-Senior Red Team Operator
-London
 Red Team Operations Manager
 London
 Security Assurance Specialist
 London
+Senior Red Team Operator
+London
 Chief Business Risk Officer
 London
 Security Threat Specialist
-London
-Security Operations Analyst
 London
 Infrastructure Engineering
 OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
+London
+Network Automation Engineer (Contract)
 London
 Network Automation Engineer
 London
@@ -321,16 +321,18 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
 London
-Quant Research
-US Market Research and Business Development Manager
+Network Automation Engineer (Contract)
 London
+Quant Research
 APAC Market Research and Business Development Manager
 London
 EMEA Market Research and Business Development Manager
+London
+US Market Research and Business Development Manager
+London
+Quant Research Internship
 London
 Data Science Internship
 London
@@ -338,19 +340,17 @@ Machine Learning Research Internship
 London
 Natural Language Processing Internship
 London
-Quant Research Internship
+Quantitative Researcher – Fundamental Equity Research
+London
+Quantitative Researcher – Experienced
 London
 Natural Language Processing Researcher
 London
 Quantitative Analyst
 London
-Quantitative Researcher – Fundamental Equity Research
-London
-Quantitative Researcher – Experienced
+Machine Learning Researcher
 London
 Quantitative Researcher – Postgraduate
-London
-Machine Learning Researcher
 London
 Quantitative Analyst
 London
@@ -375,8 +375,6 @@ NLP Performance Engineer
 London
 Software Engineer — Observability Instrumentation
 London
-Contract Software Engineer – TAG
-London
 Applied AI Engineer
 London
 Core AI Engineer
@@ -385,25 +383,25 @@ Research Engineer
 London
 Engineering Manager
 London
+Contract Software Engineer – TAG
+London
 Observability Engineer
 London
 Machine Learning Engineer
 London
-Software Engineer – Compute Orchestration
-London
 Machine Learning Workflow Engineer
-London
-Software Engineer – Trade Technology
-London
-Machine Learning Performance Engineer
 London
 Performance Engineering Manager
 London
-C++ Software Engineer
+Machine Learning Performance Engineer
+London
+Software Engineer – Trade Technology
+London
+Machine Learning Engineer
 London
 Quantitative Developer
 London
-Machine Learning Engineer
+C++ Software Engineer
 London
 Data Software Engineer
 London

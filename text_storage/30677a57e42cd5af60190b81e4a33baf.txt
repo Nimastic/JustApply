@@ -23,6 +23,11 @@ Select experience
 2027 - Internship, Business Data Analytics
 London
 View opportunity
+2027 - Internship, Data Engineering
+London
+,
+Paris
+View opportunity
 2027 – Internship, Data Engineering
 Hong Kong
 View opportunity
@@ -156,6 +161,9 @@ View opportunity
 Compute Operations Engineer
 London
 View opportunity
+Content & Brand Officer - External Communications
+London
+View opportunity
 Corvil Engineer
 New York
 View opportunity
@@ -199,19 +207,19 @@ Data Scientist - Commodities
 London
 View opportunity
 Data Scientist - Macro
-Paris
-View opportunity
-Data Scientist - Macro
 London
 View opportunity
-Data Scientist - Market Data
+Data Scientist - Macro
 Paris
+View opportunity
+Data Scientist - Market Data
+London
 View opportunity
 Data Scientist - Market Data
 Hong Kong
 View opportunity
 Data Scientist - Market Data
-London
+Paris
 View opportunity
 Data Scientist - Options
 Paris
@@ -265,9 +273,6 @@ Full Stack Developer - HR Technology
 London
 View opportunity
 Full Stack Developer - Network Automation
-London
-View opportunity
-Global Mobility and Immigration Coordinator
 London
 View opportunity
 Head of Networks
@@ -345,10 +350,10 @@ Network Architecture Lead
 London
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer (Service Provider WAN)
 London
@@ -366,10 +371,10 @@ Network Operations Lead
 Hong Kong
 View opportunity
 Network SRE - Cloud
-Singapore
+London
 View opportunity
 Network SRE - Cloud
-London
+Singapore
 View opportunity
 Network SRE - Cloud
 Hong Kong
@@ -426,9 +431,6 @@ Quantitative Developer - C#
 Hong Kong
 View opportunity
 Quantitative Developer - C++
-London
-View opportunity
-Quantitative Developer - C++
 Singapore
 View opportunity
 Quantitative Developer - C++
@@ -436,6 +438,9 @@ London
 View opportunity
 Quantitative Developer - C++
 Paris
+View opportunity
+Quantitative Developer - C++
+London
 View opportunity
 Quantitative Developer - Commodities (Python)
 London
@@ -465,13 +470,13 @@ Quantitative Developer - Production
 Hong Kong
 View opportunity
 Quantitative Developer - Python
+Aarhus
+View opportunity
+Quantitative Developer - Python
 London
 View opportunity
 Quantitative Developer - Python
 Hong Kong
-View opportunity
-Quantitative Developer - Python
-Aarhus
 View opportunity
 Quantitative Developer - Python
 London
@@ -486,10 +491,10 @@ Quantitative Production Strategist
 Paris
 View opportunity
 Quantitative Researcher
-Zurich
+Paris
 View opportunity
 Quantitative Researcher
-Paris
+Zurich
 View opportunity
 Quantitative Researcher
 Dubai
@@ -517,13 +522,13 @@ Shanghai
 Singapore
 View opportunity
 Quantitative Strategist
+Hong Kong
+View opportunity
+Quantitative Strategist
 London
 View opportunity
 Quantitative Strategist
 Paris
-View opportunity
-Quantitative Strategist
-Hong Kong
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -555,10 +560,10 @@ Senior Compliance Technology Developer
 London
 View opportunity
 Senior Data Engineer
-Amsterdam
+Hong Kong
 View opportunity
 Senior Data Engineer
-Hong Kong
+Amsterdam
 View opportunity
 Senior Data Platform Engineer
 Paris
@@ -596,16 +601,16 @@ Senior Network Infrastructure Engineer
 London
 View opportunity
 Senior Product Security Engineer
-Hong Kong
-View opportunity
-Senior Product Security Engineer
 London
 View opportunity
-Senior Quantitative Developer - Python
-Paris
+Senior Product Security Engineer
+Hong Kong
 View opportunity
 Senior Quantitative Developer - Python
 Dubai
+View opportunity
+Senior Quantitative Developer - Python
+Paris
 View opportunity
 Senior Research Engineer / Scientist - LLM Post Training
 Paris
@@ -647,9 +652,6 @@ Amsterdam
 View opportunity
 Software Engineer - Data & Lifecycle (Derivatives)
 London
-View opportunity
-Software Engineer - Data & Lifecycle (Derivatives)
-Hong Kong
 View opportunity
 Software Engineer - Data & Lifecycle (Equities/CA)
 London

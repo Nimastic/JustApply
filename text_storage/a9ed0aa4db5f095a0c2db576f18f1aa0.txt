@@ -109,7 +109,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-243
+242
 Open
 Roles
 2026-2027 New Grad
@@ -303,20 +303,20 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
-Seoul
-Seoul
-Apply
-Solution Engineer
-Stuttgart
-Stuttgart
+Sunnyvale
+Sunnyvale
 Apply
 Solution Engineer
 Munich
 Munich
 Apply
 Solution Engineer
-Sunnyvale
-Sunnyvale
+Stuttgart
+Stuttgart
+Apply
+Solution Engineer
+Seoul
+Seoul
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -327,12 +327,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer - Trucking
 Gothenburg
@@ -348,12 +348,12 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -444,12 +444,8 @@ Sunnyvale
 Sunnyvale
 Apply
 Defense
-37
+36
 open roles
-Account Executive, Defence
-London
-London
-Apply
 Autonomy Integration Engineer - Drone Stack
 Freeport, FL
 Freeport, FL
@@ -495,12 +491,12 @@ Washington, D.C.
 Washington, D.C.
 Apply
 Information Security System Officer (ISSO)
-Irvine, CA
-Irvine, CA
+Poway, CA
+Poway, CA
 Apply
 Information Security System Officer (ISSO)
-Poway, CA
-Poway, CA
+Irvine, CA
+Irvine, CA
 Apply
 Network and Security Engineer, Defense
 Sunnyvale
@@ -511,12 +507,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Platform Security Engineering Lead, Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Platform Security Engineering Lead, Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Senior Cloud Infrastructure Engineer
 London
@@ -661,12 +657,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -951,12 +947,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Controls
-Sunnyvale
-Sunnyvale
+Tokyo
+Tokyo
 Apply
 Software Engineer - Controls
-Tokyo
-Tokyo
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer Low Speed Motion Planning & Control Planning
 Stuttgart

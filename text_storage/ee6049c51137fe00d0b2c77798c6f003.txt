@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-193 Open Roles
+192 Open Roles
 ROLE
 Windows Support Engineer
 FOCUS
@@ -725,12 +725,6 @@ FOCUS
 Data Engineering
 LOCATION
 New York
-ROLE
-IT Operations Engineer, End User Computing
-FOCUS
-IT Support
-LOCATION
-San Francisco
 ROLE
 Network Security Engineer
 FOCUS

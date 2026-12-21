@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-43
+42
 )
 Business Operations
 San Francisco
@@ -125,9 +125,6 @@ GTM Ops PubSec - EMEA
 London
 Apply
 GTM Systems Engineer
-San Francisco
-Apply
-Head of Global Events
 San Francisco
 Apply
 IT Engineer
@@ -459,7 +456,7 @@ New York City
 Apply
 Sales
 (
-71
+72
 )
 Account Director
 San Francisco
@@ -557,6 +554,9 @@ Singapore
 Apply
 Partner Lead - Japan
 Tokyo
+Apply
+Partner Lead (EMEA)
+London
 Apply
 Regional Sales Director
 San Francisco

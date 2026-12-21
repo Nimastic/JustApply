@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2183 results
+2185 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2183 results, page 1
+Showing 8 of 2185 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -85,15 +85,6 @@ Basic qualifications
 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
 Experience as a mentor, tech lead or leading an engineering team
 …
-Principal Software Engineer
-Save job Principal Software Engineer
-Berlin, BE, DEU
-Posted Nov 27, 2025
-Basic qualifications
-Bachelor’s degree in computer science or related technical field
-10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
-Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
-…
 Software Engineer I
 Save job Software Engineer I
 San Francisco, CA, USA
@@ -104,21 +95,31 @@ Basic qualifications
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
 …
-Software Engineer, EC2 Nitro
-Save job Software Engineer, EC2 Nitro
+Principal Software Engineer
+Save job Principal Software Engineer
+Berlin, BE, DEU
+Posted Nov 27, 2025
+Basic qualifications
+Bachelor’s degree in computer science or related technical field
+10+ years of relevant experience in relational database internals and systems programming in C/C++ is required
+Experience leading the delivery of large-scale systems focused on managing the infrastructure layer of the technology stack
+…
+Software Engineer, DynamoDB Performance
+Save job Software Engineer, DynamoDB Performance
 Seattle, WA, USA
-Posted May 26, 2026
+Posted Dec 10, 2026
 Basic qualifications
 3+ years of non-internship professional software development experience
 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-Experience programming with at least one software programming language
+1+ years of software development engineer or related occupational experience
+…
 1
 2
 3
 4
 5
 ellipsis
-273
+274
 Current page 1
 Discover
 News

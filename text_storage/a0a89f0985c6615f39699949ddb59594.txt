@@ -8,8 +8,8 @@ Investors
 Foundation
 Strategic Capital
 Menu
-AMS €22.96
-+0.26
+AMS €23.00
++0.04
 About
 About
 Where We Operate
@@ -144,13 +144,13 @@ Hong Kong | Compliance
 Compliance Officer
 Flow Traders is looking for a Compliance Officer to join our Compliance team in Hong Kong. The ideal candidate is curious and passionate about the financial markets. This is a unique opportunity to join a leading proprietary trading firm with an entrepreneurial and innovative culture at the heart of its business.  We value quick-witted, creative minds and challenge them to make full use of their capacities. If you aim high, the sky is the limit!
 About this role
-Amsterdam | Data
-Core Data Engineer
-Flow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market data; and records of our trades, orders, quotes, and inquiries. High-quality data is the cornerstone of Flow Traders' strategic direction - beyond reducing complexity and BAU for stakeholders across the organization, quality data is a key requirement for our growth of quantitative trading styles.​
-About this role
 New York | Data
 Core Data Engineer
 Flow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market data; and records of our trades, orders, quotes, and inquiries. High-quality data is the cornerstone of Flow Traders' strategic direction - beyond reducing complexity and BAU for stakeholders across the organization, quality data is a key requirement for our growth of quantitative trading styles.​
+About this role
+Amsterdam | Data
+Core Data Engineer
+Flow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market data; and records of our trades, orders, quotes, and inquiries. High-quality data is the cornerstone of Flow Traders' strategic direction - beyond reducing complexity and BAU for stakeholders across the organization, quality data is a key requirement for our growth of quantitative trading styles.​
 About this role
 Hong Kong | Trading
 Delta One Trader
