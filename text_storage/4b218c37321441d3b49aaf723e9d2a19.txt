@@ -283,9 +283,9 @@ Internships
 Clear
 Apply Filters
 Business Management
-Talent Acquisition Specialist
-London
 HR Placement Year
+London
+Talent Acquisition Specialist
 London
 Technology Operations Manager
 London
@@ -311,15 +311,13 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Network Automation Engineer
 London
 OpenStack Engineer (Contractor)
-London
-Infrastructure Software Engineering Internship
 London
 Network Security Engineer (Contract)
 London
@@ -332,13 +330,15 @@ EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
 London
+Natural Language Processing Internship
+London
 Quant Research Internship
 London
 Data Science Internship
 London
 Machine Learning Research Internship
 London
-Natural Language Processing Internship
+Quantitative Analyst
 London
 Quantitative Researcher – Fundamental Equity Research
 London
@@ -346,11 +346,9 @@ Quantitative Researcher – Experienced
 London
 Natural Language Processing Researcher
 London
-Quantitative Analyst
+Quantitative Researcher – Postgraduate
 London
 Machine Learning Researcher
-London
-Quantitative Researcher – Postgraduate
 London
 Quantitative Analyst
 London
@@ -375,19 +373,19 @@ NLP Performance Engineer
 London
 Software Engineer — Observability Instrumentation
 London
-Applied AI Engineer
-London
 Core AI Engineer
+London
+Contract Software Engineer – TAG
+London
+Applied AI Engineer
 London
 Research Engineer
 London
 Engineering Manager
 London
-Contract Software Engineer – TAG
+Machine Learning Engineer
 London
 Observability Engineer
-London
-Machine Learning Engineer
 London
 Machine Learning Workflow Engineer
 London

@@ -510,16 +510,13 @@ Job Type
 Regular
 Intern
 Specialization
-Accounting
 Administrative Support
 Applications/Systems Engineering
 Artificial Intelligence
 Compliance
-Data Management & Analytics
 Development Engineering
 Field Support
 Hardware
-Logistics
 Machine Shop
 Manufacturing Engineering
 Materials Management
@@ -593,10 +590,6 @@ Atlas ML Software Engineer - Large Scale Behavior Cloning
 (opens in new tab)
 Waltham, MA
 Full time
-Senior Treasury Analyst
-(opens in new tab)
-Waltham Office (POST)
-Full time
 Staff Technical Program Manager
 (opens in new tab)
 Waltham, MA
@@ -612,6 +605,10 @@ Full time
 Principal Product Manager - Atlas Logistics Robotics
 (opens in new tab)
 Waltham Office (POST)
+Staff Software Engineer in Test
+(opens in new tab)
+Waltham, MA
+Full time
 Previous
 1
 2

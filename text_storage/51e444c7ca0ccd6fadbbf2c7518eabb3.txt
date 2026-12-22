@@ -55,10 +55,18 @@ FP&A Lead
 Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
 APPLY →
 Apply for FP&A Lead in Accounting and Finance, Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
+Payroll Specialist
+Hybrid- Fremont, CA; Hybrid- Pittsburgh, PA
+APPLY →
+Apply for Payroll Specialist  in Accounting and Finance, Hybrid- Fremont, CA; Hybrid- Pittsburgh, PA
 Principal Accounting Strategy & Reporting
 Hybrid- Fremont, CA
 APPLY →
 Apply for Principal Accounting Strategy & Reporting in Accounting and Finance, Hybrid- Fremont, CA
+Senior Accountant
+Hybrid- Fremont, CA; Hybrid- Salem, OR
+APPLY →
+Apply for Senior Accountant in Accounting and Finance, Hybrid- Fremont, CA; Hybrid- Salem, OR
 Commercial
 Senior Director, Business Development
 Remote
@@ -153,10 +161,6 @@ Staff Quality Engineer
 Onsite- Salem, OR
 APPLY →
 Apply for Staff Quality Engineer in Operations, Onsite- Salem, OR
-Configuration Management Specialist
-Onsite- Salem, OR
-APPLY →
-Apply for Configuration Management Specialist in Operations, Onsite- Salem, OR
 Staff Failure Analysis Engineer
 Onsite- Salem, OR
 APPLY →
@@ -189,11 +193,15 @@ Inventory Controller III
 Onsite- Salem, OR
 APPLY →
 Apply for Inventory Controller III in Operations, Onsite- Salem, OR
-SEIT
-Senior Manager, Release and Issue Management
-Hybrid- Fremont, CA
+Production Lead (Arms)
+Onsite- Salem, OR
 APPLY →
-Apply for Senior Manager, Release and Issue Management in SEIT, Hybrid- Fremont, CA
+Apply for Production Lead (Arms) in Operations, Onsite- Salem, OR
+Production Lead (Final Test)
+Onsite- Salem, OR
+APPLY →
+Apply for Production Lead (Final Test) in Operations, Onsite- Salem, OR
+SEIT
 Staff Systems Integration Engineer
 Hybrid- Fremont, CA
 APPLY →
@@ -223,10 +231,6 @@ Senior AI Software Engineer, Reinforcement Learning
 Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
 APPLY →
 Apply for Senior AI Software Engineer, Reinforcement Learning in Software Engineering, Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA)
-Senior Staff Data Scientist, Robotics
-Remote
-APPLY →
-Apply for Senior Staff Data Scientist, Robotics in Software Engineering, Remote
 Senior Staff AI Software Engineer, Perception
 Hybrid- Any Office (Fremont, CA, Salem, OR, or Pittsburgh, PA); Remote
 APPLY →

@@ -136,6 +136,8 @@ COMMERCIALIZATION
 Founders' Office
 FINANCE
 Finance
+NURO
+Nuro
 OPERATIONS
 In-Vehicle Operations
 PEOPLE
@@ -165,6 +167,7 @@ Mountain View, California (HQ)
 San Francisco, CA
 Los Angeles, CA
 Type
+Intern
 Full-Time
 Temporary
 Commercialization
@@ -190,6 +193,12 @@ Mountain View, California (HQ)
 Full-Time
 Senior Technical Accounting Manager
 Mountain View, California (HQ)
+Full-Time
+Nuro
+01
+Nuro
+Fleet Technician
+Los Angeles, CA
 Full-Time
 Operations
 04
@@ -235,7 +244,7 @@ Senior/Staff Safety Standards Engineer
 Mountain View, California (HQ)
 Full-Time
 Software & Systems
-72
+74
 AI Platform General
 Senior/Staff Software Engineer, AI Agent Infrastructure
 Mountain View, California (HQ)
@@ -281,6 +290,9 @@ Machine Learning Research Scientist: Generative Modeling for Planning
 Mountain View, California (HQ)
 Full-Time
 Machine Learning Research Scientist, Prediction & Smart Agents
+Mountain View, California (HQ)
+Full-Time
+Senior Machine Learning Engineer, Unusual Scenes
 Mountain View, California (HQ)
 Full-Time
 Senior Software Engineer, Behavior Planning
@@ -434,6 +446,9 @@ Technology Sourcing & Vendor Management Lead
 Mountain View, California (HQ)
 Full-Time
 Systems
+2027 Summer Intern, MS/PhD, Scenario Reconstruction
+Mountain View, California (HQ)
+Intern
 Autonomous Driving System Safety Lead
 Mountain View, California (HQ)
 Full-Time

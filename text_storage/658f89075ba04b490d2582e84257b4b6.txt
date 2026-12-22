@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 21, 2026
+Dec 22, 2026
 Location
 Various Locations within United States
 Actions
@@ -338,299 +338,307 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
 Submit Resume
-Data Scientist,  Apple Wallet  Analytics
-Machine Learning and AI
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Data Scientist,  Apple Wallet  Analytics 200701448-0836
-Role Number:
-200701448-0836
-Weekly Hours:
-40 Hours
-Apple is a place where extraordinary people gather to do their best work. Together we craft products and experiences people once couldn’t have imagined — and now can’t imagine living without. If you’re excited by the idea of making a tangible impact on the lives of hundreds of millions of users worldwide, are endlessly curious, and are equal parts strategic and analytical, we would like to hear from you.
-Submit Resume
-Machine Learning Systems Engineer – Video Computer Vision
-Machine Learning and AI
-Dec 19, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Machine Learning Systems Engineer – Video Computer Vision 200701400-3956
-Role Number:
-200701400-3956
-Weekly Hours:
-40 Hours
-The incredible potential of multimodal foundation models and large language models has unlocked machine learning applications that were previously thought infeasible. The Video Computer Vision (VCV) group is looking for a highly motivated and skilled Machine Learning Systems Engineer to help us ship cutting-edge computer vision technology on Apple devices.
-The VCV organization has pioneered groundbreaking features like FaceID/FaceKit, Gaze/Hand Gesture Control, Body Tracking, and 2D/3D Scene Understanding fundamentally changing how millions of users interact with technology. We seamlessly ...
-Submit Resume
-Applied AI Engineer - Health
+PCB Designer
 Hardware
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Applied AI Engineer - Health 200701684-0836
-Role Number:
-200701684-0836
-Weekly Hours:
-40 Hours
-The Health Personalization team builds AI-driven health experiences that provide our users with understandable, actionable information about their health and wellbeing. We harness large language models and the latest ML advances to build products that are useful, personal, privacy-preserving, and safe — turning research and incubation into features people rely on every day. As part of the larger Sensor Software & Prototyping team, we work across hardware platforms and data modalities including wearables and natural language input. We are committed to building deeply personal features that u...
-Submit Resume
-Data Engineering Lead  — Video Engineering
-Hardware
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Data Engineering Lead  — Video Engineering 200701796-0836
-Role Number:
-200701796-0836
-Weekly Hours:
-40 Hours
-The people here at Apple don't just create products; they create the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it.
-The Video Engineering group is looking for a Data Engineering Lead to guide a team that builds and runs the data collection software, firmware, and hardware test environments powering next-generation Apple products. Working ...
-Submit Resume
-Data Engineering Lead  — Video Engineering
-Hardware
-Dec 19, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Data Engineering Lead  — Video Engineering 200701796-3956
-Role Number:
-200701796-3956
-Weekly Hours:
-40 Hours
-The people here at Apple don't just create products; they create the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple and help us leave the world better than we found it.
-The Video Engineering group is looking for a Data Engineering Lead to guide a team that builds and runs the data collection software, firmware, and hardware test environments powering next-generation Apple products. Working ...
-Submit Resume
-macOS/iOS Software Engineer, Sensing Software
-Hardware
-Dec 19, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-macOS/iOS Software Engineer, Sensing Software 200699654-3956
-Role Number:
-200699654-3956
-Weekly Hours:
-40 Hours
-At Apple, we create products that help people live healthier, more connected lives. As part of the Sensing Software organization, our team builds the tools and infrastructure that make it possible to develop state-of-the-art sensor algorithms for Apple's next generation of products. We're looking for a macOS engineer who builds in modern Swift to lead the native application suite we use to collect the high-quality data those algorithms depend on. You'll work where software engineering, data collection, and hardware meet, owning the technical direction and roadmap for our application suite, ...
-Submit Resume
-Embedded Software Engineer - Firmware
-Hardware
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Embedded Software Engineer - Firmware 200701872-0836
-Role Number:
-200701872-0836
-Weekly Hours:
-40 Hours
-Imagine the impact you can make at Apple. A billion users will use the technologies you helped deliver almost daily. We're responsible for crafting the image/video core technologies used in almost all Apple products and services, including iPhone, iPad, Mac, Apple Watch, Vision Pro, Apple TV and iCloud etc. In this role, you will work on application, driver and firmware for image and video compression/processing, implementing features for applications such as the iPhone/iPad Camera capture, Live Photo, AirPlay, FaceTime, iMovie and many more on a vast variety of devices. You will also be in...
-Submit Resume
-Senior Experiential Marketer, Apple Ads (AMR)
-Marketing
-Dec 19, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Senior Experiential Marketer, Apple Ads (AMR) 200701938-0157
-Role Number:
-200701938-0157
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses. Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adve...
-Submit Resume
-Senior Experiential Marketer, Apple Ads (AMR)
-Marketing
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Senior Experiential Marketer, Apple Ads (AMR) 200701938-0836
-Role Number:
-200701938-0836
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses. Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adve...
-Submit Resume
-Event Coordinator, Apple Ads (AMR)
-Marketing
-Dec 19, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Event Coordinator, Apple Ads (AMR) 200701944-0157
-Role Number:
-200701944-0157
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses. Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adve...
-Submit Resume
-Event Coordinator, Apple Ads (AMR)
-Marketing
-Dec 19, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Event Coordinator, Apple Ads (AMR) 200701944-0836
-Role Number:
-200701944-0836
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses. Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes - from small app developers to big, global brands. Because when adve...
-Submit Resume
-Retail Facilities Manager
-Corporate Functions
-Dec 19, 2026
+Dec 22, 2026
 Location
 San Jose
 Actions
 See full role description
 Share
-Retail Facilities Manager 200695852-3749
+PCB Designer 200616613-3749
 Role Number:
-200695852-3749
+200616613-3749
 Weekly Hours:
 40 Hours
-In Places, we don't sit back and let things happen — we make things happen, and we do it in service to every Apple employee and customer. Our team is a diverse, nimble group responsible for Apple's retail stores and workplaces worldwide. We develop and manage Apple's global real estate portfolio, lead capital construction projects, deliver outstanding facilities and site services, and champion sustainability initiatives — including commute and renewable energy programs. Above all, we are committed to the health, safety, and experience of everyone who walks through our doors.
-We are seeking...
+The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.
+Are you up for the challenge?
+Our Engineering PCB Services Organization takes pride in supporting board designs for Electrical Engineering teams at Apple. We are seeking a dynamic, motivated individual with deep understa...
 Submit Resume
-Software Engineering Manager, Shared Frameworks - Creator Studio
+HelpLine Supervisor, IS&T
 Software and Services
-Dec 19, 2026
+Dec 22, 2026
 Location
-Austin
+Elk Grove
 Actions
 See full role description
 Share
-Software Engineering Manager, Shared Frameworks - Creator Studio 200701860-0157
+HelpLine Supervisor, IS&T  200700006-0776
 Role Number:
-200701860-0157
+200700006-0776
 Weekly Hours:
 40 Hours
-At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. You bring passion and dedication to your job and there is no telling what you could accomplish.
-The Creativity Apps team is looking for an engineering manager with expertise in Apple platforms to lead a team of engineers building media management and collaboration features for creative tools. You’ll be working with the world-class teams behind Final Cut Pro, Logic Pro, and iWork to create next-generation tools for creators.
+Employee Experience and Productivity (EEP) is part of IS&T and delivers some of the most widely used communication and productivity technology and services across Apple — from tools that enable collaboration to the support teams that keep Apple's workforce running. EEP also leads user experience design and research, and manages the systems behind Apple's original content studios.
+As a hands-on supervisor of the team that performs the work of major incident management, this role directs the day-to-day activity of the analysts who coordinate resolution of high-priority incidents affecting cri...
 Submit Resume
-Software Engineering Manager, Shared Frameworks - Creator Studio
-Software and Services
-Dec 19, 2026
+US-Manager
+Apple Retail
+Dec 22, 2026
 Location
-Cary
+Roosevelt Field
 Actions
 See full role description
 Share
-Software Engineering Manager, Shared Frameworks - Creator Studio 200701860-1435
+US-Manager 200701041-3012
 Role Number:
-200701860-1435
+200701041-3012
 Weekly Hours:
 40 Hours
-At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. You bring passion and dedication to your job and there is no telling what you could accomplish.
-The Creativity Apps team is looking for an engineering manager with expertise in Apple platforms to lead a team of engineers building media management and collaboration features for creative tools. You’ll be working with the world-class teams behind Final Cut Pro, Logic Pro, and iWork to create next-generation tools for creators.
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
+A Manager is respons...
 Submit Resume
-Software Engineering Manager, Shared Frameworks - Creator Studio
-Software and Services
-Dec 19, 2026
+Sr. Manager, Internal Communications
+Marketing
+Dec 22, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Software Engineering Manager, Shared Frameworks - Creator Studio 200701860-0836
+Sr. Manager, Internal Communications  200699898-0836
 Role Number:
-200701860-0836
+200699898-0836
 Weekly Hours:
 40 Hours
-At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. You bring passion and dedication to your job and there is no telling what you could accomplish.
-The Creativity Apps team is looking for an engineering manager with expertise in Apple platforms to lead a team of engineers building media management and collaboration features for creative tools. You’ll be working with the world-class teams behind Final Cut Pro, Logic Pro, and iWork to create next-generation tools for creators.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. You bring passion and dedication to your job and there's no telling what you could accomplish.
+Apple's Internal Communications team, part of Worldwide Communications, connects team members to the company, our products and services, and the values that drive everything we do. We are seeking a Sr. Manager, Internal Communications, to join the team.
 Submit Resume
-Software Engineering Manager, Shared Frameworks - Creator Studio
+App Intents Framework Engineer
 Software and Services
-Dec 19, 2026
+Dec 22, 2026
+Location
+Various Locations within San Francisco Bay Area
+Actions
+See full role description
+Share
+App Intents Framework Engineer 200702391-3401
+Role Number:
+200702391-3401
+Weekly Hours:
+40 Hours
+Are you excited to work on the core technologies changing how people interact with their devices? Do you want to help shape the platform that underlies the intelligent operating systems of the future on the newest hardware?
+The App Intents Platform team is looking for an engineer with experience developing for Apple platforms and a passion for designing clear, expressive APIs that developers and their agents rely on to create great software. You will join a collaborative, cross-functional team building the App Intents framework, where you’ll be responsible for engineering the core technolo...
+Submit Resume
+US-Manager
+Apple Retail
+Dec 22, 2026
+Location
+4th Street
+Actions
+See full role description
+Share
+US-Manager 200701140-3058
+Role Number:
+200701140-3058
+Weekly Hours:
+40 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
+A Manager is respons...
+Submit Resume
+Apple TV Commercial Director
+Sales and Business Development
+Dec 22, 2026
+Location
+Culver City
+Actions
+See full role description
+Share
+Apple TV Commercial Director 200699665-0670
+Role Number:
+200699665-0670
+Weekly Hours:
+40 Hours
+The people who work at Apple have reinvented and defined entire industries with the Mac, iPhone, iPad, Apple TV, Apple Watch, AirPods, HomePod and a multitude of groundbreaking Accessories. We have done the same with services, including iTunes, the App Store, Apple Music, and Apple Pay. And more recently have launched truly innovative services with Apple News+, Apple Arcade and Apple TV. We are deeply passionate about apps, music, movies, TV shows, sports and books. It’s a force that drives and inspires every one of us every single day. The passion for innovation that goes into our products...
+Submit Resume
+Sales Events Program Manager- Apple Ads
+Marketing
+Dec 22, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Sales Events Program Manager- Apple Ads 200702355-0836
+Role Number:
+200702355-0836
+Weekly Hours:
+40 Hours
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.
+Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small businesses and app developers to big global brands. Beca...
+Submit Resume
+RFIC Validation and Characterization Engineer
+Hardware
+Dec 22, 2026
+Location
+Irvine
+Actions
+See full role description
+Share
+RFIC Validation and Characterization Engineer 200701961-1697
+Role Number:
+200701961-1697
+Weekly Hours:
+40 Hours
+The wireless RFIC team architects, designs, and validates radio transceivers integrated into complex wireless SoCs. Our transceivers have powered wireless connectivity solutions for Apple wearable products, enabling the smallest form factor at the lowest power envelope. You will have the opportunity to do innovative development in transceiver design while working closely with systems and product teams at Apple. In this role, you will be part of an RFIC design team and perform test, debug and measurement for RF SOC IP. Would you like to join us and become part of this dynamic team?
+Submit Resume
+RFIC Validation and Characterization Engineer
+Hardware
+Dec 22, 2026
 Location
 San Diego
 Actions
 See full role description
 Share
-Software Engineering Manager, Shared Frameworks - Creator Studio 200701860-3543
+RFIC Validation and Characterization Engineer 200701961-3543
 Role Number:
-200701860-3543
+200701961-3543
 Weekly Hours:
 40 Hours
-At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. You bring passion and dedication to your job and there is no telling what you could accomplish.
-The Creativity Apps team is looking for an engineering manager with expertise in Apple platforms to lead a team of engineers building media management and collaboration features for creative tools. You’ll be working with the world-class teams behind Final Cut Pro, Logic Pro, and iWork to create next-generation tools for creators.
+The wireless RFIC team architects, designs, and validates radio transceivers integrated into complex wireless SoCs. Our transceivers have powered wireless connectivity solutions for Apple wearable products, enabling the smallest form factor at the lowest power envelope. You will have the opportunity to do innovative development in transceiver design while working closely with systems and product teams at Apple. In this role, you will be part of an RFIC design team and perform test, debug and measurement for RF SOC IP. Would you like to join us and become part of this dynamic team?
 Submit Resume
-Software Engineering Manager, Shared Frameworks - Creator Studio
-Software and Services
-Dec 19, 2026
+RFIC Validation and Characterization Engineer
+Hardware
+Dec 22, 2026
 Location
-Vancouver
+Sunnyvale
 Actions
 See full role description
 Share
-Software Engineering Manager, Shared Frameworks - Creator Studio 200701860-3673
+RFIC Validation and Characterization Engineer 200701961-3956
 Role Number:
-200701860-3673
+200701961-3956
 Weekly Hours:
 40 Hours
-At Apple, new ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. You bring passion and dedication to your job and there is no telling what you could accomplish.
-The Creativity Apps team is looking for an engineering manager with expertise in Apple platforms to lead a team of engineers building media management and collaboration features for creative tools. You’ll be working with the world-class teams behind Final Cut Pro, Logic Pro, and iWork to create next-generation tools for creators.
+The wireless RFIC team architects, designs, and validates radio transceivers integrated into complex wireless SoCs. Our transceivers have powered wireless connectivity solutions for Apple wearable products, enabling the smallest form factor at the lowest power envelope. You will have the opportunity to do innovative development in transceiver design while working closely with systems and product teams at Apple. In this role, you will be part of an RFIC design team and perform test, debug and measurement for RF SOC IP. Would you like to join us and become part of this dynamic team?
 Submit Resume
-Senior Software Engineer, ACDI
-Software and Services
-Dec 19, 2026
+Digital Mixed-Signal Modeling Engineer
+Hardware
+Dec 22, 2026
+Location
+Beaverton
+Actions
+See full role description
+Share
+Digital Mixed-Signal Modeling Engineer 200700972-0505
+Role Number:
+200700972-0505
+Weekly Hours:
+40 Hours
+Imagine what you could do here at Apple! Together we could help craft the next generation of the world’s finest devices. New ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your career, and there's no telling what you could accomplish.
+Apple’s growing wireless silicon development team is seeking an exceptional candidate for its modeling and verification team. In this role, you will be modeling & verifying Analog/RF/Mixed-Signal blocks and SOCs using SystemVerilog to create behavioral models, testbenches...
+Submit Resume
+Digital Mixed-Signal Modeling Engineer
+Hardware
+Dec 22, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Digital Mixed-Signal Modeling Engineer 200700972-3956
+Role Number:
+200700972-3956
+Weekly Hours:
+40 Hours
+Imagine what you could do here at Apple! Together we could help craft the next generation of the world’s finest devices. New ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your career, and there's no telling what you could accomplish.
+Apple’s growing wireless silicon development team is seeking an exceptional candidate for its modeling and verification team. In this role, you will be modeling & verifying Analog/RF/Mixed-Signal blocks and SOCs using SystemVerilog to create behavioral models, testbenches...
+Submit Resume
+Market Director
+Apple Retail
+Dec 22, 2026
+Location
+Various Locations within San Francisco Bay Area
+Actions
+See full role description
+Share
+Market Director 200702091-3401
+Role Number:
+200702091-3401
+Weekly Hours:
+40 Hours
+Home Office:
+Yes
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Market Director, you set the tone, priorities, and culture for Apple Retail across your region, leading through Market Leaders to build a common purpose, consistent experience for teams and customers, and deliver business results for Apple. You develop high-performing leaders and foste...
+Submit Resume
+Manager, ASO Ops Optimization, Solution Management
+Sales and Business Development
+Dec 21, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Manager, ASO Ops Optimization, Solution Management 200702345-0157
+Role Number:
+200702345-0157
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products, they build the kind of wonder that has revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+Here on the Apple Store Online (ASO) team, we are responsible for Apple’s largest store. Our main goal i...
+Submit Resume
+Senior Counsel, IP — IP Special Deals & Analytics
+Corporate Functions
+Dec 21, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Senior Software Engineer, ACDI 200701920-0836
+Senior Counsel, IP — IP Special Deals & Analytics  200701943-0836
 Role Number:
-200701920-0836
+200701943-0836
 Weekly Hours:
 40 Hours
-Join us in enabling the next generation of intelligent experiences in Apple’s products and services with the latest advancements in Data, Machine Learning, and Generative AI! We are seeking a highly skilled Senior Software Engineer to join our dynamic team. This role will focus on designing, building, and maintaining large-scale distributed systems to support the end-to-end machine learning (ML) lifecycle. The ideal candidate for this position is an experienced software engineer with a strong background in backend development and API design. They should be skilled in building scalable, high...
+Do you love taking on big legal and technical challenges without precedent? Do you possess deep legal knowledge and a passion for innovation? Working for one of the most impactful and trusted companies in the world, a company that invents entire industries, you will get to creatively apply your deep legal expertise to rare and often unexplored aspects of the law and technology. As part of Apple's IP Special Deals & Analytics team, you'll uphold Apple's high ethical and corporate standards, defend our intellectual property, and help drive strategy for some of the most complex IP issues facin...
 Submit Resume
-Software Development Engineer - iOS for Keyboard
+Senior Counsel, IP — IP Special Deals & Analytics
+Corporate Functions
+Dec 21, 2026
+Location
+Washington DC
+Actions
+See full role description
+Share
+Senior Counsel, IP — IP Special Deals & Analytics  200701943-4099
+Role Number:
+200701943-4099
+Weekly Hours:
+40 Hours
+Do you love taking on big legal and technical challenges without precedent? Do you possess deep legal knowledge and a passion for innovation? Working for one of the most impactful and trusted companies in the world, a company that invents entire industries, you will get to creatively apply your deep legal expertise to rare and often unexplored aspects of the law and technology. As part of Apple's IP Special Deals & Analytics team, you'll uphold Apple's high ethical and corporate standards, defend our intellectual property, and help drive strategy for some of the most complex IP issues facin...
+Submit Resume
+Data Scientist, Subscriptions, Marketing and Growth Analytics
 Software and Services
-Dec 19, 2026
+Dec 21, 2026
 Location
 Cupertino
 Actions
 See full role description
 Share
-Software Development Engineer - iOS for Keyboard 200701727-0836
+Data Scientist, Subscriptions, Marketing and Growth Analytics 200701817-0836
 Role Number:
-200701727-0836
+200701817-0836
 Weekly Hours:
 40 Hours
-Join the Keyboard Infrastructure team to build and maintain the foundational systems that power keyboard behavior across iOS & iPadOS. You'll own keyboard focus, lifecycle management, and the APIs that apps use to interact with keyboard layout — directly impacting every text input experience on iPhone and iPad.
+We are looking for an experienced Data Scientist to lead growth and marketing analytics that drive user acquisition and conversion. You will run exploratory analysis and develop innovative, data-driven solutions that turn insights into measurable growth.
+Submit Resume
+US-Technical Specialist
+Apple Retail
+Dec 21, 2026
+Location
+Pheasant Lane
+Actions
+See full role description
+Share
+US-Technical Specialist 200702313-3256
+Role Number:
+200702313-3256
+Weekly Hours:
+20 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Technical Specialist, you offer technical support and skilled troubleshooting for all customers while also generating excitement for Apple’s products and services. You drive loyalty to Apple by delivering exceptional service and empowering customers to get the most out of thei...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page

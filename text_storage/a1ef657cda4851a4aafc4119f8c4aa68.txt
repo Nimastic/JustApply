@@ -50,7 +50,7 @@ Catered Lunch
 Commuter Benefits
 Wellness
 Opportunities
-10
+11
 open
 roles
 We're looking for people who are excited to build what's next — from research and systems engineering to design and product.
@@ -69,6 +69,9 @@ Go-To-Market
 Customer Success
 Senior Customer Success Manager (MENA)
 Riyadh, KSA  ·  Dubai, UAE
+Marketing
+Marketing Lead [EMEA]
+London, UK
 Product & Engineering
 Dream Lab
 Editor + Motion Graphics

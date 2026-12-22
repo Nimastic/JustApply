@@ -16,6 +16,12 @@ Location
 Level
 Filters
 Filters
+SoC Architect
+Amsterdam
+Experienced
+Technology
+Experienced
+Technology
 Graduate ASIC Front-End Design Engineer
 Amsterdam
 Graduate
@@ -23,7 +29,7 @@ Technology
 Graduate
 Technology
 Graduate ASIC Physical Design Engineer
-Amsterdam
+London
 Experienced
 Technology
 Experienced
@@ -106,12 +112,6 @@ Early Careers
 Trading
 Early Careers
 Trading
-FutureFocus: Tech 2027
-Chicago
-Early Careers
-Technology
-Early Careers
-Technology
 Showing: 16 / 131
 Load 16 more
 Load 16 more

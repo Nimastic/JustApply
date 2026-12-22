@@ -24,6 +24,21 @@ Get Started
 Open positions
 All locations
 All departments
+Product
+Director of Product, Self-Service Neocloud
+Sunnyvale, CA
+Head of Technical Product Marketing
+Sunnyvale, CA
+Developer Relations
+Sunnyvale, CA
+Head of Developer Relations
+Sunnyvale, CA
+Hardware Research Analyst
+Sunnyvale, CA
+DevX Technical Writer
+Sunnyvale, CA
+AI Engineer
+Sunnyvale, CA
 IT & Security
 Software Supply Chain Security Engineer
 Sunnyvale, CA
@@ -53,22 +68,7 @@ Physical Security Operations Lead
 Sunnyvale, CA
 Security Operations Analyst
 Sunnyvale, CA
-Product
-Head of Technical Product Marketing
-Sunnyvale, CA
-Developer Relations
-Sunnyvale, CA
-Head of Developer Relations
-Sunnyvale, CA
-Hardware Research Analyst
-Sunnyvale, CA
-DevX Technical Writer
-Sunnyvale, CA
-AI Engineer
-Sunnyvale, CA
 Software Engineering
-Principal Network Systems Architect
-Sunnyvale, CA
 Staff Software Engineer, Inference Platform
 Sunnyvale, CA, Toronto, CAN
 Senior Software Engineer, Inference Cloud
@@ -242,8 +242,6 @@ Managing Counsel,  Data Center & Infrastructure
 Sunnyvale, CA
 Senior Counsel, Data Center & Infrastructure
 Sunnyvale, CA, Remote (US)
-SEC Reporting & Technical Accounting Manager
-Sunnyvale, CA
 Customer Engineering
 Applied AI/ML Scientist
 Sunnyvale, CA

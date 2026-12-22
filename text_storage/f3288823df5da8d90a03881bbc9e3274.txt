@@ -1,5 +1,10 @@
 Kodiak AI: Physical AI careers and jobs
 Skip to content
+Your Privacy
+Welcome to Kodiak. We respect your privacy and your right to control how we collect, use, and share your personal data. Please read our
+Privacy Policy
+to learn about our privacy practices.
+I understand
 Intelligence
 Operations
 Trucking
@@ -137,6 +142,7 @@ General & Administrative - Finance
 General & Administrative - Information Technology
 Operations
 Operations - Safety Drivers
+Product/Program
 Product/Program - Product Management
 Product/Program - Program Management
 Sales & Marketing - Business Development
@@ -149,7 +155,7 @@ Mountain View, CA
 Odessa, TX
 Remote United States
 San Francisco Bay Area
-42 open roles
+40 open roles
 Clear Filters
 No open roles match these filters.
 Engineering
@@ -289,8 +295,8 @@ Mountain View, CA
 Apply
 opens in a new tab
 Operations
-9
-9 open roles
+6
+6 open roles
 Operations
 Autonomous Fleet Specialist
 Lancaster, TX
@@ -309,30 +315,22 @@ Class A CDL Driver
 Kermit, TX
 Apply
 opens in a new tab
-Class A CDL Driver
-Lancaster, TX
-Apply
-opens in a new tab
-Class A Safety Driver
-Kermit, TX
-Apply
-opens in a new tab
 Class A Safety Driver
 Lancaster, TX
 Apply
 opens in a new tab
 Class A Safety Driver
-Lancaster, TX
-Apply
-opens in a new tab
-Safety Driver, Commercial
 Lancaster, TX
 Apply
 opens in a new tab
 Product/Program
-4
-4 open roles
+5
+5 open roles
 Product/Program
+Product/Program - General Application
+Mountain View, CA
+Apply
+opens in a new tab
 Product Management
 Product Strategy & Operations Associate
 Mountain View, CA
@@ -360,6 +358,44 @@ Vice President of Commercialization
 Remote United States
 Apply
 opens in a new tab
+Don’t
+see
+a
+role
+that
+fits?
+Tell us what you’d like to work on.
+All fields are required
+First Name
+Last Name
+Email
+Phone
+Job Family
+Select
+Software
+Hardware
+Systems
+General & Administrative
+Operations
+CDL Drivers
+Leadership
+Internships - Software
+Internships - Hardware
+Will you now or in the future require sponsorship for employment in the US?
+Select
+Yes
+No
+Message
+Résumé
+PDF only, under 4 MB
+Choose File
+By submitting, you agree to our
+Privacy Policy
+.
+Your application didn’t send. Check your connection and try again. What you entered, including your file, is still here.
+Send Application
+Application sent
+Thanks for applying. Our recruiting team will review your application and reach out if there’s a fit.
 Movement without compromise.
 Explore
 Intelligence

@@ -55,57 +55,59 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2828 open jobs
+2809 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3081 open jobs
+3114 open jobs
 Amazon Operations
-932 open jobs
+917 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
-Mumbai, MH, IND
-Posted Dec 21, 2026
+Health and Safety Manager, DCHS
+Save job Health and Safety Manager, DCHS
+Zurich, ZH, CHE
+Posted Dec 22, 2026
 Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
-Mumbai, MH, IND
-Posted Dec 21, 2026
+Occupational Safety Specialist in accordance with the Swiss Law Art. 11(d) VUV :
+Occupational engineers or safety professionals who meet the requirements of Ordinance of 25 November 1996 on the Qualification of Occupational Safety Specialists; or
+Persons in their capacity as safety specialists who have successfully passed the federal exam for occupational safety and health specialists, in accordance with Examination Ordinance of 7 August 2017 on the professional examination for occupational safety and health specialists
+…
+Data Center Engineering Operations Technician, DCC
+Save job Data Center Engineering Operations Technician, DCC
+Clinton, MS, USA
+Posted Dec 22, 2026
 Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
-Mumbai, MH, IND
-Posted Dec 21, 2026
+2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
+2+ years of Microsoft Office products and applications experience
+Work flexible schedule including weekends, nights, and holidays
+Data Center Engineering Operations Technician, DCC Communities
+Save job Data Center Engineering Operations Technician, DCC Communities
+Clinton, MS, USA
+Posted Dec 22, 2026
 Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
+1+ years of electrical facilities maintenance, or 1+ years of mechanical facilities maintenance experience
+1+ years of Microsoft Office products and applications experience
+Work flexible schedule including weekends, nights, and holidays
+Data Centre Engineering Operations, Data Centre Engineering Operations
+Save job Data Centre Engineering Operations, Data Centre Engineering Operations
 Mumbai, MH, IND
-Posted Dec 21, 2026
+Posted Dec 22, 2026
 Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
-Data Center Technician (DCO), Data Center Operations
-Save job Data Center Technician (DCO), Data Center Operations
-Mumbai, MH, IND
-Posted Dec 21, 2026
+Bachelor's degree in Electrical Engineering, Mechanical Engineering, or a related field
+10+ years of electrical or mechanical engineering, or 5+ years of relevant discipline work experience
+Experience in vendor management
+Energy Strategy Manager, Energy & Water Infrastructure - Asia Pacific Region
+Save job Energy Strategy Manager, Energy & Water Infrastructure - Asia Pacific Region
+Melbourne, VIC, AUS
+Posted Dec 22, 2026
 Basic qualifications
-2+ years of computer hardware troubleshooting and repair experience
-1+ years of computer networking experience
-High school or equivalent diploma
+Bachelor's degree in electrical engineering or equivalent
+6+ years of experience in the energy and utilities industry, including delivering infrastructure projects
+Experience negotiating commercial agreements with utilities, vendors or customers
+…
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -118,11 +120,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4610 open jobs
+4590 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2116 open jobs
+2112 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-42
+43
 )
 Business Operations
 San Francisco
@@ -108,6 +108,9 @@ Front Desk Coordinator
 San Francisco
 Apply
 General Application - Cognition
+San Francisco
+Apply
+GTM Engineer
 San Francisco
 Apply
 GTM Operations
@@ -456,7 +459,7 @@ New York City
 Apply
 Sales
 (
-72
+71
 )
 Account Director
 San Francisco
@@ -464,12 +467,6 @@ San Francisco
 New York City
 •
 Austin
-Apply
-Account Director - LATAM
-Mexico City
-Apply
-Account Director - LATAM
-Sao Paulo
 Apply
 Account Director - MENA
 Riyadh
@@ -514,6 +511,9 @@ Melbourne
 Apply
 Account Director, Majors (ASEAN)
 Singapore
+Apply
+Account Director, Majors (Brazil)
+Sao Paulo
 Apply
 Account Director, Majors (India)
 Bangalore
@@ -672,13 +672,11 @@ Apply
 Regional Vice President of Sales (India)
 Bangalore
 Apply
+Regional Vice President of Sales (LATAM)
+Sao Paulo
+Apply
 Regional Vice President of Sales (South Korea)
 South Korea
-Apply
-Sales Development Representative
-New York City
-•
-San Francisco
 Apply
 Solutions Engineer
 San Francisco

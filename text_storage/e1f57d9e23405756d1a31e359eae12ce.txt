@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-147
+151
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-147
+151
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -160,6 +160,31 @@ Experience in Machine Learning or Artificial Intelligence.
 Learn more
 share
 Share Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
+link
+Copy link
+email
+Email a friend
+Software Engineer, Search Decision Model Infrastructure
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages.
+1 year of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
+1 year of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.
+Experience building and architecting ML systems and infrastructure (e.g., for model training, evaluation, deployment, serving).
+Experience designing Machine Learning Architecture for model deployment.
+Learn more
+share
+Share Software Engineer, Search Decision Model Infrastructure
 link
 Copy link
 email
@@ -216,6 +241,61 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Senior Software Engineer, Search Security Engineering
+link
+Copy link
+email
+Email a friend
+Software Engineer, Full Stack, Flow
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+3 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+Experience building production web applications using TypeScript and modern web frameworks (e.g., Angular).
+Experience owning software development across the full lifecycle from design through deployment and maintenance.
+Learn more
+share
+Share Software Engineer, Full Stack, Flow
+link
+Copy link
+email
+Email a friend
+Software Engineer, Generative Media AI, Apparel ML
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
+1 year of experience with ML infrastructure (e.g., model deployment, model evaluation, optimization, data processing, debugging).
+Learn more
+share
+Share Software Engineer, Generative Media AI, Apparel ML
 link
 Copy link
 email
@@ -609,75 +689,8 @@ link
 Copy link
 email
 Email a friend
-Software Engineer III, Chronicle, Data Processing
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++ coding language.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or security event domains.
-Learn more
-share
-Share Software Engineer III, Chronicle, Data Processing
-link
-Copy link
-email
-Email a friend
-Staff Software Engineer, Google Ads, Full Stack
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-8 years of experience in software development.
-3 years of experience in a technical leadership role.
-Experience building web, mobile, or desktop applications in languages like Dart, C#, JavaScript, Kotlin, Ruby, Go, Swift, and Objective-C.
-Learn more
-share
-Share Staff Software Engineer, Google Ads, Full Stack
-link
-Copy link
-email
-Email a friend
-Software Engineer III, Infrastructure, Google Cloud Performance
-corporate_fare
-Google
-place
-New York, NY, USA
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience programming in C++, Python or Go.
-2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Software Engineer III, Infrastructure, Google Cloud Performance
-link
-Copy link
-email
-Email a friend
-Showing 1 to 20 of 147 rows
-1‑20 of 147
+Showing 1 to 20 of 151 rows
+1‑20 of 151
 navigate_next
 Go to next page
 Follow Life at Google on

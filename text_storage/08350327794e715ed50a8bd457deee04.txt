@@ -97,9 +97,7 @@ Auckland
 Bangalore
 Bangkok
 Beijing
-Fuzhou
 Guangzhou
-Hangzhou
 Hanoi
 Ho Chi Minh City
 Hong Kong SAR
@@ -107,17 +105,12 @@ Jakarta
 Kuala Lumpur
 Manila
 Melbourne
-Ningbo
 Seoul
 Shanghai
 Shenzhen
 Singapore
 Sydney
 Tokyo
-Wenzhou
-Xiamen
-Yiwu
-Zhengzhou
 EMEA
 Abu Dhabi
 Amsterdam
@@ -212,9 +205,7 @@ Auckland
 Bangalore
 Bangkok
 Beijing
-Fuzhou
 Guangzhou
-Hangzhou
 Hanoi
 Ho Chi Minh City
 Hong Kong SAR
@@ -222,17 +213,12 @@ Jakarta
 Kuala Lumpur
 Manila
 Melbourne
-Ningbo
 Seoul
 Shanghai
 Shenzhen
 Singapore
 Sydney
 Tokyo
-Wenzhou
-Xiamen
-Yiwu
-Zhengzhou
 EMEA
 Abu Dhabi
 Amsterdam
@@ -296,132 +282,132 @@ View all jobs
 Role
 Team
 Location
-Customer Success Manager, SME & Growth, AU
-Sales
-Sales
+Legal Counsel, Data & Privacy
+Legal
+Legal
 •
-Sydney
+Beijing
 APAC
 ,
-Sydney
-Sydney
-Staff Product Security Engineer
-Engineering
-Engineering
+Beijing
+Beijing
+Corporate Legal Counsel, France
+Legal
+Legal
 •
-Singapore
-APAC
-,
-Singapore
-Singapore
-Account Executive, Commercial (Mountain / Central Time Zone)
-Sales
-Sales
-•
-Chicago
-Americas
-,
-Chicago
-Chicago
-Senior Solutions Engineer (HK)
-Merchant Services
-Merchant Services
-•
-Hong Kong SAR
-APAC
-,
-Hong Kong SAR
-Hong Kong SAR
-Account Manager, SME & Growth
-Sales
-Sales
-•
-Kuala Lumpur
-APAC
-,
-Kuala Lumpur
-Kuala Lumpur
-Senior Software Engineer, Growth
-Engineering
-Engineering
-•
-Singapore
-APAC
-,
-Singapore
-Singapore
-Staff Software Engineer, Lending Platform
-Engineering
-Engineering
-•
-Singapore
-APAC
-,
-Singapore
-Singapore
-Senior Manager, Financial Crime Investigations & Intelligence
-Regulatory & Compliance
-Regulatory & Compliance
-•
-Remote
-Americas
-,
-Remote
-Remote
-Senior Software Engineer, AI Tooling, Information Security
-Engineering
-Engineering
-•
-Sydney
-APAC
-,
-Sydney
-Sydney
-Total Rewards Partner (Equity)
-People and Talent
-People and Talent
-•
-Birmingham
-Birmingham
-,
+Paris
 EMEA
-Birmingham
-ROLE
-TEAM
-LOCATION
-Technical Support Lead (Asia Pacific incl. China coverage-Mandarin Must)
-Operations
-APAC, Singapore
-Account Executive, Commercial (Mountain / Central Time Zone)
+,
+Paris
+Paris
+Associate Growth Account Manager, SME & Growth, ANZ
 Sales
-Americas, Oklahoma City
-Product Director, Issuing
-Product
-APAC, Singapore
+Sales
+•
+Bangalore
+APAC
+,
+Bangalore
+Bangalore
+Manager, Global Controls & Obligations Management, EMEA
+Regulatory & Compliance
+Regulatory & Compliance
+•
+Manchester
+EMEA
+,
+Manchester
+Manchester
+Regulatory Counsel, Americas
+Regulatory & Compliance
+Regulatory & Compliance
+•
+Boston
+Americas
+,
+Boston
+Boston
+Go-To-Market Partnerships Manager, SME & Growth
+Sales
+Sales
+•
+Ho Chi Minh City
+APAC
+,
+Ho Chi Minh City
+Ho Chi Minh City
+Account Executive, Travel
+Sales
+Sales
+•
+Kansas City
+Americas
+,
+Kansas City
+Kansas City
+Account Executive, Travel
+Sales
+Sales
+•
+Washington DC
+Americas
+,
+Washington DC
+Washington DC
+Account Executive, Commercial (Pacific Time Zone)
+Sales
+Sales
+•
+Irvine
+Americas
+,
+Irvine
+Irvine
 Senior Manager, Financial Crime Investigations & Intelligence
 Regulatory & Compliance
-Americas, Dallas
-Senior Total Rewards Partner
-People and Talent
-Barcelona, EMEA
+Regulatory & Compliance
+•
+Texas
+Americas
+,
+Texas
+Texas
 ROLE
 TEAM
 LOCATION
-Engineering Lead, Lending
-Engineering
-Singapore
-Staff Product Manager, Embedded Finance
+Product Lead, Agentic Payments Platform
 Product
+EMEA, London
+Head of SME & Growth, Canada
+Sales
+Americas, Toronto
+Lead, Latitude 37 and Social Impact (ANZ)
+Communications & Public Affairs
+APAC, Sydney
+Senior Manager, Credit Risk
+Regulatory & Compliance
+Americas, Ohio
+Legal Counsel, Data & Privacy
+Legal
+APAC, Shanghai
+ROLE
+TEAM
+LOCATION
+Director, Sales, Enterprise
+Sales
 San Francisco
-Director, Sanctions
+Senior Manager, Regulatory Compliance, Indonesia
 Regulatory & Compliance
-London
-Senior Compliance Manager & MLRO, HK
-Regulatory & Compliance
-Hong Kong SAR
-Staff Technical Program Manager, Information Security
+Jakarta
+Engineering Director, Payments Platform
 Engineering
+London
+Staff Product Designer, T:0 (Agentic) Finance
+Design
 San Francisco
+Enterprise Alliances Manager
+Sales
+London
 View all jobs
 Life at Airwallex
 Get to know the people and the pace behind the platform.

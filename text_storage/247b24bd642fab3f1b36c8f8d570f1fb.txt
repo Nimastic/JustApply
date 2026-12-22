@@ -1,8 +1,9 @@
 Careers at Scale AI | Build the Future of AI | Scale AI
-Products
+Frontier Data
 Solutions
+Test & Evals
 Research
-Resources
+Company
 Log in
 Get Started
 Get Started
@@ -82,7 +83,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-262
+259
 roles across
 19
 departments
@@ -112,13 +113,13 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Frontier Agents Engineer (Applied AI)
 San Francisco, CA
@@ -446,7 +447,7 @@ Web Designer, Brand Web Experience
 San Francisco, CA
 Apply →
 Operations
-21 roles
+19 roles
 Data Acquisition Lead, Frontier Environments
 San Francisco, CA
 Apply →
@@ -487,12 +488,6 @@ Growth Strategy & Operations Manager
 San Francisco, CA
 Apply →
 Growth Strategy & Operations Manager
-New York, NY
-Apply →
-Product Operations Lead
-San Francisco, CA
-Apply →
-Product Operations Lead
 New York, NY
 Apply →
 Program Manager - Growth Operations, Contract
@@ -556,10 +551,10 @@ Product Manager of AI Applications, Global Public Sector
 Riyadh, Saudi Arabia
 Apply →
 Senior Product Design Manager, Enterprise
-New York, NY
+London, UK
 Apply →
 Senior Product Design Manager, Enterprise
-London, UK
+New York, NY
 Apply →
 Staff Product Designer
 New York, NY
@@ -568,10 +563,10 @@ Staff Product Designer
 Washington, DC
 Apply →
 Staff Product Designer, Enterprise
-London, UK
+New York, NY
 Apply →
 Staff Product Designer, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer, Global Public Sector
 Doha, Qatar
@@ -592,7 +587,7 @@ Staff Product Manager, Agentic Platform
 Washington, DC
 Apply →
 Public Sector
-61 roles
+60 roles
 Account Executive, Air Force
 Colorado Springs, CO
 Apply →
@@ -643,9 +638,6 @@ Washington, DC
 Apply →
 Engagement Manager, Public Sector (CO Springs)
 Colorado Springs, CO
-Apply →
-Engagement Manager, Public Sector (Miami, FL)
-Miami, FL
 Apply →
 Engineering Manager, Frontier AI Infrastructure - Public Sector
 Washington, DC

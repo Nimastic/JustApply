@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-333 Items
+326 Items
 Save this search
 Sort by
 Relevance
@@ -38,7 +38,40 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Software Engineer, Product
+Data Scientist, Product Analytics
+Remote, US
+⋅
+Bellevue, WA
+⋅
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
++4 more
+Data & Analytics
+Data Science
+Product Manager, Supply Chain Planning
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Product Management
+Data Center Operations
+Data Center Strategy
+Director, Product Management - Integrity Measurement
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Product Management
+Artificial Intelligence
+Backend Software Engineer, Applied AI
 Bellevue, WA
 ⋅
 Redmond, WA
@@ -49,56 +82,45 @@ Seattle, WA
 ⋅
 Burlingame, CA
 ⋅
-+5 more
++3 more
 Software Engineering
 Engineering
-Designer
-Los Angeles, CA
+Executive Administrative Partner
+Remote, US
 ⋅
-Menlo Park, CA
+Washington, DC
 ⋅
 New York, NY
-⋅
-San Francisco, CA
-Design & User Experience
-Instagram
-Design
-Software Engineer (Technical Leadership) - Machine Learning
+Legal, Finance, Facilities & Admin
+G and A
+Software Engineer, Infrastructure
 Sunnyvale, CA
+⋅
+Remote, US
 ⋅
 Bellevue, WA
 ⋅
+Redmond, WA
+⋅
 Menlo Park, CA
 ⋅
-Seattle, WA
-⋅
-New York, NY
-⋅
-+2 more
++6 more
 Software Engineering
 Engineering
-Machine Learning
-Production Engineering
+Escalations Manager, Global Response Operations
+Austin, TX
+⋅
+Menlo Park, CA
+⋅
+Washington, DC
+⋅
+New York, NY
+Global Operations
+Operations
+Software Engineer, Machine Learning
 Sunnyvale, CA
 ⋅
 Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-+2 more
-Infrastructure
-Production Engineering
-Software Engineer (Product)
-New York, NY
-Software Engineering
-Design
-Engineering
-Product Manager (Leadership)
-Sunnyvale, CA
 ⋅
 Redmond, WA
 ⋅
@@ -106,58 +128,24 @@ Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-New York, NY
-⋅
-+2 more
-Advertising Technology
-AI Infrastructure
-Program Management
-Technical Program Manager Intern, Reality Labs — 2027
-Sunnyvale, CA
-⋅
++5 more
+Software Engineering
+Engineering
+Manager, Strategy & Operations
 Menlo Park, CA
-⋅
-Seattle, WA
 ⋅
 New York, NY
 AR/VR
-University Grad - Engineering, Tech & Design
-Technical Program Management
-Program Management
-Software Engineer (Technical Leadership)
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-AI Infrastructure
-Software Engineering
-Engineering
-Software Engineer, Machine Learning
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-Software Engineering
-Engineering
-Marketing Operations Manager, AI & Automation Strategy
+Operations
+Product Designer, Instagram
 Menlo Park, CA
 ⋅
 New York, NY
 ⋅
 San Francisco, CA
-Artificial Intelligence
-Advertising Technology
-Sales & Marketing
-Business Marketing
-Operations
-Marketing
-Page 1 of 34
+Design & User Experience
+User Experience
+Page 1 of 33
 Job Search
 Technology Teams
 Technology Teams

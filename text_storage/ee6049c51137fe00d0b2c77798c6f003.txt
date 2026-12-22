@@ -248,7 +248,19 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-192 Open Roles
+190 Open Roles
+ROLE
+SDLC Engineer
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
+ROLE
+Senior Data Engineer, Proprietary Research
+FOCUS
+Data Engineering
+LOCATION
+Hong Kong
 ROLE
 Windows Support Engineer
 FOCUS
@@ -714,12 +726,6 @@ Information Security
 LOCATION
 New York
 ROLE
-Software Engineer, Macro Middle Office Technology
-FOCUS
-Software & System Engineering
-LOCATION
-Bengaluru, India
-ROLE
 Software Engineer - Data
 FOCUS
 Data Engineering
@@ -839,12 +845,6 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
-ROLE
-Senior Content Associate, Fundamental Equities
-FOCUS
-Professional Development  |  Fundamental Equities
-LOCATION
-New York
 ROLE
 AI Instructor, Point72 Academy
 FOCUS
@@ -1066,23 +1066,11 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
-SDLC Engineer
-FOCUS
-Software & System Engineering
-LOCATION
-Bengaluru, India
-ROLE
 Data Engineer
 FOCUS
 Data Engineering
 LOCATION
 Warsaw, PL
-ROLE
-Trader
-FOCUS
-Systematic Investing  |  Trading
-LOCATION
-London
 ROLE
 Sector Analyst, Proprietary Research
 FOCUS
