@@ -55,59 +55,59 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2809 open jobs
+2832 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3114 open jobs
+3120 open jobs
 Amazon Operations
 917 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Health and Safety Manager, DCHS
-Save job Health and Safety Manager, DCHS
-Zurich, ZH, CHE
-Posted Dec 22, 2026
+CMMS Engineer, Amazon Dedicated Cloud
+Save job CMMS Engineer, Amazon Dedicated Cloud
+Herndon, VA, USA
+Posted Dec 23, 2026
 Basic qualifications
-Occupational Safety Specialist in accordance with the Swiss Law Art. 11(d) VUV :
-Occupational engineers or safety professionals who meet the requirements of Ordinance of 25 November 1996 on the Qualification of Occupational Safety Specialists; or
-Persons in their capacity as safety specialists who have successfully passed the federal exam for occupational safety and health specialists, in accordance with Examination Ordinance of 7 August 2017 on the professional examination for occupational safety and health specialists
+3+ years of Computerized Maintenance Management System (CMMS) experience
+2+ years of electrical and mechanical facilities maintenance experience
+Bachelor's degree in enginnering or equivalent, or 3+ years of facilities management experience
 …
-Data Center Engineering Operations Technician, DCC
-Save job Data Center Engineering Operations Technician, DCC
-Clinton, MS, USA
-Posted Dec 22, 2026
+ICT Design Engineer, DC Design Engineering
+Save job ICT Design Engineer, DC Design Engineering
+Sydney, NSW, AUS
+Posted Dec 23, 2026
 Basic qualifications
-2+ years of electrical and mechanical facilities maintenance, or 2+ years of electrical facilities maintenance and 1+ years of mechanical facilities maintenance experience
-2+ years of Microsoft Office products and applications experience
-Work flexible schedule including weekends, nights, and holidays
-Data Center Engineering Operations Technician, DCC Communities
-Save job Data Center Engineering Operations Technician, DCC Communities
-Clinton, MS, USA
-Posted Dec 22, 2026
-Basic qualifications
-1+ years of electrical facilities maintenance, or 1+ years of mechanical facilities maintenance experience
-1+ years of Microsoft Office products and applications experience
-Work flexible schedule including weekends, nights, and holidays
-Data Centre Engineering Operations, Data Centre Engineering Operations
-Save job Data Centre Engineering Operations, Data Centre Engineering Operations
-Mumbai, MH, IND
-Posted Dec 22, 2026
-Basic qualifications
-Bachelor's degree in Electrical Engineering, Mechanical Engineering, or a related field
-10+ years of electrical or mechanical engineering, or 5+ years of relevant discipline work experience
-Experience in vendor management
-Energy Strategy Manager, Energy & Water Infrastructure - Asia Pacific Region
-Save job Energy Strategy Manager, Energy & Water Infrastructure - Asia Pacific Region
+Bachelor's degree in Electrical Engineering or a related field
+NETA or ASHRAE certification or commissioning specific education courses
+Knowledge of critical data center mechanical and electrical equipment
+…
+Logistics Associate, AWS Logistics Services
+Save job Logistics Associate, AWS Logistics Services
 Melbourne, VIC, AUS
-Posted Dec 22, 2026
+Posted Dec 23, 2026
 Basic qualifications
-Bachelor's degree in electrical engineering or equivalent
-6+ years of experience in the energy and utilities industry, including delivering infrastructure projects
-Experience negotiating commercial agreements with utilities, vendors or customers
-…
+Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
+Can lift loads of up to 49 pounds and carry them for short distances
+Experience using computers and Microsoft Office (Outlook, Word, Excel)
+Logistics Associate, AWS Logistics Services
+Save job Logistics Associate, AWS Logistics Services
+Melbourne, VIC, AUS
+Posted Dec 23, 2026
+Basic qualifications
+Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
+Experience using computers and Microsoft Office (Outlook, Word, Excel)
+Can lift loads of up to 49 pounds and carry them for short distances
+Logistics Associate, AWS Logistics Services
+Save job Logistics Associate, AWS Logistics Services
+Melbourne, VIC, AUS
+Posted Dec 23, 2026
+Basic qualifications
+Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
+Can lift loads of up to 49 pounds and carry them for short distances
+Experience using computers and Microsoft Office (Outlook, Word, Excel)
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -120,11 +120,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4590 open jobs
+4581 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2112 open jobs
+2113 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

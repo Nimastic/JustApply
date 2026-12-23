@@ -144,7 +144,7 @@ What to expect
 This step often includes meetings with team members, technical exercises, and discussions about your experience and how it aligns with Verkada’s needs. Your recruiter will guide you on what to expect during the visit, so you can put your best foot forward.
 Job openings
 If you’d like to use your energy for good, we’d love to hear from you.
-361 Openings
+362 Openings
 Search
 Filter by
 Clear All
@@ -165,7 +165,6 @@ Finland
 Houston, TX United States
 Ireland
 Italy
-Japan
 London
 Los Angeles, CA United States
 Manchester
@@ -214,7 +213,6 @@ Legal
 IT
 Finance
 People
-Workplace
 Spend Money Wisely
 All Design - Dept
 UI & UX
@@ -322,9 +320,6 @@ Senior Director/ VP, People Operations
 San Mateo, CA United States
 Senior People Business Partner, Sales
 San Mateo, CA United States
-Workplace
-Senior Workplace Operations Manager
-San Mateo, CA United States
 Spend Money Wisely
 Strategic Sourcing Manager
 San Mateo, CA United States
@@ -409,9 +404,9 @@ Salt Lake City, UT United States
 Customer Operations & Logistics Coordinator, Tampa
 Tampa, FL United States
 Global Sourcing Manager
-Taipei, Taiwan
-Global Sourcing Manager
 San Mateo, CA United States
+Global Sourcing Manager
+Taipei, Taiwan
 Global Sourcing - Masters Program
 San Mateo, CA United States
 Reliability Engineering and Quality Manager
@@ -422,9 +417,9 @@ Supply Chain Manager
 Taipei, Taiwan
 Hardware Engineering
 Hardware Engineer
-Taipei, Taiwan
-Hardware Engineer
 San Mateo, CA United States
+Hardware Engineer
+Taipei, Taiwan
 Hardware Engineering Program Manager
 San Mateo, CA United States
 Hardware Engineer (Summer Co-Op 2027)
@@ -450,9 +445,9 @@ Bogota, Colombia
 Field Marketing Manager - France
 Paris, France
 Regional Field Marketing Manager, Canada
-Calgary, Canada
-Regional Field Marketing Manager, Canada
 Vancouver, Canada
+Regional Field Marketing Manager, Canada
+Calgary, Canada
 Regional Field Marketing Manager, Central
 Austin, TX United States
 Regional Field Marketing Manager, Central
@@ -460,23 +455,23 @@ Chicago, IL United States
 Regional Field Marketing Manager, East
 Philadelphia, PA United States
 Regional Field Marketing Manager, East
+Atlanta, GA United States
+Regional Field Marketing Manager, East
 Tampa, FL United States
 Regional Field Marketing Manager, East
 New York City, NY United States
-Regional Field Marketing Manager, East
-Atlanta, GA United States
 Senior Regional Field Marketing Manager, Central
 Chicago, IL United States
 Senior Regional Field Marketing Manager, Central
 Austin, TX United States
 Senior Regional Field Marketing Manager, East
-New York City, NY United States
+Tampa, FL United States
 Senior Regional Field Marketing Manager, East
 Atlanta, GA United States
 Senior Regional Field Marketing Manager, East
-Tampa, FL United States
-Senior Regional Field Marketing Manager, East
 Philadelphia, PA United States
+Senior Regional Field Marketing Manager, East
+New York City, NY United States
 Growth
 Growth Manager
 San Mateo, CA United States
@@ -534,13 +529,13 @@ Pricing and Commercial Operations
 Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)
 London
 Manager, Pricing & Commercial Operations
-New York City, NY United States
+San Mateo, CA United States
 Manager, Pricing & Commercial Operations
-San Mateo, CA United States
-Senior Associate, Pricing & Commercial Operations
 New York City, NY United States
 Senior Associate, Pricing & Commercial Operations
 San Mateo, CA United States
+Senior Associate, Pricing & Commercial Operations
+New York City, NY United States
 Product Management
 Group Product Manager, Video Platform
 San Mateo, CA United States
@@ -593,6 +588,8 @@ Sales/GTM Recruiter, LATAM (Bilingual)
 Mexico City, Mexico
 Sales Recruiter, EMEA
 London
+Sales Recruiter, Mid-Market (NYC)
+New York City, NY United States
 Sales Recruiting Manager
 London
 Software Recruiting
@@ -616,7 +613,7 @@ London
 Account Executive, New Zealand
 New Zealand
 Account Executive (Osaka)
-Japan
+Osaka, Japan
 Account Executive, Seoul
 South Korea
 Account Executive, Sydney
@@ -631,6 +628,8 @@ Enterprise Account Executive - France
 Paris, France
 Enterprise Account Executive, NSW
 Sydney, Australia
+Enterprise Account Executive (Osaka)
+Osaka, Japan
 Enterprise Account Executive, Public Sector North - UK
 Manchester
 Enterprise Account Executive, Public Sector South - UK
@@ -677,23 +676,23 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
-Account Executive, Territory (Mid-Market)
 Atlanta, GA United States
-Account Executive, Territory (Mid-Market)
-San Mateo, CA United States
-Account Executive, Territory (Mid-Market)
-St. Petersburg, FL United States
-Account Executive, Territory (Mid-Market)
-New York City, NY United States
 Account Executive, Territory (Mid-Market)
 Austin, TX United States
 Account Executive, Territory (Mid-Market)
+Tempe, AZ United States
+Account Executive, Territory (Mid-Market)
 Salt Lake City, UT United States
 Account Executive, Territory (Mid-Market)
-Philadelphia, PA United States
+St. Petersburg, FL United States
 Account Executive, Territory (Mid-Market)
-Tempe, AZ United States
+Los Angeles, CA United States
+Account Executive, Territory (Mid-Market)
+San Mateo, CA United States
+Account Executive, Territory (Mid-Market)
+New York City, NY United States
+Account Executive, Territory (Mid-Market)
+Philadelphia, PA United States
 Office Coordinator, Atlanta (Fixed-Term/ Part-Time)
 Atlanta, GA United States
 Office Coordinator, Chicago (Fixed-Term/ Part-Time)
@@ -702,15 +701,15 @@ Solutions Engineering
 Associate Solutions Engineering Program Manager
 San Mateo, CA United States
 Channel Solutions Engineer
-Denver, CO United States
-Channel Solutions Engineer
-Atlanta, GA United States
+Chicago, IL United States
 Channel Solutions Engineer
 San Mateo, CA United States
 Channel Solutions Engineer
+Denver, CO United States
+Channel Solutions Engineer
 Seattle, WA United States
 Channel Solutions Engineer
-Chicago, IL United States
+Atlanta, GA United States
 Channel Solutions Engineer, ANZ
 Sydney, Australia
 Enterprise Solutions Engineer
@@ -732,9 +731,9 @@ Los Angeles, CA United States
 Enterprise Solutions Engineer, Quebec
 Quebec, Canada
 Enterprise Solutions Engineer, State/Local
-Chicago, IL United States
-Enterprise Solutions Engineer, State/Local
 Austin, TX United States
+Enterprise Solutions Engineer, State/Local
+Chicago, IL United States
 Federal Solutions Engineer, West Coast
 San Mateo, CA United States
 Global Solutions Engineer
@@ -750,11 +749,11 @@ New Zealand
 Solutions Engineering Manager, EMEA
 London
 Solutions Engineering Manager, Select & Territory
+St. Petersburg, FL United States
+Solutions Engineering Manager, Select & Territory
 San Mateo, CA United States
 Solutions Engineering Manager, Select & Territory
 Tempe, AZ United States
-Solutions Engineering Manager, Select & Territory
-St. Petersburg, FL United States
 Solutions Engineer, Sydney
 Sydney, Australia
 Technical Content Delivery Manager
@@ -1051,11 +1050,11 @@ Technical Support Engineering
 Senior Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-Sydney, Australia
-Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
 London
+Technical Support Engineer
+Sydney, Australia
 Technical Support Engineer (Bilingual English/Japanese)
 Tokyo, Japan
 Technical Support Engineer (Bilingual English/Spanish)

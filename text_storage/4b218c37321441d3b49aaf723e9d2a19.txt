@@ -285,22 +285,22 @@ Apply Filters
 Business Management
 HR Placement Year
 London
+Liquidity Program Manager
+London
 Talent Acquisition Specialist
 London
 Technology Operations Manager
-London
-Liquidity Program Manager
 London
 Technology Talent Sourcer (12 Month FTC)
 London
 Cyber Security
 Security Operations Centre Manager
 London
-Red Team Operations Manager
-London
 Security Assurance Specialist
 London
 Senior Red Team Operator
+London
+Red Team Operations Manager
 London
 Chief Business Risk Officer
 London
@@ -311,17 +311,17 @@ OpenStack Engineer (Contractor)
 London
 Infrastructure Software Engineering Internship
 London
-Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
+London
+Network Automation Engineer (Contract)
 London
 Network Automation Engineer
 London
 OpenStack Engineer (Contractor)
 London
-Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
+London
+Network Security Engineer (Contract)
 London
 Quant Research
 APAC Market Research and Business Development Manager
@@ -330,15 +330,13 @@ EMEA Market Research and Business Development Manager
 London
 US Market Research and Business Development Manager
 London
+Machine Learning Research Internship
+London
 Natural Language Processing Internship
 London
 Quant Research Internship
 London
 Data Science Internship
-London
-Machine Learning Research Internship
-London
-Quantitative Analyst
 London
 Quantitative Researcher – Fundamental Equity Research
 London
@@ -347,6 +345,8 @@ London
 Natural Language Processing Researcher
 London
 Quantitative Researcher – Postgraduate
+London
+Quantitative Analyst
 London
 Machine Learning Researcher
 London
@@ -375,17 +375,17 @@ Software Engineer — Observability Instrumentation
 London
 Core AI Engineer
 London
-Contract Software Engineer – TAG
-London
 Applied AI Engineer
 London
 Research Engineer
 London
+Contract Software Engineer – TAG
+London
+Observability Engineer
+London
 Engineering Manager
 London
 Machine Learning Engineer
-London
-Observability Engineer
 London
 Machine Learning Workflow Engineer
 London

@@ -246,7 +246,7 @@ WORK WITH US
 The future is a team effort
 We build frontier foundation models and enterprise AI solutions that help teams do more, without giving up control. Join a crew of builders, researchers, and operators shaping what comes next.
 See open roles
-950
+1,000
 +
 current employees
 34
@@ -268,17 +268,19 @@ Financial wellbeing
 Six weeks’ paid vacation
 Pension/retirement plans with generous company matching*
 Life insurance fully paid by Cohere*
+Workspace improvement credit
 Healthcare
 Healthcare, dental, and vision insurance for employees and dependents, fully paid by Cohere*
 Six months of fully paid Parental Leave, including adoption and surrogacy
 Financial support for fertility and family planning
 A monthly fitness and wellness allowance
+Access to Headspace Plus with up to 5 dependents
 Culture and development
-Globally dispersed company that supports a remote work culture.
-A annual education benefit for professional development
+Globally dispersed company, with a remote-friendly work culture
+An annual education benefit for professional development
 An arts and culture allowance
 A monthly quality time allowance
-*Benefits vary by country.
+*Benefits vary by country
 RESEARCH
 At Cohere, we advance the science of AI to expand what people can do. Working with a global research community, you can explore unanswered questions, develop new models and share discoveries that others can build on.
 Build open models
@@ -291,49 +293,47 @@ Connect and contribute
 Mentor, collaborate, and exchange ideas with a global research community.
 Open Research community
 Remote-first. Connected worldwide.
-Toronto
 New York
 London
-Berlin
-San Francisco
 Montreal
-Paris
-Toronto
-New York
-London
-Berlin
-San Francisco
-Montreal
-Paris
-New York
-Montreal
-London
 Seoul
+San Francisco
 Toronto
-Paris
 New York
-Montreal
 London
+Montreal
 Seoul
-Toronto
-Paris
-Montreal
-Toronto
-London
 San Francisco
+Toronto
+Prague
+Toronto
+Berlin
 New York
+Seoul
+Ottawa
+Paris
+Prague
+Toronto
+Berlin
+New York
+Seoul
+Ottawa
 Paris
 Berlin
-Montreal
-Toronto
-London
 San Francisco
-New York
-Paris
+Prague
+Montreal
+London
+Ottawa
 Berlin
+San Francisco
+Prague
+Montreal
+London
+Ottawa
 Frequently asked questions
 What’s it like working at Cohere?
-Work life at Cohere is flexible, collaborative, and built on trust. We have offices in Toronto, Berlin, London, Paris, New York, San Francisco, Montreal, and Seoul, but you can work from wherever you’re most productive. Every employee receives a workplace stipend to create a setup that suits them best, and team members in cities without a Cohere office can use our coworking benefit to stay connected and supported.
+Work life at Cohere is flexible, collaborative, and built on trust. We have offices in Toronto, Berlin, London, Paris, Prague, New York, San Francisco, Montreal, Ottawa, and Seoul, but you can work from wherever you’re most productive. Every employee receives a workplace stipend to create a setup that suits them best, and team members in cities without a Cohere office can use our coworking benefit to stay connected and supported.
 Do remote employees get the chance to meet team members in other cities or teams at Cohere?
 Each team gets an ‘offsite team building’ budget where teams can gather in a Cohere office and be in person - we totally get the importance of being able to meet your team in person, even if you mostly work remote.
 How does Cohere support professional development?

@@ -248,7 +248,13 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-190 Open Roles
+191 Open Roles
+ROLE
+Service Desk Engineer, Technology
+FOCUS
+IT Support
+LOCATION
+Bengaluru, India
 ROLE
 SDLC Engineer
 FOCUS
@@ -846,6 +852,12 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
+Software Engineer, Macro Middle Office
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
+ROLE
 AI Instructor, Point72 Academy
 FOCUS
 Professional Development
@@ -1009,12 +1021,6 @@ ROLE
 Service Desk Engineer, Technology
 FOCUS
 IT Support
-LOCATION
-Bengaluru, India
-ROLE
-Software Engineer, Middle Office Systems
-FOCUS
-Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE

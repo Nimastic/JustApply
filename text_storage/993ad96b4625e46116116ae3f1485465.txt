@@ -11,7 +11,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-326 Items
+325 Items
 Save this search
 Sort by
 Relevance
@@ -38,6 +38,17 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Global Security Design & Engineering Manager
+Washington, DC
+⋅
+New York, NY
+⋅
+Fremont, CA
+Global Operations
+Technical Security
+Global Security Design & Engineering Manager
+Global Operations
+Technical Security
 Data Scientist, Product Analytics
 Remote, US
 ⋅
@@ -131,20 +142,6 @@ Seattle, WA
 +5 more
 Software Engineering
 Engineering
-Manager, Strategy & Operations
-Menlo Park, CA
-⋅
-New York, NY
-AR/VR
-Operations
-Product Designer, Instagram
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-Design & User Experience
-User Experience
 Page 1 of 33
 Job Search
 Technology Teams
@@ -161,7 +158,6 @@ Business Teams
 Business Teams
 Business Operations
 Partnerships
-Sales and Marketing
 Career Programs
 Career Programs
 Research

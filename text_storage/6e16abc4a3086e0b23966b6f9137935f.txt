@@ -164,6 +164,7 @@ Robots TPM
 Software TPM
 Location/Office
 Mountain View, California (HQ)
+California - Santa Clara
 San Francisco, CA
 Los Angeles, CA
 Type
@@ -201,8 +202,11 @@ Fleet Technician
 Los Angeles, CA
 Full-Time
 Operations
-04
+06
 In-Vehicle Operations
+Autonomous Vehicle Operator
+California - Santa Clara
+Temporary
 Autonomous Vehicle Operator
 San Francisco, CA
 Temporary
@@ -215,6 +219,9 @@ Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
 Temporary
+Shift Supervisor,  Los Angeles, CA (PM Shift)
+Los Angeles, CA
+Full-Time
 People
 03
 Recruiting

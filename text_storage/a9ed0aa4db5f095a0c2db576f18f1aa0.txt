@@ -110,7 +110,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-242
+240
 Open
 Roles
 2026-2027 New Grad
@@ -209,7 +209,7 @@ Munich
 Munich
 Apply
 Business Functions
-15
+14
 open roles
 People Operations
 Full-Stack Software Engineer, People Intelligence
@@ -266,10 +266,6 @@ Senior Technical Recruiter, Engineering
 Sunnyvale
 Sunnyvale
 Apply
-Talent Operations Specialist
-Sunnyvale
-Sunnyvale
-Apply
 Technical Sourcer, Gen SWE
 Sunnyvale
 Sunnyvale
@@ -308,20 +304,20 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
-Munich
-Munich
-Apply
-Solution Engineer
 Seoul
 Seoul
 Apply
 Solution Engineer
-Stuttgart
-Stuttgart
+Sunnyvale
+Sunnyvale
 Apply
 Solution Engineer
-Sunnyvale
-Sunnyvale
+Munich
+Munich
+Apply
+Solution Engineer
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer, Japanese Market (US-based)
 Sunnyvale
@@ -332,12 +328,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Munich
-Munich
+Stuttgart
+Stuttgart
 Apply
 Solution Engineer - Tooling (Vehicle Intelligence)
-Stuttgart
-Stuttgart
+Munich
+Munich
 Apply
 Solution Engineer - Trucking
 Gothenburg
@@ -353,12 +349,12 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -658,12 +654,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Staff Software Engineer
 Sunnyvale
@@ -672,9 +668,9 @@ Apply
 Hardware
 15
 open roles
-CAE Engineer
-Sunnyvale
-Sunnyvale
+Founding Mechanical Engineer - Middle East
+Riyadh
+Riyadh
 Apply
 Hardware Manufacturing Engineer
 Sunnyvale
@@ -721,7 +717,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Hardware Leadership
-Engineering Manager, Hardware Validation
+Engineering Manager, Hardware Test
 Sunnyvale
 Sunnyvale
 Apply
@@ -753,12 +749,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Cloud Infrastructure
-Sunnyvale
-Sunnyvale
+Munich
+Munich
 Apply
 Software Engineer - Cloud Infrastructure
-Munich
-Munich
+Sunnyvale
+Sunnyvale
 Apply
 Legal
 4
@@ -772,12 +768,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel, Government and Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Legal Counsel, Government and Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Marketing
 3
@@ -832,12 +828,12 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 IT Operations Engineer
 Sunnyvale
@@ -860,7 +856,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Self-Driving Systems
-39
+37
 open roles
 Application Engineer - Trucking
 Sunnyvale
@@ -948,12 +944,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Controls
-Sunnyvale
-Sunnyvale
+Tokyo
+Tokyo
 Apply
 Software Engineer - Controls
-Tokyo
-Tokyo
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer Low Speed Motion Planning & Control Planning
 Stuttgart
@@ -992,10 +988,6 @@ Software Integration Engineer, Self-Driving
 Tokyo
 Tokyo
 Apply
-System Safety Engineer, Autonomy Trucking
-Sunnyvale
-Sunnyvale
-Apply
 Systems Engineer
 Stuttgart
 Stuttgart
@@ -1005,10 +997,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Systems Engineer, Behavior Validation
-Sunnyvale
-Sunnyvale
-Apply
-Systems Engineer, Insights and Analytics (SDS Trucking)
 Sunnyvale
 Sunnyvale
 Apply
@@ -1022,7 +1010,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Vehicle Operations
-15
+16
 open roles
 Autonomous Vehicle Test Engineer
 Tokyo
@@ -1063,6 +1051,10 @@ Apply
 Hardware Integration Engineer (Mining)
 Arizona
 Arizona
+Apply
+Job Posting Template
+Riyadh
+Riyadh
 Apply
 Operations Safety Lead
 Sunnyvale

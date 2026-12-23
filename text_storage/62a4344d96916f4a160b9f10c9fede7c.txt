@@ -401,7 +401,7 @@ Hanoi or Ho Chi Minh City, Vietnam
 WQBRAIN User Success Specialist
 Ho Chi Minh City, Vietnam
 Technology
-45
+46
 +
 ×
 AI Software Developer
@@ -429,6 +429,8 @@ Chicago or New York or Old Greenwich, United States
 Backend Engineer
 Hanoi or Ho Chi Minh City, Vietnam
 Full Stack Engineer
+Hanoi or Ho Chi Minh City, Vietnam
+Full-stack Engineer (Front-end focus)
 Hanoi or Ho Chi Minh City, Vietnam
 NLP Data Engineer
 Hanoi or Ho Chi Minh City, Vietnam

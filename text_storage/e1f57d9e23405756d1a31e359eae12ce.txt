@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-151
+149
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-151
+149
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -330,6 +330,53 @@ link
 Copy link
 email
 Email a friend
+Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
+corporate_fare
+Google
+place
+Sunnyvale, CA, USA
+; New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Sunnyvale, CA, USA
+; New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience programming in C++, Python, or Go.
+2 years of experience with developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
+link
+Copy link
+email
+Email a friend
+Staff Software Engineer, Cloud Key Management Service
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience building and developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage, or hardware architecture.
+3 years of experience in a technical leadership role leading project teams and setting technical direction.
+Learn more
+share
+Share Staff Software Engineer, Cloud Key Management Service
+link
+Copy link
+email
+Email a friend
 Staff Software Engineer, Infrastructure
 corporate_fare
 Google
@@ -414,6 +461,35 @@ link
 Copy link
 email
 Email a friend
+Senior Software Engineer, Infrastructure, Google Cloud AI
+corporate_fare
+Google
+place
+Sunnyvale, CA, USA
+; Kirkland, WA, USA
+; +3 more
+; +2 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Sunnyvale, CA, USA
+; Kirkland, WA, USA
+; +3 more
+; +2 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in C++, C, or Python.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+3 years of experience developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
+Learn more
+share
+Share Senior Software Engineer, Infrastructure, Google Cloud AI
+link
+Copy link
+email
+Email a friend
 Software Engineer III, Infrastructure, Google Cloud Platforms
 corporate_fare
 Google
@@ -465,35 +541,6 @@ Bachelor’s degree or equivalent practical experience.
 Learn more
 share
 Share Staff Software Engineer, AI/ML GenAI, Google Workspace
-link
-Copy link
-email
-Email a friend
-Senior Software Engineer, Infrastructure, Google Cloud AI
-corporate_fare
-Google
-place
-Sunnyvale, CA, USA
-; Kirkland, WA, USA
-; +3 more
-; +2 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Sunnyvale, CA, USA
-; Kirkland, WA, USA
-; +3 more
-; +2 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience with software development in C++, C, or Python.
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage or hardware architecture.
-Learn more
-share
-Share Senior Software Engineer, Infrastructure, Google Cloud AI
 link
 Copy link
 email
@@ -635,62 +682,8 @@ link
 Copy link
 email
 Email a friend
-Senior Staff Software Engineer, High Performance Networking, Platforms Infrastructure Engineering
-corporate_fare
-Google
-place
-Sunnyvale, CA, USA
-; New York, NY, USA
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-Sunnyvale, CA, USA
-; New York, NY, USA
-Minimum qualifications
-Bachelor's degree or equivalent practical experience.
-8 years of experience programming in C++.
-5 years of experience with design and architecture, and testing and launching software products.
-Experience with C, High Performance Computing, Remote Direct Memory Access, Storage Systems, System Design, and Kernel Drivers.
-Learn more
-share
-Share Senior Staff Software Engineer, High Performance Networking, Platforms Infrastructure Engineering
-link
-Copy link
-email
-Email a friend
-Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
-corporate_fare
-Google
-place
-Kirkland, WA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-Kirkland, WA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor's degree in Computer Science, a related field, or equivalent practical experience.
-8 years of experience with software development in one or more programming languages.
-Experience with distributed databases.
-Experience with large-scale data processing.
-Learn more
-share
-Share Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
-link
-Copy link
-email
-Email a friend
-Showing 1 to 20 of 151 rows
-1‑20 of 151
+Showing 1 to 20 of 149 rows
+1‑20 of 149
 navigate_next
 Go to next page
 Follow Life at Google on

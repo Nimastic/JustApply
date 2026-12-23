@@ -71,7 +71,6 @@ Acceptable Use
 Cookie Settings
 Trust Center
 Report a Vulnerability
-Notifications
 This website uses cookies and similar technologies to enable our website functionalities, like enhancing user experience or analyzing performance and traffic. We also share information about your use of our site with our social media, advertising and analytics partners. You can exercise your rights to opt-out of sale or processing personal data for targeted advertising, by clicking on the button “Your Opt-Out Rights”. For more details see our
 Privacy Policy
 Your Opt-Out Rights
@@ -114,3 +113,4 @@ checkbox label
 label
 Reject All
 Confirm My Choices
+Notifications

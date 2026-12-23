@@ -125,9 +125,6 @@ View opportunity
 Application Support Engineer – Vendor Service
 London
 View opportunity
-AV Engineer
-London
-View opportunity
 AWS Cloud Infrastructure and Compute Architect
 Hong Kong
 View opportunity
@@ -136,9 +133,6 @@ Hong Kong
 View opportunity
 Benefits Specialist (APAC)
 Hong Kong
-View opportunity
-Business Analyst – Trading System
-Mumbai
 View opportunity
 Campus Recruiter
 Sydney
@@ -174,10 +168,10 @@ Database Engineer
 Sydney
 View opportunity
 Data Center Operations Engineer
-New York
+Chicago
 View opportunity
 Data Center Operations Engineer
-Chicago
+New York
 View opportunity
 Data Engineer - BDA
 London
@@ -192,24 +186,21 @@ Data Platform Engineer – Inventory & Observability
 London
 View opportunity
 Data Scientist
-Hong Kong
-View opportunity
-Data Scientist
 Paris
 View opportunity
 Data Scientist
 London
+View opportunity
+Data Scientist
+Hong Kong
 View opportunity
 Data Scientist - Commodities
 London
 View opportunity
 Data Scientist - Macro
-Paris
-View opportunity
-Data Scientist - Macro
 London
 View opportunity
-Data Scientist - Market Data
+Data Scientist - Macro
 Paris
 View opportunity
 Data Scientist - Market Data
@@ -217,6 +208,9 @@ London
 View opportunity
 Data Scientist - Market Data
 Hong Kong
+View opportunity
+Data Scientist - Market Data
+Paris
 View opportunity
 Data Scientist - Options
 Paris
@@ -300,12 +294,12 @@ Lead Windows Infrastructure Engineer
 Hong Kong
 View opportunity
 Linux Production Engineer
+Sydney
+View opportunity
+Linux Production Engineer
 Hong Kong
 ,
 Singapore
-View opportunity
-Linux Production Engineer
-Sydney
 View opportunity
 Low Latency C++ Developer - Sydney
 Sydney
@@ -336,45 +330,45 @@ Market Data Manager
 Sydney
 View opportunity
 Market Microstructure Researcher
-Amsterdam
-View opportunity
-Market Microstructure Researcher
 Chicago
 ,
 New York
+View opportunity
+Market Microstructure Researcher
+Amsterdam
 View opportunity
 Network Architecture Lead
 London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer (Service Provider WAN)
 London
 View opportunity
 Network Operations Engineer
-Hong Kong
-View opportunity
-Network Operations Engineer
 New York
 View opportunity
-Network Operations Lead
-London
+Network Operations Engineer
+Hong Kong
 View opportunity
 Network Operations Lead
 Hong Kong
 View opportunity
-Network SRE - Cloud
+Network Operations Lead
 London
-View opportunity
-Network SRE - Cloud
-Hong Kong
 View opportunity
 Network SRE - Cloud
 Singapore
+View opportunity
+Network SRE - Cloud
+London
+View opportunity
+Network SRE - Cloud
+Hong Kong
 View opportunity
 Platform Security Engineer (DevSecOps)
 London
@@ -407,9 +401,6 @@ Production Support Lead
 London
 View opportunity
 Product Security Engineer
-London
-View opportunity
-Project Manager – Market Data Platforms & Operations
 London
 View opportunity
 Python Developer - AI
@@ -488,10 +479,10 @@ Quantitative Production Strategist
 Paris
 View opportunity
 Quantitative Researcher
-Mumbai
+Paris
 View opportunity
 Quantitative Researcher
-Paris
+Mumbai
 View opportunity
 Quantitative Researcher
 Dubai
@@ -519,13 +510,13 @@ Shanghai
 Singapore
 View opportunity
 Quantitative Strategist
-London
+Hong Kong
 View opportunity
 Quantitative Strategist
 Paris
 View opportunity
 Quantitative Strategist
-Hong Kong
+London
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -595,10 +586,10 @@ Senior Network Infrastructure Engineer
 London
 View opportunity
 Senior Product Security Engineer
-London
+Hong Kong
 View opportunity
 Senior Product Security Engineer
-Hong Kong
+London
 View opportunity
 Senior Quantitative Developer - Python
 Dubai
@@ -697,10 +688,10 @@ Chicago
 New York
 View opportunity
 Trading Systems Engineer
-New York
+London
 View opportunity
 Trading Systems Engineer
-London
+New York
 View opportunity
 Trading Systems Software Engineer
 Hong Kong

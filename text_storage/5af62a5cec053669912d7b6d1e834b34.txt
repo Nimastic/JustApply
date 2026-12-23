@@ -66,7 +66,7 @@ All teams
 All locations
 General & Administrative
 (
-43
+50
 )
 Business Operations
 San Francisco
@@ -83,8 +83,25 @@ Apply
 Commercial Counsel - Europe (UK)
 London
 Apply
+Commercial Counsel, APAC
+Singapore
+Apply
+Commercial Counsel, Australia & New Zealand
+Sydney
+•
+Melbourne
+Apply
+Commercial Counsel, Japan
+Tokyo
+Apply
+Commercial Counsel, LATAM
+Sao Paulo
+Apply
 Contracts Manager, Federal
 Washington DC
+Apply
+Counsel, Data and Privacy
+San Francisco
 Apply
 Deal Desk  - Americas
 North America | San Francisco, New York City
@@ -142,6 +159,9 @@ Apply
 Network Engineer
 San Francisco
 Apply
+Onboarding Coordinator
+San Francisco
+Apply
 Paralegal
 North America | San Francisco, New York City
 Apply
@@ -162,6 +182,9 @@ Singapore
 Apply
 Recruiter, GTM/Sales - Japan
 Tokyo
+Apply
+Senior Counsel, Corporate and M&A
+San Francisco
 Apply
 State Public Policy
 North America | Washington DC, San Francisco
@@ -521,7 +544,7 @@ Apply
 Account Director, Majors (South Korea)
 South Korea
 Apply
-Business Value Consultant
+Business Value Manager
 San Francisco
 •
 New York City
