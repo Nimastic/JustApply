@@ -144,7 +144,7 @@ What to expect
 This step often includes meetings with team members, technical exercises, and discussions about your experience and how it aligns with Verkada’s needs. Your recruiter will guide you on what to expect during the visit, so you can put your best foot forward.
 Job openings
 If you’d like to use your energy for good, we’d love to hear from you.
-362 Openings
+364 Openings
 Search
 Filter by
 Clear All
@@ -404,9 +404,9 @@ Salt Lake City, UT United States
 Customer Operations & Logistics Coordinator, Tampa
 Tampa, FL United States
 Global Sourcing Manager
-San Mateo, CA United States
-Global Sourcing Manager
 Taipei, Taiwan
+Global Sourcing Manager
+San Mateo, CA United States
 Global Sourcing - Masters Program
 San Mateo, CA United States
 Reliability Engineering and Quality Manager
@@ -461,17 +461,17 @@ Tampa, FL United States
 Regional Field Marketing Manager, East
 New York City, NY United States
 Senior Regional Field Marketing Manager, Central
-Chicago, IL United States
-Senior Regional Field Marketing Manager, Central
 Austin, TX United States
+Senior Regional Field Marketing Manager, Central
+Chicago, IL United States
+Senior Regional Field Marketing Manager, East
+New York City, NY United States
+Senior Regional Field Marketing Manager, East
+Philadelphia, PA United States
 Senior Regional Field Marketing Manager, East
 Tampa, FL United States
 Senior Regional Field Marketing Manager, East
 Atlanta, GA United States
-Senior Regional Field Marketing Manager, East
-Philadelphia, PA United States
-Senior Regional Field Marketing Manager, East
-New York City, NY United States
 Growth
 Growth Manager
 San Mateo, CA United States
@@ -533,9 +533,9 @@ San Mateo, CA United States
 Manager, Pricing & Commercial Operations
 New York City, NY United States
 Senior Associate, Pricing & Commercial Operations
-San Mateo, CA United States
-Senior Associate, Pricing & Commercial Operations
 New York City, NY United States
+Senior Associate, Pricing & Commercial Operations
+San Mateo, CA United States
 Product Management
 Group Product Manager, Video Platform
 San Mateo, CA United States
@@ -592,6 +592,8 @@ Sales Recruiter, Mid-Market (NYC)
 New York City, NY United States
 Sales Recruiting Manager
 London
+Senior Solutions Engineering Recruiter
+San Mateo, CA United States
 Software Recruiting
 Recruiting Program Coordinator
 San Mateo, CA United States
@@ -676,7 +678,7 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
-Atlanta, GA United States
+St. Petersburg, FL United States
 Account Executive, Territory (Mid-Market)
 Austin, TX United States
 Account Executive, Territory (Mid-Market)
@@ -684,15 +686,15 @@ Tempe, AZ United States
 Account Executive, Territory (Mid-Market)
 Salt Lake City, UT United States
 Account Executive, Territory (Mid-Market)
-St. Petersburg, FL United States
-Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
-Account Executive, Territory (Mid-Market)
 San Mateo, CA United States
 Account Executive, Territory (Mid-Market)
 New York City, NY United States
 Account Executive, Territory (Mid-Market)
 Philadelphia, PA United States
+Account Executive, Territory (Mid-Market)
+Atlanta, GA United States
+Account Executive, Territory (Mid-Market)
+Los Angeles, CA United States
 Office Coordinator, Atlanta (Fixed-Term/ Part-Time)
 Atlanta, GA United States
 Office Coordinator, Chicago (Fixed-Term/ Part-Time)
@@ -701,13 +703,13 @@ Solutions Engineering
 Associate Solutions Engineering Program Manager
 San Mateo, CA United States
 Channel Solutions Engineer
-Chicago, IL United States
-Channel Solutions Engineer
-San Mateo, CA United States
+Seattle, WA United States
 Channel Solutions Engineer
 Denver, CO United States
 Channel Solutions Engineer
-Seattle, WA United States
+Chicago, IL United States
+Channel Solutions Engineer
+San Mateo, CA United States
 Channel Solutions Engineer
 Atlanta, GA United States
 Channel Solutions Engineer, ANZ
@@ -731,17 +733,15 @@ Los Angeles, CA United States
 Enterprise Solutions Engineer, Quebec
 Quebec, Canada
 Enterprise Solutions Engineer, State/Local
-Austin, TX United States
-Enterprise Solutions Engineer, State/Local
 Chicago, IL United States
+Enterprise Solutions Engineer, State/Local
+Austin, TX United States
 Federal Solutions Engineer, West Coast
 San Mateo, CA United States
 Global Solutions Engineer
 United States
 Global Solutions Engineer, LATAM
 Mexico City, Mexico
-Senior Solutions Engineering Recruiter
-San Mateo, CA United States
 Solutions Engineer
 Salt Lake City, UT United States
 Solutions Engineer, Auckland
@@ -749,11 +749,11 @@ New Zealand
 Solutions Engineering Manager, EMEA
 London
 Solutions Engineering Manager, Select & Territory
+Tempe, AZ United States
+Solutions Engineering Manager, Select & Territory
 St. Petersburg, FL United States
 Solutions Engineering Manager, Select & Territory
 San Mateo, CA United States
-Solutions Engineering Manager, Select & Territory
-Tempe, AZ United States
 Solutions Engineer, Sydney
 Sydney, Australia
 Technical Content Delivery Manager
@@ -772,9 +772,9 @@ Mexico City, Mexico
 Channel Sales Manager, Los Angeles
 Los Angeles, CA United States
 Channel Sales Manager, Ohio Valley
-Pittsburgh, PA United States
-Channel Sales Manager, Ohio Valley
 Cleveland, OH United States
+Channel Sales Manager, Ohio Valley
+Pittsburgh, PA United States
 Channel Sales Manager - Osaka, Japan
 Osaka, Japan
 Channel Sales Manager, Sweden
@@ -801,10 +801,14 @@ Enterprise Sales Development Representative
 Sydney, Australia
 Sales Development Representative (AAE), Bay Area
 San Mateo, CA United States
+Sales Development Representative (AAE), New York City
+New York City, NY United States
 Sales Development Representative (AAE), Phoenix
 Tempe, AZ United States
 Sales Development Representative (AAE), Salt Lake City
 Salt Lake City, UT United States
+Sales Development Representative (AAE), Tampa
+St. Petersburg, FL United States
 VU Athlete
 San Mateo, CA United States
 Manager/Director
@@ -1052,9 +1056,9 @@ San Mateo, CA United States
 Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-London
-Technical Support Engineer
 Sydney, Australia
+Technical Support Engineer
+London
 Technical Support Engineer (Bilingual English/Japanese)
 Tokyo, Japan
 Technical Support Engineer (Bilingual English/Spanish)

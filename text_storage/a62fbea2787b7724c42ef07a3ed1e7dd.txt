@@ -116,8 +116,6 @@ Junior Developer - C++
 Shanghai
 Junior Quantitative Developer & Strategist
 Chicago
-Junior Quantitative Researcher
-Chicago
 Junior Quantitative Researcher - Deep Learning (Time Series)
 Shanghai
 Junior Trader
@@ -147,9 +145,9 @@ Chicago
 Software Engineer - Python, Post Trade
 Chicago
 Systems Engineer
-Sydney
-Systems Engineer
 Singapore
+Systems Engineer
+Sydney
 Trade Support Engineer
 Sydney
 Trade Support Engineer

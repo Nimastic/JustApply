@@ -2,16 +2,15 @@ Meta Careers
 Skip to main content
 Jobs
 Teams
-Career Programs
-Working at Meta
-Blog
-Podcasts
+Culture
+Hiring process
+Employee stories
 Meta AI
 Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-325 Items
+322 Items
 Save this search
 Sort by
 Relevance
@@ -38,95 +37,26 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Global Security Design & Engineering Manager
-Washington, DC
-⋅
-New York, NY
-⋅
-Fremont, CA
-Global Operations
-Technical Security
-Global Security Design & Engineering Manager
-Global Operations
-Technical Security
-Data Scientist, Product Analytics
-Remote, US
-⋅
-Bellevue, WA
-⋅
-Austin, TX
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+4 more
-Data & Analytics
-Data Science
-Product Manager, Supply Chain Planning
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Product Management
-Data Center Operations
-Data Center Strategy
-Director, Product Management - Integrity Measurement
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Product Management
-Artificial Intelligence
-Backend Software Engineer, Applied AI
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Burlingame, CA
-⋅
-+3 more
-Software Engineering
-Engineering
-Executive Administrative Partner
-Remote, US
-⋅
-Washington, DC
-⋅
-New York, NY
-Legal, Finance, Facilities & Admin
-G and A
-Software Engineer, Infrastructure
+Software Engineer Intern, Machine Learning (PhD)
 Sunnyvale, CA
 ⋅
-Remote, US
-⋅
 Bellevue, WA
-⋅
-Redmond, WA
 ⋅
 Menlo Park, CA
 ⋅
-+6 more
+Seattle, WA
+⋅
+New York, NY
 Software Engineering
 Engineering
-Escalations Manager, Global Response Operations
+Enterprise and Business Support Engineering (BSE)
 Austin, TX
 ⋅
 Menlo Park, CA
 ⋅
-Washington, DC
-⋅
 New York, NY
 Global Operations
+Program Management
 Operations
 Software Engineer, Machine Learning
 Sunnyvale, CA
@@ -142,41 +72,115 @@ Seattle, WA
 +5 more
 Software Engineering
 Engineering
+Director, Strategic Initiatives
+Los Angeles, CA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Business Development & Partnerships
+Partnerships
+Client Solutions Manager
+New York, NY
+Sales & Marketing
+Client Solutions
+Sales
+Producer
+Los Angeles, CA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Creative
+Sales & Marketing
+Consumer Marketing
+Marketing
+Production Engineer
+Sunnyvale, CA
+⋅
+Remote, US
+⋅
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
++2 more
+Infrastructure
+Production Engineering
+Data Engineer Intern, Product Analytics (Summer 2027)
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+Data & Analytics
+Internship - Engineering, Tech & Design
+Data Engineering
+Client Solutions Manager
+Los Angeles, CA
+⋅
+Austin, TX
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Sales & Marketing
+Advertising Technology
+Sales
+Client Solutions
+Technical Solutions Consultant
+New York, NY
+⋅
+San Francisco, CA
+Technical Program Management
+IT
+Partnerships
+Technical Account Management
+Solutions Engineering
 Page 1 of 33
-Job Search
-Technology Teams
-Technology Teams
-Artificial Intelligence
+Job search
+AI opportunities
+AI opportunities
+Full-time research
+Postdoctoral research
+Research internships
+AI Mentorship Program
+AI research assistant
+Technology teams
+Technology teams
+Artificial intelligence
 Creative
 Infrastructure
-Metaverse and Wearables
-Product and Program Management
-Research and Data
+Metaverse and wearables
+Product and technical program management
+Research and data
 Security
-Software Engineering
-Business Teams
-Business Teams
-Business Operations
+Software engineering
+Business teams
+Business teams
+Business operations
 Partnerships
-Career Programs
-Career Programs
-Research
-Accelerate Eng Talent
-Students and Grads
-Rotational Programs
-Working at Meta
-Working at Meta
-Accessiblity and Engagement
-Benefits
-Culture
-Hiring Process
+Career programs
+Career programs
+Student and grad programs
+Rotational Product Management
+Rotational Network Engineering
+Culture at Meta
+Hiring process
+Employee stories
 My account
 My account
 Career profile
 Account settings
 Messages
-Meta Careers Blog
-Meta Tech Podcasts
 About us
 About us
 About Meta
@@ -188,7 +192,7 @@ Community Standards
 Data Policy
 Terms
 Cookie Policy
-Equal Employment Opportunity
+Equal employment opportunity
 Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice
 here
 .

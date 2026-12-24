@@ -2,211 +2,131 @@ Meta Jobs & Careers | Do the Most Meaningful Work of Your Career
 Skip to main content
 Jobs
 Teams
-Career Programs
-Working at Meta
-Blog
-Podcasts
+Culture
+Hiring process
+Employee stories
 META CAREERS
-Put your skills to work as we build for the future of AI — today
-At Meta, we believe in impact and building a career where you’re challenged and valued in teams that are the best at what they do. Join us as we create and innovate the technologies of the future.
-View all jobs at Meta
-Introducing Muse: Your personal AI agent
-Try Muse
+Build the future of human connection and the technology that makes it possible
+Watch video
+Find a role at Meta
+WHY META?
+Our core values
+At Meta, you can do the most impactful work while building alongside the best in the world in an environment built for breakthroughs. Our values are our cultural operating system, guiding our decisions, priorities and how we work together. We live them every day as we work toward our vision for bringing personal superintelligence to everyone.
+Read Mark’s vision letter
+Move fast
+We build and learn faster than anyone else. Acting with urgency, we don’t wait until next week to do something we could do today. We continuously work to speed up our highest priority initiatives by methodically removing barriers that get in the way. It’s about moving fast in one direction together — as a company and as individuals.
+Focus on long-term impact
+We focus on long-term thinking, extending the timeline for the impact we have rather than optimizing for near-term wins. We take on the challenges that will be the most impactful, even if the full results won't be seen for years.
+Build awesome things
+We push ourselves to ship things that are not just good, but also awe-inspiring. We've already built products that are useful to billions of people, but in our next chapter we want to focus more on inspiring people as well. This quality bar should apply to everything we do.
+Live in the future
+We push toward disruption vs incremental progress. We work towards building for what's next – even if we can't see it clearly yet – and experimenting with the products and technologies that will define it.
+Be direct and respect your colleagues
+We create a culture where we are straightforward and willing to have hard conversations with each other. At the same time, we are also respectful and when we share feedback, we recognize that many of the world's leading experts work here.
+Meta, metamates, me
+We have a sense of responsibility for our collective success and to each other as teammates. We aim to be good stewards of our mission, take care of our company and each other.
+Read Mark’s vision letter
+OUR TECHNOLOGIES
+We build awesome things that redefine the future
+Latest announcement
+Muse Charm is now available
+Muse Charm brings the power of Muse with a real-time voice model into a device that fits in your pocket or hangs on a keychain.
 Learn more
-Introducing Muse: Your personal AI agent
-Try Muse
-Learn more
-Building Meta VR Glasses
-Hear from Alfred
-Search Meta Careers
-Search by technology, team, location, or ref. code
+Facebook
+Instagram
+WhatsApp
+Threads
+Messenger
+Meta AI
+Muse
+Muse Charm
+AI glasses
+Meta VR Glasses
+Meta Quest
+Meta Neural Band
 FEATURED TEAMS
-Our best ideas happen together
-Teamwork drives innovation, cultivates human connection and supports constant learning. Whatever role each of us plays — engineer, analyst, strategist, designer — our best work comes through collaboration and combining our collective skills.
-ARTIFICAL INTELLIGENCE
-Push the boundaries of AI
-At Meta, we’re driven to build incredible things that connect people in inspiring ways. We are on our way to delivering personal superintelligence to everyone: an AI that doesn't just answer your questions but truly understands your world. See how a role at Meta allows you the freedom to explore and apply AI at scale.
-Explore AI
-METAVERSE AND WEARABLES
-Create leading spatial platforms and cutting-edge consumer tech
-From developing spectacular immersive experiences to ensuring you don’t miss the moments that matter, our teams build next-generation consumer hardware and software that puts you at the center. Unlock a new level of connection with Meta Quest, Ray-Ban Meta glasses, Oakley Meta glasses, Meta Ray-Ban Display and more.
-Explore Metaverse and Wearables
-INFRASTRUCTURE
-Ensure the efficiency, safety and security of our technologies
-Maintaining a secure and reliable global infrastructure is essential to peoples’ safety and privacy. As a member of the infrastructure team, you’ll help build scalable systems and optimize their performance. You’ll also maintain, monitor and troubleshoot our networks, data and hardware.
-Explore Infrastructure
-We build awesome things
-We do more than make great technologies. From Muse Spark powering a smarter and faster Meta AI to immersive virtual reality headsets and AI glasses, we're building toward an AI that truly understands your world, making it feel a little smaller and more connected.
-Meta Model API
-Model API gives you direct, self-serve and affordable access to Muse Spark. Start building your agentic and multi-modal workflows in minutes.
-Learn more about Meta Model API
-Meta Model API
-Model API gives you direct, self-serve and affordable access to Muse Spark. Start building your agentic and multi-modal workflows in minutes.
-Learn more about Meta Model API
-Muse Image
-Muse Image is our most advanced image generation model yet. It operates as an agent: it invokes search and coding tools to improve accuracy, refines its outputs and improves through scaling test-time compute.
-Learn more about Muse Image
-Muse Image
-Muse Image is our most advanced image generation model yet. It operates as an agent: it invokes search and coding tools to improve accuracy, refines its outputs and improves through scaling test-time compute.
-Learn more about Muse Image
-Muse Spark
-Muse Spark enables Meta AI with natively multimodal processing, visual step-by-step analysis and multi-agent orchestration. It can process complex questions in science, math and health, and see and understand what you're looking at — not just read what you type.
-Learn more about Muse Spark
-Muse Spark
-Muse Spark enables Meta AI with natively multimodal processing, visual step-by-step analysis and multi-agent orchestration. It can process complex questions in science, math and health, and see and understand what you're looking at — not just read what you type.
-Learn more about Muse Spark
-Meta Quest
-Our Meta Quest headsets take virtual reality beyond entertainment, driving breakthroughs in education, travel and other significant areas. Their groundbreaking technologies drive research and development in areas such as computer vision, advanced optics and virtual reality.
-Learn more about Meta Quest
-Meta Quest
-Our Meta Quest headsets take virtual reality beyond entertainment, driving breakthroughs in education, travel and other significant areas. Their groundbreaking technologies drive research and development in areas such as computer vision, advanced optics and virtual reality.
-Learn more about Meta Quest
-Meta Glasses
-Building on the technology and features of the #1 selling AI glasses, this new line features bold and timeless shapes, rich colors, and premium materials.
-Learn more about Meta Glasses
-Meta Glasses
-Building on the technology and features of the #1 selling AI glasses, this new line features bold and timeless shapes, rich colors, and premium materials.
-Learn more about Meta Glasses
-Ray-Ban Meta
-With 2x the battery life and 3K Ultra HD video capture, your favorite AI glasses just got better. The latest version of Ray-Ban Meta AI glasses lets you capture every adventure in sharper, smoother, more vivid contrast — all while interacting with hands-free, on-device AI.
-Learn more about Ray-Ban Meta
-Ray-Ban Meta
-With 2x the battery life and 3K Ultra HD video capture, your favorite AI glasses just got better. The latest version of Ray-Ban Meta AI glasses lets you capture every adventure in sharper, smoother, more vivid contrast — all while interacting with hands-free, on-device AI.
-Learn more about Ray-Ban Meta
-Oakley Meta
-From Oakley Meta Vanguard to Oakley Meta HTSN, this is the next evolution of AI glasses. Oakley and Meta have joined forces to bring AI glasses to sports and everyday lifestyles, combining Oakley's eye-catching style with Meta's innovative wearable and AI technology. Built for life on the field, trail, or track, with everyday use cases, Oakley Meta is here to evolve sport and enhance performance.
-Learn more about Oakley Meta
-Oakley Meta
-From Oakley Meta Vanguard to Oakley Meta HTSN, this is the next evolution of AI glasses. Oakley and Meta have joined forces to bring AI glasses to sports and everyday lifestyles, combining Oakley's eye-catching style with Meta's innovative wearable and AI technology. Built for life on the field, trail, or track, with everyday use cases, Oakley Meta is here to evolve sport and enhance performance.
-Learn more about Oakley Meta
-Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band are redefining the way people connect. This breakthrough tech allows people to answer messages, capture high-quality audio and video, and use Meta AI on a private in-lens display with intuitive, on-wrist controls — proving what's possible when you push the limits of AI in wearables.
-Learn more about Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band are redefining the way people connect. This breakthrough tech allows people to answer messages, capture high-quality audio and video, and use Meta AI on a private in-lens display with intuitive, on-wrist controls — proving what's possible when you push the limits of AI in wearables.
-Learn more about Meta Ray-Ban Display and Meta Neural Band
-Meta Model API
-Model API gives you direct, self-serve and affordable access to Muse Spark. Start building your agentic and multi-modal workflows in minutes.
-Learn more about Meta Model API
-Meta Model API
-Model API gives you direct, self-serve and affordable access to Muse Spark. Start building your agentic and multi-modal workflows in minutes.
-Learn more about Meta Model API
-Muse Image
-Muse Image is our most advanced image generation model yet. It operates as an agent: it invokes search and coding tools to improve accuracy, refines its outputs and improves through scaling test-time compute.
-Learn more about Muse Image
-Muse Image
-Muse Image is our most advanced image generation model yet. It operates as an agent: it invokes search and coding tools to improve accuracy, refines its outputs and improves through scaling test-time compute.
-Learn more about Muse Image
-Muse Spark
-Muse Spark enables Meta AI with natively multimodal processing, visual step-by-step analysis and multi-agent orchestration. It can process complex questions in science, math and health, and see and understand what you're looking at — not just read what you type.
-Learn more about Muse Spark
-Muse Spark
-Muse Spark enables Meta AI with natively multimodal processing, visual step-by-step analysis and multi-agent orchestration. It can process complex questions in science, math and health, and see and understand what you're looking at — not just read what you type.
-Learn more about Muse Spark
-Meta Quest
-Our Meta Quest headsets take virtual reality beyond entertainment, driving breakthroughs in education, travel and other significant areas. Their groundbreaking technologies drive research and development in areas such as computer vision, advanced optics and virtual reality.
-Learn more about Meta Quest
-Meta Quest
-Our Meta Quest headsets take virtual reality beyond entertainment, driving breakthroughs in education, travel and other significant areas. Their groundbreaking technologies drive research and development in areas such as computer vision, advanced optics and virtual reality.
-Learn more about Meta Quest
-Meta Glasses
-Building on the technology and features of the #1 selling AI glasses, this new line features bold and timeless shapes, rich colors, and premium materials.
-Learn more about Meta Glasses
-Meta Glasses
-Building on the technology and features of the #1 selling AI glasses, this new line features bold and timeless shapes, rich colors, and premium materials.
-Learn more about Meta Glasses
-Ray-Ban Meta
-With 2x the battery life and 3K Ultra HD video capture, your favorite AI glasses just got better. The latest version of Ray-Ban Meta AI glasses lets you capture every adventure in sharper, smoother, more vivid contrast — all while interacting with hands-free, on-device AI.
-Learn more about Ray-Ban Meta
-Ray-Ban Meta
-With 2x the battery life and 3K Ultra HD video capture, your favorite AI glasses just got better. The latest version of Ray-Ban Meta AI glasses lets you capture every adventure in sharper, smoother, more vivid contrast — all while interacting with hands-free, on-device AI.
-Learn more about Ray-Ban Meta
-Oakley Meta
-From Oakley Meta Vanguard to Oakley Meta HTSN, this is the next evolution of AI glasses. Oakley and Meta have joined forces to bring AI glasses to sports and everyday lifestyles, combining Oakley's eye-catching style with Meta's innovative wearable and AI technology. Built for life on the field, trail, or track, with everyday use cases, Oakley Meta is here to evolve sport and enhance performance.
-Learn more about Oakley Meta
-Oakley Meta
-From Oakley Meta Vanguard to Oakley Meta HTSN, this is the next evolution of AI glasses. Oakley and Meta have joined forces to bring AI glasses to sports and everyday lifestyles, combining Oakley's eye-catching style with Meta's innovative wearable and AI technology. Built for life on the field, trail, or track, with everyday use cases, Oakley Meta is here to evolve sport and enhance performance.
-Learn more about Oakley Meta
-Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band are redefining the way people connect. This breakthrough tech allows people to answer messages, capture high-quality audio and video, and use Meta AI on a private in-lens display with intuitive, on-wrist controls — proving what's possible when you push the limits of AI in wearables.
-Learn more about Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band
-Meta Ray-Ban Display and Meta Neural Band are redefining the way people connect. This breakthrough tech allows people to answer messages, capture high-quality audio and video, and use Meta AI on a private in-lens display with intuitive, on-wrist controls — proving what's possible when you push the limits of AI in wearables.
-Learn more about Meta Ray-Ban Display and Meta Neural Band
-Join us in connecting the world
-Every day, we redefine and build a future that’s more open, accessible, and focused on human connection.
-Get local recommendations, discover new products, and tackle complex questions with personal AI that understands your world.
-Learn more about Meta AI
-Where real people propel curiosity — whether thrifting gear, showing a reel to a group that gets it, or sharing laughs over a fun image reimagined by AI, Facebook continues to make things happen like no other social network.
-Learn more about Facebook App
-People connect with friends and find fans through high-quality photos, stories, and reels on this visual storytelling platform — from daily moments to life’s highlights.
-Learn more about Instagram
-Where real people propel curiosity — whether thrifting gear, showing a reel to a group that gets it, or sharing laughs over a fun image reimagined by AI, Facebook continues to make things happen like no other social network.
-Learn more about Threads
-A free messaging and video calling app used by billions in more than 180 countries so people can easily keep in touch with friends and family. It’s simple, reliable, and private.
-Learn more about WhatsApp
-A free integrative, AI-assisted app that helps people stay in touch with friends and family anywhere. People can explore interests with others, build community, and share, personally and professionally.
-Learn more about Messenger
-FEATURED JOBS
-Innovate with us
-Explore our featured roles and join our mission to build the future of human connection.
-Critical Facility Engineer
-Henrico, VA + 23 locations
-OUR CULTURE
-Collaborate and connect to drive new ideas
-Come work alongside passionate individuals who are excited to learn and love what they do.
-Discover our job culture
-IN THEIR OWN WORDS
-“You can really feel when a product has been designed with intention and care, and that's what we aspire to do every day.”
-— Brett Westervelt, VP, Head of Edits
-Catch up on the latest news
-See more at Newsroom
-Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program
-Read more
-Introducing Muse Spark: MSL’s First Model, Purpose-Built to Prioritize People
-Read more
-Expanding Meta’s Custom Silicon to Power Our AI Workloads
-Read more
-APPLY NOW
-Find your role
-Explore jobs that match your skills and experience. Search by technology, team or location to find an opening that’s right for you.
+Build alongside the best in the world
+Whatever role each of us plays, our best work comes through collaboration and combining our collective skills.
+Explore all teams
+Artificial intelligence
+We're driven to build incredible things that connect people in inspiring ways. Whether it be in AI infrastructure, generative AI, NLP, computer vision or other core areas of AI, our focus is to connect people in inspiring ways through collaborative, responsible AI innovation.
 View jobs
+Security
+At Meta, we leverage AI to maintain and strengthen a secure infrastructure that safeguards personal data. We use AI and machine learning to filter content for fraud, monitor real-time security threats and solve security problems throughout Meta, including risks in the areas of encryption and identity and access management. We also develop open source software to address threats specific to generative-AI experiences.
+View jobs
+Metaverse and wearables
+The Reality Labs team builds new ways for people to connect and share experiences through the metaverse and with innovative wearable devices. From exploring interactive 3D worlds via a Meta Quest headset to capturing moments and connecting with people with our next-generation Ray-Ban Meta glasses, we're reimagining what's real and what's out of this world.
+View jobs
+Infrastructure
+At Meta, we are working to build the world's largest compute infrastructure to bring personal superintelligence to everyone. From data centers and networks to hardware and software, you will help build the systems that keep our technologies fast, secure, and reliable today and make that future possible.
+View jobs
+BENEFITS & PERKS
+We invest in your well-being
+Learn more
+Financial benefits and services to give you peace of mind
+Programs for your physical health, mental health and much more
+Programs to help you support and care for your family
+Global travel days for personal travel where you can work from another city or country
+A 30-day paid break every five years, based on performance
+Employee resource groups that help everyone find connection and belonging
+EMPLOYEE STORIES
+Hear from employees
+See more stories
+0:00
+/
+0:00
+Building Meta VR Glasses
+Go behind the scenes with the team building Meta VR Glasses and discover how to build from sketch to scale with unparalleled innovation.
+LATEST NEWS
+Explore what's new at Meta
+See all news
+Researchers are using Meta’s open-weight AI models to transform medicine
+November 23, 2026
+Meet Muse Charm, the first device made just for your Muse
+December 3, 2026
+Meta’s new agreements bring clean manufacturing to data center supply chains
+November 12, 2026
+Expanding Teen Account protections to teens around the world
+November 9, 2026
+Ready to do the most impactful work of your career?
+View all jobs
 Protect yourself from common recruiting scams
 Learn more
-Job Search
-Technology Teams
-Technology Teams
-Artificial Intelligence
+Job search
+AI opportunities
+AI opportunities
+Full-time research
+Postdoctoral research
+Research internships
+AI Mentorship Program
+AI research assistant
+Technology teams
+Technology teams
+Artificial intelligence
 Creative
 Infrastructure
-Metaverse and Wearables
-Product and Program Management
-Research and Data
+Metaverse and wearables
+Product and technical program management
+Research and data
 Security
-Software Engineering
-Business Teams
-Business Teams
-Business Operations
+Software engineering
+Business teams
+Business teams
+Business operations
 Partnerships
-Career Programs
-Career Programs
-Research
-Accelerate Eng Talent
-Students and Grads
-Rotational Programs
-Working at Meta
-Working at Meta
-Accessiblity and Engagement
-Benefits
-Culture
-Hiring Process
+Career programs
+Career programs
+Student and grad programs
+Rotational Product Management
+Rotational Network Engineering
+Culture at Meta
+Hiring process
+Employee stories
 My account
 My account
 Career profile
 Account settings
 Messages
-Meta Careers Blog
-Meta Tech Podcasts
 About us
 About us
 About Meta
@@ -218,7 +138,7 @@ Community Standards
 Data Policy
 Terms
 Cookie Policy
-Equal Employment Opportunity
+Equal employment opportunity
 Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice
 here
 .

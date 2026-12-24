@@ -274,8 +274,6 @@ Infrastructure Engineering
 Quant Research
 Software Engineering
 TIG and Open Source
-Location
-London
 Seniority
 Experienced hires
 Graduate roles
@@ -283,129 +281,70 @@ Internships
 Clear
 Apply Filters
 Business Management
-HR Placement Year
-London
-Liquidity Program Manager
-London
 Talent Acquisition Specialist
-London
+HR Placement Year
 Technology Operations Manager
-London
+Liquidity Program Manager
 Technology Talent Sourcer (12 Month FTC)
-London
 Cyber Security
 Security Operations Centre Manager
-London
 Security Assurance Specialist
-London
 Senior Red Team Operator
-London
 Red Team Operations Manager
-London
 Chief Business Risk Officer
-London
 Security Threat Specialist
-London
 Infrastructure Engineering
 OpenStack Engineer (Contractor)
-London
 Infrastructure Software Engineering Internship
-London
 Network Security Engineer (Contract)
-London
 Network Automation Engineer (Contract)
-London
 Network Automation Engineer
-London
 OpenStack Engineer (Contractor)
-London
 Network Automation Engineer (Contract)
-London
 Network Security Engineer (Contract)
-London
 Quant Research
 APAC Market Research and Business Development Manager
-London
 EMEA Market Research and Business Development Manager
-London
 US Market Research and Business Development Manager
-London
-Machine Learning Research Internship
-London
-Natural Language Processing Internship
-London
-Quant Research Internship
-London
 Data Science Internship
-London
+Machine Learning Research Internship
+Natural Language Processing Internship
+Quant Research Internship
 Quantitative Researcher – Fundamental Equity Research
-London
 Quantitative Researcher – Experienced
-London
 Natural Language Processing Researcher
-London
-Quantitative Researcher – Postgraduate
-London
 Quantitative Analyst
-London
 Machine Learning Researcher
-London
+Quantitative Researcher – Postgraduate
 Quantitative Analyst
-London
 Software Engineering
 Architecture and Innovation Software Engineering Internship
-London
 Core AI Engineering Manager
-London
 Quantitative Data Engineer
-London
 Machine Learning Engineer Internship
-London
 Graduate Machine Learning Engineer
-London
 Software Engineering Internship
-London
 Software Engineer
-London
 Data Software Engineer
-London
 NLP Performance Engineer
-London
 Software Engineer — Observability Instrumentation
-London
 Core AI Engineer
-London
 Applied AI Engineer
-London
 Research Engineer
-London
 Contract Software Engineer – TAG
-London
 Observability Engineer
-London
 Engineering Manager
-London
 Machine Learning Engineer
-London
 Machine Learning Workflow Engineer
-London
 Performance Engineering Manager
-London
 Machine Learning Performance Engineer
-London
-Software Engineer – Trade Technology
-London
 Machine Learning Engineer
-London
+Software Engineer – Trade Technology
 Quantitative Developer
-London
 C++ Software Engineer
-London
 Data Software Engineer
-London
 TIG and Open Source
 Deputy Head of Open Source Development
-London
 Don't see any suitable vacancies?
 Stay connected
 We’re always looking for brilliant minds to join our team. If you don’t see a role that fits, leave your details and we’ll notify you when something suitable comes up.

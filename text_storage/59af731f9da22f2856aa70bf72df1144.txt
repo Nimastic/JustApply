@@ -14,6 +14,8 @@ Your opt-out preference has been honored.
 Banner closes automatically in
 s...
 Skip to content
+Cohere + Aleph Alpha: A new global force in sovereign AI, uniting Canadian and German innovation.
+Learn more →
 Products
 Products
 Solutions
@@ -101,12 +103,12 @@ agents
 Blog
 The latest news, launches, and insights
 Read more
+Cohere and Aleph Alpha complete business combination, creating a global sovereign AI
+powerhouse
 Introducing North Code: The sovereign AI coding platform, built for enterprise
 control
 Cohere Expands Its Sovereign AI Platform with AISLE and
 cubic
-Cohere to acquire AISLE to advance cyber-resilient sovereign
-AI
 Research
 Cohere Labs
 Cohere’s ML research lab
@@ -212,12 +214,12 @@ agents
 Blog
 The latest news, launches, and insights
 Read more
+Cohere and Aleph Alpha complete business combination, creating a global sovereign AI
+powerhouse
 Introducing North Code: The sovereign AI coding platform, built for enterprise
 control
 Cohere Expands Its Sovereign AI Platform with AISLE and
 cubic
-Cohere to acquire AISLE to advance cyber-resilient sovereign
-AI
 Research
 Cohere Labs
 Cohere’s ML research lab
@@ -359,6 +361,10 @@ Your safety matters to us
 To help you avoid recruitment scams, know that genuine Cohere recruiters will only ever contact you from an @cohere.com email address. We will never ask you for money, fees, gift cards, or your banking details at any point in the hiring process. If a message about a Cohere role feels off — an unfamiliar domain, a request for payment, or an offer that seems too good to be true — don't click any links. Instead, go directly to cohere.com/careers to check our current open roles.
 From the frontier
 See more on the blog
+Sovereign AI
+Company News
+Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse
+Dec 23, 2026
 Product Launch
 Company News
 Introducing North Code: The sovereign AI coding platform, built for enterprise control
@@ -367,10 +373,6 @@ Enterprise AI
 Company News
 Crunchbase in North: Private market signals for growth-stage companies
 Nov 17, 2026
-Company News
-Sovereign AI
-Cohere Expands Its Sovereign AI Platform with AISLE and cubic
-Nov 13, 2026
 There's a place for you here
 See open roles
 Platforms

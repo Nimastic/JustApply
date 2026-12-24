@@ -110,7 +110,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-240
+239
 Open
 Roles
 2026-2027 New Grad
@@ -304,16 +304,16 @@ Sunnyvale
 Apply
 Engineering
 Solution Engineer
-Seoul
-Seoul
-Apply
-Solution Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Solution Engineer
 Munich
 Munich
+Apply
+Solution Engineer
+Seoul
+Seoul
 Apply
 Solution Engineer
 Stuttgart
@@ -504,12 +504,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Platform Security Engineering Lead, Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Platform Security Engineering Lead, Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Senior Cloud Infrastructure Engineer
 London
@@ -666,7 +666,7 @@ Sunnyvale
 Sunnyvale
 Apply
 Hardware
-15
+14
 open roles
 Founding Mechanical Engineer - Middle East
 Riyadh
@@ -722,10 +722,6 @@ Sunnyvale
 Sunnyvale
 Apply
 Head of Drone Hardware
-Sunnyvale
-Sunnyvale
-Apply
-Manager, Mechanical Engineering
 Sunnyvale
 Sunnyvale
 Apply
@@ -944,12 +940,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer - Controls
-Tokyo
-Tokyo
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer - Controls
-Sunnyvale
-Sunnyvale
+Tokyo
+Tokyo
 Apply
 Software Engineer Low Speed Motion Planning & Control Planning
 Stuttgart

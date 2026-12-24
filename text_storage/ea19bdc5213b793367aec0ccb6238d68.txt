@@ -16,6 +16,18 @@ Location
 Level
 Filters
 Filters
+Institutional Trader
+London
+Experienced
+Trading
+Experienced
+Trading
+Institutional Trader
+Amsterdam
+Experienced
+Trading
+Experienced
+Trading
 SoC Architect
 Amsterdam
 Experienced
@@ -100,19 +112,7 @@ Experienced
 Technology
 Experienced
 Technology
-Data Center Engineer
-London
-Experienced
-Technology
-Experienced
-Technology
-FutureFocus: Quants 2027
-Chicago
-Early Careers
-Trading
-Early Careers
-Trading
-Showing: 16 / 131
+Showing: 16 / 133
 Load 16 more
 Load 16 more
 Filter

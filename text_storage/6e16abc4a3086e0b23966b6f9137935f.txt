@@ -142,6 +142,8 @@ OPERATIONS
 In-Vehicle Operations
 PEOPLE
 Recruiting
+PRODUCT MANAGEMENT
+Product Management, Software
 PUBLIC TRUST
 Legal
 Safety
@@ -164,8 +166,8 @@ Robots TPM
 Software TPM
 Location/Office
 Mountain View, California (HQ)
-California - Santa Clara
 San Francisco, CA
+California - Santa Clara
 Los Angeles, CA
 Type
 Intern
@@ -205,10 +207,10 @@ Operations
 06
 In-Vehicle Operations
 Autonomous Vehicle Operator
-California - Santa Clara
+San Francisco, CA
 Temporary
 Autonomous Vehicle Operator
-San Francisco, CA
+California - Santa Clara
 Temporary
 Autonomous Vehicle Operator - AM
 Los Angeles, CA
@@ -232,6 +234,15 @@ Senior Technical Recruiter
 Mountain View, California (HQ)
 Full-Time
 Technical Recruiter
+Mountain View, California (HQ)
+Full-Time
+Product Management
+02
+Product Management, Software
+Director of Product, Autonomy
+Mountain View, California (HQ)
+Full-Time
+Staff Product Manager, Autonomous Vehicle Routing
 Mountain View, California (HQ)
 Full-Time
 Public Trust

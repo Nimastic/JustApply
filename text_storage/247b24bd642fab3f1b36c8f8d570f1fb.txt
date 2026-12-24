@@ -83,9 +83,9 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-260
+251
 roles across
-19
+18
 departments
 Expand all
 Business Operations
@@ -102,7 +102,7 @@ Senior Data Analyst, Public Sector
 Washington, DC
 Apply →
 Engineering
-66 roles
+64 roles
 Applied AI Engineer
 Kuwait City, Kuwait
 Apply →
@@ -129,9 +129,6 @@ San Francisco, CA
 Apply →
 Full-Stack Software Engineer, (Forward Deployed), GPS
 Kuwait City, Kuwait
-Apply →
-Infrastructure Software Engineer, Apps Platform
-London, UK
 Apply →
 Infrastructure Software Engineer, Enterprise GenAI
 San Francisco, CA
@@ -179,9 +176,6 @@ Senior Full-Stack Software Engineer, (Forward deployed), GPS
 Kuwait City, Kuwait
 Apply →
 Senior Full-Stack Software Engineer, (Forward Deployed), GPS
-London, UK
-Apply →
-Senior Infrastructure Software Engineer, Apps Platform
 London, UK
 Apply →
 Senior Infrastructure Software Engineer, Enterprise AI
@@ -413,11 +407,6 @@ Apply →
 SWE Fellow - Human Frontier Collective
 United States
 Apply →
-IT
-1 role
-IT Systems Engineer
-Washington, DC
-Apply →
 Legal
 2 roles
 Director & AGC, U.S. Public Sector
@@ -427,13 +416,7 @@ Program Manager, Ethics & Compliance
 San Francisco, CA
 Apply →
 Marketing and Communications
-6 roles
-Enterprise Account Based Marketing Lead
-San Francisco, CA
-Apply →
-Enterprise Account Based Marketing Lead
-New York, NY
-Apply →
+4 roles
 Product Marketing Lead, Enterprise
 San Francisco, CA
 Apply →
@@ -587,19 +570,7 @@ Staff Product Manager, Agentic Platform
 Washington, DC
 Apply →
 Public Sector
-61 roles
-Account Executive, Air Force
-Colorado Springs, CO
-Apply →
-Account Executive, Air Force
-Dayton, OH
-Apply →
-Account Executive, Air Force
-Tampa, FL
-Apply →
-Account Executive, Air Force
-Washington, DC
-Apply →
+57 roles
 Account Executive, Army
 Detroit, MI
 Apply →
@@ -898,10 +869,10 @@ Machine Learning Research Intern (Summer 2027)
 San Francisco, CA
 Apply →
 Software Engineer - New Grad
-Doha, Qatar
+San Francisco, CA
 Apply →
 Software Engineer - New Grad
-San Francisco, CA
+Doha, Qatar
 Apply →
 Software Engineering Intern (Summer 2027)
 Doha, Qatar

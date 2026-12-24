@@ -55,59 +55,57 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2832 open jobs
+2904 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3120 open jobs
+3101 open jobs
 Amazon Operations
-917 open jobs
+914 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-CMMS Engineer, Amazon Dedicated Cloud
-Save job CMMS Engineer, Amazon Dedicated Cloud
-Herndon, VA, USA
-Posted Dec 23, 2026
+Data Center Manager Night Role
+Save job Data Center Manager Night Role
+Sparks, NV, USA
+Posted Dec 24, 2026
 Basic qualifications
-3+ years of Computerized Maintenance Management System (CMMS) experience
-2+ years of electrical and mechanical facilities maintenance experience
-Bachelor's degree in enginnering or equivalent, or 3+ years of facilities management experience
-…
-ICT Design Engineer, DC Design Engineering
-Save job ICT Design Engineer, DC Design Engineering
-Sydney, NSW, AUS
-Posted Dec 23, 2026
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Data Center Manager Night Role
+Save job Data Center Manager Night Role
+Sparks, NV, USA
+Posted Dec 24, 2026
 Basic qualifications
-Bachelor's degree in Electrical Engineering or a related field
-NETA or ASHRAE certification or commissioning specific education courses
-Knowledge of critical data center mechanical and electrical equipment
-…
-Logistics Associate, AWS Logistics Services
-Save job Logistics Associate, AWS Logistics Services
-Melbourne, VIC, AUS
-Posted Dec 23, 2026
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Data Center Manager Night Role
+Save job Data Center Manager Night Role
+Sparks, NV, USA
+Posted Dec 24, 2026
 Basic qualifications
-Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
-Can lift loads of up to 49 pounds and carry them for short distances
-Experience using computers and Microsoft Office (Outlook, Word, Excel)
-Logistics Associate, AWS Logistics Services
-Save job Logistics Associate, AWS Logistics Services
-Melbourne, VIC, AUS
-Posted Dec 23, 2026
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Data Center Manager Night Role
+Save job Data Center Manager Night Role
+Sparks, NV, USA
+Posted Dec 24, 2026
 Basic qualifications
-Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
-Experience using computers and Microsoft Office (Outlook, Word, Excel)
-Can lift loads of up to 49 pounds and carry them for short distances
-Logistics Associate, AWS Logistics Services
-Save job Logistics Associate, AWS Logistics Services
-Melbourne, VIC, AUS
-Posted Dec 23, 2026
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Data Center Manager Night Role
+Save job Data Center Manager Night Role
+Sparks, NV, USA
+Posted Dec 24, 2026
 Basic qualifications
-Experience as a logistics professional supporting inventory cycle counts, shipments, maintenance, stock control functions and reverse logistics
-Can lift loads of up to 49 pounds and carry them for short distances
-Experience using computers and Microsoft Office (Outlook, Word, Excel)
+4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
+2+ years of people management experience
+2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -120,11 +118,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4581 open jobs
+4568 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2113 open jobs
+2103 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

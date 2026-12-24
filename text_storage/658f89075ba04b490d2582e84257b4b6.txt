@@ -2,7 +2,7 @@ Search Jobs - United States - Jobs - Careers at Apple
 Apple
 Store
 Shop
-Shop Gifts
+Shop the Latest
 Mac
 iPad
 iPhone
@@ -258,9 +258,9 @@ Billing & Subscriptions
 Accessibility
 5 total results
 Quick Links
-Shop Gifts
 Find a Store
-Apple Gift Card
+Apple Vision Pro
+AirPods
 Apple Intelligence
 Apple Trade In
 0
@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 23, 2026
+Dec 24, 2026
 Location
 Various Locations within United States
 Actions
@@ -338,304 +338,302 @@ Weekly Hours:
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
 Submit Resume
-US-Manager
-Apple Retail
-Dec 23, 2026
+Facilities Service Lead
+Corporate Functions
+Dec 24, 2026
 Location
-Pioneer Place
+San Diego
 Actions
 See full role description
 Share
-US-Manager 200701933-2765
+Facilities Service Lead 200699870-3543
 Role Number:
-200701933-2765
+200699870-3543
 Weekly Hours:
 40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
-A Manager is respons...
+In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure t...
 Submit Resume
- Noise & Vibration Engineer
+Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software
+Software and Services
+Dec 23, 2026
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software 200702260-3956
+Role Number:
+200702260-3956
+Weekly Hours:
+40 Hours
+Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you'll do mo...
+Submit Resume
+Manager, State Government Affairs - Southeast
+Corporate Functions
+Dec 23, 2026
+Location
+Atlanta
+Actions
+See full role description
+Share
+Manager, State Government Affairs - Southeast 200692747-0017
+Role Number:
+200692747-0017
+Weekly Hours:
+40 Hours
+Home Office:
+Yes
+The Government Affairs team helps develop policy and strategy on a range of issues, and manages Apple’s interactions with legislators. Our team has experience working at a high level in government, as well as experience working as policy advocates. We have a strong passion for crafting policy and strategic engagement campaigns that impact Apple’s state and local government business for many years to come.
+Submit Resume
+Manager, State Government Affairs - Southeast
+Corporate Functions
+Dec 23, 2026
+Location
+Nashville
+Actions
+See full role description
+Share
+Manager, State Government Affairs - Southeast 200692747-2447
+Role Number:
+200692747-2447
+Weekly Hours:
+40 Hours
+Home Office:
+Yes
+The Government Affairs team helps develop policy and strategy on a range of issues, and manages Apple’s interactions with legislators. Our team has experience working at a high level in government, as well as experience working as policy advocates. We have a strong passion for crafting policy and strategic engagement campaigns that impact Apple’s state and local government business for many years to come.
+Submit Resume
+Manager, State Government Affairs - Southeast
+Corporate Functions
+Dec 23, 2026
+Location
+Raleigh
+Actions
+See full role description
+Share
+Manager, State Government Affairs - Southeast 200692747-3159
+Role Number:
+200692747-3159
+Weekly Hours:
+40 Hours
+Home Office:
+Yes
+The Government Affairs team helps develop policy and strategy on a range of issues, and manages Apple’s interactions with legislators. Our team has experience working at a high level in government, as well as experience working as policy advocates. We have a strong passion for crafting policy and strategic engagement campaigns that impact Apple’s state and local government business for many years to come.
+Submit Resume
+Manager, State Government Affairs - Southeast
+Corporate Functions
+Dec 23, 2026
+Location
+Tallahassee
+Actions
+See full role description
+Share
+Manager, State Government Affairs - Southeast 200692747-3745
+Role Number:
+200692747-3745
+Weekly Hours:
+40 Hours
+Home Office:
+Yes
+The Government Affairs team helps develop policy and strategy on a range of issues, and manages Apple’s interactions with legislators. Our team has experience working at a high level in government, as well as experience working as policy advocates. We have a strong passion for crafting policy and strategic engagement campaigns that impact Apple’s state and local government business for many years to come.
+Submit Resume
+Health Sensing HW - Sensor Engineer
 Hardware
 Dec 23, 2026
 Location
-Boulder
+Various Locations within San Francisco Bay Area
 Actions
 See full role description
 Share
- Noise & Vibration Engineer 200702662-0365
+Health Sensing HW - Sensor Engineer 200702560-3401
 Role Number:
-200702662-0365
+200702560-3401
 Weekly Hours:
 40 Hours
-At Apple, extraordinary ideas have a way of quickly becoming extraordinary products, services and customer experiences. Sound is an essential and compelling facet of the customer experience. Apple has assembled an elite Acoustics team that enables our customers to experience music with delight, communicate with clarity, and enjoy elegant sound throughout our product line. In Apple Acoustics we work with the utmost attention to detail, directly impacting the design of products that millions of people around the world love!
-Our Noise & Vibration team contributes to hardware design, valida...
+The Health Sensing HW team develops groundbreaking health sensors that are central to helping our customers live a healthier lifestyle.
+We are looking for a sensor engineer with a desire to innovate in the space of optical sensors and health sensing features. Our team develops health sensing features through sensor and algorithm development, user studies, performance and power tradeoffs across multiple generations of hardware, and a wide range of operating conditions, user variability, and ambient conditions.
 Submit Resume
-US-Lead
-Apple Retail
-Dec 23, 2026
-Location
-Victoria Gardens
-Actions
-See full role description
-Share
-US-Lead 200701798-2435
-Role Number:
-200701798-2435
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Lead, you embody a whole-store mindset and are integral to supporting the Store Leadership team, playing a critical role in facilitating meaningful experiences for both customers and team members. You inform and energize our teams to do their best work and contribute to operational exce...
-Submit Resume
-US-Manager
-Apple Retail
-Dec 23, 2026
-Location
-City Creek Center
-Actions
-See full role description
-Share
-US-Manager 200702654-2501
-Role Number:
-200702654-2501
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
-A Manager is respons...
-Submit Resume
-Senior Data Engineer - Services Special Project
+RealityKit Framework Engineer, Vision Products Software
 Software and Services
 Dec 23, 2026
 Location
-Cupertino
+Sunnyvale
 Actions
 See full role description
 Share
-Senior Data Engineer - Services Special Project 200684819-0836
+RealityKit Framework Engineer, Vision Products Software 200702527-3956
 Role Number:
-200684819-0836
+200702527-3956
 Weekly Hours:
 40 Hours
-At Apple, great ideas have a way of becoming phenomenal products, services, and customer experiences very quickly. Our team is building a massive, real-time platform that transforms continuous streams of multimodal data (including structured, image, and log data) into an intelligent, searchable foundation.
-We are seeking a Senior Data Engineer help drive not only our team's data processing systems, but also to partner at a larger scale, coordinating and synching strategically with other business groups and organizations within Apple.
+Shape how apps come to life in spatial computing by building RealityKit, the framework developers use to bring 3D content into their apps. As part of the RealityKit team, you'll design, build and ship the Swift APIs that connect RealityKit to SwiftUI, the app lifecycle and the wider Apple developer platform. The goal is for building spatial apps on Apple's next-generation vision products to feel as natural as building any other app on Apple platforms.
+You'll own RealityKit features from API design through implementation, starting with RealityView and the APIs that tie RealityKit content to...
 Submit Resume
-US-Business Pro
-Apple Retail
+Junior 3D Production Artist, Vision Products Software
+Software and Services
 Dec 23, 2026
 Location
-Carlsbad
+Sunnyvale
 Actions
 See full role description
 Share
-US-Business Pro 200702663-0486
+Junior 3D Production Artist, Vision Products Software 200702849-3956
 Role Number:
-200702663-0486
+200702849-3956
 Weekly Hours:
 40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Business Pro, you’re part of a team that’s passionate about helping businesses succeed. The Business Pro develops and grows relationships with high-potential business customers, and builds loyalty by maintaining those relationships. You have strong business and sales acumen, and knowled...
+The Vision Products Group (VPG) is building the next generation of spatial computing experiences that seamlessly blend digital content with the physical world.
 Submit Resume
-Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead  (SCV)
+Hardware
+Dec 23, 2026
 Location
-Austin
+Santa Clara
 Actions
 See full role description
 Share
-Engineering Program Manager, Apple Information Security 200702661-0157
+ML Data Operations - Lead  (SCV) 200702581-3760
 Role Number:
-200702661-0157
+200702581-3760
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As an Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead (Philadelphia)
+Hardware
+Dec 23, 2026
 Location
-Cupertino
+Philadelphia
 Actions
 See full role description
 Share
-Engineering Program Manager, Apple Information Security 200702661-0836
+ML Data Operations - Lead (Philadelphia) 200702798-2770
 Role Number:
-200702661-0836
+200702798-2770
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As an Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead (New York)
+Hardware
+Dec 23, 2026
 Location
-Seattle
+New York City
 Actions
 See full role description
 Share
-Engineering Program Manager, Apple Information Security 200702661-3337
+ML Data Operations - Lead (New York) 200702805-2459
 Role Number:
-200702661-3337
+200702805-2459
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As an Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Sr. Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead (Atlanta)
+Hardware
+Dec 23, 2026
 Location
-Austin
+Atlanta
 Actions
 See full role description
 Share
-Sr. Engineering Program Manager, Apple Information Security 200702659-0157
+ML Data Operations - Lead (Atlanta) 200702823-0017
 Role Number:
-200702659-0157
+200702823-0017
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As a Senior Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Sr. Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead (Atlanta)
+Hardware
+Dec 23, 2026
 Location
-Cupertino
+Atlanta
 Actions
 See full role description
 Share
-Sr. Engineering Program Manager, Apple Information Security 200702659-0836
+ML Data Operations - Lead (Atlanta) 200702825-0017
 Role Number:
-200702659-0836
+200702825-0017
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As a Senior Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Sr. Engineering Program Manager, Apple Information Security
-Machine Learning and AI
-Dec 22, 2026
+ML Data Operations - Lead  (SCV)
+Hardware
+Dec 23, 2026
 Location
-Seattle
+Santa Clara
 Actions
 See full role description
 Share
-Sr. Engineering Program Manager, Apple Information Security 200702659-3337
+ML Data Operations - Lead  (SCV) 200702827-3760
 Role Number:
-200702659-3337
+200702827-3760
 Weekly Hours:
 40 Hours
-Apple Information Security (AIS) protects Apple and our customers. As a Senior Engineering Program Manager on our Services & Programs team, you will work with and influence colleagues across Apple to deliver security programs that span engineering, infrastructure, and product teams. We cultivate strong relationships, build trust, and influence without direct authority. We value people who bring real technical depth, keep raising the bar on how work gets done, and thrive when priorities shift and new challenges arise.
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Business Operations Project Manager, Marketplace Platforms & Technologies
-Software and Services
-Dec 22, 2026
+Battery Management Systems IC Engineer
+Hardware
+Dec 23, 2026
 Location
-Cupertino
+San Diego
 Actions
 See full role description
 Share
-Business Operations Project Manager, Marketplace Platforms & Technologies 200702588-0836
+Battery Management Systems IC Engineer 200698034-3543
 Role Number:
-200702588-0836
+200698034-3543
 Weekly Hours:
 40 Hours
-Apple’s app ecosystem has helped creators, dreamers, and learners of all ages and backgrounds build a brighter future and a better world with their innovative apps.  Apple’s ongoing investments in a wide range of tools, technologies, and services to build high-quality apps, reach Apple users globally, and seamlessly sell goods and services has enabled countless new companies, spawned new industries and created millions of jobs. A significant driver of the global economy, the App Store has facilitated over $1 trillion in developer billings and sales in 2022 alone, rewarding developers and en...
+Do you have a passion for invention and self-challenge? As part of our Battery Engineering group, craft creative battery solutions that deliver more energy in smaller spaces than ever before. We work across disciplines to transform improved hardware elements into a single, integrated design. Join us, and you’ll help us innovate new battery technologies that continually outperform the previous iterations. By collaborating with other product development groups across Apple, you’ll push the industry boundaries of what batteries can do and improve the product experience for our customers across...
 Submit Resume
-HelpLine Supervisor, IS&T
-Software and Services
-Dec 22, 2026
+ML Data Operations - Lead  (Tempe)
+Hardware
+Dec 23, 2026
 Location
-Elk Grove
+Tempe
 Actions
 See full role description
 Share
-HelpLine Supervisor, IS&T  200700006-0776
+ML Data Operations - Lead  (Tempe) 200702829-3861
 Role Number:
-200700006-0776
+200702829-3861
 Weekly Hours:
 40 Hours
-Employee Experience and Productivity (EEP) is part of IS&T and delivers some of the most widely used communication and productivity technology and services across Apple — from tools that enable collaboration to the support teams that keep Apple's workforce running. EEP also leads user experience design and research, and manages the systems behind Apple's original content studios.
-As a hands-on supervisor of the team that performs the work of major incident management, this role directs the day-to-day activity of the analysts who coordinate resolution of high-priority incidents affecting cr...
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-US-Store Leader
-Apple Retail
-Dec 22, 2026
+ML Data Operations - Lead  (Tempe)
+Hardware
+Dec 23, 2026
 Location
-Bayshore
+Tempe
 Actions
 See full role description
 Share
-US-Store Leader 200702516-2499
+ML Data Operations - Lead  (Tempe) 200702830-3861
 Role Number:
-200702516-2499
+200702830-3861
 Weekly Hours:
 40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Store Leader, you build and lead a team to engage and support customers in a dynamic environment. You foster an environment where the team delivers excellence in their performance, is energized by executing Apple’s goals and priorities, and excels in creating quality experiences for our...
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
-Compute Runtime Software Engineer
-Software and Services
-Dec 22, 2026
+Retail People Business Partner
+Corporate Functions
+Dec 23, 2026
 Location
-Seattle
+Boston
 Actions
 See full role description
 Share
-Compute Runtime Software Engineer 200702418-3337
+Retail People Business Partner 200702799-0456
 Role Number:
-200702418-3337
+200702799-0456
 Weekly Hours:
 40 Hours
-The Apple Services Engineering (ASE) team builds the container and virtualization runtime technology that powers Apple's next-generation compute platform. We're a fast-moving, highly skilled team of systems engineers designing and developing the virtualization-based runtimes that run Virtual Machines and Linux Containers across our data center and Apple platforms — with privacy, security, and performance as first-class requirements. Beyond the datacenter, we maintain Apple Container, our open source project bringing native container support to macOS desktops. We're looking to add talented, ...
-Submit Resume
-ASO Readiness Program Manager
-Sales and Business Development
-Dec 22, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-ASO Readiness Program Manager 200702536-0836
-Role Number:
-200702536-0836
-Weekly Hours:
-40 Hours
-Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-Here on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to de...
-Submit Resume
-Growth Accounts - Client Strategist
-Marketing
-Dec 22, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Growth Accounts - Client Strategist 200702641-0157
-Role Number:
-200702641-0157
-Weekly Hours:
-40 Hours
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses.
-Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, Apple Maps, and Apple TV. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small businesses and app developers to big global brands. Beca...
-Submit Resume
-US-Manager
-Apple Retail
-Dec 22, 2026
-Location
-Roosevelt Field
-Actions
-See full role description
-Share
-US-Manager 200701041-3012
-Role Number:
-200701041-3012
-Weekly Hours:
-40 Hours
-Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
-As a Manager at an Apple Store, you lead, coach, and develop a team who delivers exceptional customer experiences. You prioritize actively participating in customer interactions with team members throughout the store to achieve performance goals and business priorities.
-A Manager is respons...
+Home Office:
+Yes
+Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. The people here at Apple dont just craft products - the build the kind of wonder that's revolutionized entire industries. It's the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than w...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page
