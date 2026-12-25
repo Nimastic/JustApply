@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-137
+136
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-137
+136
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -272,34 +272,6 @@ link
 Copy link
 email
 Email a friend
-Software Engineer, Generative Media AI, Apparel ML
-corporate_fare
-Google
-place
-Mountain View, CA, USA
-; Seattle, WA, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Mountain View, CA, USA
-; Seattle, WA, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
-1 year of experience with ML infrastructure (e.g., model deployment, model evaluation, optimization, data processing, debugging).
-Learn more
-share
-Share Software Engineer, Generative Media AI, Apparel ML
-link
-Copy link
-email
-Email a friend
 Staff Software Engineer, Open Source Supply Chain Security
 corporate_fare
 Google
@@ -326,6 +298,34 @@ Experience in open source technologies.
 Learn more
 share
 Share Staff Software Engineer, Open Source Supply Chain Security
+link
+Copy link
+email
+Email a friend
+Software Engineer, Generative Media AI, Apparel ML
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Mountain View, CA, USA
+; Seattle, WA, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
+1 year of experience with ML infrastructure (e.g., model deployment, model evaluation, optimization, data processing, debugging).
+Learn more
+share
+Share Software Engineer, Generative Media AI, Apparel ML
 link
 Copy link
 email
@@ -682,8 +682,8 @@ link
 Copy link
 email
 Email a friend
-Showing 1 to 20 of 137 rows
-1‑20 of 137
+Showing 1 to 20 of 136 rows
+1‑20 of 136
 navigate_next
 Go to next page
 Follow Life at Google on

@@ -55,41 +55,44 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2904 open jobs
+2877 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3101 open jobs
+3074 open jobs
 Amazon Operations
-914 open jobs
+905 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Manager Night Role
-Save job Data Center Manager Night Role
-Sparks, NV, USA
+Sr. DC Project Engineer
+Save job Sr. DC Project Engineer
+Hamlet, NC, USA
 Posted Dec 24, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
-Data Center Manager Night Role
-Save job Data Center Manager Night Role
-Sparks, NV, USA
+3+ years of vendor management experience
+4+ years of relevant work in a data center or other critical environment experience
+5+ years of data center engineering or operations experience
+…
+Senior Water Strategy Manager, AWS Water Team
+Save job Senior Water Strategy Manager, AWS Water Team
+Arlington, VA, USA
++2 other locations
 Posted Dec 24, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
-Data Center Manager Night Role
-Save job Data Center Manager Night Role
-Sparks, NV, USA
+-10+ years of project-related experience working with local or state government agencies, utilities, land entitlement or site development due diligence, and permitting entities.
+-10+ years' work experience managing multiple simultaneous projects requiring frequent communication, organization, time management, and problem-solving skills and ability to recommend actionable decisions with limited/uncertain data.
+-10+ years cultivating strong relationships with diverse set of internal and externals stakeholders and ability to communicate key messages to leadership.
+…
+Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
+Save job Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
+Tel Aviv, ISR
 Posted Dec 24, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+Electrical or mechanical certification, apprenticeship, or diploma in a relevant technical field
+Knowledge of electrical and mechanical systems (power distribution, HVAC, controls) including fire detection and suppression systems, and general computer literacy
+Fluency in English, and a valid work permit for the country of employment (no immigration or visa support provided)
 Data Center Manager Night Role
 Save job Data Center Manager Night Role
 Sparks, NV, USA
@@ -118,11 +121,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4568 open jobs
+4526 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2103 open jobs
+2093 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

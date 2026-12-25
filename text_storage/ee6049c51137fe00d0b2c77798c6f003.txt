@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-194 Open Roles
+199 Open Roles
 ROLE
 Application Support Engineer, Risk Technology
 FOCUS
@@ -261,6 +261,28 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+Singapore
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+Singapore
+ROLE
+Quantitative Researcher Intern
+FOCUS
+Systematic Investing
+LOCATION
+London
+|
+Hong Kong
+|
+Paris
 ROLE
 Service Desk Engineer, Technology
 FOCUS
@@ -1188,6 +1210,12 @@ Systematic Investing
 LOCATION
 Chicago
 ROLE
+Data Operations Analyst – Reference Data_HK
+FOCUS
+Systematic Data  |  Data Engineering
+LOCATION
+Hong Kong
+ROLE
 Quantitative Developer
 FOCUS
 Systematic Investing
@@ -1209,6 +1237,12 @@ FOCUS
 Systematic Investing
 LOCATION
 New York
+ROLE
+Data Operations Analyst – Reference Data
+FOCUS
+Data Science & Analytics  |  Systematic Data
+LOCATION
+Singapore
 ROLE
 Quant Researcher, Power Dispatch Modeling
 FOCUS

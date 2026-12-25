@@ -501,100 +501,65 @@ Boston Dynamics does not accept unauthorized solicitations from recruiting agenc
 Location
 Waltham Office (POST)
 Waltham, MA
+Savannah
 Indiana (Remote)
 Billerica (MA)
-Savannah
 Time Type
 Full Time
 Job Type
 Regular
 Intern
-Specialization
-Administrative Support
-Applications/Systems Engineering
-Artificial Intelligence
-Compliance
-Development Engineering
-Field Support
-Hardware
-Machine Shop
-Manufacturing Engineering
-Materials Management
-Production
-Product Management
-Program/Project Management
-Project Management
-Purchasing/Procurement
-Quality
-R&D
-Sales
-Software
-Training
 Reset
-Senior Research Scientist, Reinforcement Learning - Atlas
+Chief People Officer
 (opens in new tab)
 Waltham Office (POST)
-Full time
-Manager, Technical Content & Curriculum
+Quality Management System Intern
 (opens in new tab)
 Waltham Office (POST)
-Full time
-Staff, ML Research Scientist
-(opens in new tab)
-Waltham Office (POST)
-Principal Mechanical Engineer
+Staff Machine Learning Research Scientist
 (opens in new tab)
 Waltham, MA
 Full time
-Senior Engineering Manager, ML Platform
-(opens in new tab)
-Waltham Office (POST)
-Full time
-Atlas Research Engineer, SLAM & Spatial AI
-(opens in new tab)
-Waltham Office (POST)
-Full time
-Senior Field Service Engineer (Indianapolis, Indiana)
-(opens in new tab)
-Indiana (Remote)
-Full time
-Technical Support Engineer
-(opens in new tab)
-Waltham Office (POST)
-Full time
-Technical Project Manager (TPM), Customer and Partner Enablement
-(opens in new tab)
-Waltham Office (POST)
-Full time
-Senior Global Supply Chain Manager (Strategic Sourcing)
-(opens in new tab)
-Waltham Office (POST)
-Full time
-Staff Full Stack Software Engineer
+Lead Robotics Engineer- Spot Manipulation
 (opens in new tab)
 Waltham, MA
 Full time
-Senior Staff Mechanical Engineer - UMI/Dexterous Manipulation
-(opens in new tab)
-Waltham, MA
-Full time
-CNC Machinist, IV
+Senior Staff Technical Project Manager
 (opens in new tab)
 Waltham Office (POST)
 Full time
-Senior Staff Electrical Test Engineer - Atlas
+Software Intern, Controls — Logistics Robotics, Stretch Team
+(opens in new tab)
+Waltham Office (POST)
+Software Intern, General Software - Logistics Robotics, Stretch Team
+(opens in new tab)
+Waltham Office (POST)
+Software Intern, AI/ML — Logistics Robotics, Atlas Team
+(opens in new tab)
+Waltham Office (POST)
+Software Intern, AI/ML — Logistics Robotics, Stretch Team
+(opens in new tab)
+Waltham Office (POST)
+Field Application Engineer
 (opens in new tab)
 Waltham Office (POST)
 Full time
-Atlas ML Software Engineer - Large Scale Behavior Cloning
+Senior Director, Hardware Engineering- Spot
 (opens in new tab)
 Waltham, MA
 Full time
-Staff Technical Program Manager
+Senior Manufacturing Test Development Engineer
 (opens in new tab)
 Waltham, MA
 Full time
-Senior SQA Engineer
+Inventory Control Specialist - RMAC
+(opens in new tab)
+Savannah
+Visual Design & Multimedia Specialist
+(opens in new tab)
+Waltham, MA
+Full time
+Senior Staff Technical Program Manager
 (opens in new tab)
 Waltham, MA
 Full time
@@ -602,10 +567,19 @@ Enterprise Sales Manager
 (opens in new tab)
 Waltham Office (POST)
 Full time
-Principal Product Manager - Atlas Logistics Robotics
+Senior Staff Mechanical Engineer - UMI/Dexterous Manipulation
 (opens in new tab)
-Waltham Office (POST)
-Staff Software Engineer in Test
+Waltham, MA
+Full time
+Staff Product Quality Engineer
+(opens in new tab)
+Waltham, MA
+Full time
+Staff Strategic Field Application Engineer
+(opens in new tab)
+Waltham, MA
+Full time
+Senior Software Engineer, Manufacturing Test
 (opens in new tab)
 Waltham, MA
 Full time

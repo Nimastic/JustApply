@@ -74,7 +74,7 @@ Our team is made up of pioneering innovators that approach some of the Internet�
 We are transparent.
 We don’t believe in withholding vital information from our customers, but instead prioritize clear and open communication at all times. Most importantly, we hold ourselves accountable when we make mistakes—and we do everything we can to learn from them.
 Latest roles
-544 roles
+542 roles
 Role
 Team and location
 Date posted
@@ -84,7 +84,7 @@ Legal, Policy, Trust & Safety
 ·
 ,
 Seoul, South Korea
-today
+yesterday
 Date posted: December 24, 2026
 Senior Recruiting Coordinator
 (opens in a new tab)
@@ -92,7 +92,7 @@ People & Places
 ·
 ,
 Singapore
-today
+yesterday
 Date posted: December 24, 2026
 Senior Customer Engineer, Enterprise - South Carolina
 (opens in a new tab)
@@ -100,7 +100,7 @@ Sales
 ·
 ,
 US
-yesterday
+2 days ago
 Date posted: December 23, 2026
 Public Relations Director, Cybersecurity & Threat Intel
 (opens in a new tab)
@@ -108,7 +108,7 @@ Communications
 ·
 ,
 Austin, TX · New York, NY · San Francisco, CA
-yesterday
+2 days ago
 Date posted: December 23, 2026
 Marketing Manager - Japan
 (opens in a new tab)
@@ -116,7 +116,7 @@ Marketing
 ·
 ,
 Tokyo, Japan
-yesterday
+2 days ago
 Date posted: December 23, 2026
 Contracts Specialist, Infrastructure Procurement
 (opens in a new tab)
@@ -124,14 +124,14 @@ Accounting & Finance
 ·
 ,
 Austin, TX
-2 days ago
+3 days ago
 Date posted: December 22, 2026
 No open roles right now
 New positions are posted regularly — check back soon.
 We could not load open roles
 The Cloudflare job board did not respond. Please try again in a moment.
 Retry
-See all 544 roles
+See all 542 roles
 Filters & sort
 ×
 Narrow open roles by keyword, department, and location.

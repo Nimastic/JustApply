@@ -83,7 +83,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-251
+250
 roles across
 18
 departments
@@ -113,10 +113,10 @@ Engineering Manager, Saudi Arabia
 Riyadh, Saudi Arabia
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-San Francisco, CA
+New York, NY
 Apply →
 Frontier Agent Engineering Manager, Enterprise
-New York, NY
+San Francisco, CA
 Apply →
 Frontier Agent Engineering Manager, Enterprise
 London, UK
@@ -152,10 +152,10 @@ Security Engineer, Infrastructure
 Washington, DC
 Apply →
 Senior Applied AI Engineer
-London, UK
+Kuwait City, Kuwait
 Apply →
 Senior Applied AI Engineer
-Kuwait City, Kuwait
+London, UK
 Apply →
 Senior Engineering Manager, Kuwait
 Kuwait City, Kuwait
@@ -430,7 +430,7 @@ Web Designer, Brand Web Experience
 San Francisco, CA
 Apply →
 Operations
-19 roles
+18 roles
 Data Acquisition Lead, Frontier Environments
 San Francisco, CA
 Apply →
@@ -484,9 +484,6 @@ San Francisco, CA
 Apply →
 Strategic Projects Lead, Generative AI
 New York, NY
-Apply →
-Support Systems Specialist (Zendesk, Routing & Analytics)
-India
 Apply →
 People
 3 roles
@@ -546,10 +543,10 @@ Staff Product Designer
 Washington, DC
 Apply →
 Staff Product Designer, Enterprise
-New York, NY
+London, UK
 Apply →
 Staff Product Designer, Enterprise
-London, UK
+New York, NY
 Apply →
 Staff Product Designer, Global Public Sector
 Doha, Qatar
@@ -869,10 +866,10 @@ Machine Learning Research Intern (Summer 2027)
 San Francisco, CA
 Apply →
 Software Engineer - New Grad
-San Francisco, CA
+Doha, Qatar
 Apply →
 Software Engineer - New Grad
-Doha, Qatar
+San Francisco, CA
 Apply →
 Software Engineering Intern (Summer 2027)
 Doha, Qatar

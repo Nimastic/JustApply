@@ -281,10 +281,10 @@ Internships
 Clear
 Apply Filters
 Business Management
-Talent Acquisition Specialist
 HR Placement Year
 Technology Operations Manager
 Liquidity Program Manager
+Talent Acquisition Specialist
 Technology Talent Sourcer (12 Month FTC)
 Cyber Security
 Security Operations Centre Manager
@@ -300,22 +300,22 @@ Network Security Engineer (Contract)
 Network Automation Engineer (Contract)
 Network Automation Engineer
 OpenStack Engineer (Contractor)
-Network Automation Engineer (Contract)
 Network Security Engineer (Contract)
+Network Automation Engineer (Contract)
 Quant Research
 APAC Market Research and Business Development Manager
 EMEA Market Research and Business Development Manager
 US Market Research and Business Development Manager
+Quant Research Internship
 Data Science Internship
 Machine Learning Research Internship
 Natural Language Processing Internship
-Quant Research Internship
-Quantitative Researcher – Fundamental Equity Research
 Quantitative Researcher – Experienced
 Natural Language Processing Researcher
 Quantitative Analyst
-Machine Learning Researcher
+Quantitative Researcher – Fundamental Equity Research
 Quantitative Researcher – Postgraduate
+Machine Learning Researcher
 Quantitative Analyst
 Software Engineering
 Architecture and Innovation Software Engineering Internship
@@ -328,18 +328,18 @@ Software Engineer
 Data Software Engineer
 NLP Performance Engineer
 Software Engineer — Observability Instrumentation
-Core AI Engineer
 Applied AI Engineer
+Core AI Engineer
 Research Engineer
-Contract Software Engineer – TAG
-Observability Engineer
 Engineering Manager
 Machine Learning Engineer
+Contract Software Engineer – TAG
+Observability Engineer
 Machine Learning Workflow Engineer
 Performance Engineering Manager
 Machine Learning Performance Engineer
-Machine Learning Engineer
 Software Engineer – Trade Technology
+Machine Learning Engineer
 Quantitative Developer
 C++ Software Engineer
 Data Software Engineer

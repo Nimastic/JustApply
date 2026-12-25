@@ -114,77 +114,9 @@ Corporate perks
 Current Job Openings
 Come and be part of a world-class team that is rebuilding AI for everyone. We welcome applications from all backgrounds and communities.
 All
-(19)
-Mojo
-(8)
-Commercial Product Management
-(1)
-MAX
-(2)
-DevX
-(1)
-MAX Hardware
-(3)
-Technical Program Management
-(3)
-Alliance
-(1)
-Principal Mojo Libraries Engineer
-United States / Canada · Remote
-Apply now
-AI Cloud Product Manager
-United States / Canada · Remote
-Apply now
-Senior Driver Engineer
-United States / Canada · Remote
-Apply now
-AI Framework Engineer
-United States / Canada · Remote
-Apply now
-Senior Mojo Tooling Engineer
-United States / Canada · Remote
-Apply now
-Developer Relations Engineer, MAX Inference & Serving
-United States / Canada · Remote
-Apply now
-Staff AI Framework Engineer
-Los Altos, CA · Hybrid
-Apply now
-AI Runtime Engineer
-Edinburgh · Hybrid
-Apply now
-Staff ASIC Kernel Engineer
-Remote · Remote
-Apply now
-Senior Staff Mojo Debugger Engineer
-United States · Remote
-Apply now
-Technical Program Manager, Platform Engineering
-SF Bay Area · Remote
-Apply now
-Director of Business Development, Modular Alliance Program
-Edinburgh · Remote
-Apply now
-Senior Staff Mojo Libraries Engineer
-United States / Canada · Remote
-Apply now
-Staff Driver Engineer
-United States / Canada · Remote
-Apply now
-Staff Mojo Tooling Engineer
-United States / Canada · Remote
-Apply now
-Technical Program Manager, Hardware Alliance
-Los Altos, CA · Hybrid
-Apply now
-Technical Program Manager, Cloud Inference
-United States / Canada · Remote
-Apply now
-Senior AI Graph Compiler Engineer
-United Kingdom · Hybrid
-Apply now
-Senior Staff Manager, Driver Engineer
-United States / Canada / Europe · Remote
+(13)
+AI Community Coordinator
+United States / Canada
 Apply now
 What you expect from the interview
 Modular has a straight-forward interview process and a large majority of the roles follow the same steps:
