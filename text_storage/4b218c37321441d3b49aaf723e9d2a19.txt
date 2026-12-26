@@ -288,14 +288,14 @@ Talent Acquisition Specialist
 Technology Talent Sourcer (12 Month FTC)
 Cyber Security
 Security Operations Centre Manager
-Security Assurance Specialist
 Senior Red Team Operator
 Red Team Operations Manager
+Security Assurance Specialist
 Chief Business Risk Officer
 Security Threat Specialist
 Infrastructure Engineering
-OpenStack Engineer (Contractor)
 Infrastructure Software Engineering Internship
+OpenStack Engineer (Contractor)
 Network Security Engineer (Contract)
 Network Automation Engineer (Contract)
 Network Automation Engineer
@@ -310,12 +310,12 @@ Quant Research Internship
 Data Science Internship
 Machine Learning Research Internship
 Natural Language Processing Internship
-Quantitative Researcher – Experienced
 Natural Language Processing Researcher
 Quantitative Analyst
 Quantitative Researcher – Fundamental Equity Research
-Quantitative Researcher – Postgraduate
+Quantitative Researcher – Experienced
 Machine Learning Researcher
+Quantitative Researcher – Postgraduate
 Quantitative Analyst
 Software Engineering
 Architecture and Innovation Software Engineering Internship
@@ -327,14 +327,14 @@ Software Engineering Internship
 Software Engineer
 Data Software Engineer
 NLP Performance Engineer
-Software Engineer — Observability Instrumentation
-Applied AI Engineer
 Core AI Engineer
+Software Engineer — Observability Instrumentation
+Contract Software Engineer – TAG
+Applied AI Engineer
 Research Engineer
+Observability Engineer
 Engineering Manager
 Machine Learning Engineer
-Contract Software Engineer – TAG
-Observability Engineer
 Machine Learning Workflow Engineer
 Performance Engineering Manager
 Machine Learning Performance Engineer

@@ -55,60 +55,55 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2877 open jobs
+2879 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3074 open jobs
+3073 open jobs
 Amazon Operations
-905 open jobs
+904 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Sr. DC Project Engineer
-Save job Sr. DC Project Engineer
-Hamlet, NC, USA
-Posted Dec 24, 2026
-Basic qualifications
-3+ years of vendor management experience
-4+ years of relevant work in a data center or other critical environment experience
-5+ years of data center engineering or operations experience
-…
-Senior Water Strategy Manager, AWS Water Team
-Save job Senior Water Strategy Manager, AWS Water Team
-Arlington, VA, USA
-+2 other locations
-Posted Dec 24, 2026
-Basic qualifications
--10+ years of project-related experience working with local or state government agencies, utilities, land entitlement or site development due diligence, and permitting entities.
--10+ years' work experience managing multiple simultaneous projects requiring frequent communication, organization, time management, and problem-solving skills and ability to recommend actionable decisions with limited/uncertain data.
--10+ years cultivating strong relationships with diverse set of internal and externals stakeholders and ability to communicate key messages to leadership.
-…
-Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
-Save job Electrical/Mechanical Engineering Technician - Data Center, TLV DCEO
-Tel Aviv, ISR
-Posted Dec 24, 2026
-Basic qualifications
-Electrical or mechanical certification, apprenticeship, or diploma in a relevant technical field
-Knowledge of electrical and mechanical systems (power distribution, HVAC, controls) including fire detection and suppression systems, and general computer literacy
-Fluency in English, and a valid work permit for the country of employment (no immigration or visa support provided)
-Data Center Manager Night Role
-Save job Data Center Manager Night Role
+Data Center Technician Night Role
+Save job Data Center Technician Night Role
 Sparks, NV, USA
-Posted Dec 24, 2026
+Posted Dec 25, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
-Data Center Manager Night Role
-Save job Data Center Manager Night Role
+1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
+Knowledge of IT system hardware and network concepts
+Work a flexible schedule including weekends, nights, and holidays
+Data Center Technician Night Role
+Save job Data Center Technician Night Role
 Sparks, NV, USA
-Posted Dec 24, 2026
+Posted Dec 25, 2026
 Basic qualifications
-4+ years of Information Technology (IT) experience, or Bachelor's degree in computer science, engineering, mathematics or equivalent
-2+ years of people management experience
-2+ years of operations and on-call support for data center facilities, mission critical plants, or production facilities experience
+1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
+Knowledge of IT system hardware and network concepts
+Work a flexible schedule including weekends, nights, and holidays
+Data Center Technician Night Role
+Save job Data Center Technician Night Role
+Sparks, NV, USA
+Posted Dec 25, 2026
+Basic qualifications
+1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
+Knowledge of IT system hardware and network concepts
+Work a flexible schedule including weekends, nights, and holidays
+Installation Technician
+Save job Installation Technician
+Lancaster, TX, USA
+Posted Dec 25, 2026
+Basic qualifications
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+Work a flexible schedule including weekends, nights, and holidays
+Installation Technician
+Save job Installation Technician
+Lancaster, TX, USA
+Posted Dec 25, 2026
+Basic qualifications
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+Work a flexible schedule including weekends, nights, and holidays
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -121,11 +116,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4526 open jobs
+4520 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2093 open jobs
+2088 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

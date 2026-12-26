@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2116 results
+2112 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2116 results, page 1
+Showing 8 of 2112 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -66,15 +66,6 @@ Basic qualifications
 5+ years of programming with at least one software programming language experience
 5+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
 …
-Software Engineer I
-Save job Software Engineer I
-San Francisco, CA, USA
-Posted Oct 8, 2026
-Basic qualifications
-Experience conveying complex technical concepts to both technical and business audiences
-Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences
-1+ years of professional engineering experience building consumer-facing products at scale
-…
 Principal Software Engineer
 Save job Principal Software Engineer
 Seattle, WA, USA
@@ -84,6 +75,16 @@ Basic qualifications
 12+ years of non-internship professional software development experience
 8+ years of leading design or architecture (design patterns, reliability and scaling) of new and existing systems experience
 Experience as a mentor, tech lead or leading an engineering team
+…
+Software Engineer I
+Save job Software Engineer I
+San Francisco, CA, USA
++1 other location
+Posted Nov 18, 2026
+Basic qualifications
+1+ years of non-internship professional software development experience
+Experience programming with at least one software programming language
+Bachelor's degree or above in computer science or equivalent
 …
 Principal Software Engineer
 Save job Principal Software Engineer
@@ -97,12 +98,11 @@ Experience leading the delivery of large-scale systems focused on managing the i
 Software Engineer I
 Save job Software Engineer I
 San Francisco, CA, USA
-+1 other location
-Posted Nov 18, 2026
+Posted Oct 8, 2026
 Basic qualifications
-1+ years of non-internship professional software development experience
-Experience programming with at least one software programming language
-Bachelor's degree or above in computer science or equivalent
+Experience conveying complex technical concepts to both technical and business audiences
+Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences
+1+ years of professional engineering experience building consumer-facing products at scale
 …
 Software Engineer, DynamoDB Performance
 Save job Software Engineer, DynamoDB Performance
@@ -119,7 +119,7 @@ Basic qualifications
 4
 5
 ellipsis
-265
+264
 Current page 1
 Discover
 News
