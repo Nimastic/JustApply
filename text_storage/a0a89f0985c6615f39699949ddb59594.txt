@@ -8,8 +8,8 @@ Investors
 Foundation
 Strategic Capital
 Menu
-AMS €23.26
-+0.04
+AMS €23.28
++0.02
 About
 About
 Where We Operate
@@ -330,3 +330,14 @@ Privacy
 Brand Abuse
 Cookies
 Site Map
+This website uses cookies
+We use cookies to personalise content, ads and to analyse our traffic. We also share information about your use of our site with our advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+Privacy Policy
+Strictly necessary
+Performance
+Targeting
+Functionality
+Unclassified
+Accept all
+Decline all
+Show details

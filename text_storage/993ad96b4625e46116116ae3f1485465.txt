@@ -10,7 +10,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-321 Items
+319 Items
 Save this search
 Sort by
 Relevance
@@ -37,6 +37,36 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Product Manager (Leadership)
+Sunnyvale, CA
+⋅
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
++2 more
+Advertising Technology
+AI Infrastructure
+Program Management
+Security Engineer, Investigations - i3E
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Washington, DC
+⋅
+New York, NY
+AI Infrastructure
+Infrastructure
+Security
+Analytics
+Technical Security
 Software Engineering Intern
 Bellevue, WA
 ⋅
@@ -47,6 +77,18 @@ Seattle, WA
 New York, NY
 Internship - Engineering, Tech & Design
 Engineering
+Producer
+Los Angeles, CA
+⋅
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Creative
+Sales & Marketing
+Consumer Marketing
+Marketing
 Software Engineer (Leadership) - Infrastructure
 Sunnyvale, CA
 ⋅
@@ -131,43 +173,7 @@ New York, NY
 Infrastructure
 AI Infrastructure
 Engineering
-Software Engineer, Infrastructure - Ads Infra and Ranking
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
-Advertising Technology
-Engineering
-Full Stack Software Engineer, Applied AI
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Burlingame, CA
-⋅
-+1 more
-Software Engineering
-Engineering
-Software Engineer Intern, Machine Learning (PhD)
-Sunnyvale, CA
-⋅
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-New York, NY
-Software Engineering
-Engineering
-Page 1 of 33
+Page 1 of 32
 Job search
 AI opportunities
 AI opportunities

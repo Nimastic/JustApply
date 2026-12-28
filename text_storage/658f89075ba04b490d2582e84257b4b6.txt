@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 27, 2026
+Dec 28, 2026
 Location
 Various Locations within United States
 Actions
@@ -337,6 +337,21 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+Sr Developer Tools Product Designer, Human Interface Design - PA&T
+Software and Services
+Dec 28, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Sr Developer Tools Product Designer, Human Interface Design - PA&T 200701863-0836
+Role Number:
+200701863-0836
+Weekly Hours:
+40 Hours
+Imagine what you could make at Apple. The Developer Experience Human Interface Design team conceptualizes, designs, and ships the tools that bring Apple’s platforms to life, from the operating systems themselves to the apps people love. That includes Xcode, Terminal, Icon Composer, SF Symbols, Device Hub, and more. The way software gets made is changing faster than it has in decades, with AI taking on a bigger part of the work. Your ideas can shape the tools developers around the world use to create great experiences.
 Submit Resume
 Developer Event and Broadcast Producer, WWDR
 Marketing
@@ -632,21 +647,6 @@ Share
 ML Data Operations - Lead (Philadelphia) 200702798-2770
 Role Number:
 200702798-2770
-Weekly Hours:
-40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
-Submit Resume
-ML Data Operations - Lead (New York)
-Hardware
-Dec 23, 2026
-Location
-New York City
-Actions
-See full role description
-Share
-ML Data Operations - Lead (New York) 200702805-2459
-Role Number:
-200702805-2459
 Weekly Hours:
 40 Hours
 Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
