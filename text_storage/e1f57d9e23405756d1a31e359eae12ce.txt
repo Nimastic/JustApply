@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-131
+137
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-131
+137
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -330,6 +330,36 @@ link
 Copy link
 email
 Email a friend
+Staff Software Engineer, Advanced Algorithms and Full Stack
+corporate_fare
+Google
+place
+Atlanta, GA, USA
+; New York, NY, USA
+; +2 more
+; +1 more
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Atlanta, GA, USA
+; New York, NY, USA
+; +2 more
+; +1 more
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+8 years of experience programming in C++.
+5 years of experience testing, and launching software products.
+5 years of experience building and developing large-scale infrastructure, distributed systems or networks, or experience with compute technologies, storage, or hardware architecture.
+3 years of experience with software design and architecture.
+Learn more
+share
+Share Staff Software Engineer, Advanced Algorithms and Full Stack
+link
+Copy link
+email
+Email a friend
 Software Engineer III, Infrastructure, Platforms Infrastructure Engineering
 corporate_fare
 Google
@@ -427,6 +457,30 @@ Experience in one or more of the following: architecting or developing distribut
 Learn more
 share
 Share Software Engineer, Infrastructure, PhD, Early Career, 2027 Start
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Infrastructure, Cloud Bigtable
+corporate_fare
+Google
+place
+New York, NY, USA
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+New York, NY, USA
+Minimum qualifications
+Bachelor’s degree in Computer Science, Mathematics, a related technical field, or equivalent practical experience.
+5 years of experience with software development using C++.
+5 years of experience with concurrent programming (e.g., multi-threading, asynchronous processing) or analyzing and optimizing software performance.
+5 years of experience architecting and developing large-scale distributed systems (e.g., compute, storage, or databases).
+Experience in API design and development for large-scale systems.
+Learn more
+share
+Share Senior Software Engineer, Infrastructure, Cloud Bigtable
 link
 Copy link
 email
@@ -621,68 +675,8 @@ link
 Copy link
 email
 Email a friend
-Senior Software Engineer, AI/ML, Core
-corporate_fare
-Google
-place
-New York, NY, USA
-; Seattle, WA, USA
-; +2 more
-; +1 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-New York, NY, USA
-; Seattle, WA, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience with software development in one or more programming languages.
-3 years of experience with end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
-3 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.
-Expierence utilizing Agentic AI frameworks or developer kits to build and deploy autnoumous AI systems.
-Experience in adversarial testing, red teaming, Generative AI/AI safety, Generative AI/AI ethics or responsibility, or similar fields.
-Learn more
-share
-Share Senior Software Engineer, AI/ML, Core
-link
-Copy link
-email
-Email a friend
-Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
-corporate_fare
-Google
-place
-Kirkland, WA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-bar_chart
-Advanced
-Advanced
-Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
-Google |
-Kirkland, WA, USA
-; New York, NY, USA
-; +2 more
-; +1 more
-Minimum qualifications
-Bachelor's degree in Computer Science, a related field, or equivalent practical experience.
-8 years of experience with software development in one or more programming languages.
-Experience with distributed databases.
-Experience with large-scale data processing.
-Learn more
-share
-Share Senior Staff Software Engineer, Managed Spark, Agentic Data Cloud
-link
-Copy link
-email
-Email a friend
-Showing 1 to 20 of 131 rows
-1‑20 of 131
+Showing 1 to 20 of 137 rows
+1‑20 of 137
 navigate_next
 Go to next page
 Follow Life at Google on

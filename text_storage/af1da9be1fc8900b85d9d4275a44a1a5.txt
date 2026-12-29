@@ -55,58 +55,61 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2877 open jobs
+2862 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3070 open jobs
+3100 open jobs
 Amazon Operations
-902 open jobs
+897 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Operations Program Technician - People with Disability (PwD), ICN
-Save job Data Center Operations Program Technician - People with Disability (PwD), ICN
-Seoul, KOR
-Posted Dec 28, 2026
-Basic qualifications
-Bachelor's degree
-Experience in Business English skills, both verbal and written
-2+ years of relevant work experience in general affairs, office operations management, or employee engagement programs.
-…
 Data Center Technician
 Save job Data Center Technician
-Sterling, VA, USA
-Posted Dec 26, 2026
+Ridgeland, MS, USA
+Posted Dec 29, 2026
 Basic qualifications
-1+ years of computer/server hardware troubleshooting or related IT experience
-Work a flexible schedule including weekends, nights, and holidays
-High school or equivalent diploma
-Data Center Technician Night Role
-Save job Data Center Technician Night Role
-Sparks, NV, USA
-Posted Dec 25, 2026
+2+ years of computer/server hardware troubleshooting experience
+2+ years of computer layer 1/2 networking (including troubleshooting and repair) experience
+Work flexible schedule including weekends, nights, and holidays
+Datacenter Network Cable Install Technician, Infrastructure Delivery
+Save job Datacenter Network Cable Install Technician, Infrastructure Delivery
+Seoul, 11, KOR
+Posted Dec 29, 2026
 Basic qualifications
-1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
-Knowledge of IT system hardware and network concepts
-Work a flexible schedule including weekends, nights, and holidays
-Data Center Technician Night Role
-Save job Data Center Technician Night Role
-Sparks, NV, USA
-Posted Dec 25, 2026
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience
+1+ years of computer networking experience
+Bachelor's degree
+Non-Destructive Testing Technician
+Save job Non-Destructive Testing Technician
+Umatilla, OR, USA
+Posted Dec 29, 2026
 Basic qualifications
-1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
-Knowledge of IT system hardware and network concepts
-Work a flexible schedule including weekends, nights, and holidays
-Data Center Technician Night Role
-Save job Data Center Technician Night Role
-Sparks, NV, USA
-Posted Dec 25, 2026
+Associate's degree
+high school diploma or equivalent, or 2+ years of professional or military experience
+1+ years of relevant technician work experience in a critical environment (example: hospital, manufacturing, petrol/chemical, military facility, public safety facility, etc.)
+…
+Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development
+Save job Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development
+Herndon, VA, USA
++4 other locations
+Posted Dec 28, 2026
 Basic qualifications
-1+ years of computer/server hardware troubleshooting experience, or experience with data center operations: inventory management, hot/cold aisles, security
-Knowledge of IT system hardware and network concepts
-Work a flexible schedule including weekends, nights, and holidays
+3+ years of technical infrastructure management experience
+Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software)
+Experience with varying scenarios of infrastructure builds
+Electrical Design Engineer, Data Center Design Engineering, Data Center Design Engineering
+Save job Electrical Design Engineer, Data Center Design Engineering, Data Center Design Engineering
+Herndon, VA, USA
++1 other location
+Posted Dec 28, 2026
+Basic qualifications
+5+ years of designing Data Center, Mission Critical, Hospital, Schools, Commercial, or Residential Tower facilities experience
+Bachelor's degree in Electrical Engineering or a related field
+Knowledge of Microsoft Office including Outlook, Word, and Excel
+…
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -119,11 +122,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4511 open jobs
+4513 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2083 open jobs
+2087 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

@@ -74,17 +74,25 @@ Our team is made up of pioneering innovators that approach some of the Internet�
 We are transparent.
 We don’t believe in withholding vital information from our customers, but instead prioritize clear and open communication at all times. Most importantly, we hold ourselves accountable when we make mistakes—and we do everything we can to learn from them.
 Latest roles
-540 roles
+536 roles
 Role
 Team and location
 Date posted
+Principal Data Center Design Engineer
+(opens in a new tab)
+Engineering
+·
+,
+Austin, TX
+today
+Date posted: December 29, 2026
 Senior People Team Business Partner
 (opens in a new tab)
 People & Places
 ·
 ,
 Singapore
-today
+yesterday
 Date posted: December 28, 2026
 Senior Public Policy Manager, North Asia
 (opens in a new tab)
@@ -92,7 +100,7 @@ Legal, Policy, Trust & Safety
 ·
 ,
 Seoul, South Korea
-4 days ago
+5 days ago
 Date posted: December 24, 2026
 Senior Recruiting Coordinator
 (opens in a new tab)
@@ -100,7 +108,7 @@ People & Places
 ·
 ,
 Singapore
-4 days ago
+5 days ago
 Date posted: December 24, 2026
 Senior Customer Engineer, Enterprise - South Carolina
 (opens in a new tab)
@@ -108,7 +116,7 @@ Sales
 ·
 ,
 US
-5 days ago
+6 days ago
 Date posted: December 23, 2026
 Public Relations Director, Cybersecurity & Threat Intel
 (opens in a new tab)
@@ -116,22 +124,14 @@ Communications
 ·
 ,
 Austin, TX · New York, NY · San Francisco, CA
-5 days ago
-Date posted: December 23, 2026
-Marketing Manager - Japan
-(opens in a new tab)
-Marketing
-·
-,
-Tokyo, Japan
-5 days ago
+6 days ago
 Date posted: December 23, 2026
 No open roles right now
 New positions are posted regularly — check back soon.
 We could not load open roles
 The Cloudflare job board did not respond. Please try again in a moment.
 Retry
-See all 540 roles
+See all 536 roles
 Filters & sort
 ×
 Narrow open roles by keyword, department, and location.

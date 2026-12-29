@@ -215,10 +215,6 @@ Staff Electrical Engineer — Power Systems
 San Carlos
 ,
 California
-Staff Engineer — Loads & Dynamics
-San Carlos
-,
-California
 Staff Manufacturing Design Engineer — Automation
 San Carlos
 ,
@@ -275,6 +271,10 @@ Hayward
 ,
 California
 Assembly Technician — Robot Hands
+San Carlos
+,
+California
+Cell and Battery Test Engineer
 San Carlos
 ,
 California
@@ -383,10 +383,6 @@ San Carlos
 ,
 California
 Senior Global Trade Compliance Specialist
-Hayward
-,
-California
-Senior Manager Quality Engineering
 Hayward
 ,
 California
@@ -612,6 +608,10 @@ San Carlos
 ,
 California
 Production Planner
+San Carlos
+,
+California
+Senior Manager- Supply Chain Planning and Operations
 San Carlos
 ,
 California

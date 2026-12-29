@@ -1,7 +1,7 @@
 OpenAI Jobs
 You need to enable JavaScript to run this app.
 Open Positions
-(877)
+(874)
 Filters:
 Reset filters
 Department
@@ -14,8 +14,8 @@ Executive Operations (2)
 Finance (18)
 Forward Deployed Engineering (45)
 Global Affairs (6)
-Go To Market (235)
-Intelligence & Investigations (11)
+Go To Market (233)
+Intelligence & Investigations (10)
 IT (6)
 Legal (9)
 Life Sciences (1)
@@ -41,7 +41,7 @@ XYZ - Exec (1)
 Employment Type
 All Employment Types
 Contract (1)
-Full time (876)
+Full time (873)
 Location
 All Locations
 Abu Dhabi, UAE (5)
@@ -60,13 +60,13 @@ Madrid, Spain (4)
 Mountain View (20)
 Mumbai, India (7)
 Munich, Germany (15)
-New York City (130)
+New York City (128)
 Ontario - Remote (7)
 Paris, France (13)
 Poland - Remote (1)
-San Francisco (556)
+San Francisco (554)
 São Paulo (7)
-Seattle (76)
+Seattle (75)
 Seoul, South Korea (20)
 Singapore (47)
 Stockholm, Sweden (5)
@@ -79,7 +79,7 @@ Washington, DC (31)
 Zurich, Switzerland (3)
 Location Type
 All Location Types
-Hybrid (610)
+Hybrid (607)
 On-site (24)
 Remote (27)
 No filters applied
@@ -767,15 +767,15 @@ Account Director, Higher Education
 Go To Market • San Francisco; New York City; Seattle; US - Remote • Full time • Hybrid
 $305K – $352K • Offers Equity
 Account Director, Large Enterprise
-Go To Market • Sydney, Australia • Full time
-Account Director, Large Enterprise
-Go To Market • Madrid, Spain • Full time • Remote
-Account Director, Large Enterprise
-Go To Market • Seoul, South Korea • Full time • Hybrid
+Go To Market • London, UK • Full time
 Account Director, Large Enterprise
 Go To Market • Delhi, India; India - Remote • Full time • Hybrid
 Account Director, Large Enterprise
-Go To Market • London, UK • Full time
+Go To Market • Sydney, Australia • Full time
+Account Director, Large Enterprise
+Go To Market • Seoul, South Korea • Full time • Hybrid
+Account Director, Large Enterprise
+Go To Market • Madrid, Spain • Full time • Remote
 Account Director, Large Enterprise
 Go To Market • Munich, Germany; Berlin, Germany • Full time • Hybrid
 Account Director, Large Enterprise - Tokyo
@@ -817,19 +817,19 @@ Go To Market • Singapore • Full time • Hybrid
 APAC Vendor Lead, Ads - Sydney
 Go To Market • Singapore • Full time • Hybrid
 Applied AI Architect
-Go To Market • Delhi, India; Bangalore - Remote; Mumbai, India • Full time • Hybrid
+Go To Market • Sydney, Australia • Full time • Hybrid
+Applied AI Architect
+Go To Market • Singapore • Full time • Hybrid
 Applied AI Architect
 Go To Market • New York City • Full time • Hybrid
 $156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
 Applied AI Architect
-Go To Market • Seoul, South Korea • Full time • Hybrid
-Applied AI Architect
-Go To Market • Singapore • Full time • Hybrid
-Applied AI Architect
-Go To Market • Sydney, Australia • Full time • Hybrid
-Applied AI Architect
 Go To Market • US - Remote • Full time • Remote
 $156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
+Applied AI Architect
+Go To Market • Seoul, South Korea • Full time • Hybrid
+Applied AI Architect
+Go To Market • Delhi, India; Bangalore - Remote; Mumbai, India • Full time • Hybrid
 Applied AI Architect - Tokyo
 Go To Market • Tokyo, Japan • Full time
 Applied AI Architect (Brazil)
@@ -840,11 +840,11 @@ $156.6K – $276K • Offers Equity • Offers Commission • Multiple Ranges
 Applied AI Architect, Cyber
 Go To Market • Dublin, Ireland; London, UK; Munich, Germany; Paris, France; Stockholm, Sweden • Full time • Hybrid
 Applied AI Architect, Cyber
-Go To Market • Vancouver • Full time • Hybrid
-CA$236K – CA$262.5K • Offers Equity • Offers Commission
-Applied AI Architect, Cyber
 Go To Market • San Francisco; New York City • Full time • Hybrid
 $295K – $345K • Offers Equity • Offers Commission • Multiple Ranges
+Applied AI Architect, Cyber
+Go To Market • Vancouver • Full time • Hybrid
+CA$236K – CA$262.5K • Offers Equity • Offers Commission
 Applied AI Architect, Cyber | Korea
 Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Architect, Cyber Healthcare
@@ -861,25 +861,25 @@ Applied AI Architect, Healthcare & Life Sciences
 Go To Market • San Francisco • Full time • Hybrid
 $221K – $278K • Offers Equity • Offers Commission
 Applied AI Architect, Large Enterprise
+Go To Market • Munich, Germany • Full time • Hybrid
+Applied AI Architect, Large Enterprise
 Go To Market • Paris, France • Full time • Hybrid
 Applied AI Architect, Large Enterprise
 Go To Market • Stockholm, Sweden • Full time • Hybrid
 Applied AI Architect, Large Enterprise
-Go To Market • Amsterdam, Netherlands • Full time • Hybrid
-Applied AI Architect, Large Enterprise
 Go To Market • London, UK • Full time
 Applied AI Architect, Large Enterprise
-Go To Market • Munich, Germany • Full time • Hybrid
+Go To Market • Amsterdam, Netherlands • Full time • Hybrid
 Applied AI Architect, Partner
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Delivery Lead
-Go To Market • Seoul, South Korea • Full time • Hybrid
+Go To Market • San Francisco • Full time • Hybrid
+$234K – $335K • Offers Equity
 Applied AI Delivery Lead
 Go To Market • US - Remote • Full time • Remote
 $234K – $335K • Offers Equity
 Applied AI Delivery Lead
-Go To Market • San Francisco • Full time • Hybrid
-$234K – $335K • Offers Equity
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Delivery Lead - London
 Go To Market • London, UK • Full time
 Applied AI Delivery Lead - Mountain View
@@ -904,9 +904,9 @@ Go To Market • Delhi, India; Bangalore - Remote; Mumbai, India • Full time �
 Applied AI Engineer
 Go To Market • Singapore • Full time • Hybrid
 Applied AI Engineer
-Go To Market • Seoul, South Korea • Full time • Hybrid
-Applied AI Engineer
 Go To Market • Sydney, Australia • Full time • Hybrid
+Applied AI Engineer
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Engineer - Tokyo
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Engineer, API Platform, Digital Natives
@@ -920,13 +920,13 @@ Go To Market • Singapore • Full time • Hybrid
 Applied AI Engineer, Cyber | Tokyo
 Go To Market • Tokyo, Japan • Full time
 Applied AI Engineer, Digital Natives
-Go To Market • Paris, France • Full time • Hybrid
-Applied AI Engineer, Digital Natives
-Go To Market • São Paulo • Full time • Hybrid
+Go To Market • London, UK • Full time • Hybrid
 Applied AI Engineer, Digital Natives
 Go To Market • Munich, Germany • Full time • Hybrid
 Applied AI Engineer, Digital Natives
-Go To Market • London, UK • Full time • Hybrid
+Go To Market • Paris, France • Full time • Hybrid
+Applied AI Engineer, Digital Natives
+Go To Market • São Paulo • Full time • Hybrid
 Applied AI Engineer, Enterprise
 Go To Market • San Francisco; Mountain View; New York City; US - Remote • Full time • Hybrid
 $251K – $278K • Offers Equity
@@ -949,10 +949,10 @@ $197K – $280K • Offers Equity
 Applied AI Engineer, Startups
 Go To Market • Tokyo, Japan • Full time • Hybrid
 Applied AI Engineer, Startups
-Go To Market • Singapore • Full time • Hybrid
-Applied AI Engineer, Startups
 Go To Market • San Francisco; New York City • Full time
 $211K – $278K • Offers Equity
+Applied AI Engineer, Startups
+Go To Market • Singapore • Full time • Hybrid
 Applied AI Engineer, Startups (Korean-speaking)
 Go To Market • Seoul, South Korea • Full time • Hybrid
 Applied AI Engineer, Startups (Mandarin-speaking)
@@ -1018,9 +1018,6 @@ Go To Market • Dublin, Ireland • Full time • Hybrid
 Cyber AI Partner Director
 Go To Market • New York City; San Francisco • Full time • Hybrid
 $297K – $420K • Offers Equity
-Deal Operations, AMER
-Go To Market • New York City • Full time • Hybrid
-$211K – $234K • Offers Equity
 Deal Strategist, AMER
 Go To Market • San Francisco • Full time • Hybrid
 $211K – $234K • Offers Equity
@@ -1039,10 +1036,10 @@ Go To Market • Israel - Remote • Full time • Hybrid
 Ecosystem Startups, Account Director
 Go To Market • Bangalore - Remote • Full time • Hybrid
 Enablement Lead
+Go To Market • Seoul, South Korea • Full time • Hybrid
+Enablement Lead
 Go To Market • New York City; San Francisco • Full time • Hybrid
 $162K – $230K • Offers Equity
-Enablement Lead
-Go To Market • Seoul, South Korea • Full time • Hybrid
 Enablement Lead - EDU
 Go To Market • San Francisco • Full time • Hybrid
 $207K – $230K • Offers Equity
@@ -1073,9 +1070,9 @@ Global Sales Program Manager (SMB Sales)
 Go To Market • San Francisco • Full time • Hybrid
 $198K – $220K • Offers Equity
 Greenfield Startups, Account Director (Korean-speaking)
-Go To Market • Seoul, South Korea • Full time • Hybrid
-Greenfield Startups, Account Director (Korean-speaking)
 Go To Market • Singapore • Full time • Hybrid
+Greenfield Startups, Account Director (Korean-speaking)
+Go To Market • Seoul, South Korea • Full time • Hybrid
 Growth Client Partner, Scaled Ads (MM - DACH Market)
 Go To Market • Dublin, Ireland • Full time • Hybrid
 Growth Client Partner, Scaled Ads (MM - French Market)
@@ -1091,9 +1088,6 @@ Go To Market • San Francisco; New York City • Full time • Hybrid
 $239K – $265K • Offers Equity
 GTM Operations & Agentic Workflows
 Go To Market • San Francisco • Full time • Hybrid
-$239K – $265K • Offers Equity
-GTM Strategy & Operations, Commercial
-Go To Market • San Francisco; New York City • Full time • Hybrid
 $239K – $265K • Offers Equity
 GTM Strategy & Operations, Technical Success
 Go To Market • San Francisco • Full time • Hybrid
@@ -1127,13 +1121,13 @@ Manager, Applied AI Architect
 Go To Market • San Francisco; New York City • Full time • Hybrid
 $280K – $300K • Offers Equity • Offers Commission
 Manager, Applied AI Architects
-Go To Market • London, UK • Full time
-Manager, Applied AI Architects
 Go To Market • Seoul, South Korea • Full time • Hybrid
+Manager, Applied AI Architects
+Go To Market • Tokyo, Japan • Full time • Hybrid
 Manager, Applied AI Architects
 Go To Market • Paris, France • Full time • Hybrid
 Manager, Applied AI Architects
-Go To Market • Tokyo, Japan • Full time • Hybrid
+Go To Market • London, UK • Full time
 Manager, Applied AI Architects - Digital Natives
 Go To Market • Munich, Germany • Full time • Hybrid
 Manager, Applied AI Architects (Australia)
@@ -1222,10 +1216,10 @@ Go To Market • Tokyo, Japan • Full time
 Sales Development Leader,  Sydney
 Go To Market • Sydney, Australia • Full time • Hybrid
 Sales Development Manager, Enterprise (AMER)
-Go To Market • San Francisco • Full time • Hybrid
+Go To Market • New York City • Full time • On-site
 $220K – $260K • Offers Equity
 Sales Development Manager, Enterprise (AMER)
-Go To Market • New York City • Full time • On-site
+Go To Market • San Francisco • Full time • Hybrid
 $220K – $260K • Offers Equity
 Sales Enablement Lead
 Go To Market • Singapore • Full time • Hybrid
@@ -1307,9 +1301,6 @@ Intelligence & Investigations
 Investigations Manager, Misalignment
 Intelligence & Investigations • San Francisco; New York City; Washington, DC • Full time • Hybrid
 $320K – $425K • Offers Equity
-Novel Abuse Red Teamer
-Intelligence & Investigations • San Francisco; Seattle • Full time • Hybrid
-$158.4K – $320K • Offers Equity
 Quantitative Intelligence Analyst, Child Safety
 Intelligence & Investigations • San Francisco; New York City; Seattle; Washington, DC • Full time • Hybrid
 $198K – $320K • Offers Equity
@@ -1454,10 +1445,10 @@ Cyber Enablement Lead, Gov
 OpenAI for Gov • Washington, DC • Full time • Hybrid
 $207K – $230K • Offers Equity
 Enablement Lead, Government
-OpenAI for Gov • London, UK • Full time • Hybrid
-Enablement Lead, Government
 OpenAI for Gov • Washington, DC • Full time • Hybrid
 $207K – $295K • Offers Equity
+Enablement Lead, Government
+OpenAI for Gov • London, UK • Full time • Hybrid
 Federal Account Director, Intelligence Community
 OpenAI for Gov • Washington, DC • Full time • Hybrid
 $261K – $335K • Offers Equity
@@ -1481,11 +1472,11 @@ Strategic Partnerships Manager, Korea
 Partnerships • Seoul, South Korea • Full time • Hybrid
 People
 Business Recruiter
-People • Mumbai, India • Full time • Hybrid
+People • Tokyo, Japan • Full time • Hybrid
 Business Recruiter
 People • Seoul, South Korea • Full time • Hybrid
 Business Recruiter
-People • Tokyo, Japan • Full time • Hybrid
+People • Mumbai, India • Full time • Hybrid
 Compensation Design & Analytics Lead
 People • San Francisco • Full time • Hybrid
 $288K – $320K • Offers Equity
@@ -1538,10 +1529,10 @@ Recruiting Coordinator - Contract
 People • San Francisco; New York City; Seattle • Contract • Hybrid
 $57 – $70 per hour
 Recruiting Coordinator Lead
+People • Singapore • Full time • Hybrid
+Recruiting Coordinator Lead
 People • San Francisco; Seattle • Full time • Hybrid
 $171K – $190K • Offers Equity
-Recruiting Coordinator Lead
-People • Singapore • Full time • Hybrid
 Recruiting Coordinator, Dublin
 People • Dublin, Ireland • Full time • Hybrid
 Recruiting Coordinator, Singapore
@@ -2211,10 +2202,10 @@ Security Engineer, Application Security
 Security • Seattle • Full time
 $266K – $445K • Offers Equity
 Security Engineer, Application Security
-Security • New York City • Full time • Hybrid
+Security • San Francisco; US - Remote • Full time • Hybrid
 $266K – $445K • Offers Equity
 Security Engineer, Application Security
-Security • San Francisco; US - Remote • Full time • Hybrid
+Security • New York City • Full time • Hybrid
 $266K – $445K • Offers Equity
 Security Engineer, Host Assurance
 Security • San Francisco • Full time • Hybrid
@@ -2436,10 +2427,10 @@ Strategy & Operations Programs, Support
 User Operations • San Francisco • Full time
 $216K – $240K • Offers Equity
 Support Delivery Lead
-User Operations • Singapore • Full time • Hybrid
-Support Delivery Lead
 User Operations • San Francisco • Full time • Hybrid
 $284K – $315K • Offers Equity
+Support Delivery Lead
+User Operations • Singapore • Full time • Hybrid
 Support Delivery Lead - Toronto
 User Operations • Ontario - Remote • Full time
 Support Delivery Lead, Japan

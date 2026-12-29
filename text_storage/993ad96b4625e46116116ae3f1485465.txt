@@ -10,7 +10,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-319 Items
+324 Items
 Save this search
 Sort by
 Relevance
@@ -165,15 +165,10 @@ New York, NY
 Infrastructure
 Production Engineering
 Senior Staff Software Engineer, MTIA AI Accelerator Accuracy & Numerics
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-New York, NY
 Infrastructure
 AI Infrastructure
 Engineering
-Page 1 of 32
+Page 1 of 33
 Job search
 AI opportunities
 AI opportunities

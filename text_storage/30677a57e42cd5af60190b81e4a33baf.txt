@@ -186,13 +186,13 @@ Data Platform Engineer – Inventory & Observability
 London
 View opportunity
 Data Scientist
-London
+Hong Kong
 View opportunity
 Data Scientist
 Paris
 View opportunity
 Data Scientist
-Hong Kong
+London
 View opportunity
 Data Scientist - Commodities
 London
@@ -330,21 +330,21 @@ Market Data Manager
 Sydney
 View opportunity
 Market Microstructure Researcher
+Amsterdam
+View opportunity
+Market Microstructure Researcher
 Chicago
 ,
 New York
-View opportunity
-Market Microstructure Researcher
-Amsterdam
 View opportunity
 Network Architecture Lead
 London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer (Service Provider WAN)
 London
@@ -362,13 +362,13 @@ Network Operations Lead
 Hong Kong
 View opportunity
 Network SRE - Cloud
+London
+View opportunity
+Network SRE - Cloud
 Hong Kong
 View opportunity
 Network SRE - Cloud
 Singapore
-View opportunity
-Network SRE - Cloud
-London
 View opportunity
 Platform Security Engineer (DevSecOps)
 London
@@ -389,10 +389,10 @@ Production Support Engineer - AI & LLM
 Wrocław
 View opportunity
 Production Support Engineer — LLM Platform
-Hong Kong
+Singapore
 View opportunity
 Production Support Engineer — LLM Platform
-Singapore
+Hong Kong
 View opportunity
 Production Support Engineer (Risk and P&L)
 Hong Kong
@@ -419,9 +419,6 @@ Quantitative Developer - C#
 Hong Kong
 View opportunity
 Quantitative Developer - C++
-London
-View opportunity
-Quantitative Developer - C++
 Singapore
 View opportunity
 Quantitative Developer - C++
@@ -429,6 +426,9 @@ London
 View opportunity
 Quantitative Developer - C++
 Paris
+View opportunity
+Quantitative Developer - C++
+London
 View opportunity
 Quantitative Developer - Digital Assets (C++)
 London
@@ -440,10 +440,10 @@ Quantitative Developer - Front End, React/C#
 London
 View opportunity
 Quantitative Developer - HFT (C++)
-Amsterdam
+London
 View opportunity
 Quantitative Developer - HFT (C++)
-London
+Amsterdam
 View opportunity
 Quantitative Developer/Modeller - Risk & PnL
 London
@@ -455,13 +455,13 @@ Quantitative Developer - Production
 Hong Kong
 View opportunity
 Quantitative Developer - Python
-Aarhus
+London
 View opportunity
 Quantitative Developer - Python
 Hong Kong
 View opportunity
 Quantitative Developer - Python
-London
+Aarhus
 View opportunity
 Quantitative Developer - Python
 London
@@ -476,10 +476,10 @@ Quantitative Production Strategist
 Paris
 View opportunity
 Quantitative Researcher
-Mumbai
+Paris
 View opportunity
 Quantitative Researcher
-Paris
+Mumbai
 View opportunity
 Quantitative Researcher
 Dubai
@@ -507,13 +507,13 @@ Shanghai
 Singapore
 View opportunity
 Quantitative Strategist
+Paris
+View opportunity
+Quantitative Strategist
 Hong Kong
 View opportunity
 Quantitative Strategist
 London
-View opportunity
-Quantitative Strategist
-Paris
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -574,10 +574,10 @@ Senior Low-Latency C++ Software Engineer
 New York
 View opportunity
 Senior Network Engineer
-Shanghai
+Hong Kong
 View opportunity
 Senior Network Engineer
-Hong Kong
+Shanghai
 View opportunity
 Senior Network Infrastructure Engineer
 London
@@ -639,10 +639,10 @@ Software Engineer - Data & Lifecycle (Equities/CA)
 London
 View opportunity
 Software Engineer - Data Platform
-Hong Kong
+London
 View opportunity
 Software Engineer - Data Platform
-London
+Hong Kong
 View opportunity
 Software Engineer - Machine Learning
 Paris
@@ -685,10 +685,10 @@ Chicago
 New York
 View opportunity
 Trading Systems Engineer
-New York
+London
 View opportunity
 Trading Systems Engineer
-London
+New York
 View opportunity
 Trading Systems Software Engineer
 Hong Kong

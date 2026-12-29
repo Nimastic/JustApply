@@ -499,6 +499,7 @@ Find your career at Boston Dynamics
 Explore our open opportunities and apply today to start your journey with us.
 Boston Dynamics does not accept unauthorized solicitations from recruiting agencies and will not pay any associated fees with said solicitations.
 Location
+Waltham Office (360)
 Waltham Office (POST)
 Waltham, MA
 Savannah
@@ -510,6 +511,14 @@ Job Type
 Regular
 Intern
 Reset
+Staff ML Engineer, Spot
+(opens in new tab)
+Waltham Office (POST)
+Full time
+Senior Staff Partner Customer Success Manager - Key Accounts
+(opens in new tab)
+Waltham Office (POST)
+Full time
 Chief People Officer
 (opens in new tab)
 Waltham Office (POST)
@@ -572,14 +581,6 @@ Senior Staff Mechanical Engineer - UMI/Dexterous Manipulation
 Waltham, MA
 Full time
 Staff Product Quality Engineer
-(opens in new tab)
-Waltham, MA
-Full time
-Staff Strategic Field Application Engineer
-(opens in new tab)
-Waltham, MA
-Full time
-Senior Software Engineer, Manufacturing Test
 (opens in new tab)
 Waltham, MA
 Full time

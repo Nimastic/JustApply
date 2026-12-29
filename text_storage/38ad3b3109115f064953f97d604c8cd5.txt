@@ -64,7 +64,7 @@ San Jose, CA
 NPI Buyer/Planner, PCBAs
 Apply Now
 Commercial Operations
-27
+28
 San Jose, CA
 Fleet Launch Operator, Commercial Launch Team
 Apply Now
@@ -145,6 +145,9 @@ Commercial Deployment Associate
 Apply Now
 San Jose, CA
 Manager, Special Events
+Apply Now
+San Jose, CA
+Fleet Planning and Operations Manager
 Apply Now
 Controls
 02
@@ -328,15 +331,12 @@ San Jose, CA
 Senior People Operations Specialist
 Apply Now
 Platform Software
-06
+05
 San Jose, CA
 Senior Software Engineer, Middleware Productivity
 Apply Now
 San Jose, CA
 Staff AI Inference and Acceleration Engineer
-Apply Now
-Asia
-Firmware Integration Engineer, Asia
 Apply Now
 San Jose, CA
 Senior/Staff Software Engineer, Development Productivity

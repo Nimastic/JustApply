@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 28, 2026
+Dec 29, 2026
 Location
 Various Locations within United States
 Actions
@@ -337,6 +337,70 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+Community Specialist, Channel Retail
+Sales and Business Development
+Dec 28, 2026
+Location
+Columbus
+Actions
+See full role description
+Share
+Community Specialist, Channel Retail 200703145-1354
+Role Number:
+200703145-1354
+Weekly Hours:
+40 Hours
+Imagine what you could do here. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.
+As a Community Specialist, you will demonstrate your passion for Apple, sales, and growing relationships with multiple partner resellers. You will create excitement and build knowledge aroun...
+Submit Resume
+Digital Experience Strategist
+Sales and Business Development
+Dec 28, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Digital Experience Strategist 200702865-0157
+Role Number:
+200702865-0157
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+Here on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to de...
+Submit Resume
+Digital Experience Strategist
+Sales and Business Development
+Dec 28, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Digital Experience Strategist 200702865-0836
+Role Number:
+200702865-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+Here on the Apple Store Online team, we are responsible for Apple’s largest store. Our main goal is to de...
+Submit Resume
+Visual Merchandising 3D Producer
+Marketing
+Dec 28, 2026
+Location
+Cupertino
+Actions
+See full role description
+Share
+Visual Merchandising 3D Producer 200702868-0836
+Role Number:
+200702868-0836
+Weekly Hours:
+40 Hours
+Imagine what you could do here! The people here at Apple don’t just create products — they build the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. At Apple, inclusion is a shared responsibility, and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+Apple’s worldwide Retail Engagement, Marketing and Merchandising (REMM) team creates and delivers program...
 Submit Resume
 Sr Developer Tools Product Designer, Human Interface Design - PA&T
 Software and Services
@@ -589,67 +653,6 @@ Weekly Hours:
 40 Hours
 The Health Sensing HW team develops groundbreaking health sensors that are central to helping our customers live a healthier lifestyle.
 We are looking for a sensor engineer with a desire to innovate in the space of optical sensors and health sensing features. Our team develops health sensing features through sensor and algorithm development, user studies, performance and power tradeoffs across multiple generations of hardware, and a wide range of operating conditions, user variability, and ambient conditions.
-Submit Resume
-RealityKit Framework Engineer, Vision Products Software
-Software and Services
-Dec 23, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-RealityKit Framework Engineer, Vision Products Software 200702527-3956
-Role Number:
-200702527-3956
-Weekly Hours:
-40 Hours
-Shape how apps come to life in spatial computing by building RealityKit, the framework developers use to bring 3D content into their apps. As part of the RealityKit team, you'll design, build and ship the Swift APIs that connect RealityKit to SwiftUI, the app lifecycle and the wider Apple developer platform. The goal is for building spatial apps on Apple's next-generation vision products to feel as natural as building any other app on Apple platforms.
-You'll own RealityKit features from API design through implementation, starting with RealityView and the APIs that tie RealityKit content to...
-Submit Resume
-Junior 3D Production Artist, Vision Products Software
-Software and Services
-Dec 23, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Junior 3D Production Artist, Vision Products Software 200702849-3956
-Role Number:
-200702849-3956
-Weekly Hours:
-40 Hours
-The Vision Products Group (VPG) is building the next generation of spatial computing experiences that seamlessly blend digital content with the physical world.
-Submit Resume
-ML Data Operations - Lead  (SCV)
-Hardware
-Dec 23, 2026
-Location
-Santa Clara
-Actions
-See full role description
-Share
-ML Data Operations - Lead  (SCV) 200702581-3760
-Role Number:
-200702581-3760
-Weekly Hours:
-40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
-Submit Resume
-ML Data Operations - Lead (Philadelphia)
-Hardware
-Dec 23, 2026
-Location
-Philadelphia
-Actions
-See full role description
-Share
-ML Data Operations - Lead (Philadelphia) 200702798-2770
-Role Number:
-200702798-2770
-Weekly Hours:
-40 Hours
-Imagine what you could do here. At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. Dynamic, smart people and inspiring, innovative technologies are the norm here. The people who work here have reinvented entire industries with all Apple Hardware products. The same passion for innovation that goes into our products also applies to our practices, strengthening our commitment to leave the world better than we found it. Join us to help deliv...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page
