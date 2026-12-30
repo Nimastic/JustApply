@@ -110,7 +110,7 @@ Stuttgart
 Sunnyvale
 Tokyo
 Washington, D.C.
-234
+233
 Open
 Roles
 2026-2027 New Grad
@@ -337,12 +337,12 @@ Sunnyvale
 Apply
 Sales
 Global Account Manager - Automotive
-Munich
-Munich
+Tokyo
+Tokyo
 Apply
 Global Account Manager - Automotive
-Tokyo
-Tokyo
+Munich
+Munich
 Apply
 Global Account Manager - North America Automotive
 Ann Arbor
@@ -476,12 +476,12 @@ Washington, D.C.
 Washington, D.C.
 Apply
 Information Security System Officer (ISSO)
-Irvine, CA
-Irvine, CA
+Poway, CA
+Poway, CA
 Apply
 Information Security System Officer (ISSO)
-Poway, CA
-Poway, CA
+Irvine, CA
+Irvine, CA
 Apply
 Network and Security Engineer, Defense
 Sunnyvale
@@ -642,27 +642,23 @@ Sunnyvale
 Sunnyvale
 Apply
 Software Engineer
-Ann Arbor
-Ann Arbor
+Sunnyvale
+Sunnyvale
 Apply
 Software Engineer
-Sunnyvale
-Sunnyvale
+Ann Arbor
+Ann Arbor
 Apply
 Staff Software Engineer
 Sunnyvale
 Sunnyvale
 Apply
 Hardware
-13
+12
 open roles
 Founding Mechanical Engineer - Middle East
 Riyadh
 Riyadh
-Apply
-Hardware Manufacturing Engineer
-Sunnyvale
-Sunnyvale
 Apply
 Hardware Operations Program Manager
 Sunnyvale
@@ -748,12 +744,12 @@ Sunnyvale
 Sunnyvale
 Apply
 Legal Counsel, Government and Defense
-Washington, D.C.
-Washington, D.C.
+Sunnyvale
+Sunnyvale
 Apply
 Legal Counsel, Government and Defense
-Sunnyvale
-Sunnyvale
+Washington, D.C.
+Washington, D.C.
 Apply
 Marketing
 3
@@ -808,16 +804,16 @@ Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
-Ann Arbor
-Ann Arbor
-Apply
-IT Operations Engineer
 Sunnyvale
 Sunnyvale
 Apply
 IT Operations Engineer
 Sunnyvale
 Sunnyvale
+Apply
+IT Operations Engineer
+Ann Arbor
+Ann Arbor
 Apply
 IT Operations Engineer EMEA
 Stuttgart

@@ -13,7 +13,8 @@ Company
 Teams
 Office location
 Role type
-0 filters
+0
+filters
 selected
 Clear all filters
 AI Engineer
@@ -208,4 +209,6 @@ United States
 (
 English
 )
-© 2026 Stripe, LLC.
+©
+2026
+Stripe, LLC.

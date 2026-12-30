@@ -54,15 +54,6 @@ London
 ,
 Paris
 View opportunity
-2027 – Internship or Graduate, Quantitative Research and Trading
-Beijing
-,
-Hong Kong
-,
-Shanghai
-,
-Singapore
-View opportunity
 2027 – Internship or Graduate, Software Engineer and Quantitative Developer
 Hong Kong
 ,
@@ -131,6 +122,9 @@ View opportunity
 AWS Cloud Network Engineer
 Hong Kong
 View opportunity
+AWS Infrastructure Engineer
+New York
+View opportunity
 Benefits Specialist (APAC)
 Hong Kong
 View opportunity
@@ -168,10 +162,10 @@ Database Engineer
 Sydney
 View opportunity
 Data Center Operations Engineer
-Chicago
+New York
 View opportunity
 Data Center Operations Engineer
-New York
+Chicago
 View opportunity
 Data Engineer - BDA
 London
@@ -186,13 +180,13 @@ Data Platform Engineer – Inventory & Observability
 London
 View opportunity
 Data Scientist
-Hong Kong
-View opportunity
-Data Scientist
 Paris
 View opportunity
 Data Scientist
 London
+View opportunity
+Data Scientist
+Hong Kong
 View opportunity
 Data Scientist - Commodities
 London
@@ -216,10 +210,10 @@ Data Scientist - Options
 Paris
 View opportunity
 Data Support Engineer
-London
+Sydney
 View opportunity
 Data Support Engineer
-Sydney
+London
 View opportunity
 Data Support Specialist
 New York
@@ -362,13 +356,13 @@ Network Operations Lead
 Hong Kong
 View opportunity
 Network SRE - Cloud
-London
-View opportunity
-Network SRE - Cloud
 Hong Kong
 View opportunity
 Network SRE - Cloud
 Singapore
+View opportunity
+Network SRE - Cloud
+London
 View opportunity
 Platform Security Engineer (DevSecOps)
 London
@@ -387,9 +381,6 @@ London
 View opportunity
 Production Support Engineer - AI & LLM
 Wrocław
-View opportunity
-Production Support Engineer — LLM Platform
-Singapore
 View opportunity
 Production Support Engineer — LLM Platform
 Hong Kong
@@ -425,10 +416,10 @@ Quantitative Developer - C++
 London
 View opportunity
 Quantitative Developer - C++
-Paris
+London
 View opportunity
 Quantitative Developer - C++
-London
+Paris
 View opportunity
 Quantitative Developer - Digital Assets (C++)
 London
@@ -458,10 +449,10 @@ Quantitative Developer - Python
 London
 View opportunity
 Quantitative Developer - Python
-Hong Kong
+Aarhus
 View opportunity
 Quantitative Developer - Python
-Aarhus
+Hong Kong
 View opportunity
 Quantitative Developer - Python
 London
@@ -510,10 +501,10 @@ Quantitative Strategist
 Paris
 View opportunity
 Quantitative Strategist
-Hong Kong
+London
 View opportunity
 Quantitative Strategist
-London
+Hong Kong
 View opportunity
 Quant Signals External Contributors
 View opportunity
@@ -574,10 +565,10 @@ Senior Low-Latency C++ Software Engineer
 New York
 View opportunity
 Senior Network Engineer
-Hong Kong
+Shanghai
 View opportunity
 Senior Network Engineer
-Shanghai
+Hong Kong
 View opportunity
 Senior Network Infrastructure Engineer
 London
@@ -589,10 +580,10 @@ Senior Product Security Engineer
 London
 View opportunity
 Senior Quantitative Developer - Python
-Dubai
+Paris
 View opportunity
 Senior Quantitative Developer - Python
-Paris
+Dubai
 View opportunity
 Senior Research Engineer / Scientist - LLM Post Training
 Paris
@@ -619,6 +610,9 @@ Hong Kong
 View opportunity
 Senior Technical Incident Manager
 New York
+View opportunity
+Site Reliability Engineer
+Hong Kong
 View opportunity
 Site Reliability Engineer
 Hong Kong
@@ -673,6 +667,9 @@ London
 ,
 Paris
 View opportunity
+Talent Acquisition Recruiter - Legal & Compliance
+London
+View opportunity
 Technology Procurement Professional Services Category Manager
 London
 View opportunity
@@ -691,8 +688,6 @@ Trading Systems Engineer
 New York
 View opportunity
 Trading Systems Software Engineer
-Hong Kong
-,
 Sydney
 View opportunity
 Unix Platform Engineer

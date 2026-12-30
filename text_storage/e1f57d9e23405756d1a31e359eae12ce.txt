@@ -61,7 +61,7 @@ Your career
 expand_more
 Search Jobs
 Search sidebar
-137
+139
 jobs matched
 Clear filters
 What do you want to do?
@@ -133,7 +133,7 @@ English
 English
 Français (Canada)
 Jobs search results
-137
+139
 jobs matched
 filter_list
 Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
@@ -160,6 +160,37 @@ Experience in Machine Learning or Artificial Intelligence.
 Learn more
 share
 Share Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start
+link
+Copy link
+email
+Email a friend
+Staff Software Engineer, Front End, Search Ads
+corporate_fare
+Google
+place
+Mountain View, CA, USA
+; New York, NY, USA
+; +3 more
+; +2 more
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Mountain View, CA, USA
+; New York, NY, USA
+; +3 more
+; +2 more
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience with front-end and user interface development.
+Experience in system design, system architecture, distributed systems, software engineering, and full-stack development.
+Experience developing machine learning or artificial intelligence products from research to production.
+Experience with Generative AI (e.g., Large Language Models (LLMs), diffusion models), development workflows, and use cases.
+Learn more
+share
+Share Staff Software Engineer, Front End, Search Ads
 link
 Copy link
 email
@@ -645,38 +676,8 @@ link
 Copy link
 email
 Email a friend
-Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
-corporate_fare
-Google
-place
-Mountain View, CA, USA
-; San Jose, CA, USA
-; +3 more
-; +2 more
-bar_chart
-Mid
-Mid
-Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
-Google |
-Mountain View, CA, USA
-; San Jose, CA, USA
-; +3 more
-; +2 more
-Minimum qualifications
-Bachelor’s degree or equivalent practical experience.
-5 years of experience in low level systems programming languages (e.g., C++ or C).
-3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
-3 years of experience working with embedded operating systems.
-Experience developing, debugging, or maintaining device drivers.
-Learn more
-share
-Share Senior Software Engineer, Embedded Systems/Firmware, Platforms and Devices
-link
-Copy link
-email
-Email a friend
-Showing 1 to 20 of 137 rows
-1‑20 of 137
+Showing 1 to 20 of 139 rows
+1‑20 of 139
 navigate_next
 Go to next page
 Follow Life at Google on

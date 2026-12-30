@@ -499,8 +499,8 @@ Find your career at Boston Dynamics
 Explore our open opportunities and apply today to start your journey with us.
 Boston Dynamics does not accept unauthorized solicitations from recruiting agencies and will not pay any associated fees with said solicitations.
 Location
-Waltham Office (360)
 Waltham Office (POST)
+Waltham Office (360)
 Waltham, MA
 Savannah
 Indiana (Remote)
@@ -508,8 +508,8 @@ Billerica (MA)
 Time Type
 Full Time
 Job Type
-Regular
 Intern
+Regular
 Reset
 Staff ML Engineer, Spot
 (opens in new tab)

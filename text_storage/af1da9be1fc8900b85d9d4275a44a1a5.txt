@@ -55,61 +55,56 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2862 open jobs
+2842 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3100 open jobs
+3079 open jobs
 Amazon Operations
-897 open jobs
+901 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Technician
-Save job Data Center Technician
-Ridgeland, MS, USA
-Posted Dec 29, 2026
-Basic qualifications
-2+ years of computer/server hardware troubleshooting experience
-2+ years of computer layer 1/2 networking (including troubleshooting and repair) experience
-Work flexible schedule including weekends, nights, and holidays
-Datacenter Network Cable Install Technician, Infrastructure Delivery
-Save job Datacenter Network Cable Install Technician, Infrastructure Delivery
-Seoul, 11, KOR
-Posted Dec 29, 2026
-Basic qualifications
-1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience
-1+ years of computer networking experience
-Bachelor's degree
-Non-Destructive Testing Technician
-Save job Non-Destructive Testing Technician
-Umatilla, OR, USA
-Posted Dec 29, 2026
-Basic qualifications
-Associate's degree
-high school diploma or equivalent, or 2+ years of professional or military experience
-1+ years of relevant technician work experience in a critical environment (example: hospital, manufacturing, petrol/chemical, military facility, public safety facility, etc.)
-…
-Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development
-Save job Infrastructure Technical Program Manager, Global Connectivity Infrastructure Development
+Technical Program Manager, Field Services
+Save job Technical Program Manager, Field Services
 Herndon, VA, USA
-+4 other locations
-Posted Dec 28, 2026
+Posted Dec 30, 2026
 Basic qualifications
-3+ years of technical infrastructure management experience
-Knowledge of best practices and emerging technologies, related to infrastructure (i.e. network, data center, hardware, software)
-Experience with varying scenarios of infrastructure builds
-Electrical Design Engineer, Data Center Design Engineering, Data Center Design Engineering
-Save job Electrical Design Engineer, Data Center Design Engineering, Data Center Design Engineering
-Herndon, VA, USA
+2+ years of program or project management experience
+Experience in project management domains including scope, schedule, budget, quality, along with risk and critical path management
+Experience collaborating and influencing multiple teams across multiple organizations
+Data Center Operations Field Engineer, Global Field Operations
+Save job Data Center Operations Field Engineer, Global Field Operations
+Sydney, NSW, AUS
+Posted Dec 29, 2026
+Basic qualifications
+2+ years of computer networking experience, or experience with Network Protocols: TCP/IP, Ethernet, L2/L3 technologies
+2+ years of relevant work in a data center or other critical environment, or 2+ years of data center engineering or operations experience
+Data Center Cluster Operations Leader, AMER MLZs
+Save job Data Center Cluster Operations Leader, AMER MLZs
+Coyanosa, TX, USA
 +1 other location
-Posted Dec 28, 2026
+Posted Dec 29, 2026
 Basic qualifications
-5+ years of designing Data Center, Mission Critical, Hospital, Schools, Commercial, or Residential Tower facilities experience
-Bachelor's degree in Electrical Engineering or a related field
-Knowledge of Microsoft Office including Outlook, Word, and Excel
+Bachelor's degree or above in Engineering, Computer Science, or a related field
+Experience in delivering design solutions for projects of large scope and complexity
+Experience managing large teams across multiple locations and languages, or experience as an acting operations manager
 …
+Network Install Technician, Infrastructure Delivery
+Save job Network Install Technician, Infrastructure Delivery
+Covington, GA, USA
+Posted Dec 29, 2026
+Basic qualifications
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+High School diploma or equivalent
+Network Install Technician, Infrastructure Delivery
+Save job Network Install Technician, Infrastructure Delivery
+Covington, GA, USA
+Posted Dec 29, 2026
+Basic qualifications
+1+ years of Computer Hardware Repair, Infrastructure Cabling, Network Deployment, or Data Center Operations experience, or experience in similar technical or vocational roles
+High School diploma or equivalent
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -122,11 +117,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4513 open jobs
+4490 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2087 open jobs
+2072 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2

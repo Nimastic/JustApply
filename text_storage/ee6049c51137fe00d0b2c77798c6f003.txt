@@ -248,7 +248,7 @@ Cubist Business Team
 Clear selection
 Apply
 Find Open Roles
-199 Open Roles
+198 Open Roles
 ROLE
 Application Support Engineer, Risk Technology
 FOCUS
@@ -465,12 +465,6 @@ FOCUS
 Software & System Engineering
 LOCATION
 Bengaluru, India
-ROLE
-Post-Training Research Scientist
-FOCUS
-Trading Research
-LOCATION
-New York
 ROLE
 Compliance Tech Lead
 FOCUS
@@ -1064,6 +1058,12 @@ IT Support
 LOCATION
 Bengaluru, India
 ROLE
+Software Engineer, Access & Identity Management
+FOCUS
+Software & System Engineering
+LOCATION
+Bengaluru, India
+ROLE
 Network Support Engineer
 FOCUS
 Network Engineering
@@ -1185,12 +1185,6 @@ LOCATION
 New York
 |
 Stamford
-ROLE
-Senior Academy Recruiter
-FOCUS
-Talent Acquisition
-LOCATION
-New York
 ROLE
 Ubuntu Linux Engineer
 FOCUS

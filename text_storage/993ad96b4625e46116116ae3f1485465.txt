@@ -10,7 +10,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-324 Items
+323 Items
 Save this search
 Sort by
 Relevance
@@ -37,10 +37,13 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
-Product Manager (Leadership)
+Research Scientist
+New York, NY
+Research
+Data Scientist (Technical Leadership)
 Sunnyvale, CA
 ⋅
-Redmond, WA
+Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
@@ -49,25 +52,9 @@ Seattle, WA
 New York, NY
 ⋅
 +2 more
-Advertising Technology
-AI Infrastructure
-Program Management
-Security Engineer, Investigations - i3E
-Bellevue, WA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Washington, DC
-⋅
-New York, NY
-AI Infrastructure
-Infrastructure
-Security
-Analytics
-Technical Security
-Software Engineering Intern
+Data & Analytics
+Data Science
+UX Researcher, Quantitative
 Bellevue, WA
 ⋅
 Menlo Park, CA
@@ -75,9 +62,8 @@ Menlo Park, CA
 Seattle, WA
 ⋅
 New York, NY
-Internship - Engineering, Tech & Design
-Engineering
-Producer
+Research
+Product Marketing Lead, Social and AI, Facebook
 Los Angeles, CA
 ⋅
 Menlo Park, CA
@@ -85,31 +71,10 @@ Menlo Park, CA
 New York, NY
 ⋅
 San Francisco, CA
-Creative
 Sales & Marketing
-Consumer Marketing
-Marketing
-Software Engineer (Leadership) - Infrastructure
+Product Marketing Management
+Product Manager
 Sunnyvale, CA
-⋅
-Remote, US
-⋅
-Bellevue, WA
-⋅
-Redmond, WA
-⋅
-Menlo Park, CA
-⋅
-+5 more
-Artificial Intelligence
-Instagram
-Facebook
-Generative AI
-Software Engineering
-WhatsApp
-Engineering
-Data Engineer, Product Analytics
-Remote, US
 ⋅
 Bellevue, WA
 ⋅
@@ -117,41 +82,35 @@ Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-Washington, DC
+Burlingame, CA
 ⋅
-+3 more
-Data & Analytics
-Data Engineering
-Data Scientist, Product Analytics
-Remote, US
++6 more
+Product Management
+Product Strategy
+Software Engineer, Ads Capacity Management (Technical Leadership)
+Sunnyvale, CA
 ⋅
 Bellevue, WA
+⋅
+New York, NY
+Software Engineering
+Engineering
+Lead Counsel, Reality Labs (AI Games)
+Los Angeles, CA
 ⋅
 Austin, TX
 ⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+4 more
-Data & Analytics
-Data Science
-Software Engineer, Product
-Bellevue, WA
-⋅
-Redmond, WA
+Atlanta, GA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-Remote, US
-⋅
-+3 more
-Software Engineering
-Engineering
-Production Engineering
-Bellevue, WA
++5 more
+Legal, Finance, Facilities & Admin
+Legal
+Network Site Investments Manager
+Denver, CO
 ⋅
 Menlo Park, CA
 ⋅
@@ -160,14 +119,30 @@ Seattle, WA
 Boston, MA
 ⋅
 New York, NY
-⋅
-+1 more
-Infrastructure
-Production Engineering
-Senior Staff Software Engineer, MTIA AI Accelerator Accuracy & Numerics
-Infrastructure
 AI Infrastructure
-Engineering
+Infrastructure
+Business Development
+Data Center Strategy
+Network Engineering
+Research Scientist Intern, Ads Recommendations (PhD)
+Menlo Park, CA
+⋅
+New York, NY
+AI Research
+Artificial Intelligence
+Research
+Machine Learning
+Product Marketing Manager
+Menlo Park, CA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+Sales & Marketing
+Business Marketing
+Marketing
+Product Marketing Management
+Product Strategy
 Page 1 of 33
 Job search
 AI opportunities

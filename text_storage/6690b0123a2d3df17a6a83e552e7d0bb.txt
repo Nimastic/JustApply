@@ -14,7 +14,7 @@ Artificial Intelligence
 Executive
 Finance
 Fleet Operations
-Global infrastructure & Services
+Global Infrastructure & Services
 Hardware Engineering
 Information Technology
 Legal
@@ -30,7 +30,7 @@ Artificial Intelligence
 Executive
 Finance
 Fleet Operations
-Global infrastructure & Services
+Global Infrastructure & Services
 Hardware Engineering
 Information Technology
 Legal
@@ -101,11 +101,15 @@ Robotics Deployment Engineer
 San Carlos
 ,
 California
+Senior Global Trade Compliance Specialist
+Hayward
+,
+California
 Warehouse Manager Fleet Deployment
 San Carlos
 ,
 California
-Global infrastructure & Services
+Global Infrastructure & Services
 EHS Coordinator
 San Carlos
 ,
@@ -382,10 +386,6 @@ Senior Battery and Materials Compliance Engineer
 San Carlos
 ,
 California
-Senior Global Trade Compliance Specialist
-Hayward
-,
-California
 Senior Manufacturing Electrical Engineer — Hands
 San Carlos
 ,
@@ -633,7 +633,7 @@ San Carlos
 California
 Experience
 NEO
-Join waitlist
+Join Waitlist
 Opt in to receive updates. Unsubscribe anytime.
 1X ©
 2026
