@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 30, 2026
+Dec 31, 2026
 Location
 Various Locations within United States
 Actions
@@ -337,6 +337,70 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+US-Pro
+Apple Retail
+Dec 30, 2026
+Location
+Mall of America
+Actions
+See full role description
+Share
+US-Pro 200698587-2280
+Role Number:
+200698587-2280
+Weekly Hours:
+40 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Pro, you’re the most knowledgeable and effective salesperson in the store. You offer customized solutions by leveraging your breadth of expertise — both of Apple products and services, as well as Apple’s competitors — to create owners and build brand loyalty through each customer intera...
+Submit Resume
+US-Technical Specialist
+Apple Retail
+Dec 30, 2026
+Location
+Oakbrook
+Actions
+See full role description
+Share
+US-Technical Specialist 200703325-2427
+Role Number:
+200703325-2427
+Weekly Hours:
+20 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Technical Specialist, you offer technical support and skilled troubleshooting for all customers while also generating excitement for Apple’s products and services. You drive loyalty to Apple by delivering exceptional service and empowering customers to get the most out of thei...
+Submit Resume
+US-Technical Specialist
+Apple Retail
+Dec 30, 2026
+Location
+Main Place
+Actions
+See full role description
+Share
+US-Technical Specialist 200703326-3126
+Role Number:
+200703326-3126
+Weekly Hours:
+20 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Technical Specialist, you offer technical support and skilled troubleshooting for all customers while also generating excitement for Apple’s products and services. You drive loyalty to Apple by delivering exceptional service and empowering customers to get the most out of thei...
+Submit Resume
+US-Genius Admin
+Apple Retail
+Dec 30, 2026
+Location
+Bayshore
+Actions
+See full role description
+Share
+US-Genius Admin 200703327-2499
+Role Number:
+200703327-2499
+Weekly Hours:
+20 Hours
+Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. At Apple, we believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
+As a Genius Admin, you’re a service coordinator for all customer repairs, whether it’s a quick repair or a more involved procedure, and you proactively manage customer expectations. Additionally, you coordinate an efficient repair workflow and organize the Repair Room, helping our ...
 Submit Resume
 Sr. Data Engineer - Services Special Projects
 Software and Services
@@ -585,70 +649,6 @@ Home Office:
 Yes
 At Apple, great ideas quickly become extraordinary products, services, and customer experiences. Bring passion and dedication to your work, and there’s no limit to what you can achieve. Apple is where talented people do the best work of their careers—creating products and experiences that once seemed impossible and are now essential to everyday life.
 If you’re driven to make a meaningful impact, this could be the opportunity you’ve been looking for. Do you enjoy solving complex problems at scale? As part of Apple’s Global Security leadership team, you will help protect the company’s most v...
-Submit Resume
-Senior Retail Security Business Partner Manager
-Corporate Functions
-Dec 24, 2026
-Location
-New York City
-Actions
-See full role description
-Share
-Senior Retail Security Business Partner Manager 200699999-2459
-Role Number:
-200699999-2459
-Weekly Hours:
-40 Hours
-Home Office:
-Yes
-At Apple, great ideas quickly become extraordinary products, services, and customer experiences. Bring passion and dedication to your work, and there’s no limit to what you can achieve. Apple is where talented people do the best work of their careers—creating products and experiences that once seemed impossible and are now essential to everyday life.
-If you’re driven to make a meaningful impact, this could be the opportunity you’ve been looking for. Do you enjoy solving complex problems at scale? As part of Apple’s Global Security leadership team, you will help protect the company’s most v...
-Submit Resume
-Community Specialist, Channel Retail
-Sales and Business Development
-Dec 24, 2026
-Location
-Dover
-Actions
-See full role description
-Share
-Community Specialist, Channel Retail 200702571-6809
-Role Number:
-200702571-6809
-Weekly Hours:
-40 Hours
-Imagine what you could do here. The people here at Apple don’t just create products — they create the kind of wonder that’s revolutionized entire industries. It’s the diversity of those people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple, and help us leave the world better than we found it.
-As a Community Specialist, you will demonstrate your passion for Apple, sales, and growing relationships with multiple partner resellers. You will create excitement and build knowledge aroun...
-Submit Resume
-Facilities Service Lead
-Corporate Functions
-Dec 24, 2026
-Location
-San Diego
-Actions
-See full role description
-Share
-Facilities Service Lead 200699870-3543
-Role Number:
-200699870-3543
-Weekly Hours:
-40 Hours
-In Places, we don’t sit back and let things happen, we make things happen, and we do this in service to all Apple employees and customers. Our team is a diverse and nimble group that manages Apple’s retail stores, workplaces, and workplace services. We develop and manage Apple’s global real estate portfolio, lead all related capital construction projects, provide outstanding facilities and site services, develop and lead sustainability initiatives to reduce the environmental impact of all Apple facilities, including commute and renewable energy programs, and do everything we can to ensure t...
-Submit Resume
-Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software
-Software and Services
-Dec 23, 2026
-Location
-Sunnyvale
-Actions
-See full role description
-Share
-Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software 200702260-3956
-Role Number:
-200702260-3956
-Weekly Hours:
-40 Hours
-Apple is where individual imaginations gather together, committing to the values that lead to great work. Every new product we build, service we create, or Apple Store experience we deliver is the result of us making each other's ideas stronger. That happens because every one of us shares a belief that we can make something wonderful and share it with the world, changing lives for the better. It's the diversity of our people and their thinking that inspires the innovation that runs through everything we do. When we bring everybody in, we can do the best work of our lives. Here, you'll do mo...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page

@@ -104,7 +104,6 @@ Munich
 Poway, CA
 Riyadh
 San Diego, CA
-SAN-Santa_Fe
 Seoul
 Stuttgart
 Sunnyvale
@@ -508,8 +507,8 @@ London
 London
 Apply
 Senior Engineering Manager, Applied Collaborative Autonomy
-SAN-Santa_Fe
-SAN-Santa_Fe
+San Diego, CA
+San Diego, CA
 Apply
 Senior Fullstack Engineer
 London

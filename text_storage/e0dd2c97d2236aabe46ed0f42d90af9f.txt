@@ -77,20 +77,20 @@ Experienced Candidates
 VIEW ROLES FOR STUDENTS AND NEW GRADS
 TYPE
 All Types
+Internship
 Full-Time: New Grad
 Full-Time: Experienced
-Internship
 Co-Op
 Type
 LOCATION
 All Locations
-Hong Kong
 London
 New York
+Hong Kong
 Singapore
 Oklahoma
-Chicago
 Austin
+Chicago
 Location
 DEPARTMENT
 All Departments
@@ -131,20 +131,20 @@ Students and New Grads
 VIEW ROLES FOR EXPERIENCED CANDIDATES
 TYPE
 All Types
+Internship
 Full-Time: New Grad
 Full-Time: Experienced
-Internship
 Co-Op
 Type
 LOCATION
 All Locations
-Hong Kong
 London
 New York
+Hong Kong
 Singapore
 Oklahoma
-Chicago
 Austin
+Chicago
 Location
 DEPARTMENT
 All Departments

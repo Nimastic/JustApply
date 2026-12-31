@@ -166,8 +166,8 @@ Robots TPM
 Software TPM
 Location/Office
 Mountain View, California (HQ)
-San Francisco, CA
 California - Santa Clara
+San Francisco, CA
 Los Angeles, CA
 Type
 Intern
@@ -207,10 +207,10 @@ Operations
 06
 In-Vehicle Operations
 Autonomous Vehicle Operator
-San Francisco, CA
+California - Santa Clara
 Temporary
 Autonomous Vehicle Operator
-California - Santa Clara
+San Francisco, CA
 Temporary
 Autonomous Vehicle Operator - AM
 Los Angeles, CA
@@ -221,7 +221,7 @@ Temporary
 Autonomous Vehicle Operator - PM
 Los Angeles, CA
 Temporary
-Shift Supervisor,  Los Angeles, CA (PM Shift)
+Shift Supervisor,  Los Angeles, CA
 Los Angeles, CA
 Full-Time
 People
@@ -353,13 +353,13 @@ Technical Lead Manager, Risk Aware Planning
 Mountain View, California (HQ)
 Full-Time
 Controls, Pose, and Embedded Software
+2027 Summer Intern, Embedded Software Engineer
+Mountain View, California (HQ)
+Intern
 Embedded Software Engineer
 Mountain View, California (HQ)
 Full-Time
 Senior Embedded Software Engineer
-Mountain View, California (HQ)
-Full-Time
-Senior Software Engineer, Pose
 Mountain View, California (HQ)
 Full-Time
 Senior/Staff Controls Engineer, Core Development

@@ -250,6 +250,18 @@ Apply
 Find Open Roles
 198 Open Roles
 ROLE
+Senior Surveillance Associate,  Market Abuse
+FOCUS
+Compliance  |  Intelligence
+LOCATION
+Stamford
+ROLE
+EMEA Data Center Engineer
+FOCUS
+Network Engineering
+LOCATION
+London
+ROLE
 Application Support Engineer, Risk Technology
 FOCUS
 Software & System Engineering
@@ -922,12 +934,6 @@ Software & System Engineering
 LOCATION
 Bengaluru, India
 ROLE
-Senior Surveillance Associate,  Market Abuse
-FOCUS
-Compliance  |  Intelligence
-LOCATION
-Stamford
-ROLE
 AV Support Specialist
 FOCUS
 Facilities
@@ -1225,12 +1231,6 @@ New York
 London
 |
 Hong Kong
-ROLE
-Quantitative Research Intern (NLP)
-FOCUS
-Systematic Investing
-LOCATION
-New York
 ROLE
 Data Operations Analyst – Reference Data
 FOCUS

@@ -83,7 +83,7 @@ Open positions
 Help us bring human intelligence to software
 All Departments
 All Locations
-261
+262
 roles across
 18
 departments
@@ -301,7 +301,10 @@ European Enterprise Lead
 London, UK
 Apply →
 Finance
-8 roles
+9 roles
+Global Procurement Analyst
+Mexico City, MX
+Apply →
 Head of Corporate Accounting
 San Francisco, CA
 Apply →
@@ -552,13 +555,13 @@ Forward Deployed Product Manager, Enterprise
 London, UK
 Apply →
 Product Manager of AI Applications, Global Public Sector
-Riyadh, Saudi Arabia
-Apply →
-Product Manager of AI Applications, Global Public Sector
 Doha, Qatar
 Apply →
 Product Manager of AI Applications, Global Public Sector
 Dubai, UAE
+Apply →
+Product Manager of AI Applications, Global Public Sector
+Riyadh, Saudi Arabia
 Apply →
 Senior Product Design Manager, Enterprise
 New York, NY
