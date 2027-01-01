@@ -189,16 +189,16 @@ Data Scientist - Commodities
 London
 View opportunity
 Data Scientist - Macro
-London
+Paris
 View opportunity
 Data Scientist - Macro
-Paris
-View opportunity
-Data Scientist - Market Data
-Paris
+London
 View opportunity
 Data Scientist - Market Data
 London
+View opportunity
+Data Scientist - Market Data
+Paris
 View opportunity
 Data Scientist - Market Data
 Hong Kong
@@ -332,31 +332,31 @@ Network Architecture Lead
 London
 View opportunity
 Network Engineer
-Chicago
+London
 View opportunity
 Network Engineer
-London
+Chicago
 View opportunity
 Network Engineer (Service Provider WAN)
 London
 View opportunity
 Network Operations Engineer
-New York
+Hong Kong
 View opportunity
 Network Operations Engineer
+New York
+View opportunity
+Network Operations Lead
 Hong Kong
 View opportunity
 Network Operations Lead
 London
 View opportunity
-Network Operations Lead
+Network SRE - Cloud
 Hong Kong
 View opportunity
 Network SRE - Cloud
 Singapore
-View opportunity
-Network SRE - Cloud
-Hong Kong
 View opportunity
 Network SRE - Cloud
 London
@@ -443,13 +443,13 @@ Quantitative Developer - Production
 Hong Kong
 View opportunity
 Quantitative Developer - Python
-London
+Aarhus
 View opportunity
 Quantitative Developer - Python
 Hong Kong
 View opportunity
 Quantitative Developer - Python
-Aarhus
+London
 View opportunity
 Quantitative Developer - Python
 London
@@ -464,13 +464,13 @@ Quantitative Production Strategist
 Paris
 View opportunity
 Quantitative Researcher
-Zurich
-View opportunity
-Quantitative Researcher
 Dubai
 View opportunity
 Quantitative Researcher
 Mumbai
+View opportunity
+Quantitative Researcher
+Zurich
 View opportunity
 Quantitative Researcher
 Paris
@@ -571,10 +571,10 @@ Senior Network Infrastructure Engineer
 London
 View opportunity
 Senior Product Security Engineer
-London
+Hong Kong
 View opportunity
 Senior Product Security Engineer
-Hong Kong
+London
 View opportunity
 Senior Quantitative Developer - Python
 Paris
@@ -645,10 +645,10 @@ Software Engineer – Risk
 London
 View opportunity
 Software Engineer – Site Reliability Engineering
-New York
+Amsterdam
 View opportunity
 Software Engineer – Site Reliability Engineering
-Amsterdam
+New York
 View opportunity
 Software Engineer – Systems & Infrastructure
 Paris
@@ -682,10 +682,10 @@ Chicago
 New York
 View opportunity
 Trading Systems Engineer
-London
+New York
 View opportunity
 Trading Systems Engineer
-New York
+London
 View opportunity
 Trading Systems Software Engineer
 Sydney
@@ -703,7 +703,7 @@ About us
 Contact us
 Qube Research & Technologies Limited is authorised and regulated by the Financial Conduct Authority. Qube Research & Technologies Hong Kong Limited is licensed by the Hong Kong Securities and Futures Commission. Qube Research & Technologies Paris SAS is authorised and regulated by the French Authorities des Marches Financiers. Qube Research & Technologies Singapore Pte. Ltd is authorised and regulated by the Monetary Authority of Singapore. Qube Research and Technologies (DIFC) Limited is regulated by the Dubai Financial Services Authority. Qube Research and Technologies Switzerland AG is regulated by the Swiss Financial Market Supervisory Authority and is affiliated with
 https://www.finos.ch
-. © 2026 Qube Research & Technologies Limited. All rights reserved.
+. © 2027 Qube Research & Technologies Limited. All rights reserved.
 Privacy policy
 |
 Disclosures and Reports

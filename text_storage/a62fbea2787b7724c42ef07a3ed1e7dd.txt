@@ -108,7 +108,7 @@ Experienced Options Trader
 Chicago
 Floor Trader- SOFR
 Chicago
-Floor Trader- SPX
+Floor Trader - SPX
 Chicago
 India Single Stock Options Trader
 Singapore
@@ -132,10 +132,10 @@ Quantitative Researcher
 Chicago
 Quantitative Researcher - Strategy Research, Options Trading
 Chicago
+Quantitative Strategist
+Chicago
 Quantitative Trader
 Singapore
-Quant Strategist
-Chicago
 Software Engineer - C++
 Chicago
 Software Engineer - C++, Trading Strategies
@@ -147,13 +147,13 @@ Chicago
 Software Engineer - Python, Post Trade
 Chicago
 Systems Engineer
-Singapore
+Sydney
 Systems Engineer
-Sydney
-Trade Support Engineer
 Singapore
 Trade Support Engineer
 Sydney
+Trade Support Engineer
+Singapore
 Trading Sneak Peek Program: August 2027
 Chicago
 Trading Sneak Peek Program: May 2027 (Reaching Women+)
@@ -172,7 +172,7 @@ Internships
 Life at Akuna
 Options 101
 Talent Community
-All Rights Reserved © 2011-2026 Akuna Technologies LLC -
+All Rights Reserved © 2011-2027 Akuna Technologies LLC -
 Terms and
 Conditions
 -

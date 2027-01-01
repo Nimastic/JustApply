@@ -323,7 +323,7 @@ Sort by:
 Newest
 US - Specialist
 Apple Retail
-Dec 31, 2026
+Jan 01, 2027
 Location
 Various Locations within United States
 Actions
@@ -337,6 +337,37 @@ Weekly Hours:
 40 Hours
 Apple Retail is where the best of Apple comes together. We bring our expertise to help people do what they love, delivering an only-at-Apple experience. We believe inclusion is a shared responsibility and we work together to foster a culture where everyone belongs and is inspired to do their best work.
 As a Specialist, you build brand loyalty and create owners of Apple products and services. You’re dedicated to selling and delivering a customer service experience that is unlike any other. A Specialist is curious — you ask questions to learn about our customers’ needs, customizing recommend...
+Submit Resume
+Graphics Software Engineer - Personas, Vision Products Software
+Software and Services
+Jan 01, 2027
+Location
+Sunnyvale
+Actions
+See full role description
+Share
+Graphics Software Engineer - Personas, Vision Products Software 200702332-3956
+Role Number:
+200702332-3956
+Weekly Hours:
+40 Hours
+Our team develops the real-time rendering algorithms and digital human pipelines that power Personas on Apple Vision Pro. Collaborating closely with Apple’s Human Interface Design team, researchers, and core OS framework teams, we push the state of the art in real-time volumetric and neural rendering on Apple Silicon. We are looking for a flexible graphics engineer who thrives on novel technical challenges and cares deeply about visual craft.
+Submit Resume
+Apple Pay eCommerce Merchant Manager
+Software and Services
+Dec 31, 2026
+Location
+Austin
+Actions
+See full role description
+Share
+Apple Pay eCommerce Merchant Manager 200703422-0157
+Role Number:
+200703422-0157
+Weekly Hours:
+40 Hours
+Apple Pay and Apple Wallet continue to grow and become integral to the daily lives of our consumers, and with more developments to come, it's an exciting time ahead for the Apple payments and services business. The Wallet, Payments and Commerce (WPC) team is looking for an Apple Pay eCommerce Merchant Manager to initiate and actively engage with potential e-Commerce merchants to drive Apple Pay acceptance, and to enable a best-in-class integration on their digital channels (Web and App).
+The Apple Pay team help merchants transform the way people shop online and through Apps. We inspire merc...
 Submit Resume
 US-Pro
 Apple Retail
@@ -613,42 +644,6 @@ Home Office:
 Yes
 At Apple, great ideas quickly become extraordinary products, services, and customer experiences. Bring passion and dedication to your work, and there’s no limit to what you can achieve. Apple is where talented people do the best work of their careers—creating products and experiences that once seemed impossible and are now essential to everyday life. If you’re driven to make a meaningful impact, this could be the opportunity you’ve been looking for.
 Do you enjoy solving complex problems? As part of Apple’s Global Security team, you will help protect the company’s most valuable assets: our...
-Submit Resume
-Senior Retail Security Business Partner Manager
-Corporate Functions
-Dec 24, 2026
-Location
-Austin
-Actions
-See full role description
-Share
-Senior Retail Security Business Partner Manager 200699999-0157
-Role Number:
-200699999-0157
-Weekly Hours:
-40 Hours
-Home Office:
-Yes
-At Apple, great ideas quickly become extraordinary products, services, and customer experiences. Bring passion and dedication to your work, and there’s no limit to what you can achieve. Apple is where talented people do the best work of their careers—creating products and experiences that once seemed impossible and are now essential to everyday life.
-If you’re driven to make a meaningful impact, this could be the opportunity you’ve been looking for. Do you enjoy solving complex problems at scale? As part of Apple’s Global Security leadership team, you will help protect the company’s most v...
-Submit Resume
-Senior Retail Security Business Partner Manager
-Corporate Functions
-Dec 24, 2026
-Location
-Cupertino
-Actions
-See full role description
-Share
-Senior Retail Security Business Partner Manager 200699999-0836
-Role Number:
-200699999-0836
-Weekly Hours:
-40 Hours
-Home Office:
-Yes
-At Apple, great ideas quickly become extraordinary products, services, and customer experiences. Bring passion and dedication to your work, and there’s no limit to what you can achieve. Apple is where talented people do the best work of their careers—creating products and experiences that once seemed impossible and are now essential to everyday life.
-If you’re driven to make a meaningful impact, this could be the opportunity you’ve been looking for. Do you enjoy solving complex problems at scale? As part of Apple’s Global Security leadership team, you will help protect the company’s most v...
 Submit Resume
 Page Number
 Press Return/Enter key to go to the page

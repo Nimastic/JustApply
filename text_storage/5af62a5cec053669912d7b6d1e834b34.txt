@@ -224,7 +224,7 @@ Washington DC
 Apply
 Marketing
 (
-27
+28
 )
 ABM/Enterprise Demand
 San Francisco
@@ -246,6 +246,9 @@ Customer Marketing Manager
 San Francisco
 •
 New York City
+Apply
+Demand Gen - General
+San Francisco
 Apply
 Developer Community Manager
 San Francisco

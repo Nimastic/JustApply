@@ -10,7 +10,7 @@ Get personalized job recommendations from AI
 The Meta AI recruiting assistant can recommend jobs based on your resume, location, and role preferences.
 Upload resume for job recommendations
 Hide filters
-323 Items
+320 Items
 Save this search
 Sort by
 Relevance
@@ -37,10 +37,30 @@ New York, NY
 Apply filters
 Clear filters
 Search by technology, team, location, or ref. code
+Executive Administrative Partner
+Bellevue, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+New York, NY
+⋅
+San Francisco, CA
+⋅
++1 more
+Legal, Finance, Facilities & Admin
+G and A
 Research Scientist
 New York, NY
 Research
-Data Scientist (Technical Leadership)
+Manager, Strategy & Operations
+Menlo Park, CA
+⋅
+New York, NY
+AR/VR
+Operations
+Production Engineering
 Sunnyvale, CA
 ⋅
 Bellevue, WA
@@ -49,30 +69,45 @@ Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-New York, NY
+Boston, MA
 ⋅
 +2 more
-Data & Analytics
-Data Science
-UX Researcher, Quantitative
+AI Infrastructure
+Engineering
+Software Engineer, Machine Learning RecSys
+Sunnyvale, CA
+⋅
 Bellevue, WA
 ⋅
 Menlo Park, CA
 ⋅
 Seattle, WA
 ⋅
-New York, NY
-Research
-Product Marketing Lead, Social and AI, Facebook
-Los Angeles, CA
+Burlingame, CA
 ⋅
++3 more
+Software Engineering
+Machine Learning
+Engineering
+Analytics Business Partner
 Menlo Park, CA
+⋅
+Washington, DC
 ⋅
 New York, NY
 ⋅
 San Francisco, CA
-Sales & Marketing
-Product Marketing Management
+Data & Analytics
+Data Engineering
+Finance
+Software Engineer, Systems
+New York, NY
+Software Engineering
+Engineering
+Data Scientist, Analytics
+New York, NY
+Data & Analytics
+Data Science
 Product Manager
 Sunnyvale, CA
 ⋅
@@ -87,63 +122,21 @@ Burlingame, CA
 +6 more
 Product Management
 Product Strategy
-Software Engineer, Ads Capacity Management (Technical Leadership)
-Sunnyvale, CA
-⋅
+Software Engineer, Product
 Bellevue, WA
 ⋅
-New York, NY
+Redmond, WA
+⋅
+Menlo Park, CA
+⋅
+Seattle, WA
+⋅
+Remote, US
+⋅
++3 more
 Software Engineering
 Engineering
-Lead Counsel, Reality Labs (AI Games)
-Los Angeles, CA
-⋅
-Austin, TX
-⋅
-Atlanta, GA
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-+5 more
-Legal, Finance, Facilities & Admin
-Legal
-Network Site Investments Manager
-Denver, CO
-⋅
-Menlo Park, CA
-⋅
-Seattle, WA
-⋅
-Boston, MA
-⋅
-New York, NY
-AI Infrastructure
-Infrastructure
-Business Development
-Data Center Strategy
-Network Engineering
-Research Scientist Intern, Ads Recommendations (PhD)
-Menlo Park, CA
-⋅
-New York, NY
-AI Research
-Artificial Intelligence
-Research
-Machine Learning
-Product Marketing Manager
-Menlo Park, CA
-⋅
-New York, NY
-⋅
-San Francisco, CA
-Sales & Marketing
-Business Marketing
-Marketing
-Product Marketing Management
-Product Strategy
-Page 1 of 33
+Page 1 of 32
 Job search
 AI opportunities
 AI opportunities

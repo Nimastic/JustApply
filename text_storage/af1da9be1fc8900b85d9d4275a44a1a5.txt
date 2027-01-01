@@ -55,59 +55,60 @@ Learn more
 Featured teams
 Where your ambition goes further
 Explore all teams
-2833 open jobs
+2814 open jobs
 AWS Data Centers
 AWS data centers power the technology millions rely on. We're hiring the people who make that possible.
 View all jobs
 Explore the team
-3077 open jobs
+3051 open jobs
 Amazon Operations
-900 open jobs
+902 open jobs
 Amazon Leo
 Recently posted jobs in AWS Data Centers
 View all jobs
-Data Center Controls Technician, AWS Controls Engineering
-Save job Data Center Controls Technician, AWS Controls Engineering
-Manassas, VA, USA
+Data Center Facility Operations Manager
+Save job Data Center Facility Operations Manager
+Mineral, VA, USA
 Posted Dec 31, 2026
 Basic qualifications
-High school or equivalent diploma
-Associate's degree, trade school certification, or other certified training in a related technical field with 1+ years of relevant industrial Controls or HVAC controls experience, OR 3+ years of relevant industrial or HVAC controls experience in lieu of a degree.
-Basic understanding of Industrial controls system, knowledge of meters, devices, sensors, relays and troubleshooting utilizing standard hand tools, digital metering, or calibration/diagnostic equipment in a data center, hospitals, large commercial complex, water, power, oil & gas or similar industries.
+3+ years of work in a management position with 5 or more direct reports experience
+3+ years of in industrial electrical or mechanical systems experience
+3+ years of administrative experience including Microsoft Office products experience
+Data Center Project Manager I, Critical Projects Implementation
+Save job Data Center Project Manager I, Critical Projects Implementation
+Ashburn, VA, USA
+Posted Dec 31, 2026
+Basic qualifications
+3+ years of vendor management experience
+4+ years of relevant work in a data center or other critical environment experience
+3+ years experience managing projects in data centers or comparable critical infrastructure in an operational space. Comparable critical infrastructure experience is defined as a facility that includes a 24/7 emergency backup system, manufacturing facility (semiconductor, auto, medical equipment or Clean rooms), Mass Transportation (freight or passenger rail), Oil and Gas, Utility, Hospitals or similar industry.
+Critical Facilities Technician, Data Center Engineering Operations
+Save job Critical Facilities Technician, Data Center Engineering Operations
+London, GBR
+Posted Dec 31, 2026
+Basic qualifications
+Knowledge of mechanical systems (Mechanical, HVAC systems, Controls)
+Experience reading and writing procedures, technical documents, and engineering drawings
+Knowledge of generic mechanical room infrastructure such as chillers, cooler units, and fan controls
 …
-Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Save job Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Melbourne, VIC, AUS
+Critical Facilities Technician, Data Center Engineering Operations
+Save job Critical Facilities Technician, Data Center Engineering Operations
+London, GBR
 Posted Dec 31, 2026
 Basic qualifications
-1+ years of computer networking experience
-1+ years of Linux operating systems experience
-Bachelor's degree in Information Technology, Computer Science, or a related field
+Knowledge of mechanical systems (Mechanical, HVAC systems, Controls)
+Experience reading and writing procedures, technical documents, and engineering drawings
+Knowledge of generic mechanical room infrastructure such as chillers, cooler units, and fan controls
 …
-Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Save job Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Melbourne, VIC, AUS
+Critical Facilities Technician, Data Center Engineering Operations
+Save job Critical Facilities Technician, Data Center Engineering Operations
+London, GBR
 Posted Dec 31, 2026
 Basic qualifications
-2+ years of computer networking experience
-2+ years of computer/server hardware troubleshooting experience
-1+ years of Linux operating systems experience
-Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Save job Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Melbourne, VIC, AUS
-Posted Dec 31, 2026
-Basic qualifications
-2+ years of computer networking experience
-2+ years of computer/server hardware troubleshooting experience
-1+ years of Linux operating systems experience
-Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Save job Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery
-Melbourne, VIC, AUS
-Posted Dec 31, 2026
-Basic qualifications
-2+ years of computer networking experience
-2+ years of computer/server hardware troubleshooting experience
-1+ years of Linux operating systems experience
+Knowledge of mechanical systems (Mechanical, HVAC systems, Controls)
+Experience reading and writing procedures, technical documents, and engineering drawings
+Knowledge of generic mechanical room infrastructure such as chillers, cooler units, and fan controls
+…
 Paths to opportunity
 Programs designed to help you get started and thrive at Amazon
 View Career Programs
@@ -120,11 +121,11 @@ Learn more
 Featured locations
 Find roles across the globe
 View all locations
-4498 open jobs
+4500 open jobs
 Puget Sound, Washington
 View jobs
 Learn more about HQ1
-2059 open jobs
+2055 open jobs
 Arlington, Virginia
 View jobs
 Learn more about HQ2
@@ -160,4 +161,4 @@ Conditions of use
 Cookie preferences
 Translation disclaimer
 Legal disclosures and notices
-© 1996-2026, Amazon.com, Inc. or its affiliates.
+© 1996-2027, Amazon.com, Inc. or its affiliates.

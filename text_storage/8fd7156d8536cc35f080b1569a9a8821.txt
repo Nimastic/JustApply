@@ -446,31 +446,31 @@ Bogota, Colombia
 Field Marketing Manager - France
 Paris, France
 Regional Field Marketing Manager, Canada
-Calgary, Canada
-Regional Field Marketing Manager, Canada
 Vancouver, Canada
+Regional Field Marketing Manager, Canada
+Calgary, Canada
 Regional Field Marketing Manager, Central
 Chicago, IL United States
 Regional Field Marketing Manager, Central
 Austin, TX United States
-Regional Field Marketing Manager, East
-Philadelphia, PA United States
-Regional Field Marketing Manager, East
-New York City, NY United States
 Regional Field Marketing Manager, East
 Atlanta, GA United States
 Regional Field Marketing Manager, East
+Philadelphia, PA United States
+Regional Field Marketing Manager, East
 Tampa, FL United States
-Senior Regional Field Marketing Manager, Central
-Chicago, IL United States
+Regional Field Marketing Manager, East
+New York City, NY United States
 Senior Regional Field Marketing Manager, Central
 Austin, TX United States
+Senior Regional Field Marketing Manager, Central
+Chicago, IL United States
 Senior Regional Field Marketing Manager, East
-Philadelphia, PA United States
+Tampa, FL United States
 Senior Regional Field Marketing Manager, East
 New York City, NY United States
 Senior Regional Field Marketing Manager, East
-Tampa, FL United States
+Philadelphia, PA United States
 Senior Regional Field Marketing Manager, East
 Atlanta, GA United States
 Growth
@@ -530,9 +530,9 @@ Pricing and Commercial Operations
 Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)
 London
 Manager, Pricing & Commercial Operations
-San Mateo, CA United States
-Manager, Pricing & Commercial Operations
 New York City, NY United States
+Manager, Pricing & Commercial Operations
+San Mateo, CA United States
 Senior Associate, Pricing & Commercial Operations
 San Mateo, CA United States
 Senior Associate, Pricing & Commercial Operations
@@ -681,23 +681,23 @@ Mid-Market Territory
 Account Executive, Territory, Chicago
 Chicago, IL United States
 Account Executive, Territory (Mid-Market)
+Philadelphia, PA United States
+Account Executive, Territory (Mid-Market)
+St. Petersburg, FL United States
+Account Executive, Territory (Mid-Market)
+Salt Lake City, UT United States
+Account Executive, Territory (Mid-Market)
+Tempe, AZ United States
+Account Executive, Territory (Mid-Market)
+Los Angeles, CA United States
+Account Executive, Territory (Mid-Market)
 Atlanta, GA United States
 Account Executive, Territory (Mid-Market)
 Austin, TX United States
 Account Executive, Territory (Mid-Market)
-Salt Lake City, UT United States
-Account Executive, Territory (Mid-Market)
-Philadelphia, PA United States
-Account Executive, Territory (Mid-Market)
-New York City, NY United States
-Account Executive, Territory (Mid-Market)
-St. Petersburg, FL United States
-Account Executive, Territory (Mid-Market)
-Tempe, AZ United States
-Account Executive, Territory (Mid-Market)
 San Mateo, CA United States
 Account Executive, Territory (Mid-Market)
-Los Angeles, CA United States
+New York City, NY United States
 Office Coordinator, Atlanta (Fixed-Term/ Part-Time)
 Atlanta, GA United States
 Office Coordinator, Chicago (Fixed-Term/ Part-Time)
@@ -706,21 +706,21 @@ Solutions Engineering
 Associate Solutions Engineering Program Manager
 San Mateo, CA United States
 Channel Solutions Engineer
+Atlanta, GA United States
+Channel Solutions Engineer
+Chicago, IL United States
+Channel Solutions Engineer
 Denver, CO United States
 Channel Solutions Engineer
 Seattle, WA United States
 Channel Solutions Engineer
 San Mateo, CA United States
-Channel Solutions Engineer
-Chicago, IL United States
-Channel Solutions Engineer
-Atlanta, GA United States
 Channel Solutions Engineer, ANZ
 Sydney, Australia
 Enterprise Solutions Engineer
-Italy
-Enterprise Solutions Engineer
 Ireland
+Enterprise Solutions Engineer
+Italy
 Enterprise Solutions Engineer, Central Corp
 Nashville, TN United States
 Enterprise Solutions Engineer - Finnish Speaking
@@ -752,11 +752,11 @@ New Zealand
 Solutions Engineering Manager, EMEA
 London
 Solutions Engineering Manager, Select & Territory
-St. Petersburg, FL United States
+Tempe, AZ United States
 Solutions Engineering Manager, Select & Territory
 San Mateo, CA United States
 Solutions Engineering Manager, Select & Territory
-Tempe, AZ United States
+St. Petersburg, FL United States
 Solutions Engineer, Sydney
 Sydney, Australia
 Technical Content Delivery Manager
@@ -775,9 +775,9 @@ Mexico City, Mexico
 Channel Sales Manager, Los Angeles
 Los Angeles, CA United States
 Channel Sales Manager, Ohio Valley
-Pittsburgh, PA United States
-Channel Sales Manager, Ohio Valley
 Cleveland, OH United States
+Channel Sales Manager, Ohio Valley
+Pittsburgh, PA United States
 Channel Sales Manager - Osaka, Japan
 Osaka, Japan
 Channel Sales Manager, Sweden
@@ -1059,11 +1059,11 @@ Technical Support Engineering
 Senior Technical Support Engineer
 San Mateo, CA United States
 Technical Support Engineer
-San Mateo, CA United States
-Technical Support Engineer
 Sydney, Australia
 Technical Support Engineer
 London
+Technical Support Engineer
+San Mateo, CA United States
 Technical Support Engineer (Bilingual English/Japanese)
 Tokyo, Japan
 Technical Support Engineer (Bilingual English/Spanish)

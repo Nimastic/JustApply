@@ -33,7 +33,6 @@ Current openings
 jobs
 Locations
 Tel Aviv-Yafo
-US Remote
 Departments
 Algorithms
 Business
@@ -43,9 +42,9 @@ Deep Learning Engineer
 Full-time
 Tel Aviv-Yafo
 Business
-Senior Account Executive – US Market
+VP of Go-To-Market
 Full-time
-US Remote
+Tel Aviv-Yafo
 Engineering
 AI Platform Engineer
 Full-time

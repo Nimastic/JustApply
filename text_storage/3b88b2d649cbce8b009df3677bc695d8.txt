@@ -33,12 +33,12 @@ Search jobs
 Cancel
 Clear search
 10 results
-2092 results
+2090 results
 Filters (0)
 Save jobs, set search alerts, and never miss an opportunity
 Log in
 Set alerts for this search
-Showing 8 of 2092 results, page 1
+Showing 8 of 2090 results, page 1
 Software Engineer
 Save job Software Engineer
 Sydney, NSW, AUS
@@ -60,21 +60,21 @@ Basic qualifications
 Software Engineer I
 Save job Software Engineer I
 San Francisco, CA, USA
-Posted Oct 8, 2026
-Basic qualifications
-Experience conveying complex technical concepts to both technical and business audiences
-Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences
-1+ years of professional engineering experience building consumer-facing products at scale
-…
-Software Engineer I
-Save job Software Engineer I
-San Francisco, CA, USA
 +1 other location
 Posted Nov 18, 2026
 Basic qualifications
 1+ years of non-internship professional software development experience
 Experience programming with at least one software programming language
 Bachelor's degree or above in computer science or equivalent
+…
+Software Engineer I
+Save job Software Engineer I
+San Francisco, CA, USA
+Posted Oct 8, 2026
+Basic qualifications
+Experience conveying complex technical concepts to both technical and business audiences
+Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences
+1+ years of professional engineering experience building consumer-facing products at scale
 …
 Principal Software Engineer
 Save job Principal Software Engineer
@@ -94,23 +94,24 @@ Basic qualifications
 2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
 1+ years of software development engineer or related occupational experience
 …
-Embedded Software Engineer, Fauna
-Save job Embedded Software Engineer, Fauna
-New York, NY, USA
-Posted Nov 20, 2026
+Software Engineer I, Payments
+Save job Software Engineer I, Payments
+San Francisco, CA, USA
++1 other location
+Posted Dec 10, 2026
 Basic qualifications
-3+ years of non-internship professional software development experience
-2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-1+ years of software development engineer or related occupational experience
+Bachelor's degree in Computer Science, Engineering, a related field, or equivalent experience
+Strong understanding of data structures, algorithms, data modeling and schema design
+1+ years as an software engineer
 …
-Software Engineer, SSO Intelligence
-Save job Software Engineer, SSO Intelligence
-Seattle, WA, USA
-Posted Oct 12, 2026
+Robotics Software Engineer, Velocity
+Save job Robotics Software Engineer, Velocity
+Westborough, MA, USA
+Posted Dec 3, 2026
 Basic qualifications
-3+ years of non-internship professional software development experience
-2+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
-1+ years of software development engineer or related occupational experience
+4+ years of non-internship professional software development experience
+4+ years of non-internship design or architecture (design patterns, reliability and scaling) of new and existing systems experience
+4+ years of software development engineer or related occupational experience
 …
 1
 2
@@ -152,4 +153,4 @@ Conditions of use
 Cookie preferences
 Translation disclaimer
 Legal disclosures and notices
-© 1996-2026, Amazon.com, Inc. or its affiliates.
+© 1996-2027, Amazon.com, Inc. or its affiliates.
