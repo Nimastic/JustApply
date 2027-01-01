@@ -1,7 +1,7 @@
-# One full-time career board per company.
+# Public career boards, including early-career and regional listings.
 # Taken from resume/recruiting/apply-later.md, apply-robotics.md,
-# and the companies with a saved application. Intern-only filters,
-# LinkedIn, gov forms, and single job posts are not in this list.
+# and the companies with a saved application. LinkedIn, government
+# forms, and single job posts are not in this list.
 # A single job id was replaced with that company's board.
 
 BOARDS = [
@@ -123,4 +123,56 @@ BOARDS = [
     ("Meta NYC", "https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY"),
     ("Apple NYC", "https://jobs.apple.com/en-us/search?location=new-york-NY-USA"),
     ("Amazon NYC", "https://www.amazon.jobs/en/search?base_query=software%20engineer&loc_query=New%20York"),
+    # Campus pages and Singapore boards not covered by a global listings API.
+    ("Jane Street Students", "https://www.janestreet.com/join-jane-street/open-roles/?type=students-and-new-grads&location=all-locations"),
+    ("Hudson River Trading Students", "https://www.hudsonrivertrading.com/student-opportunities/"),
+    ("Google SG", "https://www.google.com/about/careers/applications/jobs/results?location=Singapore&q=software%20engineer"),
+    ("Meta SG", "https://www.metacareers.com/jobs?offices[0]=Singapore"),
+    ("Apple SG", "https://jobs.apple.com/en-sg/search?location=singapore-SGP"),
+    ("Amazon SG", "https://www.amazon.jobs/en/search?base_query=software%20engineer&loc_query=Singapore"),
 ]
+
+# Public ATS boards provide stable IDs and locations even when the company
+# homepage only shows a subset of roles. Do not derive hosts from page content.
+PUBLIC_API = {
+    "Jane Street": "greenhouse:janestreet",
+    "IMC": "greenhouse:imc",
+    "DRW": "greenhouse:drweng",
+    "Jump Trading": "greenhouse:jumptrading",
+    "Akuna Capital": "greenhouse:akunacapital",
+    "Belvedere Trading": "lever:belvederetrading",
+    "Tower Research": "greenhouse:towerresearchcapital",
+    "Headlands": "greenhouse:headlandstechnologiesllc",
+    "GSA Capital": "greenhouse:gsacapital",
+    "Squarepoint": "greenhouse:squarepointcapital",
+    "WorldQuant": "greenhouse:worldquant",
+    "Point72": "greenhouse:point72",
+    "Flow Traders": "greenhouse:flowtraders",
+    "Qube RT": "greenhouse:quberesearchandtechnologies",
+    "XTX Markets": "greenhouse:xtxmarketstechnologies",
+    "Aquatic Capital": "greenhouse:aquaticcapitalmanagement",
+    "Virtu": "greenhouse:virtu",
+    "Geneva Trading": "greenhouse:genevatrading",
+    "Five Rings": "greenhouse:fiveringsllc",
+    "DV Trading": "greenhouse:dvtrading",
+    "Cloudflare": "greenhouse:cloudflare",
+    "Palantir": "lever:palantir",
+    "Databricks": "greenhouse:databricks",
+    "Stripe": "greenhouse:stripe",
+    "Coinbase": "greenhouse:coinbase",
+    "Anthropic": "greenhouse:anthropic",
+    "OpenAI": "ashby:openai",
+    "Cognition": "ashby:cognition",
+    "AMI": "ashby:ami",
+    "Figma": "greenhouse:figma",
+    "Venti": "ashby:GoVenti",
+    "Physical Intelligence": "ashby:physicalintelligence",
+    "Figure AI": "greenhouse:figureai",
+    "1X": "ashby:1x",
+    "Applied Intuition": "ashby:applied",
+    "Zoox": "lever:zoox",
+    "Nuro": "greenhouse:nuro",
+    "Verkada": "greenhouse:verkada",
+    "Cerebras": "ashby:cerebras",
+    "Etched": "ashby:Etched",
+}

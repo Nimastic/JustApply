@@ -16,7 +16,17 @@ def chunks(text: str) -> list[str]:
         if not piece:
             continue
         if len(piece) > LIMIT:
-            piece = piece[: LIMIT - 1] + "…"
+            # Longer alerts now include offices. Every generated line contains
+            # complete HTML tags and escaped entities, so split between lines.
+            if current:
+                out.append(current)
+                current = ""
+            for line in piece.splitlines():
+                if current and len(current) + 1 + len(line) > LIMIT:
+                    out.append(current)
+                    current = ""
+                current = current + "\n" + line if current else line
+            continue
         if current and len(current) + 2 + len(piece) > LIMIT:
             out.append(current)
             current = piece

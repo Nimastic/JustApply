@@ -1,55 +1,16 @@
 from datetime import datetime
+import argparse
+from contextlib import suppress
+from pathlib import Path
 import os
 import hashlib
+import json
 import tempfile
 import time
-from selenium import webdriver
-from selenium.webdriver.chrome.service import Service
-from selenium.webdriver.chrome.options import Options
-from webdriver_manager.chrome import ChromeDriverManager
-from bs4 import BeautifulSoup
 
-from boards import BOARDS
+from boards import BOARDS, PUBLIC_API
+from listings import FEED, is_role, public_boards, rendered_jobs, snapshot, write_feed
 
-ROLE_WORDS = (
-    "engineer",
-    "developer",
-    "researcher",
-    "scientist",
-    "trader",
-    "quantitative",
-    "quant ",
-    "software",
-    "infrastructure",
-    "inference",
-    "designer",
-    "platform",
-    "backend",
-    "frontend",
-    "full stack",
-    "fullstack",
-    "machine learning",
-    "data scientist",
-    "swe",
-)
-SKIP_PHRASES = (
-    "intern",
-    "internship",
-    "new grad",
-    "new-grad",
-    "university graduate",
-    "students and new",
-    "cookie",
-    "privacy",
-    "copyright",
-    "sign in",
-    "log in",
-    "certificate",
-    "err_cert",
-    "accept all",
-    "equal opportunity",
-    "all rights",
-)
 MAX_ADDED = 12
 MAX_CLOSED = 5
 
@@ -59,6 +20,11 @@ def get_url_hash(url: str) -> str:
 
 
 def setup_selenium():
+    from selenium import webdriver
+    from selenium.webdriver.chrome.service import Service
+    from selenium.webdriver.chrome.options import Options
+    from webdriver_manager.chrome import ChromeDriverManager
+
     chrome_options = Options()
     chrome_options.add_argument("--headless")
     chrome_options.add_argument("--no-sandbox")
@@ -69,8 +35,6 @@ def setup_selenium():
     chrome_options.add_argument("--disable-extensions")
     chrome_options.add_argument("--disable-plugins")
     chrome_options.add_argument("--disable-images")
-    chrome_options.add_argument("--disable-web-security")
-    chrome_options.add_argument("--allow-running-insecure-content")
     chrome_options.add_argument("--disable-features=VizDisplayCompositor")
     chrome_options.add_argument("--disable-background-timer-throttling")
     chrome_options.add_argument("--disable-backgrounding-occluded-windows")
@@ -93,8 +57,7 @@ def fetch_html(driver, url: str) -> str | None:
         return None
 
 
-def extract_text(html: str) -> str:
-    soup = BeautifulSoup(html, "html.parser")
+def extract_text(soup) -> str:
     for tag in soup(["script", "style"]):
         tag.decompose()
     lines = [line.strip() for line in soup.get_text(separator="\n").splitlines() if line.strip()]
@@ -117,20 +80,6 @@ def load_text(url: str) -> str | None:
         return None
     with open(path, encoding="utf-8") as f:
         return f.read()
-
-
-def is_role(line: str) -> bool:
-    if len(line) < 8 or len(line) > 120:
-        return False
-    if len(line.split()) < 2:
-        return False
-    letters = sum(c.isalpha() for c in line)
-    if letters < len(line) * 0.5:
-        return False
-    low = line.lower()
-    if any(phrase in low for phrase in SKIP_PHRASES):
-        return False
-    return any(word in low for word in ROLE_WORDS)
 
 
 def role_lines(text: str) -> list[str]:
@@ -170,12 +119,9 @@ def role_alert(name: str, url: str, old_roles: list[str], new_roles: list[str]) 
 def write_reports(alerts: list[str], baselines: list[str], failures: list[str]) -> None:
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     parts = [f"# Latest role check\n\n## {timestamp}\n"]
-    if alerts:
-        parts.append("\n\n".join(alerts))
-        open("alert.txt", "w", encoding="utf-8").write("\n\n".join(alerts) + "\n")
-    else:
-        parts.append("No role changes.")
-        open("alert.txt", "w", encoding="utf-8").write("NONE\n")
+    body = "\n\n".join(alerts)
+    parts.append(body or "No role changes.")
+    Path("alert.txt").write_text((body or "NONE") + "\n", encoding="utf-8")
     if baselines:
         parts.append("\n\nBaselines stored, no alert: " + ", ".join(baselines))
     if failures:
@@ -186,26 +132,62 @@ def write_reports(alerts: list[str], baselines: list[str], failures: list[str]) 
 
 
 def process_boards() -> None:
-    driver = setup_selenium()
+    from bs4 import BeautifulSoup
+
+    previous_jobs = json.loads(FEED.read_text(encoding="utf8"))["jobs"] if FEED.exists() else []
+    results = public_boards()
+    driver = None
+    browser_unavailable = False
     alerts = []
     baselines = []
     failures = []
     try:
         for index, (name, url) in enumerate(BOARDS):
             print(f"\n{index + 1}/{len(BOARDS)} {name}")
+            if name in PUBLIC_API:
+                if not results[name]:
+                    failures.append(name)
+                    continue
+                # Diff like-for-like, including office and employment type. The
+                # first API result must not alert on the entire existing board.
+                old = [row for row in previous_jobs if row["company"] == name]
+                if not old:
+                    baselines.append(name)
+                else:
+                    alert = role_alert(name, url, titles(old), titles(results[name]))
+                    if alert:
+                        alerts.append(alert)
+                continue
+            if name.startswith("Jane Street ") and results.get("Jane Street"):
+                # The API already includes every office and employment type.
+                continue
+            if browser_unavailable:
+                failures.append(name)
+                continue
+            if driver is None:
+                try:
+                    driver = setup_selenium()
+                except Exception as exc:
+                    print(f"Browser unavailable: {exc}")
+                    browser_unavailable = True
+                    failures.append(name)
+                    continue
             html = fetch_html(driver, url)
             if html is None:
-                try:
+                with suppress(Exception):
                     driver.quit()
-                except Exception:
-                    pass
-                driver = setup_selenium()
+                driver = None
                 failures.append(name)
             else:
-                text = extract_text(html)
+                soup = BeautifulSoup(html, "html.parser")
+                results[name] = rendered_jobs(name, soup)
+                text = extract_text(soup)
                 previous = load_text(url)
                 new_roles = role_lines(text)
-                if previous is None:
+                if not new_roles:
+                    # Do not report a mass closure after a challenge page.
+                    failures.append(name)
+                elif previous is None:
                     baselines.append(name)
                     save_text(url, text)
                 else:
@@ -217,14 +199,30 @@ def process_boards() -> None:
             if index < len(BOARDS) - 1:
                 time.sleep(2)
     finally:
-        try:
-            driver.quit()
-        except Exception:
-            pass
+        if driver is not None:
+            with suppress(Exception):
+                driver.quit()
+    write_feed(snapshot(results, previous_jobs))
     write_reports(alerts, baselines, failures)
 
 
+def titles(rows):
+    return list(dict.fromkeys(
+        row["role"] + (" · " + row["location"] if row.get("location") else "")
+        for row in rows
+    ))
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--feed-only", action="store_true",
+                        help="Print current public API listings without a browser, file writes or alerts")
+    if parser.parse_args().feed_only:
+        feed = snapshot(public_boards())
+        if not feed["jobs"]:
+            raise SystemExit("No public sources available.")
+        print(json.dumps(feed, separators=(",", ":")))
+        return
     process_boards()
     print(f"\nChecked {len(BOARDS)} boards. See changes.md.")
 
