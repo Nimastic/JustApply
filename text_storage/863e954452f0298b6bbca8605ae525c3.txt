@@ -1,0 +1,697 @@
+Search Jobs — Google Careers
+Careers
+Careers
+Careers
+Skip navigation links
+home
+home
+Home
+Home
+work_outline
+work_outline
+Jobs
+Jobs
+noogler_hat
+noogler_hat
+Students
+Students
+google
+google
+How we work
+How we work
+handyman
+handyman
+How we hire
+How we hire
+person_outline
+person_outline
+Your career
+Your career
+help_outline
+Help link
+feedback
+Send feedback
+more_vert
+Help
+Send Feedback
+Sign in
+home
+Home
+work_outline
+Jobs
+expand_less
+Job search
+Recommended jobs
+Saved jobs
+Job alerts
+AI at Google
+Google Cloud
+YouTube
+noogler_hat
+Students
+expand_more
+google
+How we work
+expand_more
+handyman
+How we hire
+expand_more
+person_outline
+Your career
+expand_more
+Search Jobs
+Search sidebar
+57
+jobs matched
+Clear filters
+What do you want to do?
+Locations
+expand_less
+Singapore
+Remove
+Which location(s) do you prefer?
+search
+1 / 4
+Locations
+Remote eligible
+info_outline
+The remote filter will show you jobs that are eligible for remote work. Some roles allow for remote work and/or in-office work.
+Candidates will be able to share location preferences later in the hiring process.
+Experience
+expand_more
+Skills & qualifications
+expand_more
+Degree
+expand_more
+Job types
+expand_more
+Organizations
+expand_more
+Sort by
+expand_more
+Follow Life at Google on
+More about us
+About us
+open_in_new
+Contact us
+open_in_new
+Press
+open_in_new
+Related Information
+Investor relations
+open_in_new
+Blog
+open_in_new
+Equal Opportunity
+Google is proud to be an equal opportunity and affirmative action employer. We are committed to building a workforce that is representative of the users we serve, creating a culture of belonging, and providing an equal employment opportunity regardless of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), expecting or parents-to-be, criminal histories consistent with legal requirements, or any other basis protected by law. See also
+Google's EEO Policy
+,
+Know your rights: workplace discrimination is illegal
+,
+Belonging at Google
+, and
+How we hire
+.
+More about us
+expand_more
+Related information
+expand_more
+Equal opportunity
+expand_more
+Privacy
+open_in_new
+Applicant & Candidate Privacy
+open_in_new
+Terms
+open_in_new
+Manage cookies
+help
+Help
+open_in_new
+language
+English
+English
+Français (Canada)
+Jobs search results
+57
+jobs matched
+filter_list
+Software Engineer III, Digital Car Keys
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages.
+Experience with computer science basics (e.g., data structures, algorithms, software design).
+Experience with software development practices (e.g., unit testing, code reviews, version control, CI/CD systems).
+Learn more
+share
+Share Software Engineer III, Digital Car Keys
+link
+Copy link
+email
+Email a friend
+Staff Software Engineer, Future of Auto-SDLC
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience with ML design and end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
+5 years of experience designing, building, and operating large-scale distributed systems, with a focus on scalability, fault tolerance, and reliability.
+Experience in AI, Machine Learning, Generative AI, or software engineering (e.g., building agents, working with models, utilizing Vertex AI, developing automation tools).
+Learn more
+share
+Share Staff Software Engineer, Future of Auto-SDLC
+link
+Copy link
+email
+Email a friend
+Software Engineer III, gTech Sustainability, Google
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages (eg. Python, C++ or Java)
+1 year of experience in Machine Learning architecture and optimization.
+Learn more
+share
+Share Software Engineer III, gTech Sustainability, Google
+link
+Copy link
+email
+Email a friend
+Software Engineer, Business Mobile App, Payments
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
+2 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent.
+Learn more
+share
+Share Software Engineer, Business Mobile App, Payments
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Future of Auto SDLC
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+Experience with Generative AI (e.g., Large Language Models (LLMs), diffusion models), development workflows, and use cases.
+3 years of experience leading projects through the full Software Development Life Cycle (SDLC), including design, development, testing, deployment, and maintenance.
+Experience developing tools and processes to support engineering productivity for AI/ML development.
+Learn more
+share
+Share Senior Software Engineer, Future of Auto SDLC
+link
+Copy link
+email
+Email a friend
+Staff Software Engineer, Machine Learning, TPU Workload Optimization
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+4 years of experience leading ML design and optimizing ML infrastructure (e.g., model deployment, model evaluation, data processing, debugging, fine tuning).
+2 years of experience with state of the art training (e.g. Megatron-LM, DeepSpeed) and inference techniques (e.g. TensorRT-LLM, vLLM, SGLang).
+Learn more
+share
+Share Staff Software Engineer, Machine Learning, TPU Workload Optimization
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Platform AI
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in C, C++, or Python, and with data structures and algorithms.
+3 years of experience in performance optimization of AI/ML models.
+3 years of experience testing, maintaining, or launching production systems software, and 1 year of experience with software design and architecture (e.g.,  build, validation, or AI-assisted automation workflows).
+1 year of experience with Android platform.
+Learn more
+share
+Share Senior Software Engineer, Platform AI
+link
+Copy link
+email
+Email a friend
+Software Engineer, Android App Security, Content Abuse
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages (e.g., Python, C++, Go or Java).
+Learn more
+share
+Share Software Engineer, Android App Security, Content Abuse
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Full Stack
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 2 year of experience with an advanced degree.
+2 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent.
+Learn more
+share
+Share Software Engineer III, Full Stack
+link
+Copy link
+email
+Email a friend
+Software Engineer III, Google Payments, Growth
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor's degree in Computer Science, or a related technical field, or equivalent practical experience.
+2 years of experience with software development in one or more programming languages.
+2 years of experience designing, building, and operating back-end distributed systems, microservices architectures, or APIs.
+Experience in consumer payments, loyalty/reward platforms, promotional voucher systems, or large-scale growth/conversion funnel optimization.
+Learn more
+share
+Share Software Engineer III, Google Payments, Growth
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Agentic Device Management Platform
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+3 years of experience developing with agents, agent-builders, or workflow tools.
+Experience in a technical leadership role.
+Experience with device management concepts, (e.g., API and marketplace integrations for collaboration suites, migration or change management approaches, no-code and workflow automation services).
+Learn more
+share
+Share Senior Software Engineer, Agentic Device Management Platform
+link
+Copy link
+email
+Email a friend
+Software Engineer, Google Ads
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree in Computer Science, a related technical field, or equivalent practical experience.
+2 years of experience with software development in one or more programming languages (e.g., C++, Java, Python or Go).
+2 years of experience with data structures and algorithms.
+2 years of experience with back-end development.
+Experience working with two or more from the following: web application development, Unix/Linux environments, mobile application development, distributed and parallel systems, networking, developing large software systems, or security software development.
+Learn more
+share
+Share Software Engineer, Google Ads
+link
+Copy link
+email
+Email a friend
+Staff Software Engineer, App Ads, Data and Measurement
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor's degree or equivalent practical experience.
+8 years of experience programming in C++, Java, Python, or Go.
+5 years of experience testing, and launching software products.
+3 years of experience with software design and architecture.
+Experience designing and building large-scale back-end distributed systems or data processing pipelines.
+Experience integrating generative AI tools or Large Language Model (LLM) interfaces into workflows.
+Learn more
+share
+Share Staff Software Engineer, App Ads, Data and Measurement
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Android Trust
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor's degree in Computer Science, or a related technical field, or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+Learn more
+share
+Share Senior Software Engineer, Android Trust
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Google Pay, Growth and Communications
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 year of experience with software programming in C++, Java, Python or Go.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+Learn more
+share
+Share Senior Software Engineer, Google Pay, Growth and Communications
+link
+Copy link
+email
+Email a friend
+Senior Software Engineer, Watch Software
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+5 years of experience with software development in one or more programming languages.
+3 years of experience testing, maintaining, or launching software products, and 1 year of experience with software design and architecture.
+Experience with C/C++, Python, and embedded software development for microcontrollers or embedded systems.
+Experience with computer science fundamentals (e.g., data structures, algorithms, software design).
+Experience in designing and implementing User Interfaces (UIs).
+Learn more
+share
+Share Senior Software Engineer, Watch Software
+link
+Copy link
+email
+Email a friend
+Software Engineer lll, Android Velocity and Quality AI Agents
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Mid
+Mid
+Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+2 years of experience with software development in one or more programming languages, or 1 year of experience with an advanced degree.
+2 years of experience with full stack development, across back-end such as Java, Python, Golang, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent.
+Learn more
+share
+Share Software Engineer lll, Android Velocity and Quality AI Agents
+link
+Copy link
+email
+Email a friend
+Software Engineer Manager, Platform AI
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development in one or more programming languages (e.g., C, C++, Python, or Rust).
+3 years of experience in a technical leadership role; overseeing projects.
+3 years of experience managing people or teams.
+3 years of experience building, adopting, or scaling developer automation, validation tooling, or AI-assisted engineering workflows in production environments and platforms.
+Experience with AI platform.
+Learn more
+share
+Share Software Engineer Manager, Platform AI
+link
+Copy link
+email
+Email a friend
+Staff Platform AI Software Engineer, Virtualization and Performance
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree or equivalent practical experience.
+8 years of experience in software development.
+5 years of experience with performance, large scale systems data analysis, visualization tools, or debugging.
+Experience in hypervisors (pKVM/AVF), Linux virtualization, and system performance profiling.
+Experience in Android framework development (e.g., CPU, GPU, DSP, microprocessors, performance, power management).
+Experience in Machine Learning systems performance analysis, and co-design/architecture definition for Machine Learning/computer vision IPs/accelerators.
+Learn more
+share
+Share Staff Platform AI Software Engineer, Virtualization and Performance
+link
+Copy link
+email
+Email a friend
+Software Engineering Manager, Cloud and Third-Party Platform Security
+corporate_fare
+Google
+place
+Singapore
+bar_chart
+Advanced
+Advanced
+Experience owning outcomes and decision making, solving ambiguous problems and influencing stakeholders; deep expertise in domain.
+Google |
+Singapore
+Minimum qualifications
+Bachelor’s degree, or equivalent practical experience.
+8 years of experience programming in Java, Python, Golang, C++ or equivalent codebases.
+3 years of experience building software for data privacy or security (e.g., identity and access management).
+3 years of experience in a technical leadership role.
+2 years of experience in a people management or team leadership role.
+Learn more
+share
+Share Software Engineering Manager, Cloud and Third-Party Platform Security
+link
+Copy link
+email
+Email a friend
+Showing 1 to 20 of 57 rows
+1‑20 of 57
+navigate_next
+Go to next page
+Follow Life at Google on
+More about us
+About us
+open_in_new
+Contact us
+open_in_new
+Press
+open_in_new
+Related Information
+Investor relations
+open_in_new
+Blog
+open_in_new
+Equal Opportunity
+Google is proud to be an equal opportunity and affirmative action employer. We are committed to building a workforce that is representative of the users we serve, creating a culture of belonging, and providing an equal employment opportunity regardless of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), expecting or parents-to-be, criminal histories consistent with legal requirements, or any other basis protected by law. See also
+Google's EEO Policy
+,
+Know your rights: workplace discrimination is illegal
+,
+Belonging at Google
+, and
+How we hire
+.
+More about us
+expand_more
+Related information
+expand_more
+Equal opportunity
+expand_more
+Privacy
+open_in_new
+Applicant & Candidate Privacy
+open_in_new
+Terms
+open_in_new
+Manage cookies
+help
+Help
+open_in_new
+language
+English
+English
+Français (Canada)
+Follow Life at Google on
+More about us
+About us
+open_in_new
+Contact us
+open_in_new
+Press
+open_in_new
+Related Information
+Investor relations
+open_in_new
+Blog
+open_in_new
+Equal Opportunity
+Google is proud to be an equal opportunity and affirmative action employer. We are committed to building a workforce that is representative of the users we serve, creating a culture of belonging, and providing an equal employment opportunity regardless of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), expecting or parents-to-be, criminal histories consistent with legal requirements, or any other basis protected by law. See also
+Google's EEO Policy
+,
+Know your rights: workplace discrimination is illegal
+,
+Belonging at Google
+, and
+How we hire
+.
+More about us
+expand_more
+Related information
+expand_more
+Equal opportunity
+expand_more
+Privacy
+open_in_new
+Applicant & Candidate Privacy
+open_in_new
+Terms
+open_in_new
+Manage cookies
+help
+Help
+open_in_new
+language
+English
+English
+Français (Canada)
+Careers
+Main menu
+Google apps

@@ -20,7 +20,7 @@ This cookie is set by Hubspot whenever it changes the session cookie. The __hssr
 Cookie
 __hssc
 Duration
-1 hour
+30 minutes
 Description
 HubSpot sets this cookie to keep track of sessions and to determine if HubSpot should increment the session number and timestamps in the __hstc cookie.
 Cookie
@@ -47,6 +47,30 @@ Duration
 1 year
 Description
 CookieYes sets this cookie for consent solution management.
+Cookie
+rc::a
+Duration
+Never Expires
+Description
+This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.
+Cookie
+rc::f
+Duration
+Never Expires
+Description
+This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.
+Cookie
+rc::b
+Duration
+session
+Description
+This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.
+Cookie
+rc::c
+Duration
+session
+Description
+This cookie is set by the Google recaptcha service to identify bots to protect the website against malicious spam attacks.
 Functional
 Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features.
 Cookie
@@ -64,7 +88,7 @@ Linkedin set this cookie for storing visitor's consent regarding using cookies f
 Cookie
 __cf_bm
 Duration
-1 hour
+30 minutes
 Description
 Cloudflare set the cookie to support Cloudflare Bot Management.
 Analytics
@@ -112,6 +136,12 @@ Duration
 Description
 HubSpot sets this cookie to keep track of the visitors to the website. This cookie is passed to HubSpot on form submission and used when deduplicating contacts.
 Cookie
+cookie-consent
+Duration
+1 day
+Description
+No description available.
+Cookie
 _scor_uid
 Duration
 1 year 24 days
@@ -134,7 +164,7 @@ Bing Ads sets this cookie to engage with a user that has previously visited the 
 Cookie
 __Secure-YEC
 Duration
-past
+Expired
 Description
 Description is currently not available.
 Advertisement
@@ -212,6 +242,12 @@ Duration
 Description
 CasaleMedia sets CMPRO cookie for anonymous usage tracking and targeted advertising.
 Cookie
+test_cookie
+Duration
+15 minutes
+Description
+doubleclick.net sets this cookie to determine if the user's browser supports cookies.
+Cookie
 __Secure-ROLLOUT_TOKEN
 Duration
 6 months
@@ -243,12 +279,6 @@ Duration
 6 months
 Description
 Supports secure communication and request validation for embedded TikTok video playback, helping maintain session continuity and prevent unauthorized access attempts.
-Cookie
-gd_random
-Duration
-session
-Description
-Used by the embedded TikTok video player to support playback, maintain session functionality, and distinguish requests during user interactions securely.
 Reject All
 Save My Preferences
 Accept All

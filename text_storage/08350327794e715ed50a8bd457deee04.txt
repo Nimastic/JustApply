@@ -286,52 +286,25 @@ View all jobs
 Role
 Team
 Location
-Account Executive, Mid Market, SME & Growth, CN
-Sales
-Sales
+Legal Counsel, Data & Privacy
+Legal
+Legal
 •
-Shenzhen
+Guangzhou
 APAC
 ,
-Shenzhen
-Shenzhen
-Senior Manager, Sanctions Regulatory Analysis
-Regulatory & Compliance
-Regulatory & Compliance
+Guangzhou
+Guangzhou
+Director, Enterprise Risk
+Legal
+Legal
 •
-Melbourne
+Sydney
 APAC
 ,
-Melbourne
-Melbourne
-Customer Success Manager, Enterprise, CN
-Sales
-Sales
-•
-Singapore
-APAC
-,
-Singapore
-Singapore
-Product Director, Financial Markets (FX) & Financial Platform
-Product
-Product
-•
-San Francisco
-Americas
-,
-San Francisco
-San Francisco
-Account Executive, Commercial (Mountain / Central Time Zone)
-Sales
-Sales
-•
-Houston
-Americas
-,
-Houston
-Houston
-Head of Growth Data Science
+Sydney
+Sydney
+Staff Applied Economist, Data Science
 Engineering
 Engineering
 •
@@ -340,34 +313,43 @@ Americas
 ,
 San Francisco
 San Francisco
-Senior Product Marketing Manager, Payments
-Marketing
-Marketing
+Account Executive, Travel
+Sales
+Sales
 •
-San Francisco
+Oklahoma City
 Americas
 ,
-San Francisco
-San Francisco
-Regulatory Counsel, Americas
-Regulatory & Compliance
-Regulatory & Compliance
+Oklahoma City
+Oklahoma City
+Senior Software Engineer, Infrastructure AI
+Engineering
+Engineering
 •
-Arizona
+Seattle
 Americas
 ,
-Arizona
-Arizona
-Channel RFI & Transaction Monitoring, Senior Analyst
-Operations
-Operations
+Seattle
+Seattle
+Senior Software Engineer, Growth
+Engineering
+Engineering
 •
-Kuala Lumpur
+Singapore
 APAC
 ,
-Kuala Lumpur
-Kuala Lumpur
-Senior Corporate Security Engineer
+Singapore
+Singapore
+Counsel, Commercial Legal, Canada
+Legal
+Legal
+•
+Toronto
+Americas
+,
+Toronto
+Toronto
+Senior Network Engineer, Infrastructure
 Engineering
 Engineering
 •
@@ -376,42 +358,60 @@ APAC
 ,
 Seoul
 Seoul
+Global AML Manager
+Regulatory & Compliance
+Regulatory & Compliance
+•
+Atlanta
+Americas
+,
+Atlanta
+Atlanta
+Account Executive, Commercial (Pacific Time Zone)
+Sales
+Sales
+•
+Las Vegas
+Americas
+,
+Las Vegas
+Las Vegas
 ROLE
 TEAM
 LOCATION
-Senior Manager, Economic Research & Insights
-Operations
-Americas, New York
-Senior Manager, Financial Crime Investigations & Intelligence
-Regulatory & Compliance
-Americas, Atlanta
-Account Executive, Commercial (Eastern Time Zone)
+Technical Sales, Global Sales Hub
 Sales
-Americas, Miami
+APAC, Bangalore
+Senior Data Scientist, Algorithm (Onboarding)
+Product
+APAC, Singapore
+Senior Technical Account Manager, Merchant Services
+Merchant Services
+Americas, San Francisco
+Global AML Manager
+Regulatory & Compliance
+Americas, Irvine
 Account Executive, Commercial (Mountain / Central Time Zone)
 Sales
-Americas, Denver
-Senior Total Rewards Partner
-People and Talent
-EMEA, Paris
+Americas, Dallas
 ROLE
 TEAM
 LOCATION
-Senior Manager, Financial Crime Investigations & Intelligence
-Regulatory & Compliance
-Remote
 Senior Manager, Strategic Partnerships
 Financial and Strategic Partnerships
 New York
-Regulatory Counsel, Americas
-Regulatory & Compliance
-Austin
-Associate Director, Strategy & Operations – CEO Office
-Operations
-London
 Senior Manager, Strategic Sourcing
 Finance and Corporate Development
 Amsterdam
+Regulatory Counsel, Americas
+Regulatory & Compliance
+Colorado
+Senior Counsel, Financial Partnerships Incident Management
+Regulatory & Compliance
+London
+Senior Manager, Internal Audit
+Internal Audit
+Dubai
 View all jobs
 Life at Airwallex
 Get to know the people and the pace behind the platform.

@@ -1,4 +1,5 @@
 Careers | Cohere
+___
 We value your privacy
 We and our partners use cookies, scripts and certain similar technologies (“Cookies”) to collect data from visitors to this site, including IP address, clicks, and other details about them and their use of the site and other sites. This helps us operate site features, identify visitors, understand use of our site, and provide personalized advertisements on and off our site, including ads based on your browsing habits. You can opt out of certain Cookies through the Cookie Settings link below. See our
 Privacy Policy
@@ -12,7 +13,6 @@ Save My Preferences
 Your opt-out preference has been honored.
 Banner closes automatically in
 s...
-___
 Skip to content
 Products
 Products
